@@ -61,7 +61,7 @@ Además, en la oficina siempre tendrás **bebidas, refrescos, fruta y snacks a t
 * Que no creas que Linux es una marca de exprimidores. Usan Ubuntu.
 * Que seas capaz de trabajar con Git.
 
-Si, además, tienes experiencia con 
+Si, además, tienes experiencia con webs con alto tráfico y desarrollo para móviles, mejor que mejor.
 
 ## Qué ofrecen
 
