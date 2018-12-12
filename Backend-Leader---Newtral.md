@@ -7,7 +7,11 @@ Newtral es una startup creada por Ana Pastor para trabajar por el periodismo de 
 ¿Qué queremos hacer? Imagina a Drumpf en una rueda de prensa y a C3PO a su lado diciendo a cada frase: FALSO, FALSO, MUUUY FALSO!! Imagina que George Lucas nos deja ponerle una etiqueta a ese robot que pone Newtral…
 Estamos desarrollando algoritmos de inteligencia artificial para ayudar a combatir las mentiras de los políticos y necesitamos que tú nos ayudes a hacerlo.
 
-Si vamos al detalle, estas serán tus funciones:
+**¿Qué se busca entonces?** Un todoterreno al que le guste meterse en distintas tecnologías. Frente a especialistas, buscamos personas a las que no les dé miedo probar nuevas cosas y trabajar de manera ágil construyendo prototipos para validar hipótesis de negocio.
+
+Es un proyecto nuevo, que comenzará con un equipo pequeño que será el responsable de construir la cultura inicial de trabajo en una empresa no tecnológica hasta ahora y que podrá tomar parte en las decisiones desde el minuto 1.
+
+**Si vamos al detalle, estas serán tus funciones:**
 
 * Desarrollar servicios web seguros y escalables; y componentes para construir herramientas de fact-checking automatizadas para luchar contra las fake news y la desinformación. Tu trabajo será proteger la verdad (basada en hechos) de aquellos que quieren minar el buen trabajo periodístico.
 * Diseñar modelos de datos para SQL & NoSQL/ElasticSearch/Solr
