@@ -48,9 +48,9 @@ Tienen horario flexible y **jornada intensiva los viernes y todo julio y agosto*
 
 ## Dónde lo harás
 
-En sus oficinas de **la céntrica plaza del 6 de agosto**, en pleno centro de Gijón, con todos los servicios al alcance de la mano y rodeado de comercios, restaurantes y chigres.
+En sus oficinas de **la céntrica plaza del 6 de agosto**, en pleno centro de Gijón, con todos los servicios al alcance de la mano y rodeado de comercios, restaurantes y chigres. Aquí tienes **un video de las oficinas**:
 
-[![Oficinas de Techpump](https://github.com/getmanfred/offers/blob/master/techpump_gijon.jpg?raw=true)](https://vimeo.com/305906876?utm_source=web&utm_medium=github&utm_campaign=techpumpdec18)
+[![Oficinas de Techpump](https://github.com/getmanfred/offers/blob/master/techpump_gijon.jpg?raw=true)](http://bit.ly/2QRxnHG)
 
 Además, en la oficina siempre tendrás **bebidas, refrescos, fruta y snacks a tu disposición**, **gimnasio** y una zona de descanso con Play y Oculus.
 
