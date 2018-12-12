@@ -14,26 +14,21 @@ Si os interesa el puesto, nosotros **os acompañaremos durante todo el proceso**
 
 ### En 1 mes...
 
-TBD
+Estarás integrado en el equipo y serás capaz de completar tareas sencillas.
 
 ### En 3 meses...
 
-TBD
+Habrás ganado plena autonomía, aunque aun te seguirás apoyando en tu equipo para encontrar la mejor forma de resolver un problema.
 
 ### En 6 meses...
 
-TBD
+Serás capaz de diseñar soluciones complejas desde cero y mentorizar a nuevos miembros del equipo.
 
 ![Programando LIKE A BOSS](https://github.com/getmanfred/offers/blob/master/images/typing_monster.gif?raw=true)
 
 ## Cómo lo harás
 
 La inmensa mayoría del equipo, en el que te integrarás y con el que trabajarás codo con codo, está en la oficina de Gijón aunque siempre puede haber alguien teletrabajando, como verás más adelante.
-
-TBD
-
-*El desarrollo se gestiona con **metodologías ágiles**, así que, tendrás _daily stand-ups_ y retrospectivas, pero más allá de los ritos, lo importante es el objetivo: calidad en el código ¿Por qué? Porque es una compañía de producto y los _marrones_ no se los come cliente alguno sino el propio equipo de desarrollo. Te vas a encontrar Integración Continua y Testing como si no hubiera mañana.*
-
 
 Su stack tecnológico es el clásico y extendido LAMP/LEMP y en la parte de la P usan **Laravel** y **Symfony**. Si tienes experiencia en otro lenguaje pero te apetece cambiar de tecnología y te ves capaz de asumir el reto, por ellos no habrá problema. Aquí hemos venido a jugar.
 
