@@ -24,6 +24,8 @@ TBD
 
 TBD
 
+![Programando LIKE A BOSS](https://github.com/getmanfred/offers/blob/master/images/typing_monster.gif?raw=true)
+
 ## Cómo lo harás
 
 La inmensa mayoría del equipo, en el que te integrarás y con el que trabajarás codo con codo, está en la oficina de Gijón aunque siempre puede haber alguien teletrabajando, como verás más adelante.
