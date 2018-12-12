@@ -44,13 +44,13 @@ TBD
 
 ## Cuando lo harás
 
-Tienen horario flexible y **jornada intensiva los viernes y todo julio y agosto**. Además, **podrás teletrabajar el 20-25% de días de trabajo**. Eso quiere decir que habrá semanas que no teletrabajes nada y otras en las que, si te viene bien, puedas trabajar en remoto de 2 o 3 días.
+Tienen horario flexible y **jornada intensiva los viernes y todo julio y agosto**. Además, **podrás teletrabajar el 20-25% de días de trabajo**. Un día a la semana, aunque además haya festivos.
 
 ## Dónde lo harás
 
-En sus oficinas de **la céntrica plaza del 6 de agosto**, en pleno centro de Gijón, con todos los servicios al alcance de la mano y rodeado de comercios, restaurantes y chigres. Por cierto, cuentan con **parking para bicicletas**.
+En sus oficinas de **la céntrica plaza del 6 de agosto**, en pleno centro de Gijón, con todos los servicios al alcance de la mano y rodeado de comercios, restaurantes y chigres.
 
-**TBD Video**
+[![Oficinas de Techpump](https://github.com/getmanfred/offers/blob/master/techpump_gijon.jpg?raw=true)](https://vimeo.com/305906876?utm_source=web&utm_medium=github&utm_campaign=techpumpdec18)
 
 Además, en la oficina siempre tendrás **bebidas, refrescos, fruta y snacks a tu disposición**, **gimnasio** y una zona de descanso con Play y Oculus.
 
@@ -65,10 +65,9 @@ Si, además, tienes experiencia con webs con alto tráfico y desarrollo para mó
 
 ## Qué ofrecen
 
-Además del horario flexible y la oficina pintona de la que ya hemos hablado:
+Además del **horario flexible** y **la oficina pintona** de la que ya hemos hablado:
 
 * Salario de 30.000€
-* Clases de inglés gratuitas
 * Permisos y ayudas para asistir a eventos técnicos en toda España.
 
 ## ¿Cómo aplico?
