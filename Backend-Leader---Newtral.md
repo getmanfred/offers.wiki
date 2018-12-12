@@ -1,4 +1,4 @@
-¡Hola! Estamos dando visibilidad a un puesto de [Newtral](https://newtral.es/), el proyecto para el que Ana Pastor está reuniendo a un equipo multidisciplinar para luchar contra las Fake News y crear un nuevo estándar de startup de contenido audiovisual. Pero lo mejor es que os expliquen ellos qué hacen y qué están buscando 
+¡Hola! Estamos dando visibilidad a un puesto de [Newtral](https://newtral.es/), el proyecto para el que **Ana Pastor** está reuniendo a un equipo multidisciplinar para luchar contra las Fake News y crear un nuevo estándar de startup de contenido audiovisual. Pero lo mejor es que os expliquen ellos qué hacen y qué están buscando 
 
 ## Qué harás
 
