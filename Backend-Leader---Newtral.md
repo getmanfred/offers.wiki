@@ -1,10 +1,10 @@
-¡Hola! Estamos dando visibilidad a un puesto de [Newtral](https://newtral.es/), el proyecto para el que Ana Pastor está reuniendo a un equipo multidisciplinar para luchar contra las Fake News y crear un nuevo estándar de startup de contenido audiovisual. Pero lo mejor es que os expliquen ellos qué hacen y qué están buscando. 
+¡Hola! Estamos dando visibilidad a un puesto de [Newtral](https://newtral.es/), el proyecto para el que Ana Pastor está reuniendo a un equipo multidisciplinar para luchar contra las Fake News y crear un nuevo estándar de startup de contenido audiovisual. Pero lo mejor es que os expliquen ellos qué hacen y qué están buscando 
 
 ## Qué harás
 
-Newtral es una startup creada por Ana Pastor para trabajar por el periodismo de datos y la lucha contra las fake news. Somos periodistas que construyen tecnología para otros periodistas. 
+Newtral es una startup creada por Ana Pastor para trabajar por el periodismo de datos y la lucha contra las fake news. **Somos periodistas que construyen tecnología para otros periodistas.** 
 
-¿Qué queremos hacer? Imagina a Trump en una rueda de prensa y a C3PO a su lado diciendo a cada frase: FALSO, FALSO, MUUUY FALSO!! Imagina que George Lucas nos deja ponerle una etiqueta a ese robot que pone Newtral…
+¿Qué queremos hacer? Imagina a Drumpf en una rueda de prensa y a C3PO a su lado diciendo a cada frase: FALSO, FALSO, MUUUY FALSO!! Imagina que George Lucas nos deja ponerle una etiqueta a ese robot que pone Newtral…
 Estamos desarrollando algoritmos de inteligencia artificial para ayudar a combatir las mentiras de los políticos y necesitamos que tú nos ayudes a hacerlo.
 
 Si vamos al detalle, estas serán tus funciones:
