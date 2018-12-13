@@ -1,5 +1,3 @@
-*WORK IN PROGRESS*
-
 ¿Te gustaría tener un trabajo puntero a nivel tecnológico sin tener que abandonar *la tierrina*? Vamos bien :)
 
 La gente de [Techpump](https://www.techpump.com/) nos ha encargado que les ayudemos a encontrar **un/a desarrollador/a que programe en PHP** (o que esté dispuesto a aprender y hacerlo) para que se incorpore al equipazo que tienen en Gijón.
@@ -18,23 +16,23 @@ Estarás integrado en el equipo y serás capaz de completar tareas sencillas.
 
 ### En 3 meses...
 
-Habrás ganado plena autonomía, aunque aun te seguirás apoyando en tu equipo para encontrar la mejor forma de resolver un problema.
+Habrás ganado autonomía, aunque seguirás apoyándote en el equipo para encontrar la mejor solución a cualquiera de las tareas que se te propondrán.
 
 ### En 6 meses...
 
-Serás capaz de diseñar soluciones complejas desde cero y mentorizar a nuevos miembros del equipo.
+Serás capaz de diseñar soluciones más complejas, contribuir a las tareas de tus compañer@s e incluso mentorizar a nuevos miembros del equipo; y te animarás a dar alguna charla, o eso esperan :)
 
 ![Programando LIKE A BOSS](https://github.com/getmanfred/offers/blob/master/images/typing_monster.gif?raw=true)
 
 ## Cómo lo harás
 
-La inmensa mayoría del equipo, en el que te integrarás y con el que trabajarás codo con codo, está en la oficina de Gijón aunque siempre puede haber alguien teletrabajando, como verás más adelante.
+Trabajan con Kanban y *releases* adaptadas a sus necesidades. Intentan organizarlo todo de la mejor forma posible pero en Internet las cosas pueden cambiar de una hora para otra, así que, no te sorprendas si alguna vez tienes  que cambiar de User History sobre la marcha :)
 
-Su stack tecnológico es el clásico y extendido LAMP/LEMP y en la parte de la P usan **Laravel** y **Symfony**. Si tienes experiencia en otro lenguaje pero te apetece cambiar de tecnología y te ves capaz de asumir el reto, por ellos no habrá problema. Aquí hemos venido a jugar.
+Su stack tecnológico es el clásico y extendido LAMP/LEMP y en la parte de la P usan Symfony y Laravel. Si tienes experiencia en alguna tecnología que pueda aportar valor a la empresa y te ves capaz de asumir el reto, proponlo sin problema. Aquí hemos venido a jugar.
 
 ## Con quién lo harías
 
-* [Chavi](https://twitter.com/chavisnet), CTO de Techmpump y amante de la fotografía panorámica y las patatas fritas.
+* [Chavi](https://twitter.com/chavisnet), CTO de Techmpump y amante del deporte, el buen comer y de la fotografía panorámica.
 * [Honorio](https://twitter.com/honoriogarci), Director de Recursos Humanos y obsesionado con que la empresa no tenga ningún recurso para ser cada día un poco más humana.
 
 TBD
