@@ -53,7 +53,7 @@ Además, en la oficina siempre tendrás **bebidas, refrescos, fruta y snacks a t
 
 ## Qué piden
 
-* Esperan que tengas al menos 1 año de experiencia con el stack LAMP/LEMP (Linux, Apache/Nginx, MySQL and PHP) y conozcas algún framework MCV. Ellos trabajan con Laravel y Symfony.
+* Esperan que tengas al menos 1 año de experiencia con el stack LAMP/LEMP (Linux, Apache/Nginx, MySQL and PHP) y conozcas algún framework MVC. Ellos trabajan con Laravel y Symfony.
 * Que hayas tocado JavaScript y no hayas muerto en el intento
 * Que no creas que Linux es una marca de exprimidores. Usan Ubuntu.
 * Que seas capaz de trabajar con Git.
