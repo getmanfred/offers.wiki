@@ -35,7 +35,7 @@ Su stack tecnológico es el clásico y extendido LAMP/LEMP y en la parte de la P
 * [Chavi](https://twitter.com/chavisnet), CTO de Techmpump y amante del deporte, el buen comer y de la fotografía panorámica.
 * [Honorio](https://twitter.com/honoriogarci), Director de Recursos Humanos y obsesionado con que la empresa no tenga ningún recurso para ser cada día un poco más humana.
 
-Y otros 35 compañeros y compañeras:
+... y otros 35 compañeros y compañeras:
 
 ![compañeros en Techpump](https://github.com/getmanfred/offers/blob/master/images/techpump_people.jpg?raw=true)
 
