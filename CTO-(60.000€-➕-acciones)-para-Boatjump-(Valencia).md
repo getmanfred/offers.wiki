@@ -56,9 +56,11 @@ Como buena startup, en BoatJump tienen horario flexible y podrás trabajar en re
 
 ## Dónde lo harás
 
-La empresa tiene su sede en **Valencia**, en una de las mejores ubicaciones de la ciudad (edificio Lanzadera), compartida con más de 100 proyectos emprendedores distintos y donde se llevan a cabo numerosos eventos de networking y formativos en múltiples formatos. 
+La empresa tiene su sede en **Valencia**, en una de las mejores ubicaciones de la ciudad (edificio Lanzadera), compartida con más de 100 proyectos emprendedores distintos y donde se llevan a cabo numerosos eventos de networking y formativos en múltiples formatos. Aquí tienes un video de la oficina:
 
-Desde esta oficina se gestionan todas las operaciones de la compañía. Debido a la gran cantidad de ventas generadas desde EEUU, **también cuenta con una sede en Miami desde 2017**. 
+[![Oficinas de Boatjump](https://github.com/getmanfred/offers/blob/master/images/boatjump_video_oficina.png?raw=true)](https://vimeo.com/306402765/f94679b6e6)
+
+Desde esta oficina se gestionan todas las operaciones de la compañía, pero debido a la gran cantidad de ventas generadas desde EEUU, **también cuenta con una sede en Miami desde 2017**. 
 
 El equipo disfruta de un ambiente familiar y altamente colaborativo que se esfuerzan por mantener. Por ello, creen que tiene sentido ir a trabajar de manera habitual en la oficina, pero **podrás decidir si crees más conveniente que tu equipo trabaje dede allí o en remoto**.
 
