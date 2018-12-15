@@ -107,3 +107,5 @@ Por pedir que no quede. En Boatjump han hecho la lista de los Reyes Magos, pero 
 ## ¿Cómo aplico?
 
 Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que [rellenar este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, **indica en tu "Dream Job" que aplicas para el puesto de BoatJump** ¡Graciñas!
+
+![Venirse](https://github.com/getmanfred/offers/blob/master/images/come_with_us.gif?raw=true)
