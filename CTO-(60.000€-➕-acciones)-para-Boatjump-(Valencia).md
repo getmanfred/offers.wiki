@@ -74,6 +74,36 @@ El equipo disfruta de un ambiente familiar y altamente colaborativo que se esfue
 * Jornada intensiva los viernes.
 * Día libre en tu cumpleaños.
 
+## Qué piden
+
+Por pedir que no quede. En Boatjump han hecho la lista de los Reyes Magos, pero ¿Cuántas veces nos han dejado algo que no era exactamente lo que buscábamos y ha acabado siendo lo que más ilusión nos ha hecho? ;)
+
+* Experiencia en proyectos web con patrón MVC y proyectos web con front/back desacoplado
+* Experiencia en proyectos con arquitectura de microservicios
+* Experiencia en uso y desarrollo de APIs REST/SOAP
+* Experiencia en proyectos de desarrollo de Apps nativas, WebApps y Apps desktop
+* Experiencia en sistemas de almacenamiento de datos SQL y NO-SQL
+* Experiencia en proyectos de desarrollo de sistemas de gestión empresarial (ERPs, CRMs...)
+* Experiencia en sistemas cloud AWS y Azure (montajes multi-instancia, balanceo de carga, CDN, caché...) 
+* Conocimientos en seguridad informática
+* Conocimientos en sistemas de autenticación basados en OAuth/JWT
+* Conocimientos en sistemas orquestadores e integraciones de sistemas
+* Conocimientos en sistemas de análisis Big-Data/BI/ML
+* Deseable conocimientos en lenguajes/frameworks .NET C# y Ruby on Rails
+* Deseable experiencia con sistemas de testing UX
+* Deseable experiencia con sistemas de pagos electrónicos
+* Deseable experiencia con proyectos SEO
+* Deseable conocimientos de sistemas VoIP 
+
+### A nivel personal
+
+* Intentar ser buena gente, sencilla y humilde
+* Ser una persona positiva
+* Saber trabajar en equipo, pedir ayuda y prestarla
+* Valorar el compromiso y sinceridad
+* Respetar a tus compañeros
+
+
 ## ¿Cómo aplico?
 
 Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que [rellenar este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, **indica en tu "Dream Job" que aplicas para el puesto de BoatJump** ¡Graciñas!
