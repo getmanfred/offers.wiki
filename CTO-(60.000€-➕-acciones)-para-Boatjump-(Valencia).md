@@ -30,7 +30,7 @@ Trabajarás mano a mano con los cofundadores: **Jaime**, **Pablo**, **Alfonso** 
 
 Para entender la compañía, debes saber que BoatJump tiene dos líneas de negocio, **B2B** y **B2C**:  
 
-Para **B2C** hemos montado un Marketplace con ¡10.000! barcos, que permiten a nuestros clientes reservar sus vacaciones en barco en medio mundo. La integración del inventario se hace a través de APIs, así que estarás en contacto directo con ese equipo, ya creado y funcionando.
+Para **B2C** han montado un Marketplace con ¡10.000! barcos, que permiten a sus clientes reservar sus vacaciones en barco en medio mundo. La integración del inventario se hace a través de APIs, así que estarás en contacto directo con ese equipo, ya creado y funcionando.
 
 Para **B2B** se está desarrollando una nueva línea de negocio basada en el acceso por parte de terceros a la tecnología de BoatJump. Esta vía todavía se está diseñando, así que, podrás darle tu impronta y estilo ayudando a contratar el equipo y decidiendo el roadmap tecnológico.
 
