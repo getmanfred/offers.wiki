@@ -31,3 +31,5 @@ El CTO, Ricardo, ya te habrá pinchado para que des tu primera charla con la cam
 ### En 6 meses...
 
 Ya te habrán realizado dos reuniones de seguimiento y mejora continua y conocerás los entresijos de todas las apps de la casa. En el desayuno, habrás oído las nuevas features a implementar y estarás deseando poder soltar tu feedback para que el producto tome forma.
+
+![nc43 a tope de power](https://github.com/getmanfred/offers/blob/master/images/nc43.gif?raw=true)
