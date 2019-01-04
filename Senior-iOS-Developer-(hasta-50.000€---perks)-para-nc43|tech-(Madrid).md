@@ -1,7 +1,18 @@
 Estamos ayudando a nuestros amigos de **nc43|tech** a encontrar **un/a Desarrollador/a iOS Senior**. Alguien con tiros pegado en el mundo _mobile_ y preparado para comenzar nuevos proyectos desde cero.
 
-nc43|tech es una empresa madrileña enfocada en el desarrollo tecnológico de startups, filial de la _venture builder **NextChance**. Ya han lanzado varios productos digitales como [TheMotion](https://www.themotion.com/), [TherapyChat](https://therapychat.com/es-es/), [Boompi](http://www.boompi.com/) o [Buyviu](https://buyviu.com/). 
+nc43|tech es una empresa madrileña enfocada en el desarrollo tecnológico de startups, filial de la _venture builder_ **NextChance**. Ya han lanzado varios productos digitales como [TheMotion](https://www.themotion.com/), [TherapyChat](https://therapychat.com/es-es/), [Boompi](http://www.boompi.com/) o [Buyviu](https://buyviu.com/). 
 
 Siempre tienen una idea en el tintero y les sobran ganas para empujarlas. Tocan muchos palos, desde plataformas de comunicación con vídeo en streaming para el sector de la psicología, hasta herramientas de alta disponibilidad para sistemas complejos de video ads generados al vuelo, o eCommerce, con catálogo dinámico y promocionado _automágicamente_. No parece que en nc43|tech haya mucho tiempo para aburrirse.
 
 Si os interesa el puesto, **nosotros os acompañaremos durante todo el proceso**. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a superarlas.
+
+## Qué harás
+
+**Formarás parte de un equipo de 4 programadores de mobile** (2 Kotlin y 2 Swift), que se toman lo de "equipo" muy en serio y procuran ser un un grupo de compañeros, no una banda de cowboys solitarios que cabalgan juntos.
+
+Tendrás que **diseñar y aportar conocimiento a nivel de arquitectura de las plataformas de iOS**. Una vez al año comienzan un proyecto “greenfield”, por lo que tocará asentar sus bases, librerías y arquitectura sin tener necesariamente relación con el anterior.
+
+**Programarás código de calité** y realizarás/recibirás _pull requests_ constructivas del resto del equipo de _mobile_ para ayudarte a conseguirlo. Tendrás tiempo para realizar las refactorizaciones que consideres oportunas y habrá momentos de _pair-programming_. La usabilidad y el rendimiento de los productos están por encima de todo.
+
+Te tocará **involucrarte en la definición de producto**, porque tus ideas y sugerencias se tendrán muy en cuenta. El equipo técnico participa en la gestación de cada uno de los productos que crean y ayudan a darle forma, desde la conceptualización hasta las últimas iteraciones.
+
