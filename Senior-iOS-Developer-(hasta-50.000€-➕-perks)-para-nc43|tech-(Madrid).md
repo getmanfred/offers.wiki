@@ -1,6 +1,6 @@
 Estamos ayudando a nuestros amigos de **nc43|tech** a encontrar **un/a Desarrollador/a iOS Senior**. Alguien con tiros pegado en el mundo _mobile_ y preparado para comenzar nuevos proyectos desde cero.
 
-nc43|tech es una empresa madrileña enfocada en el desarrollo tecnológico de startups, filial de la _venture builder_ **NextChance**. Ya han lanzado varios productos digitales como [TheMotion](https://www.themotion.com/), [TherapyChat](https://therapychat.com/es-es/), [Boompi](http://www.boompi.com/) o [Buyviu](https://buyviu.com/). 
+**nc43|tech** es una empresa madrileña enfocada en el desarrollo tecnológico de startups, filial de la _venture builder_ **NextChance**. Ya han lanzado varios productos digitales como [TheMotion](https://www.themotion.com/), [TherapyChat](https://therapychat.com/es-es/), [Boompi](http://www.boompi.com/) o [Buyviu](https://buyviu.com/). 
 
 Siempre tienen una idea en el tintero y les sobran ganas para empujarlas. Tocan muchos palos, desde plataformas de comunicación con vídeo en streaming para el sector de la psicología, hasta herramientas de alta disponibilidad para sistemas complejos de video ads generados al vuelo, o eCommerce, con catálogo dinámico y promocionado _automágicamente_. No parece que en nc43|tech haya mucho tiempo para aburrirse.
 
@@ -33,3 +33,14 @@ El CTO, Ricardo, ya te habrá pinchado para que des tu primera charla con la cam
 Ya te habrán realizado dos reuniones de seguimiento y mejora continua y conocerás los entresijos de todas las apps de la casa. En el desayuno, habrás oído las nuevas features a implementar y estarás deseando poder soltar tu feedback para que el producto tome forma.
 
 ![nc43 a tope de power](https://github.com/getmanfred/offers/blob/master/images/nc43.gif?raw=true)
+
+## Cómo lo harás
+
+Tu día comenzará con un desayuno junto al equipo. Antes de su reunión diaria todos desayunan juntos en la cocina, hay pocas maneras mejores de empezar la jornada :) 
+
+En **nc43|tech** el feedback fluye entre compañeros y se predica el apoyo entre los mismos. Las decisiones tecnológicas se toman en consenso, sin importar la seniority o la antigüedad, al más puro estilo "Sons Of Anarchy”. Cada miembro, un voto.
+
+Trabajarás mano a mano con [Ricardo García-Duarte](https://www.linkedin.com/in/ricardo-garc%C3%ADa-duarte-manteca-9757a915/) -el CTO- y Xavi, Javi y Sergio, el resto del equipo de _mobile_. También ayudarás a Laura, la diseñadora, a redondear su trabajo. Hay una gran relación personal entre todos ellos y mucho respeto profesional por las decisiones que toma cada uno en su área. 
+
+El micro-management lo dejan para ti 😄 En **nc43|tech** les gusta la auto-organización y se preocupan de velar por ella.
+
