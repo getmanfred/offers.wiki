@@ -40,7 +40,20 @@ Tu día comenzará con un desayuno junto al equipo. Antes de su reunión diaria 
 
 En **nc43|tech** el feedback fluye entre compañeros y se predica el apoyo entre los mismos. Las decisiones tecnológicas se toman en consenso, sin importar la seniority o la antigüedad, al más puro estilo "Sons Of Anarchy”. Cada miembro, un voto.
 
-Trabajarás mano a mano con [Ricardo García-Duarte](https://www.linkedin.com/in/ricardo-garc%C3%ADa-duarte-manteca-9757a915/) -el CTO- y Xavi, Javi y Sergio, el resto del equipo de _mobile_. También ayudarás a Laura, la diseñadora, a redondear su trabajo. Hay una gran relación personal entre todos ellos y mucho respeto profesional por las decisiones que toma cada uno en su área. 
+Trabajarás mano a mano con Ricardo -el CTO- y Xavi, Javi y Sergio, el resto del equipo de _mobile_. También ayudarás a Laura, la diseñadora, a redondear su trabajo. Hay una gran relación personal entre todos ellos y mucho respeto profesional por las decisiones que toma cada uno en su área. 
 
 El micro-management lo dejan para ti 😄 En **nc43|tech** les gusta la auto-organización y se preocupan de velar por ella.
 
+## Con quién lo harías
+
+[Ricardo García-Duarte](https://www.linkedin.com/in/ricardo-garc%C3%ADa-duarte-manteca-9757a915/) (CTO): será tu responsable directo. Pasea por la oficina y siempre está rebotando entre negocio y tecnología. Es el único que no habla en las dailys y lleva el "síndrome del impostor" agarrado al hombro. Cuenta la leyenda que él tiene la última palabra. 
+
+[Sergio Fernández Durán](https://www.linkedin.com/in/fdzsergio/) (iOS Engineer): será tu compañero de andanzas, puesto que es el otro programador iOS de la compañía. Puro _hamor_ y puro humor… pero del ácido.
+
+[Javier del Palacio “Xavi”](https://www.linkedin.com/in/javierdelpalacio/) (Android Engineer): un compañero de mobilidad con muchos tiros pegados en territorio startup. Es el pistolero más rápido en el salvaje Kotlin y suele frecuentar salones de rock'n’roll con su banda de forajidos.
+
+[Javier Cabanas](https://www.linkedin.com/in/juan-javier-cabanas-abascal-a57b7ba/) (Android Engineer): el otro compañero que cierra el equipo de desarrollo mobile. No hay nada que no sepa, la Wikipedia en persona.
+
+**El equipo está compuesto de 14 personas en total** -repartidos en perfiles de desarrollo web, QA y diseño- que te ayudarán a dar forma a productos brutales.
+
+[![Video de las oficinas](https://github.com/getmanfred/offers/blob/master/images/video_nc43.png?raw=true)](https://www.youtube.com/watch?v=9cG4Fe9AUsg)
