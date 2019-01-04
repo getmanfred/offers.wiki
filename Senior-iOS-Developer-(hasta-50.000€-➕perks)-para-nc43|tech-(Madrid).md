@@ -16,3 +16,18 @@ Tendrás que **diseñar y aportar conocimiento a nivel de arquitectura de las pl
 
 Te tocará **involucrarte en la definición de producto**, porque tus ideas y sugerencias se tendrán muy en cuenta. El equipo técnico participa en la gestación de cada uno de los productos que crean y ayudan a darle forma, desde la conceptualización hasta las últimas iteraciones.
 
+### En 1 mes...
+
+Sabrás cómo lo tienen todo montado, habrán compartido contigo su visión de “atomic design”, habrás aportado tus primeros granitos de arena y participado en un par de retrospectivas para ayudar a crecer al departamento.
+
+Con un poco de suerte, no habrás rayado la pantalla de tu nuevo iPhone XS ;)
+
+### En 3 meses...
+
+Ya sabrás el nombre del repartidor del edificio -Alberto-, y te habrá tocado hacer el pedido de los desayunos en más de una ocasión (no te preocupes, no es una "tarea de novatos” sino rotativa :)). Con algo de suerte estarás nervioso pensando en desplegar tu primera release en el App Store y esperando la aprobación de Apple.
+
+El CTO, Ricardo, ya te habrá pinchado para que des tu primera charla con la camiseta de nc43|tech en algún meetup y refuerces tu marca personal… y, de paso, la de la compañía :P 
+
+### En 6 meses...
+
+Ya te habrán realizado dos reuniones de seguimiento y mejora continua y conocerás los entresijos de todas las apps de la casa. En el desayuno, habrás oído las nuevas features a implementar y estarás deseando poder soltar tu feedback para que el producto tome forma.
