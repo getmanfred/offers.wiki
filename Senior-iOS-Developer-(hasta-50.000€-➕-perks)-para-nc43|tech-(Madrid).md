@@ -57,3 +57,54 @@ El micro-management lo dejan para ti 😄 En **nc43|tech** les gusta la auto-org
 **El equipo está compuesto de 14 personas en total** -repartidos en perfiles de desarrollo web, QA y diseño- que te ayudarán a dar forma a productos brutales.
 
 [![Video de las oficinas](https://github.com/getmanfred/offers/blob/master/images/video_nc43.png?raw=true)](https://www.youtube.com/watch?v=9cG4Fe9AUsg)
+
+## Cuándo lo harás
+
+En **nc43|tech** trabajan la flexibilidad de horarios, asi que, si necesitas trabajar en remoto algún día, solo tienes que comunicarlo al equipo. El horario "oficial" suele ser de 9 a 18h, pero hay un par de cosas que comentar ;)
+
+* A las 10:00, justo después del desayuno, se celebran las _standup meetings_, así que toca soltar el móvil, tener preparado el “qué decir” y poner atención al resto del equipo. 
+* Los viernes a las 14:00 el equipo estará camino de sus hogares, excepto que se hayan puesto de acuerdo para tomar algo todos juntos.
+
+## Dónde lo harás
+
+Si a estas alturas ya te has preguntado de dónde viene el nombre de la compañía, que sepas que estás a punto de resolver el misterio...
+
+**La sede de la empresa está en Madrid, en la planta 43 de la Torre Espacio, a la altura de la Estación de Chamartín y en la zona de las Cuatro Torres**. Tienen gimnasio, una cocina particular donde realizan sus famosos desayunos grupales y unas vistas que son un espectáculo.
+
+## Qué piden
+
+**nc43|tech** nos han pasado su lista de para los Reyes Magos:
+
+* Experiencia en Objective-C/Swift y Cocoa Touch Frameworks
+* Conocimiento sobre los principales patrones de diseño usados en Cocoa Touch
+* Tener sensibilidad de producto, construyendo experiencias y UIs chachis
+* Habilidad para desarrollar test unitarios y de UI sobre tu código
+* Experiencia con estructuras de datos, concurrencia y escribir código óptimo
+* Deseable experiencia con marketplaces o productos similares
+* Deseable tener una cuenta en github con proyectos chulos
+* Deseable tener al menos una app publicada en la App Store o un proyecto en el que trabajes y puedas contarles
+
+A nivel personal
+
+* Buena gente, sencilla y humilde
+* Trabajador pero siempre contento y positivo
+* Saber trabajar en equipo: pedir ayuda y saber prestarla cuando sea necesario
+* Compromiso y sinceridad
+* Feeling personal con los compañeros
+* Tener pasión y la mente abierta para probar nuevas tecnologías 
+
+## Qué ofrecen
+
+Partiendo de la base de un entorno participativo y de compañerismo, una oficina chula y el siempre deseado horario flexible, ofrecen esto :)
+
+* Salario máximo de €50K bruto anual
+* Presupuesto para formación
+* Desayunar todos los días juntos (la fruta, las galletas y el café corren de su cuenta)
+* Un iPhone XS junto a tu _welcome pack_
+* No tienen futbolín ni PS4 en la cocina, pero nos consta que sí tienen es un gran nivel humano y son muy profesionales ;)
+
+## ¿Cómo aplico?
+
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de nc43|tech ¡Graciñas!
+
+
