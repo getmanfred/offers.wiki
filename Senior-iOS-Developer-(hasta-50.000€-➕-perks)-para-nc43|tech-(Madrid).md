@@ -1,4 +1,4 @@
-Estamos ayudando a nuestros amigos de **nc43|tech** a encontrar **un/a Desarrollador/a iOS Senior**. Alguien con tiros pegado en el mundo _mobile_ y preparado para comenzar nuevos proyectos desde cero.
+Estamos ayudando a nuestros amigos de **nc43|tech** a encontrar **un/a Desarrollador/a iOS Senior**. Alguien con tiros pegaos en el mundo _mobile_ y preparado para comenzar nuevos proyectos desde cero.
 
 **nc43|tech** es una empresa madrileña enfocada en el desarrollo tecnológico de startups, filial de la _venture builder_ **NextChance**. Ya han lanzado varios productos digitales como [TheMotion](https://www.themotion.com/), [TherapyChat](https://therapychat.com/es-es/), [Boompi](http://www.boompi.com/) o [Buyviu](https://buyviu.com/). 
 
