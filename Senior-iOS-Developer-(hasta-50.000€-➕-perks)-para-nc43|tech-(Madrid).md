@@ -87,11 +87,10 @@ Si a estas alturas ya te has preguntado de dónde viene el nombre de la compañ�
 A nivel personal
 
 * Buena gente, sencilla y humilde
-* Trabajador pero siempre contento y positivo
-* Saber trabajar en equipo: pedir ayuda y saber prestarla cuando sea necesario
-* Compromiso y sinceridad
-* Feeling personal con los compañeros
-* Tener pasión y la mente abierta para probar nuevas tecnologías 
+* Que sepa trabajar en equipo: pedir ayuda y saber prestarla cuando sea necesario
+* Sin miedo al compromiso y la sinceridad
+* Que tenga buen feeling con los compañeros
+* Con pasión y la mente abierta para probar nuevas tecnologías 
 
 ## Qué ofrecen
 
