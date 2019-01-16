@@ -99,7 +99,7 @@ Al dar soporte a diferentes equipos y mantener una comunicación fluida con arqu
 
 ### A nivel personal
 
-* Liderazgo.Tendrá que influir en la toma de decisiones sin estar dentro de ningún equipo, explicando y convenciendo sobre tu información.
+* Liderazgo. Tendrá que influir en la toma de decisiones sin estar dentro de ningún equipo, explicando y convenciendo sobre tu información.
 * Capaz de monitorizar y detectar áreas de mejora en otros equipos
 
 ## ¿Cómo aplico?
