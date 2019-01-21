@@ -28,7 +28,7 @@ Contarás con equipo, recursos y presupuesto propios. **Tendrás total libertad 
 ## Dónde lo harás
 Las oficinas de CBI están en **San Sebastián de los Reyes**, al norte de Madrid, muy **cerca de paradas tanto de la línea C4 de Cercanías como la línea 10 de metro**. Si vives en la zona de Hortaleza, Barajas, Las Tablas, Alcobendas o la zona al norte de la Castellana, podrás llegar en un santiamén. Si vives en la zona sur, no tanto... pero piensa que ir a Tres Cantos sería mucho peor :)
 
-![Video de las oficinas]()
+![Video de las oficinas](https://github.com/getmanfred/offers/blob/master/images/CBI-oficinas.png?raw=true)
 
 
 
