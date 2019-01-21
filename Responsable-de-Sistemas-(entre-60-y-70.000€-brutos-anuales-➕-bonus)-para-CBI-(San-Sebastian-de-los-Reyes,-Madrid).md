@@ -60,4 +60,4 @@ Un **salario de 60-70k brutos anuales + bonus** y, además, una lista de benefic
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Responsable de Sistemas de CBI ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de 'Responsable de Sistemas de CBI' ¡Graciñas!
