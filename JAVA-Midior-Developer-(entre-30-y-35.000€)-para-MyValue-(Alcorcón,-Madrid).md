@@ -25,6 +25,7 @@ Empezarás a dominar nuevas capacidades, te sentirás cómodo y habrás encontra
 
 En ese tiempo el equipo habrá crecido aún más, no serás el nuevo y hasta habrás tenido que facilitar el _onboarding_ de nuevos compañeros. Tú también habrás crecido: dominarás alguna nueva tecnología, tendrás nuevas responsabilidades y disfrutarás al 100% de un ambiente inmejorable.
 
+![Trabajar en MyValue](https://github.com/getmanfred/offers/blob/master/images/myvalue.gif?raw=true)
 
 ## ¿Qué ofrecen?
 
