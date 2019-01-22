@@ -23,7 +23,7 @@ Empezarás a dominar nuevas capacidades, te sentirás cómodo y habrás encontra
 
 ### En 6 meses...
 
-En ese tiempo el equipo habrá crecido aún más, no serás el nuevo y hasta habrás tenido que facilitar el onboarding de nuevos compañeros. Tú también habrás crecido: dominarás alguna nueva tecnología, tendrás nuevas responsabilidades y disfrutarás al 100% de un ambiente inmejorable.
+En ese tiempo el equipo habrá crecido aún más, no serás el nuevo y hasta habrás tenido que facilitar el _onboarding_ de nuevos compañeros. Tú también habrás crecido: dominarás alguna nueva tecnología, tendrás nuevas responsabilidades y disfrutarás al 100% de un ambiente inmejorable.
 
 
 ## ¿Qué ofrecen?
