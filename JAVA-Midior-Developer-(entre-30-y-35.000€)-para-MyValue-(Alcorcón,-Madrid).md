@@ -41,6 +41,10 @@ Saber algo más de los creadores y artífices de MyValue, te ayudará a entender
 * [Jesús Besada](https://www.linkedin.com/in/jbesada/) (CTO y socio) – Ingeniero industrial, Doctor, Especializado en inteligencia artificial, ingeniería de software, consultoría tecnológica y gestión de proyectos.
 * [Gustavo Plaza](https://www.linkedin.com/in/gustavoplaza/) (CIO y socio) – Ingeniero informático especializado en desarrollo de software personalizado, arquitectura de software, diseño de bases de datos y sistemas de alto rendimiento.
 
+Ellos son la cabeza visible de un equipo con el que es tan fácil trabajar como difícil es de fotografiar. Os mostramos la mejor foto que pudimos conseguir:
+
+![Equipo de MyValue](https://github.com/getmanfred/offers/blob/master/images/foto_equipo_myvalue.jpeg?raw=true)
+
 ## Cuándo lo harás
 
 El horario de trabajo es de lunes a jueves de 9.00 a 18.30 y los viernes por la tarde estarás libre para hacer lo que quieras, acaban a las 15.00.  Podrás trabajar en remoto y tener flexibilidad de manera puntual o si lo necesitas. 
@@ -53,8 +57,7 @@ La empresa tiene su sede en Alcorcón, Madrid a 5 minutos andando (los hemos con
 
 ## ¿Qué piden?
 
-Han hecho una carta a los Reyes Magos. Pero ojo, necesitan que lo sepas todo, sí que tengas ganas de aprender.
-Formación: Ingeniería o grado en informática o similar.
+Han hecho una carta a los Reyes Magos. Pero ojo, NO necesitan que lo sepas todo, sí que tengas ganas de aprender:
 
 * Experiencia previa: +2 años.
 * Conocimientos de tecnología Java: Spring, Hibernate, JPA, JSP
@@ -63,7 +66,7 @@ Formación: Ingeniería o grado en informática o similar.
 ### Deseable 😊
 
 * Conocimientos en bases de datos Oracle, MariaDB / MySQL, MS SQL Server.
-* Java Script, Html, CSS.
+* JavaScript, HTML, CSS.
 * Especialización en desarrollo de apps móviles.
 * Inglés.
 * Otros idiomas. 
