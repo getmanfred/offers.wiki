@@ -1,0 +1,25 @@
+Estamos gestionando en exclusiva para nuestros amigos de [MyValue](https://myvalue.com) un proceso de selección para encontrar a **un/a desarrollador/a JAVA con al menos un par de año de experiencia** que pueda crecer dentro de su equipo.
+
+Constituida en 2012, esta empresa de Fintech es líder en su nicho de mercado, da beneficios desde el año 2016 y está creciendo a ritmo de 3 dígitos AÑO TRAS AÑO. Es el momento de buscar refuerzos para el departamento y, también, de subirse al barco si estáis interesados.
+
+Nosotros **os acompañaremos durante el proceso** y nos aseguraremos de que sea lo más cómodo posible para vosotros.
+
+## ¿Qué harás?
+
+MyValue tiene dos líneas de actividad:
+
+* El foco principal de la empresa está en el B2B, donde son líderes. Los bancos más importantes de España utilizan sus tecnologías. Jugar en esa liga implica priorizar en la calidad de la tecnología y en el servicio al cliente, y funcionar siempre con altos niveles de exigencia.
+* También está presente en el B2C con una aplicación propia, MyValue. Gracias a ella, la empresa tiene desde el año 2012 un canal que le permite aprender directamente del usuario, así como poner a prueba y mejorar su tecnología.
+
+En **MyValue** tendrás la oportunidad investigar, proponer soluciones e innovar rodeado de buenos profesionales que, también, son buenas personas.  Están deseando que se una gente como tú, con talento y ganas de aprender y asumir responsabilidades.
+
+## ¿Qué ofrecen?
+
+* Salario de 30 a 35.000€ anuales
+* Jornada intensiva los viernes
+* Opción de trabajar en remoto puntualmente si lo necesitas
+* Apoyo en la formación
+
+## ¿Cómo aplico?
+
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de MyValue ¡Graciñas!
