@@ -49,6 +49,8 @@ El horario de trabajo es de lunes a jueves de 9.00 a 18.30 y los viernes por la 
 
 La empresa tiene su sede en Alcorcón, Madrid a 5 minutos andando (los hemos contado) de la parada de metro Puerta del Sur. Si vives en el sur de la capital habrá pocas opciones con una mejor ubicación para ti. Te ahorrarás al menos 1 hora de transporte al día y eso... no tiene precio :)
 
+![Oficina de MyValue](https://github.com/getmanfred/offers/blob/master/images/myvalue_oficina.png?raw=true)
+
 
 ## ¿Qué ofrecen?
 
