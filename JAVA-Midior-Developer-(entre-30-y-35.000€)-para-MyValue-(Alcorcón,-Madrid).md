@@ -51,6 +51,29 @@ La empresa tiene su sede en Alcorcón, Madrid a 5 minutos andando (los hemos con
 
 [![Oficina de MyValue](https://github.com/getmanfred/offers/blob/master/images/myvalue_oficina.png?raw=true)](https://www.google.es/maps/place/Calle+las+F%C3%A1bricas,+8,+28923+Alcorc%C3%B3n,+Madrid/@40.3421376,-3.8137426,17z/data=!3m1!4b1!4m5!3m4!1s0xd418944370a3d1d:0x4e9d6e60501f64aa!8m2!3d40.3421335!4d-3.8115539)
 
+## ¿Qué piden?
+
+Han hecho una carta a los Reyes Magos. Pero ojo, necesitan que lo sepas todo, sí que tengas ganas de aprender.
+Formación: Ingeniería o grado en informática o similar.
+
+* Experiencia previa: +2 años.
+* Conocimientos de tecnología Java: Spring, Hibernate, JPA, JSP
+* Git 
+
+### Deseable 😊
+
+* Conocimientos en bases de datos Oracle, MariaDB / MySQL, MS SQL Server.
+* Java Script, Html, CSS.
+* Especialización en desarrollo de apps móviles.
+* Inglés.
+* Otros idiomas. 
+
+### A nivel personal
+
+* Buena gente, sencilla y humilde.
+* Persona dinámica, resolutiva, positiva, responsable y flexible. 
+* Capacidad de trabajo en equipo (saber pedir ayuda y saber prestarla).
+* Ganas de crecer con el proyecto.
 
 ## ¿Qué ofrecen?
 
