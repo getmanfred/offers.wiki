@@ -39,7 +39,15 @@ Saber algo más de los creadores y artífices de MyValue, te ayudará a entender
 
 * [Andrés Romerales](https://www.linkedin.com/in/andres-romerales/) (CEO y cofundador) – Ingeniero industrial especializado en finanzas. Extensa experiencia en consultoría y gestión de proyectos e implementando sistemas de tesorería en grandes compañías
 * [Jesús Besada](https://www.linkedin.com/in/jbesada/) (CTO y socio) – Ingeniero industrial, Doctor, Especializado en inteligencia artificial, ingeniería de software, consultoría tecnológica y gestión de proyectos.
-* [Gustavo Plaza](https://www.linkedin.com/in/gustavoplaza/) (CIO y socio) – Ingeniero informático especializado en desarrollo de software personalizado, arquitectura de software, diseño de bases de datos y sistemas de alto rendimiento. 
+* [Gustavo Plaza](https://www.linkedin.com/in/gustavoplaza/) (CIO y socio) – Ingeniero informático especializado en desarrollo de software personalizado, arquitectura de software, diseño de bases de datos y sistemas de alto rendimiento.
+
+## Cuándo lo harás
+
+El horario de trabajo es de lunes a jueves de 9.00 a 18.30 y los viernes por la tarde estarás libre para hacer lo que quieras, acaban a las 15.00.  Podrás trabajar en remoto y tener flexibilidad de manera puntual o si lo necesitas. 
+
+## Dónde lo harás
+
+La empresa tiene su sede en Alcorcón, Madrid a 5 minutos andando (los hemos contado) de la parada de metro Puerta del Sur. Si vives en el sur de la capital habrá pocas opciones con una mejor ubicación para ti. Te ahorrarás al menos 1 hora de transporte al día y eso... no tiene precio :)
 
 
 ## ¿Qué ofrecen?
