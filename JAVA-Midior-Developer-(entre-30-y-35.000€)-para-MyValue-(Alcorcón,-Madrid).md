@@ -13,6 +13,19 @@ MyValue tiene dos líneas de actividad:
 
 En **MyValue** tendrás la oportunidad investigar, proponer soluciones e innovar rodeado de buenos profesionales que, también, son buenas personas.  Están deseando que se una gente como tú, con talento y ganas de aprender y asumir responsabilidades.
 
+### En 1 mes...
+
+Conocerás a todos los trabajadores de la empresa, lo que hace cada departamento, los retos técnicos y de negocio y empezarás a tener una foto global de todo lo que están construyendo.
+
+### En 3 meses...
+
+Empezarás a dominar nuevas capacidades, te sentirás cómodo y habrás encontrado tu sitio. Estamos seguros de que empezarás a tener tus primeras ideas innovadoras. Ideas que están deseando escuchar.
+
+### En 6 meses...
+
+En ese tiempo el equipo habrá crecido aún más, no serás el nuevo y hasta habrás tenido que facilitar el onboarding de nuevos compañeros. Tú también habrás crecido: dominarás alguna nueva tecnología, tendrás nuevas responsabilidades y disfrutarás al 100% de un ambiente inmejorable.
+
+
 ## ¿Qué ofrecen?
 
 * Salario de 30 a 35.000€ anuales
