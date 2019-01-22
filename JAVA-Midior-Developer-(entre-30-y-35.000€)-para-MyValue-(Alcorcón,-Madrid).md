@@ -27,6 +27,21 @@ En ese tiempo el equipo habrá crecido aún más, no serás el nuevo y hasta hab
 
 ![Trabajar en MyValue](https://github.com/getmanfred/offers/blob/master/images/myvalue.gif?raw=true)
 
+## Cómo lo harás
+
+En una oficina donde te sentirás bien y realizado. El trabajo en equipo será imprescindible en tu día a día: cada uno tiene su campo de actuación, pero hay mucho apoyo y se agradece la versatilidad. No dejarás de enfrentarte a retos estimulantes Trabajarás codo con codo con profesionales con los que podrás _aprender latín_.
+
+Todo el departamento, así como los demás compañeros, harán que tengas un ambiente de trabajo increíble.
+
+## Con quién lo harás
+
+Saber algo más de los creadores y artífices de MyValue, te ayudará a entender un poco más la empresa:
+
+* [Andrés Romerales](https://www.linkedin.com/in/andres-romerales/) (CEO y cofundador) – Ingeniero industrial especializado en finanzas. Extensa experiencia en consultoría y gestión de proyectos e implementando sistemas de tesorería en grandes compañías
+* [Jesús Besada](https://www.linkedin.com/in/jbesada/) (CTO y socio) – Ingeniero industrial, Doctor, Especializado en inteligencia artificial, ingeniería de software, consultoría tecnológica y gestión de proyectos.
+* [Gustavo Plaza](https://www.linkedin.com/in/gustavoplaza/) (CIO y socio) – Ingeniero informático especializado en desarrollo de software personalizado, arquitectura de software, diseño de bases de datos y sistemas de alto rendimiento. 
+
+
 ## ¿Qué ofrecen?
 
 * Salario de 30 a 35.000€ anuales
