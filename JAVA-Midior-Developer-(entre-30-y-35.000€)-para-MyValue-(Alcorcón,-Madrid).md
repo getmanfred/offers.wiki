@@ -11,7 +11,7 @@ MyValue tiene dos líneas de actividad:
 * El foco principal de la empresa está en el B2B, donde son líderes. Los bancos más importantes de España utilizan sus tecnologías. Jugar en esa liga implica priorizar en la calidad de la tecnología y en el servicio al cliente, y funcionar siempre con altos niveles de exigencia.
 * También está presente en el B2C con una aplicación propia, MyValue. Gracias a ella, la empresa tiene desde el año 2012 un canal que le permite aprender directamente del usuario, así como poner a prueba y mejorar su tecnología.
 
-En **MyValue** tendrás la oportunidad investigar, proponer soluciones e innovar rodeado de buenos profesionales que, también, son buenas personas.  Están deseando que se una gente como tú, con talento y ganas de aprender y asumir responsabilidades.
+En **MyValue** tendrás la oportunidad de investigar, proponer soluciones e innovar rodeado de buenos profesionales que, también, son buenas personas.  Están deseando que se una gente como tú, con talento y ganas de aprender y asumir responsabilidades.
 
 ### En 1 mes...
 
@@ -38,8 +38,8 @@ Todo el departamento, así como los demás compañeros, harán que tengas un amb
 Saber algo más de los creadores y artífices de MyValue, te ayudará a entender un poco más la empresa:
 
 * [Andrés Romerales](https://www.linkedin.com/in/andres-romerales/) (CEO y cofundador) – Ingeniero industrial especializado en finanzas. Extensa experiencia en consultoría y gestión de proyectos e implementando sistemas de tesorería en grandes compañías
-* [Jesús Besada](https://www.linkedin.com/in/jbesada/) (CTO y socio) – Ingeniero industrial, Doctor, Especializado en inteligencia artificial, ingeniería de software, consultoría tecnológica y gestión de proyectos.
-* [Gustavo Plaza](https://www.linkedin.com/in/gustavoplaza/) (CIO y socio) – Ingeniero informático especializado en desarrollo de software personalizado, arquitectura de software, diseño de bases de datos y sistemas de alto rendimiento.
+* [Jesús Besada](https://www.linkedin.com/in/jbesada/) (CTO y socio) – Ingeniero industrial, Doctor, Especializado en inteligencia artificial, ingeniería de software, consultoría tecnológica y gestión de proyectos
+* [Gustavo Plaza](https://www.linkedin.com/in/gustavoplaza/) (CIO y socio) – Ingeniero informático especializado en desarrollo de software personalizado, arquitectura de software, diseño de bases de datos y sistemas de alto rendimiento
 
 Ellos son la cabeza visible de un equipo con el que es tan fácil trabajar como difícil es de fotografiar. Os mostramos la mejor foto que pudimos conseguir:
 
@@ -59,24 +59,24 @@ La empresa tiene su sede en Alcorcón, Madrid a 5 minutos andando (los hemos con
 
 Han hecho una carta a los Reyes Magos. Pero ojo, NO necesitan que lo sepas todo, sí que tengas ganas de aprender:
 
-* Experiencia previa: +2 años.
+* Experiencia previa: +2 años
 * Conocimientos de tecnología Java: Spring, Hibernate, JPA, JSP
 * Git 
 
 ### Deseable 😊
 
-* Conocimientos en bases de datos Oracle, MariaDB / MySQL, MS SQL Server.
-* JavaScript, HTML, CSS.
-* Especialización en desarrollo de apps móviles.
-* Inglés.
-* Otros idiomas. 
+* Conocimientos en bases de datos Oracle, MariaDB / MySQL, MS SQL Server
+* JavaScript, HTML, CSS
+* Especialización en desarrollo de apps móviles
+* Inglés
+* Otros idiomas 
 
 ### A nivel personal
 
-* Buena gente, sencilla y humilde.
-* Persona dinámica, resolutiva, positiva, responsable y flexible. 
-* Capacidad de trabajo en equipo (saber pedir ayuda y saber prestarla).
-* Ganas de crecer con el proyecto.
+* Buena gente, sencilla y humilde
+* Persona dinámica, resolutiva, positiva, responsable y flexible
+* Capacidad de trabajo en equipo (saber pedir ayuda y saber prestarla)
+* Ganas de crecer con el proyecto
 
 ## ¿Qué ofrecen?
 
