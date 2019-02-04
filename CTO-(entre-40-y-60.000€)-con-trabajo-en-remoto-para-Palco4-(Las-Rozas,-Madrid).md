@@ -3,6 +3,7 @@ Estamos ayudando a [Palco4](http://www.palco4.com/index.html) -una startup del m
 Palco4 desarrolla y comercializa una plataforma de venta de entradas para todo tipo de eventos -desde un pequeño teatro a un club de fútbol, tanto en internet como de manera presencial- así como el sistema de control de acceso asociado a la misma. 
 
 **En su tercer año de vida**, ya tiene clientes en 13 países, y venden más de 4 millones de tickets al año con una aplicación que debe soportar picos de tráfico de más de 100.000 usuarios -y bots, que se han convertido en el pan de cada día en el mundo del ticketing- de forma concurrente. Esto se consigue con una arquitectura compuesta por varias aplicaciones web (backoffice y web pública), api, servidores on-premises (control de acceso) y una app Android (control de acceso). 
+
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas, también os ayudaremos a afrontarlas con todas las garantías posibles.
 
 ## Qué harás
