@@ -24,11 +24,11 @@ Habrás conocido a todo el equipo y sabrás dar los buenos días en ruso, polaco
 
 ### En 3 meses...
 
-Estarás pensando en tu primer blog post sobre la primera app chula que has montado con nuestros SDK's y habrás hecho tus primeras contribuciones a GStreamer en la creación de documentación técnica y tutoriales. Además estarás convenciendo a tus amigos en Twitter para que vengan a la primer meetup que organizarás sobre multimedia, _gaming_, _AI_ y _computer vision_ en las oficinas de Fluendo.
+Estarás pensando en tu primer blog post sobre la primera app chula que has montado con sus SDK's y habrás hecho tus primeras contribuciones a GStreamer en la creación de documentación técnica y tutoriales. Además estarás convenciendo a tus amigos en Twitter para que vengan a la primer meetup que organizarás sobre multimedia, _gaming_, _AI_ y _computer vision_ en las oficinas de Fluendo.
 
 ### En 6 meses...
 
-Habrás ya hecho varias apps de demo y escrito varios blog posts, serás un miembro conocido dentro de la comunidad de GStreamer y será el momento de empezar a trabajar con los equipos de ventas y producto para contribuir a nivel estratégico en la mejora de nuestra imagen pública, la relación con las comunidades y la creación de nuevos proyectos mostrando las cosas guays que se pueden hacer con nuestra tecnología.
+Habrás ya hecho varias apps de demo y escrito varios blog posts, serás un miembro conocido dentro de la comunidad de GStreamer y será el momento de empezar a trabajar con los equipos de ventas y producto para contribuir a nivel estratégico en la mejora de su imagen pública, la relación con las comunidades y la creación de nuevos proyectos mostrando las cosas guays que se pueden hacer con su tecnología.
 
 ![GIF Earl Grey Tea Fluendo](https://github.com/getmanfred/offers/blob/master/images/Gif%20Fluendo.gif)
 
