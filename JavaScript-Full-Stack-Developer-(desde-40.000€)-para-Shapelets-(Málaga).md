@@ -1,4 +1,4 @@
-Estamos gestionando para los amigochos de [Shapelets](https://shapelets.io/) un proceso de selección para encontrar un desarrollador full-stack que cree **soluciones a problemas de visualizaciones de datos, en un proyecto único y disruptivo.** El objetivo final es poder analizar series temporales que se usan en sectores que van desde el internet de las cosas, finanzas, salud, geología hasta el análisis deportivo. 
+Estamos gestionando para los amigochos de [Shapelets](https://shapelets.io/) un proceso de selección para encontrar un desarrollador full-stack que cree **soluciones a problemas de visualizaciones de datos, en un proyecto único y disruptivo.** El objetivo final es poder analizar series temporales que se usan en sectores que van desde el internet de las cosas, finanzas, salud o geología hasta el análisis deportivo. 
 
 Shapeletes fue constituida a principios de 2018 y está ubicada en la soleada Málaga. Con inversores yankis y ya habiendo currado en el backend de la plataforma durante todo un año, es el momento de dar sentido visual a los algoritmos y analíticas que se han implementado para dar salida a su plataforma. Ya han publicado, [Khiva](https://khiva.readthedocs.io/en/latest/), una librería open-source para analizar series temporales usando algoritmos eficientes. Y esto es solo el principio. _Sky is the limit!_
 
@@ -7,11 +7,11 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-**Serás la persona que tome las riendas de la representación visual de las series temporales.** Lo es todo en el mundo de las “time-series” y la plataforma de Shapelets está enfocada en resolver ese problema.
+**Serás la persona que tome las riendas de la representación visual de las series temporales.** Esta representación lo es todo en el mundo de las “time-series” y la plataforma de Shapelets está enfocada en resolver ese problema.
 
 Ya llevan meses trabajando en ello y la parte visual de la plataforma básica está a un 60%. Para ello han usado [React](https://reactjs.org/) y [Vega-Lite](https://vega.github.io/vega-lite/).
 
-Una vez que se lance la plataforma básica, liderarás la creación de los diferentes verticales visuales que den respuesta a las problemáticas de las series temporales en los diferentes sectores. Es por ello, que es importante que conozcas las tripas de cómo está montada la plataforma, que estés cómodo con el back y con papers académicos que son la base para implementar nuevas soluciones. 
+Una vez que se lance la plataforma básica, liderarás la creación de los diferentes verticales visuales que den respuesta a las problemáticas de las series temporales en los diferentes sectores. Es por ello, que es importante que conozcas las tripas de cómo está montada la plataforma, que estés cómodo con el back y con _papers_ que son la base para implementar nuevas soluciones. 
 
 **Shapelets es una start-up de 6 personas** por lo que no tendrás que reportar a nadie más que a ti y al resto de tu equipo. La mitad del equipo son doctores, por lo que el trabajo de investigación es parte de la rutina del día a día. Si no hay una solución disponible, se crea. Así de sencillo.  
 
@@ -35,12 +35,12 @@ Con la plataforma en marcha seguirás incorporando nuevas funcionalidades y come
 
 ## Cómo lo harás
 
-Trabajarás mano a mano con los otros 6 miembros del equipo, incluso con el vendemotos de Marketing.  La mayoría de las decisiones sobre las diferentes problemáticas que puedan surgir se solucionan en equipo: proponiendo, confrontando opiniones y buscando soluciones. **No esperan que seas un mandado, sino que tomes decisiones**. Si te eligen es porque confían en ti y en tu criterio, no solo en tus habilidades técnicas. Tendrás todo el apoyo del equipo para lo que necesites. 
+Trabajarás mano a mano con los otros 6 miembros del equipo, incluso con el _vendemotos_ de Marketing.  La mayoría de las decisiones sobre las diferentes problemáticas que puedan surgir se solucionan en equipo: proponiendo, confrontando opiniones y buscando soluciones. **No esperan que seas un mandado, sino que tomes decisiones**. Si te eligen es porque confían en ti y en tu criterio, no solo en tus habilidades técnicas. Tendrás todo el apoyo del equipo para lo que necesites. 
 
 
 ## Con quién lo harías
 
-**La mayoría del equipo trabajaba previamente en una multinacional británica** (ITRS) que desarrolla un software que es líder en monitorización de datos para los principales bancos de inversión mundiales.
+**La mayoría del equipo trabajaba previamente en una multinacional británica** (ITRS), que desarrolla un software que es líder en monitorización de datos para los principales bancos de inversión mundiales.
  
 Formaron parte de un proyecto innovador que se llamaba Valo. Consistía en una plataforma de análisis de streams de datos en tiempo real y que los nuevos inversores de ITRS decidieron abandonar para centrarse en otra estrategia de negocio enfocada a la venta.
 El equipo lo forman ahora mismo estas personas:
