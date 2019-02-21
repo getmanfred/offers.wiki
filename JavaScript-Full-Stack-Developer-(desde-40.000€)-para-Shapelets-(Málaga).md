@@ -78,13 +78,14 @@ Por pedir que no quede. En Shapelets han hecho la lista de los Reyes Magos, pero
 
 * Experiencia en Javascript y desarrollo de aplicaciones web 
 * Experiencia con algún framework como React / Angular y con Node.
-* Experiencia con alguna herramienta de visualización de datos como D3, Vega-Lite, Plotly, Tableau, etc. 
 * Experiencia en proyectos realizando tareas de backend developer (el lenguaje les da igual pero que sepas que están haciendo el backend en la niña bonita de hoy día: Kotlin)
+* Interés por trabajar con herramientas de visualización de datos.
 
 ### Deseable
 
 * Deseable experiencia en proyectos con arquitectura de microservicios
 * Deseable conocimientos de computación distribuida
+* Experiencia con D3, Vega-Lite, Plotly, Tableau, etc.
 * Preferiblemente un graduado en ciencias de la computación, telecomunicaciones, matemáticas o similar.
 * Deseable que te gusten las matemáticas y leer papers. Nos gusta la gente que haya estado metida en temas de investigación.
 * Deseable conocimientos en sistemas de análisis Big-Data/BI/ML
