@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Boatjump ya tiene su CTO :)
+
+***
+
 Estamos gestionando para nuestros amigos de [Boatjump](https://www.boatjump.com/es) un proceso de selección para **encontrar UN UNICORNIO**: un CTO que pueda seguir haciendo crecer un proyecto que está revolucionando tecnológicamente el alquiler de embarcaciones, con un marketplace presente en 5 grandes mercados internacionales.
 
 Constituida en 2016 y con **un crecimiento anual del 300%**, creen que es momento de hacer crecer el equipo técnico, fichando a un CTO que contará con un presupuesto amplio para crear varios equipos de trabajo y moldear el departamento. 
