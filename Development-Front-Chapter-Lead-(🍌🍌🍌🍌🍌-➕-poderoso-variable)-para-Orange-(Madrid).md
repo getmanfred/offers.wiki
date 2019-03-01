@@ -1,10 +1,10 @@
+> Por la publicación de esta oferta, Orange ha donado 500€ a [R Ladies Madrid](https://www.meetup.com/es-ES/rladies-madrid/) para apoyar sus actividades a favor de la Comunidad.
+
 ¿Buscas un trabajo donde tengas la oportunidad de mejorar el día a día de millones de clientes y usuarios? Pues aquí tienes uno. Orange nos ha encargado que encontremos a **un/a desarrollador/a que lidere su chapter de Desarrollo/Front** (el grupo destinado a velar porque el resto de equipos de la organización implementen las mejores prácticas de desarrollo front y usen las mejores soluciones de forma consistente y coordinada). 
 
 ¿Y por qué Orange? Porque formarás parte de la segunda compañía más grande  del sector de las telecomunicaciones en España -y parte de una multinacional como el Grupo Orange- que está liderando una **evolución apasionante hacia la virtualización de la red, para convertirse en una verdadera compañía de software**, cuyo objetivo es ofrecer, cada vez más, servicios on demand y personalizados a sus clientes –con la cobertura, velocidad, calidad y hasta tipo de servicio que quieren, al mismo tiempo que se diversifica y explora la entrada en nuevos negocios, como la banca online, el Big Data, Internet of Things, etc.. que exigen una revolución de todas sus infraestructuras y sistemas.
 
 Si quieres vivir con ellos esa aventura y te interesa el puesto, **nosotros te acompañaremos durante todo el proceso de selección.** Estaremos a tu lado durante todas las fases, revisaremos tu CV para asegurarnos de que ponga en valor toda tu experiencia y te informaremos puntualmente del estado de tu candidatura. 
-
-![Oficina Orange Telco 1](https://github.com/getmanfred/offers/blob/master/Oficina%20Orange%20Telco%201.png)
 
 
 ## Qué harás
@@ -65,10 +65,11 @@ Ah, y como en Orange no les gusta lo de “calentar la silla”, podrás salir a
 
 ![Oficina Orange Telco](https://github.com/getmanfred/offers/blob/master/Oficina%20Orange%20Telco.png)
 
-
 ## Dónde lo harás
 
 Si vives en la sierra o el Noroeste de Madrid estás de suerte, porque tendrás la posibilidad de trabajar cerca de casa, ya que las oficinas de Orange están en La Finca (Pozuelo de Alarcón). Si no es así, tampoco pasa nada porque la compañía pone a tu disposición **un servicio de lanzaderas para acercarte gratuitamente desde distintos distintos puntos de Madrid:** Aluche, Atocha, Plaza de Castilla, Avenida de América, Moncloa, Nuevos Ministerios. Los horarios van desde las 7:15- 19:45h.
+
+![Oficina Orange Telco 1](https://github.com/getmanfred/offers/blob/master/Oficina%20Orange%20Telco%201.png)
 
 Si prefieres ir a trabajar por tu cuenta, también tendrás varias opciones:
 
