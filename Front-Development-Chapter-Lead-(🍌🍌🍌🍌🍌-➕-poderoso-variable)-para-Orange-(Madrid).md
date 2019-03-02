@@ -1,4 +1,4 @@
-> Por la publicación de esta oferta, Orange ha donado 500€ a [R Ladies Madrid](https://www.meetup.com/es-ES/rladies-madrid/) para apoyar sus actividades a favor de la Comunidad.
+> Por la publicación de esta oferta, Orange ha donado 500€ a [R Ladies Madrid](https://www.meetup.com/es-ES/rladies-madrid/) para apoyar sus actividades a favor de la Comunidad. Si quieres más información acerca de la política de transparencia salarial de Manfred, tienes más info [aquí](https://www.getmanfred.com/blog/salarios-manfred/).
 
 ¿Buscas un trabajo donde tengas la oportunidad de mejorar el día a día de millones de clientes y usuarios? Pues aquí tienes uno. Orange nos ha encargado que encontremos a **un/a desarrollador/a que lidere su chapter de Desarrollo/Front** (el grupo destinado a velar porque el resto de equipos de la organización implementen las mejores prácticas de desarrollo front y usen las mejores soluciones de forma consistente y coordinada). 
 
@@ -106,7 +106,7 @@ Si prefieres ir a trabajar por tu cuenta, también tendrás varias opciones:
 
 ## Qué ofrecen
 
-Trabajar en un entorno altamente colaborativo, con espacios creados especialmente para ello. **Salario por encima de mercado -5 plátanos (🍌🍌🍌🍌🍌), el máximo en la escala de Manfred- + PODEROSO variable** y un buen paquete de beneficios sociales:
+Trabajar en un entorno altamente colaborativo, con espacios creados especialmente para ello. **Salario por encima de mercado -5 plátanos (🍌🍌🍌🍌🍌), el máximo en [la escala de Manfred](https://www.getmanfred.com/blog/la-escala-manfred/)- + PODEROSO variable** y un buen paquete de beneficios sociales:
 
 * Seguro médico para ti y tu familia completamente gratuito
 * Seguro de vida
