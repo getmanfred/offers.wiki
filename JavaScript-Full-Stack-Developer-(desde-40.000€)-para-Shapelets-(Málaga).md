@@ -2,6 +2,8 @@ Estamos gestionando para los amigochos de [Shapelets](https://shapelets.io/) un 
 
 Shapeletes fue constituida a principios de 2018 y está ubicada en la soleada Málaga. Con inversores yankis y ya habiendo currado en el backend de la plataforma durante todo un año, es el momento de dar sentido visual a los algoritmos y analíticas que se han implementado para dar salida a su plataforma. Ya han publicado, [Khiva](https://khiva.readthedocs.io/en/latest/), una librería open-source para analizar series temporales usando algoritmos eficientes. Y esto es solo el principio. _Sky is the limit!_
 
+Mudarse de ciudad no es tarea fácil así que si eres de fuera de Málaga **Shapelets te ayudará con el billete de avión o de tren, la búsqueda de piso y cubrirá el alojamiento mientras no encuentres nueva residencia.** Lo mejor para ti. 
+
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
 
@@ -71,6 +73,7 @@ Están tan locos que han alquilado una oficina de 500 metros para 7 personas. Y 
 
 [![Shapelets Logo](https://github.com/getmanfred/offers/blob/master/images/ShapeletsLogo%20(1).jpg)](https://www.youtube.com/watch?v=y9CfRZ-zaTI&feature=youtu.be)
 
+Además si no eres de Málaga te ayudarán con el traslado a la ciudad pagando el alojamiento hasta que encuentres piso y ayudando en la búsqueda del mismo. Si tú apuestas por Shapelets, Shapelets apuesta por ti :)
 
 ## Qué piden
 
