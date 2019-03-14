@@ -1,4 +1,4 @@
-> PROCESO FINALIZADO CON ÉXITO. Boatjump ya tiene su CTO :)
+> PROCESO FINALIZADO CON ÉXITO. Nc43 ya tiene a su iOS Developer :)
 
 ***
 
