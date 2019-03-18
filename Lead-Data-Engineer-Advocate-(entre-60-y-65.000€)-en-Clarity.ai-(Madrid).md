@@ -81,7 +81,7 @@ Encontrarás café e infusiones gratis, fruta fresca dos días a la semana, desa
 * Que tengas un graduado en ciencias de la computación, telecomunicaciones, matemáticas, física o similar.
 * Que sepas crecer en entornos colaborativos tipo startup, con requisitos y prioridades que cambian rápidamente, y estés siempre listo y deseando aprender.
 * Que hayas construido _data pipelines_ en la nube, configurado soluciones _data lake_ y _server-less_; y además de todo eso, te hayas remangado para diseñar esquemas y modelos de datos.
-* Que por lo menos domines un lenguaje de programación de **back-end como Java, Python o Scala. **
+* Que por lo menos domines un lenguaje de programación de **back-end como Java, Python o Scala.**
 * Que tengas una mentalidad de ingeniería de software y que te esfuerces por escribir código elegante, mantenible y no tengas problemas trabajando con diferentes stacks. 
 * **Que te apasionen las soluciones basadas en datos.**
 * Que tengas habilidades y conocimientos sólidos de SQL, y estés familiarizado con Redis, ElasticSearch, Druid, Cassandra y/o Hbase.
@@ -92,9 +92,9 @@ Encontrarás café e infusiones gratis, fruta fresca dos días a la semana, desa
 
 Partiendo de la base de un entorno participativo y de compañerismo, una oficina chula y el siempre deseado horario flexible, ofrecen esto :)
 
-*Salario máximo de 60-65K bruto anual.
-*Acceso a formación.
-*Desayunar todos los días juntos, la fruta, las galletas y el café corren de su cuenta.
+* Salario máximo de 60-65K bruto anual.
+* Acceso a formación.
+* Desayunar todos los días juntos, la fruta, las galletas y el café corren de su cuenta.
 
 ## ¿Cómo aplico?
 
