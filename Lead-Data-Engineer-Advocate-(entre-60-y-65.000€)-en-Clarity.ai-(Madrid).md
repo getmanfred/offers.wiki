@@ -85,12 +85,12 @@ Encontrarás café e infusiones gratis, fruta fresca dos días a la semana, desa
 * Que te encuentres cómodo trabajando con contenedores en entornos _cloud_ y estés familiarizado con la integración de APIs públicas y privadas.
 * Que hables con fluidez en **español e inglés** (mínimo nivel C1).
 
-### Nice to have
+Además, aunque **no son requisitos imprescindibles**, les encantaría que...
 
-* Que hayas construido data pipelines en la nube, configurado soluciones data lake y server-less.
-* Que estés familiarizado con Redis, ElasticSearch, Druid, Cassandra y/o Hbase.
-* Que sepas crecer en entornos colaborativos tipo startup, con requisitos y prioridades que cambian rápidamente, y estés siempre listo y deseando aprender.
-* Que tengas una mentalidad de ingeniería de software y que te esfuerces por escribir código elegante, mantenible y no tengas problemas trabajando con diferentes stacks.
+* Hayas construido data pipelines en la nube, configurado soluciones data lake y server-less.
+* Estés familiarizado con Redis, ElasticSearch, Druid, Cassandra y/o Hbase.
+* Sepas crecer en entornos colaborativos tipo startup, con requisitos y prioridades que cambian rápidamente, y estés siempre listo y deseando aprender.
+* Tengas una mentalidad de ingeniería de software y que te esfuerces por escribir código elegante, mantenible y no tengas problemas trabajando con diferentes stacks.
 
 ## Qué ofrecen
 
