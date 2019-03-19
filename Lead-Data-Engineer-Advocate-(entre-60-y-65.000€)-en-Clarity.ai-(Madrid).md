@@ -73,7 +73,7 @@ En Clarity.ai trabajan con horarios flexibles, fomentan la confianza y la concil
 
 Se encuentran en la planta 6 de Eloy Gonzalo 27, **en pleno barrio de Chamberí**, perfectamente comunicado y en una de las zonas con más ambiente de la ciudad. 
 
-Encontrarás café e infusiones gratis, fruta fresca dos días a la semana, desayuno gratis los lunes, yoga lo miércoles y barra libre de cerveza los jueves. Además, hacen desayunos grupales, y si quieres, podrás comer en la cocina con tus compañeros. Y si no fuera suficiente, puedes ir a jugar al ping-pong a la tercera planta, o al futbolín en la segunda.
+Encontrarás café e infusiones gratis, fruta fresca dos días a la semana, desayuno gratis los lunes, yoga los miércoles y barra libre de cerveza los jueves. Además, hacen desayunos grupales, y si quieres, podrás comer en la cocina con tus compañeros. Y si no fuera suficiente, puedes ir a jugar al ping-pong a la tercera planta, o al futbolín en la segunda.
 
 ## Qué piden
 
