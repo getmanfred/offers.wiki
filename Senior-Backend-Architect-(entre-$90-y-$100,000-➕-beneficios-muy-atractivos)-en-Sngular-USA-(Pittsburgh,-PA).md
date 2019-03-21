@@ -92,7 +92,7 @@ Los 3 primeros meses (mientras se gestiona visado):
 
 -Beneficios como expatriado:
 * Billetes de avión (empleado/a)
-* Alojamiento y transporte 100% cubierto
+* **Alojamiento y transporte 100% cubierto**
 * Dietas diarias 40€
 * **401k** (Plan de Pensiones)
 * Clases idioma: Inglés (empleado/a y familia)
