@@ -52,6 +52,9 @@ En Clarity.ai las reuniones y decisiones se hacen de forma colaborativa, el feed
 
 ## Con quién lo harías
 
+
+* [Rebeca Minguela (CEO)](https://www.linkedin.com/in/rebecaminguela): Lider de Davos etc CEO de Blink... la que tiene toda la visión de la empresa.
+* [Laura Garcia Garcia (Product Lead)](https://www.linkedin.com/in/lauragargar/):la personas que nos aterriza al equipo Tech las necesidades de clientes y negocio y que junto con ella  planificamos las tareas necesarias para cumplir los objetivos.
 * [Joaquín Díez (VP of Engineering)](https://www.linkedin.com/in/joaquindiez/): será tu responsable directo. Últimamente no tira muchas líneas de código y está que se sube por las paredes. Le toca estar entre producto, research y tecnología, y se pasa el día de reuniones y entrevistas.
 * [Antonio Molins (Chief Data Science)](https://www.linkedin.com/in/amolins/): es la persona que más está empujando para tener una arquitectura de datos como dios manda. Profesionalmente es ¡una auténtica máquina! Una de las figuras más respetadas de la empresa, y con un equipo increíble a su cargo.
 * [Javier Juarez (DevOps Lead)](https://www.linkedin.com/in/javierjuarez/): una de las últimas incorporaciones y que les está ayudando a construir toda la infraestructura necesaria para llevar Clarity.ai al siguiente nivel.
