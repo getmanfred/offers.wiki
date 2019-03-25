@@ -21,6 +21,8 @@ Estarás involucrado en las decisiones técnicas de los diferentes *squads*, pro
 ### En 6 meses
 Serás la referencia técnica en JAVA para toda la organización y responsable de la relación con los proveedores de servicios. Para ello, tendrás que controlar todo lo que se ha hecho en relación con JAVA en Orange Bank. Además, tu autonomía ya será practicamente total, con un área de influencia y responsabilidad bien marcada. Sabrás en qué decisiones te debes involucrar y cuáles puedes delegar.
 
+![Gif Orange Bank](https://github.com/getmanfred/offers/blob/master/images/giphy.gif)
+
 ## Cómo lo harás
 
 *Chapter*, *Squads*... ¿Te suena a Chino? Tranquilo, no nos hemos vuelto locos :) Orange Bank se ha construido desde cero con metodologís Agile y [un modelo muy parecido al de Spotify](https://labs.spotify.com/2014/03/27/spotify-engineering-culture-part-1/).
