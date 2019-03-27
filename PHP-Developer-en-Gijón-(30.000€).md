@@ -1,6 +1,6 @@
 ¿Te gustaría tener un trabajo puntero a nivel tecnológico sin tener que abandonar *la tierrina*? Vamos bien :)
 
-La gente de [Techpump](https://www.techpump.com/) nos ha encargado que les ayudemos a encontrar **un/a desarrollador/a que programe en PHP** (o que esté dispuesto a aprender y hacerlo) para que se incorpore al equipazo que tienen en Gijón.
+La gente de [Techpump](https://www.techpump.com/) nos ha encargado que les ayudemos a encontrar **un/a desarrollador/a que programe en PHP** para que se incorpore al equipazo que tienen en Gijón.
 
 Si os interesa el puesto, nosotros **os acompañaremos durante todo el proceso**. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a BRILLAR en ellas.
 
