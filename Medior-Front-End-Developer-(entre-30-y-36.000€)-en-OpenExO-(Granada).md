@@ -1,3 +1,7 @@
+> POSICIÓN CERRADA. Esto es to esto es to esto es todo amigos :)
+
+***
+
 Esta vez estamos ayudando a [OpenExo](https://www.openexo.com/) a encontrar un Front-End virtuoso para sus oficinas de Granada (para muchos [la ciudad más bonita de España](https://www.sitiosdeespana.es/articulo/la-ciudad-mas-bonita-de-espana)). 
 
 OpenExO es una start-up que ayuda a organizaciones a **ejecutar modelos de innovación y disrupción**. Está presente en nada más y nada menos que ¡5 continentes! y cuenta con unos 30 empleados y más de 500 colaboradores directos. OpenExO surgió en el 2016 para trasladar las ideas del libro [Exponential Organizations](https://www.amazon.com/Exponential-Organizations-organizations-better-cheaper/dp/1626814236/ref=sr_1_1?ie=UTF8&qid=1548667694&sr=8-1&keywords=exponential+organizations) (ExO) a las empresas y ayudarles a innovar y hacer sus modelos de negocio disruptivos.
