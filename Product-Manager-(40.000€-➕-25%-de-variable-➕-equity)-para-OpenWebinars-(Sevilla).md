@@ -17,7 +17,8 @@ Actualmente cuentan con 18 miembros en el equipo y esperan DUPLICAR esa cifra en
   1. Tecnología: Backend y Frontend
   1. Educación: Planning (generación de contenidos para los alumnos), Producción (audiovisuales) y Student Success (ayuda a los alumnos a alcanzar sus objetivos formativos)
 
-Como Product Manager deberás gestionar el área de producto de la compañía, especialmente coordinando la parte de Tecnología con la de Educación. Este puesto es inédito en la empresa por lo que tendrás total libertad para establecer tu día a día y tus rutinas en la empresa.
+Como Product Manager deberás gestionar el área de producto de la compañía, especialmente coordinando la parte de Tecnología con la de Educación. Este puesto es inédito en la empresa por lo que tendrás total libertad para establecer tu día a día y tus rutinas en la empresa. Para que tu rol no se difumine y tengas muy claros tus objetivos ¡fijaréis un **variable de hasta el 25% de tu salario en base a ellos!**
+
 OpenWebinars mola, por lo que les invitan a charlas, conferencias y webinars, varios miembros del equipo participan, esperan que tú no seas menos ;)
 
 ### En 1 mes…
@@ -37,7 +38,7 @@ Todo va sobre ruedas, el equipo está coordinado y eres un referente para cualqu
 
 ## Cómo lo harás
 
-Trabajarás mano a mano con los cofundadores: Manuel, Víctor y Jesús. Por supuesto todos los responsables de las áreas que influyen en la generación de nuestro producto serán tu extensión. Contarás con el apoyo de todos los empleados de la empresa, se encargarán de ayudarte en todo lo posible.
+Trabajarás mano a mano con los cofundadores: Manuel, Víctor y Jesús. Por supuesto todos los responsables de las áreas que influyen en la generación de nuestro producto serán tu extensión. Contarás con el apoyo de todos los empleados de la empresa, se encargarán de ayudarte en todo lo posible. Serás una parte clave de la empresa, por eso están dispuestos a sumarte al accionariado 😄
 
 Para OpenWebinars es muy importante que se esté alineado con sus valores:
 
@@ -101,7 +102,7 @@ Una posición con tanto peso en la estructura necesita no solo habilidades técn
 
 ## Qué ofrecen
 
-* **Banda salarial de 35 a 40.000€** brutos anuales
+* **Salario de 40.000€** brutos anuales + variable de hasta un 25% basados en objetivos individuales, colectivos y de facturación + posibilidad de equity.
 * Horario flexible y dos meses de horario intensivo en verano
 * Un equipo que pondrá todo para que amplíes tu formación semana a semana en línea con el valor de mejora continua de toda la empresa
 * Ambiente inmejorable (del de verdad)
