@@ -53,17 +53,24 @@ Trabajarás en remoto desde tu casa, o desde donde te lleve el viento. Pero te e
 ## Qué piden
 
 * Esperan que tengas al menos 1 año de experiencia con el stack LAMP/LEMP (Linux, Apache/Nginx, MySQL and PHP) y conozcas algún framework MVC. Ellos trabajan con Laravel y Symfony.
+* Conocimientos de SOLID, Clean Code y Testing.
 * Que hayas tocado JavaScript y no hayas muerto en el intento
 * Que no creas que Linux es una marca de exprimidores. Usan Ubuntu.
 * Que seas capaz de trabajar con Git.
 
 Si, además, tienes experiencia con webs con alto tráfico y desarrollo para móviles, mejor que mejor.
 
+y siempre buena actitud, concentración y muchas sonrisas :)
+
 ## Qué ofrecen
 
 Además del **horario flexible** y **trabajo desde tu paraíso personal** de lo que ya hemos hablado:
 
 * Salario a partir de 30.000€
+* Programa de Referencia del Empleado
+* Clases de inglés en la empresa
+* Eventos profesionales y Team Building
+* Conferencias internas / externas
 * Permisos y ayudas para asistir a eventos técnicos en toda España.
 
 ## ¿Cómo aplico?
