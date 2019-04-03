@@ -2,6 +2,10 @@ Estamos gestionando para nuestros amigos de [OpenWebinars](https://openwebinars.
 
 OpenWebinars nace en 2015 en Sevilla buscando ayudar con el problema de la falta de personal tecnológico bien cualificado. Desde entonces está creciendo a pasos agigantados, convirtiéndose en la plataforma líder de eLearning IT en español. En su 4º año es el momento de incorporar a su familia un PM que disfrute del proceso de creación del producto y lo contagie a los demás. 
 
+No hay nada mejor que la misión y visión de una empresa para entenderla. En OpenWebinars quieren dejar bien claro por qué se levantan temprano por la mañana:
+* **Misión**: Impactar en el progreso de la sociedad a través de la generación del mejor talento tecnológico.
+* **Visión**: Ser la referencia en formación tecnológica para empresas de España y LATAM, siendo reconocidos por todos los profesionales IT de habla hispana.
+
 Si os interesa el puesto, nosotros os daremos apoyo durante todo el proceso. No sólo os informaremos sobre el proceso de selección sino que os ayudaremos a afrontarlo con todas las garantías posibles y poder DESTACAR.
 
 
@@ -60,7 +64,7 @@ Lo harás junto con todos los miembros de la empresa. Cada empleado y departamen
 * [Consuelo García Ontivero](https://www.linkedin.com/in/consuelogarcia/) (HR Manager): coordinadora del departamento de RRHH, se encarga de buscar el mejor talento para los cursos. Puedes contar con ella para lo que necesites.
 * [Ángel Robledano Rey](https://www.linkedin.com/in/angelrobledano/) (Head of Education): su labor principal es que el contenido de los cursos esté adaptado a las necesidades de los alumnos y sea de alta calidad. Siempre busca mejorar porque “Sin cambios, no hay un futuro.”
 
-![OpenWebinars Equipo](https://github.com/getmanfred/offers/blob/master/images/Equipo%20OpenWebinars.png)
+![OpenWebinars Equipo Sudaderas](https://github.com/getmanfred/offers/blob/master/images/OpenWebinars%20Equipo.JPG)
 
 
 ## Cuándo lo harás
