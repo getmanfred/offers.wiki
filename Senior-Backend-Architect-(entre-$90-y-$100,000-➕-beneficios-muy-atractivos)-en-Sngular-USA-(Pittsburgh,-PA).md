@@ -82,25 +82,11 @@ Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista e
 ## Qué ofrecen
 
 * **$90-100.000**  en función de tu experiencia 
-* Oportunidad de trabajar en proyectos tecnológicos punteros
-* Clientes multinacionales
-* Crecimiento profesional en un excelente clima laboral
-
-Los 3 primeros meses (mientras se gestiona visado):
-
-* Contrato español en €
-
--Beneficios como expatriado:
-* Billetes de avión (empleado/a)
 * **Alojamiento y transporte 100% cubierto**
 * Dietas diarias 40€
 * **401k** (Plan de Pensiones)
 * Clases idioma: Inglés (empleado/a y familia)
 * Ayudas económicas para formaciones y certificaciones oficiales 
-
-Los próximos meses, en posesión del visado americano:
-
-* Contrato americano en $
 * Asesoramiento fiscal el 1° año 
 * Asesoramiento y costes del visado cubiertos
 * **Relocation bonus: $5,000**
@@ -113,7 +99,6 @@ Los próximos meses, en posesión del visado americano:
 -Paquete de vacaciones:
 * **23 días de vacaciones PTO**
 * 10 días festivos oficiales
-
 
 Plan personalizado de seguros: 
 * **Seguro médico** (empleado y posibilidad de incluir familia)
