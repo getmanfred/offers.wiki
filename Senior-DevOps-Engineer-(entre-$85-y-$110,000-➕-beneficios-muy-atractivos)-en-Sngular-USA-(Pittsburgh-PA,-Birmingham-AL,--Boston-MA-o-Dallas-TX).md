@@ -105,7 +105,7 @@ Lo primero que buscan en Sngular es que a nivel personal encajes con la cultura 
 Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista exhaustiva y, si cumples con la _mayoría_ de los requisitos y crees que estás capacitado/a para el puesto, no dudes en ponerte en contacto con nosotros. Si creemos que estás preparado/a te lo diremos; y si no, también. Y, por supuesto, te explicaremos por qué.
 
 * Licenciatura en informática, ingeniería, matemáticas o ciencias (¡Imprescindible para el visado!)
-* Al menos** 5 años de experiencia en desarrollo de software** / aplicaciones o administración de versiones 
+* Al menos **5 años de experiencia en desarrollo de software** / aplicaciones o administración de versiones 
 * Al menos **3 años de experiencia como ingeniero/a de CI / CD** en un entorno DevOps (Jenkins es preferible, migrando desde Bamboo)
 * Plataformas cloud pública (**Imprescindible AWS**): CloudWatch (alarms, events), Lambdas, EC2 (Autoscaling groups resources, Launch configuration, load balancers,  etc), ECS, S3, ElasticSearch Service, ElastiCache, API Gateway
 * Conocimientos en administración avanzada de diversos sistemas operativos (**Imprescindible Linux**)
