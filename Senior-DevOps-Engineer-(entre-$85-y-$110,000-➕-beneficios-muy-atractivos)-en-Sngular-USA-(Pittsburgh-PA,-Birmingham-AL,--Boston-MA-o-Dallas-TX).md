@@ -10,7 +10,7 @@ Como **Ingeniero/a DevOps** en Sngular, serás uno de los pilares que soporte al
 
 En tu día a día tendrás que diseñar, construir y optimizar las líneas de desarrollo y entrega de aplicaciones, lo que involucra configurar y mantener **Jenkins**, gestionar la infraestructura en la nube, privada y pública, o gestionar todos los binarios de sus repositorios.
 
-También** van a necesitar tus habilidades de scripting**, para poder automatizar servicios, resolver posibles problemas con las compilaciones, o preparar despliegues automáticos.
+También **van a necesitar tus habilidades de scripting**, para poder automatizar servicios, resolver posibles problemas con las compilaciones, o preparar despliegues automáticos.
 
 Ayudarás a mantener la calidad por la que se caracteriza Sngular, incorporando analizadores de código estáticos y dinámicos o herramientas de cobertura de código. Si eres de los que mantienes las mejores prácticas de la industria DevOps, este es tu sitio.
 
@@ -99,7 +99,7 @@ Lo primero que buscan en Sngular es que a nivel personal encajes con la cultura 
 * **Valoran mucho el dominio de idiomas**, especialmente en este caso es un must que seas capaz de comunicarte y escribir en inglés, aunque te ayudarán a mejorar en ese aspecto con clases pagadas.
 * **Capacidad de adaptación y superación**. Buscan personas camaleónicas, versátiles y flexibles, a las que no les importe adaptarse a los cambios tecnológicos y metodologías existentes.
 * **Capacidad analítica y capaz de transmitir confianza en entornos de incertidumbre:** debes tener capacidad para gestionar los problemas y verlos como punto de partida para la mejora. Tener y transmitir actitud positiva al cliente y a tu equipo.
-*** Capacidad para trabajar en equipo:** no solo capacidad de trabajar con el equipo de IT, sino colaborar con todas las áreas que puedan estar involucradas en el proyecto para conseguir tus objetivos.
+* **Capacidad para trabajar en equipo:** no solo capacidad de trabajar con el equipo de IT, sino colaborar con todas las áreas que puedan estar involucradas en el proyecto para conseguir tus objetivos.
 * **Curioso/a y con ansias de adquirir y transmitir conocimientos:** en este ámbito profesional existe una gran evolución y es importante mantenerse informado/a y formado/a.
 
 Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista exhaustiva y, si cumples con la _mayoría_ de los requisitos y crees que estás capacitado/a para el puesto, no dudes en ponerte en contacto con nosotros. Si creemos que estás preparado/a te lo diremos; y si no, también. Y, por supuesto, te explicaremos por qué.
