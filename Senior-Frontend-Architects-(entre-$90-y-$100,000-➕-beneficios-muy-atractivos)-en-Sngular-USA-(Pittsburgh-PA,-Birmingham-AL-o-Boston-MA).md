@@ -119,31 +119,32 @@ Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista e
 ## Qué ofrecen
 
 * **$90-100.000**  en función de tu experiencia 
-* **Alojamiento y transporte 100% cubierto**
-* Dietas diarias 40€
-* **401k** (Plan de Pensiones)
+* Oportunidad de trabajar en proyectos tecnológicos punteros
+* Clientes multinacionales
+* Crecimiento profesional en un excelente clima laboral
+
+### Beneficios como expatriado
+* 401k (Plan de Pensiones)
 * Clases idioma: Inglés (empleado/a y familia)
-* Ayudas económicas para formaciones y certificaciones oficiales 
-* Asesoramiento fiscal el 1° año 
+* Ayudas económicas para formaciones y certificaciones oficiales
+* Asesoramiento fiscal el 1° año
 * Asesoramiento y costes del visado cubiertos
 * **Relocation bonus: $5,000**
 
--Paquete Relocation:
+### Paquete Relocation
 * Billetes de avión (empleado/a y familia)
-* 1 mes de alojamiento
-* 1 mes de transporte  
+* Alojamiento y transporte 100% cubierto (primeros tres meses)
 
--Paquete de vacaciones:
+### Paquete de vacaciones
 * **23 días de vacaciones PTO**
 * 10 días festivos oficiales
 
-Plan personalizado de seguros: 
+### Plan personalizado de seguros 
 * **Seguro médico** (empleado y posibilidad de incluir familia)
 * Seguro de vida
 * Seguro de mascotas
 * Seguro de coche
 * Seguro de discapacidad
-
 * Otros bonus en relación a tu compromiso con la empresa
 
 ## ¿Cómo aplico?
