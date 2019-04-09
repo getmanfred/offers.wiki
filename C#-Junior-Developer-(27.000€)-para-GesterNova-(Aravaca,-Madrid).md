@@ -2,11 +2,9 @@ Estamos gestionando en exclusiva para los camaradas de [GESTERNOVA](https://gest
 
 Gesternova nace en 2005, con dos objetivos: el primero, ser el instrumento para que los productores de energía renovable fuesen al mercado a vender su energía; y, en una segunda etapa, suministrar, a los clientes, energías renovables. Todo para cumplir una única misión: **fomentar el uso y el desarrollo de las renovables**.
 
-En 2016 ¡se mudaron! La casa se había quedado pequeña y se trasladaron de Aravaca a la Torre de Cristal (por supuesto a un edificio con la máxima calificación en eficiencia energética ;).
-
 Los desafíos actuales de Gesternova pasan por diversificar su actividad en otras áreas como trading, eficiencia, vehículo eléctrico o autoconsumo y, a la vez, seguir ofreciendo a sus clientes precios competitivos y atención personalizada.
 
-Si os interesa formar parte del equipo de IT de esta gran compañía y conocer el sector desde dentro, nosotros os acompañaremos durante todo el proceso. No solo os informaremos sobre las diferentes entrevistas y pruebas técnicas, sino que os ayudaremos a afrontarlas con todas las garantías posibles y destacar en ellas.
+Si os interesa formar parte del equipo de IT de esta gran compañía y conocer el sector desde dentro, nosotros os acompañaremos durante todo el proceso.
 
 ## ¿Qué harás?
 
