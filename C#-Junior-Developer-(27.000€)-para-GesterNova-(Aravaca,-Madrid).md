@@ -1,6 +1,6 @@
-Estamos gestionando en exclusiva para nuestros amigos de [GESTERNOVA](https://gesternova.com/) un proceso de selección para encontrar una persona junior que haga crecer al equipo de IT y venga con ganas de ROMPER LA PANA. No solo su capacidad técnica sino por su actitud y ganas de aprender de un negocio apasionante como el de la energía y más si esta energía es renovable.
+Estamos gestionando en exclusiva para los camaradas de [GESTERNOVA](https://gesternova.com/) un proceso de selección para encontrar una persona junior que haga crecer al equipo de IT, no solo su capacidad técnica sino también por su actitud y ganas de aprender de un negocio apasionante como el de la energía renovable.
 
-Gesternova nace en 2005, con dos objetivos: el primero, ser el instrumento para que los productores de energía renovable fuesen al mercado a vender su energía; y, en una segunda etapa, suministrar, a los clientes, energías renovables. Además, había un fin, cuanto mayor fuese la demanda de energía de origen renovable por parte de los ciudadanos, mayor sería la sensibilidad de la sociedad a la hora de fomentar el uso y el desarrollo de las renovables.
+Gesternova nace en 2005, con dos objetivos: el primero, ser el instrumento para que los productores de energía renovable fuesen al mercado a vender su energía; y, en una segunda etapa, suministrar, a los clientes, energías renovables. Todo para cumplir una única misión: **fomentar el uso y el desarrollo de las renovables**.
 
 En 2016 ¡se mudaron! La casa se había quedado pequeña y se trasladaron de Aravaca a la Torre de Cristal (por supuesto a un edificio con la máxima calificación en eficiencia energética ;).
 
