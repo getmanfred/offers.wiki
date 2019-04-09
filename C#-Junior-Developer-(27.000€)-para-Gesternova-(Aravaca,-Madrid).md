@@ -24,7 +24,7 @@ Conocerás el día a día de los departamentos de la compañía y estarás embar
 
 ## En 6 meses…
 
-GesterNova ha crecido en los últimos años, no solo de cara a pymes y empresas sino en hogares. Planean seguir creciendo y sumar a más gente a la energía verde por lo que conocerás a más compañeros. 
+Gesternova ha crecido en los últimos años, no solo de cara a pymes y empresas sino en hogares. Planean seguir creciendo y sumar a más gente a la energía verde por lo que conocerás a más compañeros. 
 
 Habrás trabajado en diferentes proyectos dentro del departamento y ya conocerás con más detalle algún área en particular en el que seguramente te especializarás. **En este momento probablemente teletrabajarás algún día de la semana.**
 
