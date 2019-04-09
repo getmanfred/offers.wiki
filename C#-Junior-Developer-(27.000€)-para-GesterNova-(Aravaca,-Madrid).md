@@ -74,10 +74,10 @@ Además de todo esto habrá que tocar mucha tecnología y aprender a resolver re
 * Conocimientos Javascript y jQuery / jQuery UI
 * Nociones de HTML y CSS
 
-Para ir a por el 10 
+Para ir a por el 10:
 
-Interés por los procesos de negocio del sector eléctrico y de facturación, contabilidad, etc.
-Conocimientos de Bootstrap, Servicios Rest y WCF, Dotnet Core y/o Patrones de Diseño.
+* Interés por los procesos de negocio del sector eléctrico y de facturación, contabilidad, etc.
+* Conocimientos de Bootstrap, Servicios Rest y WCF, Dotnet Core y/o Patrones de Diseño.
 
 ## Qué ofrecen
 
