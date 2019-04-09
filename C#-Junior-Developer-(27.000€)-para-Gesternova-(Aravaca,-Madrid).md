@@ -39,7 +39,7 @@ Trabajarás mano a mano con los coordinadores de cada área para formarte en los
 
 ## Con quién lo harías
 
-Lo harás con un equipo de grandes programadores junto a los que podrás desarrollarte profesionalmente en un gran ambiente de trabajo. En GesterNova dan mucha importancia a la calidad personal de su equipo y como junior pocas cosas podían ser más positivas. Estarán pendiente de ti y se asegurarán de que creces junto a la empresa. 
+Lo harás con un equipo de grandes programadores junto a los que podrás desarrollarte profesionalmente en un gran ambiente de trabajo. En Gesternova dan mucha importancia a la calidad personal de su equipo y como junior pocas cosas podían ser más positivas. Estarán pendiente de ti y se asegurarán de que creces junto a la empresa. 
 
 Están deseando conocerte y que seas parte de la familia :)
 
@@ -47,7 +47,7 @@ Están deseando conocerte y que seas parte de la familia :)
 
 Cuando lleves unos meses y el día a día vaya rodado, podrás teletrabajar un par de días a la semana si lo deseas. Hay total confianza en el empleado y en el trabajo que realiza, el micromanagement no es su estilo.
 
-Ahora que se acerca el verano viene bien saber que las tardes de julio y agosto las pasarás en la piscina o en una terraza tomando algo. **En GesterNova tienen jornada reducida todos los viernes y los meses de julio y agosto.**
+Ahora que se acerca el verano viene bien saber que las tardes de julio y agosto las pasarás en la piscina o en una terraza tomando algo. **En Gesternova tienen jornada reducida todos los viernes y los meses de julio y agosto.**
 
 ## Dónde lo harás
 
