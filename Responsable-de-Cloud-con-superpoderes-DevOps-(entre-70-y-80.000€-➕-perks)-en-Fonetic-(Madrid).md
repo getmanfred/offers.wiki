@@ -75,7 +75,7 @@ Puedes trabajar en remoto -hasta 3 días por semana- o desde la ofi, pero si tra
 
 ## Dónde lo harás
 
-Las oficinas de Fonetic están muy bien ubicadas, muy cerca del metro (tanto de García Noblejas como de Ciudad Lineal), en el número 41 de la Avenida de la Institución Libre de la Enseñanza (antigua calle de Hermanos García Noblejas)
+Las oficinas de Fonetic están muy bien ubicadas, muy cerca del metro (tanto de García Noblejas como de Ciudad Lineal), en [el número 41 de la Avenida de la Institución Libre de la Enseñanza](https://www.google.es/maps/place/Calle+de+los+Hermanos+Garc%C3%ADa+Noblejas,+41,+28037+Madrid/@40.4318816,-3.6351363,17z/data=!3m1!4b1!4m5!3m4!1s0xd422f6d942ca33b:0xf7e2d9ac53ca081b!8m2!3d40.4318775!4d-3.6329423) (antigua calle de Hermanos García Noblejas)
 
 FOTO
 
@@ -103,7 +103,7 @@ Además, tu perfil llamará poderosamente nuestra atención si encima cuentas co
 
 ## Qué ofrecen
 
-Además de un salario en un rango entre 70 y 80.000€ brutos anuales, la oferta de Fonetic se complementa con diversos beneficios:
+Además de **un salario en un rango entre 70 y 80.000€ brutos anuales**, la oferta de Fonetic se complementa con diversos beneficios:
 
 * Teletrabajo 3 días a la semana.
 * Asistencia a eventos y cursos.
@@ -123,4 +123,4 @@ Y… como no todo es trabajar, también ofrecen:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar este sencillo formulario. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Fonetic/Responsable de Cloud ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Fonetic/Responsable de Cloud ¡Graciñas!
