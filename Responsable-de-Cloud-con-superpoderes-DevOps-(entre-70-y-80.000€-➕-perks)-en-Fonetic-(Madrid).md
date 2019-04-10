@@ -1,6 +1,6 @@
 Fonetic es una compañía en pleno crecimiento dentro del mundo fintech. Tienen sede central en **Madrid**, con subsidiarias en UK (**Londres**) y USA (**Nueva York**) y cuentan también con presencia en Australia.
 
-Son un player global en soluciones de Cumplimiento Regulatorio y Vigilancia del Comportamiento de los participantes en los Mercados de Capitales. Si, ya sabemos que suena a ROLLACO, pero créenos, la tecnología que han desarrollado es ALUCIFIPLANTE.
+Son un *player* global en soluciones de Cumplimiento Regulatorio y Vigilancia del Comportamiento de los participantes en los Mercados de Capitales. Si, ya sabemos que suena a ROLLACO, pero créenos, la tecnología que han desarrollado es ALUCIFIPLANTE.
 
 **Han desarrollado una plataforma que ayuda a las instituciones bancarias y a los reguladores a prevenir y descubrir el fraude**, detectando potenciales anomalías en el mercado a partir del análisis de las gestiones de diferentes brokers. Lo que han conseguido es bastante impresionante, pero todavía tienen una cantidad increíble de nuevas funciones por implementar.
 
@@ -47,7 +47,7 @@ En este punto, seguro que ya has conseguido que la organización haya conseguido
 
 ## Cómo lo harás
 
-Trabajarás con horarios flexibles y podrás trabajar desde tu casa (o desde la playa) cuando lo desees. La asistencia a las reuniones diarias es obligatoria, la cita es a las 11:00 y puedes asistir por videoconferencia.
+Tendrás horario flexible y podrás trabajar desde tu casa (o desde la playa) cuando lo desees. La asistencia a las reuniones diarias es obligatoria, la cita es a las 11:00, aunque podrás hacerlo por videoconferencia.
 
 Trabajan con metodologías ágiles como Kanban, pero adaptan sus procesos a las necesidades del producto y del equipo, utilizando el flujo de trabajo que mejor se adapte a sus necesidades en cada momento, por eso esperan que tengas habilidades de autogestión, por que organizarás tu propio trabajo.
 
