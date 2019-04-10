@@ -63,7 +63,7 @@ Trabajan con metodologías ágiles como Kanban, pero adaptan sus procesos a las 
 
 Además, contarás con muchos otros fonéticos con los que trabajarás codo con codo para lograr tus objetivos, en un ambiente en el que no es que se favorezca la innovación y la colaboración sino donde SE VIVE de ella.
 						
-El equipo de Fonetic está compuesto de gente a la que le gusta ayudar y compartir conocimiento. Aquí tienes a parte del equipo, en unos de sus eventos.
+El equipo de Fonetic está compuesto de gente a la que le gusta ayudar y compartir conocimiento. Aquí tienes a parte del equipo, en unos de sus eventos:
 
 ![Equipaco](https://github.com/getmanfred/offers/blob/master/images/fonetic_team.png?raw=true)
 
@@ -82,11 +82,11 @@ Las oficinas de Fonetic están muy bien ubicadas, muy cerca del metro (tanto de 
 
 Un Ingeniero de Sistemas con amplia experiencia en Cloud, preferiblemente acostumbrado a trabajar en entornos en continuo cambio y que cuente con:
 
-* Solidos conocimientos y tiros pegaos implementado soluciones en la nube.
+* Sólidos conocimientos y tiros pegaos implementado soluciones en la nube.
 * Experiencia en automatización total en la nube (AWS es un plus)
 * Ser capaz de escribir scripts con Ansible, Terraform y Powershell sin perder años de vida.
-* Controlar y administrar los costos de la nube, dando ideas al equipo que permiten reducir el footprint y eligiendo la mejor instancia de coste/rendimiento para cada tarea.
-* Profundo conocimiento sobre el ciclo de vida del desarrollo. Ser capaz de definir e implementar pipelines en Jenkins2 para: 
+* Controlar y administrar los costos de la nube, dando ideas al equipo que permiten reducir el *footprint* y eligiendo la mejor instancia de coste/rendimiento para cada tarea.
+* Profundo conocimiento sobre el ciclo de vida del desarrollo. Ser capaz de definir e implementar *pipelines* en Jenkins2 para: 
      * Despliegue continuo (un MUST)
      * Entrega continua (un NICE TO HAVE)
 * Buen nivel de inglés. Tendrás que hablar con clientes nativos.
@@ -111,7 +111,7 @@ Además de **un salario en un rango entre 70 y 80.000€ brutos anuales**, la of
 * Programa de Referenciados: si llevas a un amigo para cubrir una de las vacantes, además de tener un colega más en el equipo, te darán 600 euros.
 * Café y té a tutiplén en la oficina.
 
-Y… como no todo es trabajar, también ofrecen: 
+Y, **como no todo es trabajar, también ofrecen**: 
 
 * 23 días de vacaciones, además de Nochebuena y Nochevieja libres.
 * Horario intensivo todos los viernes y en julio y agosto, para que puedas disfrutar de las tardes libres.
