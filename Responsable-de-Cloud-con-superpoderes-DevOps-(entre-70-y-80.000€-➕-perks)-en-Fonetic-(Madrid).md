@@ -2,7 +2,6 @@ Fonetic es una compañía en pleno crecimiento dentro del mundo fintech. Tienen 
 
 Son un player global en soluciones de Cumplimiento Regulatorio y Vigilancia del Comportamiento de los participantes en los Mercados de Capitales. Si, ya sabemos que suena a ROLLACO, pero créenos, la tecnología que han desarrollado es ALUCIFIPLANTE.
 
-
 **Han desarrollado una plataforma que ayuda a las instituciones bancarias y a los reguladores a prevenir y descubrir el fraude**, detectando potenciales anomalías en el mercado a partir del análisis de las gestiones de diferentes brokers. Lo que han conseguido es bastante impresionante, pero todavía tienen una cantidad increíble de nuevas funciones por implementar.
 
 Solo han empezado a arañar la superficie de cómo aplicar su visión y tecnología a este problema, y para alcanzarla buscan a **un Responsable de Cloud que no crea que el Departamento de Sistemas es una caja negra separada del resto**, sino que tenga buen feeling con los equipos de Desarrollo y colabore con ellos en la concepción final del producto.
@@ -44,7 +43,7 @@ Proporcionarás orientación a los desarrolladores acerca de cómo aplicar e imp
 
 En este punto, seguro que ya has conseguido que la organización haya conseguido desplegar con un solo botón y para celebrarlo, compraréis el mayor pulsador que encontréis 😄 
 
-FOTO
+![Botonaco](https://github.com/getmanfred/offers/blob/master/images/fonetic_button.gif?raw=true)
 
 ## Cómo lo harás
 
@@ -66,7 +65,7 @@ Además, contarás con muchos otros fonéticos con los que trabajarás codo con 
 						
 El equipo de Fonetic está compuesto de gente a la que le gusta ayudar y compartir conocimiento. Aquí tienes a parte del equipo, en unos de sus eventos.
 
-FOTO
+![Equipaco](https://github.com/getmanfred/offers/blob/master/images/fonetic_team.png?raw=true)
 
 ## Cuándo lo harás
 
@@ -77,7 +76,7 @@ Puedes trabajar en remoto -hasta 3 días por semana- o desde la ofi, pero si tra
 
 Las oficinas de Fonetic están muy bien ubicadas, muy cerca del metro (tanto de García Noblejas como de Ciudad Lineal), en [el número 41 de la Avenida de la Institución Libre de la Enseñanza](https://www.google.es/maps/place/Calle+de+los+Hermanos+Garc%C3%ADa+Noblejas,+41,+28037+Madrid/@40.4318816,-3.6351363,17z/data=!3m1!4b1!4m5!3m4!1s0xd422f6d942ca33b:0xf7e2d9ac53ca081b!8m2!3d40.4318775!4d-3.6329423) (antigua calle de Hermanos García Noblejas)
 
-FOTO
+![Oficinaca](https://github.com/getmanfred/offers/blob/master/images/fonetic_office.png?raw=true)
 
 ## Qué quieren
 
