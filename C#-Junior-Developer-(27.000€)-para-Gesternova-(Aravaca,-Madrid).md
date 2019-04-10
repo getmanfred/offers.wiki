@@ -82,7 +82,7 @@ Para ir a por el 10:
 ## Qué ofrecen
 
 Un proyecto desde donde conocer por dentro un sector innovador y que está viviendo un momento de crecimiento importante en el marco de una transición hacia un país sostenible. 
-Además, tendrás la posibilidad de **crecer y desarrollarte profesionalmente** en una empresa que cree en sus empleados y que es consciente de quhttps://www.pluralsight.com/e su valor diferencial son las personas.
+Además, tendrás la posibilidad de **crecer y desarrollarte profesionalmente** en una empresa que cree en sus empleados y que es consciente de que su valor diferencial son las personas.
 
 * **Salario máximo de 27K bruto anual** 		
 * Acceso a la plataforma [Pluralsight](https://www.pluralsight.com/) y formación sujeta a necesidades de negocio	
