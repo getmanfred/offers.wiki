@@ -1,6 +1,7 @@
 
 En [AdgoClick](https://adgoclick.com/) están buscando un nuevo miembro de la familia que les ayude a seguir creciendo día a día llevando la publicidad digital a las PYMES de la manera más cercana posible. 
 Con menos de 4 meses de vida, ya cuentan con un producto completamente funcional y con clientes que confían en ellos para hacer llegar sus productos y servicios a nuevos clientes. Además, **Google ha apostado por ellos**, siendo uno de los proyectos que pertenece a Google Sales Channel Partnership en Europa, la mejor asociación posible con el gigante tecnológico para el marco de su producto.
+
 Buscan un perfil Senior, pero no creen que la experiencia basada en años sea la única manera de demostrar tu valor en las trincheras de programación. Así que si el puesto te interesa y consideras que dominas alguno de los aspectos que mencionan, ¡no dudes en aplicar!
 
 Si os interesa formar parte del equipo de AdGoClick, **nosotros os acompañaremos durante todo el proceso**. No solo os informaremos sobre las diferentes entrevistas y pruebas técnicas, sino que os ayudaremos a afrontarlas con todas las garantías posibles y destacar en ellas.
@@ -8,16 +9,18 @@ Si os interesa formar parte del equipo de AdGoClick, **nosotros os acompañaremo
 ## Qué harás
 
 Quieren que estés a gusto desde el primer día, por eso te iniciarás haciendo **_pair programming_** con alguno de los compañeros para facilitar tu incorporación al proyecto y adquirir la metodología de trabajo de manera natural. Harán un overview general del proyecto en el _onboarding_, para que conozcas sus propósitos empresariales y los retos futuros a los que se enfrentan.
+
 Como parte del equipo de desarrollo te encargarás de desarrollar nuevas funcionalidades con algún compañero/a. Su idea al trabajar por parejas es que **puedas aportar desde el primer día reduciendo la barrera de entrada** y la presión de comenzar en un trabajo nuevo. 
+
 Harás tus primeros despliegues automáticos a producción a las pocas horas de empezar en tu primer día con algún compañero/a con quien estarás haciendo _pair programming_.
 
 ### En 1 mes...
-Habrás trabajado con varios compañeros/as del equipo y estarás acostumbrado a sus prácticas. Varias de tus tareas completadas estarán en producción y siendo usadas por usuarios. La refactorización no te será extraña, ya lo habrás tocado tanto el tuyo propio como el de otros compañeros.
+Habrás trabajado con varios compañeros/as del equipo y estarás acostumbrado a sus prácticas. Varias de tus tareas completadas estarán en producción y siendo utilizadas por usuarios. La refactorización no te será extraña, ya lo habrás tocado tanto el tuyo propio como el de otros compañeros.
 
 En ese momento, seguramente hayas participado en al menos una sesión de formación interna y habrás ido con tus compañeros al gimnasio de los jueves (¿hemos dicho que tienen una sesión semanal en horario de trabajo?). 
 
 ### En 3 meses...
-Entre tus compañeros de pair programming se incluirán todos los compañeros de AdgoClick y habrás participado en varias sesiones de formación. Ya tendrás voz y voto en decisiones de diseño y producto e incluso habrás compartido tus propios aprendizajes. 
+Entre tus compañeros de _pair programming_ se incluirán todos los miembros de AdgoClick y habrás participado en varias sesiones de formación. Ya tendrás voz y voto en decisiones de diseño y producto e incluso habrás compartido tus propios aprendizajes. 
 
 ![ADGoClickGIF](https://github.com/getmanfred/offers/blob/master/images/AdGoClick.gif)
 
@@ -37,7 +40,7 @@ Mentalidad startup, no hay errores, sino oportunidades para aprender.
 AdGoClick cuenta con un equipazo que conjuga talento, experiencia y ambición y están deseando conocerte y sumarte al grupo. Como todo relación es cosa de dos, ellos han querido presentarse primero. 
 * [Daniel Mesas](https://www.linkedin.com/in/daniel-mesas-28969217/) (CPO & Founder) – Arquitectura técnica en la Universidad Politécnica de Madrid y Programa de Desarrollo Directivo de IESE. Carrera profesional en España y Reino Unido, centrándose en el área comercial y de desarrollo de producto. Ha pasado por empresas como Multiasistencia, QDQ.com, Fotocasa, Coches.net, Segundamano.es
 Álvaro Luca de Tena (CEO & Founder): Empresariales y Económicas en European Business School. Habiendo ampliado sus estudios en diferentes escuelas de negocios como IESE. Ha ocupado posiciones directivas en compañías como Conversia, Plusquamdata, HFL Group, Adbuyer.com, Eldeseazo.com, Wavab.com, Themotion.com. 
-* [Manuel Suárez](https://www.linkedin.com/in/manusuarezros/) (CMO) – Licenciado en Administración y Dirección de Empresas y Postgrado en Dirección General por la Syracuse University. Ha desarrollado su carrera en el ámbito digital. Más de 14 años de experiencia ocupando puestos de dirección de Marketing y Ecommerce  tanto en Multinacionales como en Start-ups de alto rendimiento. Director de Marketing de Tipp24. AG, Director de Marketing Digital de Toys R Us, Director de Marketing de Eshop Ventures y socio fundador de la consultora de estrategia digital MGM ePartners.
+* [Manuel Suárez](https://www.linkedin.com/in/manusuarezros/) (CMO) – Licenciado en Administración y Dirección de Empresas y Postgrado en Dirección General por la Syracuse University. Ha desarrollado su carrera en el ámbito digital. Más de 14 años de experiencia ocupando puestos de dirección de Marketing y Ecommerce  tanto en Multinacionales como en startups de alto rendimiento. Director de Marketing de Tipp24. AG, Director de Marketing Digital de Toys R Us, Director de Marketing de Eshop Ventures y socio fundador de la consultora de estrategia digital MGM ePartners.
 * [Miguel Viera](https://www.linkedin.com/in/miguel-viera/) (CTO) - Ingeniería Informática en la ULPGC. Ha desarrollado su carrera profesional en el mundo de la consultoría de software participando como desarrollador, líder y formador en diferentes empresas como Electronic Arts, Decathlon o Grupo Domingo Alonso. Llevando los valores de las buenas prácticas a los diferentes equipos con los que ha trabajado. Es socio fundador de la cooperativa de desarrollo de software y consultoría Codesai.
 * [Alfredo Casado](https://www.linkedin.com/in/alfredo-casado-a1515616/) (Tech Lead) - Ingeniero informático por la universidad Rey Juan Carlos de Madrid. Cuenta con 20 de experiencia como desarrollador de software habiendo ocupado posiciones de liderazgo técnico de equipos y CTO en diferentes compañías del sector como IPSA, Finect o Talkwheel. Es socio fundador de la cooperativa de desarrollo de software y consultoría Codesai.
 * [Rubén Díaz](https://www.linkedin.com/in/rub%C3%A9n-d%C3%ADaz-mart%C3%ADnez-b9276395/) (Tech Lead) - Graduado y Máster en Ingeniería Informática por la ULPGC. Su primer empleo en el Instituto de investigación SIANI. Tiempo después, se establece en Madrid, para trabajar como desarrollador backend en idealista, empresa líder en el sector inmobiliario en España. Con la experiencia adquirida, empieza a trabajar como Tech Lead en NextChance Assets para ayudar en la creación de las plataformas Buyviu y AdgoClick.
@@ -56,19 +59,22 @@ AdGoClick cuenta con un equipazo que conjuga talento, experiencia y ambición y 
 
 ## Cuándo lo harás
 
-En AdGoClick trabajan entre las 9:00 y las 18:00 pero tienen **horario flexible**. El único requisito es llegar a la daily, a las 10:00. Además los viernes podrás alargar el fin de semana porque trabajan hasta las 14:00 :)
+En AdGoClick suelen trabajar entre las 9:00 y las 18:00 pero **tienen horario flexible**. El único requisito es llegar a la daily, a las 10:00. Además los viernes podrás alargar el fin de semana porque trabajan hasta las 14:00 :)
+
 Aunque la mayor parte de trabajo se hace en la oficina, **podrás teletrabajar cuando necesites** compaginar tus necesidades personales con el trabajo. Nadie te estará fiscalizando para saber si irás al día siguiente a la oficina o no, ni tampoco lo esperarán, por lo que las herramientas de comunicación no estarán de adorno.
 
 ## Dónde lo harás
 
-Sus oficinas se encuentran en **Torre Espacio**, 259D de Paseo de la Castellana, Piso 43 (unas vistas espectaculares por cierto). En AdGoClick se comparte oficina con otros equipos de NextChance Assets que desarrollan proyectos distintos. La oficina está muy bien comunicada, la parada de Begoña de la línea 10 de metro para casi en la puerta.
+Sus oficinas se encuentran en **Torre Espacio**, 259D del Paseo de la Castellana, en el piso 43 (unas vistas espectaculares por cierto). En AdGoClick se comparte oficina con otros equipos de NextChance Assets que desarrollan proyectos distintos. La oficina está muy bien comunicada, la parada de Begoña de la línea 10 de metro está casi en la puerta.
+
 Quieren dar **máxima flexibilidad** al equipo para poder compaginar su vida personal con el trabajo, así que en remoto no tienen ninguna restricción. Podrás trabajar tanto desde tu hogar como en un país asiático y tener diferente horario. 
 
 ## Qué piden
 
-En AdgoClick buscan profesionales que al igual que ellos, valoren más las **buenas prácticas de desarrollo**, que el conocimiento de tecnologías ya sean herramientas, frameworks, plataformas, etc.
-En Manfred siempre decimos que de un carpintero esperas que te hagas muebles, no que sea un purista de una herramienta como un martillo de color amarillo, y en AdGoClick son de nuestra escuela.
+En AdgoClick buscan profesionales que al igual que ellos, valoren más las **buenas prácticas de desarrollo**, que el conocimiento de tecnologías ya sean herramientas, frameworks, plataformas, etc. En Manfred siempre decimos que de un carpintero esperas que te hagas muebles, no que sea un purista de una herramienta como un martillo de color amarillo, y en AdGoClick son de nuestra escuela.
+
 Buscan personas con conocimiento en prácticas y metodologías. No hace falta que las tengas todas o que las manejes al dedillo, pero sí que debes conocerlas en su mayoría y valorar el diseño y mantener y mejorar tu base de código: 
+
 *  TDD (Test Driven Development)
 *  Refactoring
 *  Pair Programming
