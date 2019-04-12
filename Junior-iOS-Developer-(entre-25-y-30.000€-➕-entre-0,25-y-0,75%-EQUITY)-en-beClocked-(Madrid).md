@@ -2,7 +2,7 @@
 
 No os dejéis engañar porque sólo tenga un año de vida, tiene por detrás **inversión de [Abac Capital](http://abaccapital.com) y _business angels_**, además de un equipo con muchísima experiencia como veréis en la sección “Con quién lo haríais”.
 
-Les estamos ayudando a seguir construyendo su equipo técnico con varios puestos, en este caso, buscan a **un/a Junior iOS Developer** (aquí puedes ver la oferta que publicábamos para un/a Node Backend Lead FALTA ENLACE A LA OFERTA EN GITHUB). En este puesto, la persona que entre va a aprender **TONELADAS sobre arquitecturas, patrones y escalabilidad en aplicaciones nativas para iOS.** Porque va a poder participar en la construcción de [upRing](https://www.upring.com/) (la web está en construcción), el primer producto de beClocked. 
+Les estamos ayudando a seguir construyendo su equipo técnico con varios puestos, en este caso, buscan a **un/a Junior iOS Developer** (aquí puedes ver la oferta que publicábamos para un/a [Node Backend](https://github.com/getmanfred/offers/wiki/Node-Backend-Lead-(entre-42-y-50.000%E2%82%AC-%E2%9E%95-entre-0,75-y-1,5%25-EQUITY)-en-beClocked-(Madrid))). En este puesto, la persona que entre va a aprender **TONELADAS sobre arquitecturas, patrones y escalabilidad en aplicaciones nativas para iOS.** Porque va a poder participar en la construcción de [upRing](https://www.upring.com/) (la web está en construcción), el primer producto de beClocked. 
 
 upRing mantiene la lista de contactos de tu agenda actualizada, de manera transparente para el usuario ¡y todo de forma segura y privada! Una de las cosas que más nos llamó la atención es su [declaración de principios éticos](https://www.upring.com/faq/) digitales, ya que no utilizan los datos de los usuarios para hacer negocio. 
 
