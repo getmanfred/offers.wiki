@@ -20,7 +20,7 @@ Habrás trabajado con varios compañeros/as del equipo y estarás acostumbrado a
 En ese momento, seguramente hayas participado en al menos una sesión de formación interna y habrás ido con tus compañeros al gimnasio de los jueves (¿hemos dicho que tienen una sesión semanal en horario de trabajo?). 
 
 ### En 3 meses...
-Entre tus compañeros de _pair programming_ se incluirán todos los miembros de AdgoClick y habrás participado en varias sesiones de formación. Ya tendrás voz y voto en decisiones de diseño y producto e incluso habrás compartido tus propios aprendizajes. 
+Entre tus compañeros de _pair programing_ se incluirán todos los miembros de AdgoClick y habrás participado en varias sesiones de formación. Ya tendrás voz y voto en decisiones de diseño y producto e incluso habrás compartido tus propios aprendizajes. 
 
 ![ADGoClickGIF](https://github.com/getmanfred/offers/blob/master/images/AdGoClick.gif)
 
