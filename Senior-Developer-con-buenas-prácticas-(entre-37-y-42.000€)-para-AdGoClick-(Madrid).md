@@ -67,7 +67,7 @@ Aunque la mayor parte de trabajo se hace en la oficina, **podrás teletrabajar c
 
 Sus oficinas se encuentran en **Torre Espacio**, 259D del Paseo de la Castellana, en el piso 43 (unas vistas espectaculares por cierto). En AdGoClick se comparte oficina con otros equipos de NextChance Assets que desarrollan proyectos distintos. La oficina está muy bien comunicada, la parada de Begoña de la línea 10 de metro está casi en la puerta.
 
-Quieren dar **máxima flexibilidad** al equipo para poder compaginar su vida personal con el trabajo, para los días que necesites teletrabajar no tienen ninguna restricción. Podrás trabajar tanto desde tu casa si van a hacerte la revisón la caldera, como desde un país asiático con diferente horario si te vas de viaje. 
+Quieren dar **máxima flexibilidad** al equipo para poder compaginar su vida personal con el trabajo y para los días que necesites teletrabajar no tienen ninguna restricción. Podrás trabajar tanto desde tu casa si van a hacerte la revisón la caldera, como desde un país asiático con diferente horario si te vas de viaje. 
 
 ## Qué piden
 
