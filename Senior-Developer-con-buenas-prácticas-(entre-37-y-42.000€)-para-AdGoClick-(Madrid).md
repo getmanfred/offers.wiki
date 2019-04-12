@@ -10,12 +10,12 @@ Si os interesa formar parte del equipo de AdGoClick, **nosotros os acompañaremo
 
 Quieren que estés a gusto desde el primer día, por eso te iniciarás haciendo **_pair programming_** con alguno de los compañeros para facilitar tu incorporación al proyecto y adquirir la metodología de trabajo de manera natural. Harán un overview general del proyecto en el _onboarding_, para que conozcas sus propósitos empresariales y los retos futuros a los que se enfrentan.
 
-Como parte del equipo de desarrollo te encargarás de desarrollar nuevas funcionalidades con algún compañero/a. Su idea al trabajar por parejas es que **puedas aportar desde el primer día reduciendo la barrera de entrada** y la presión de comenzar en un trabajo nuevo. 
+Como parte del equipo de desarrollo te encargarás de desarrollar nuevas funcionalidades con algún compañera/o. Su idea al trabajar por parejas es que **puedas aportar desde el primer día reduciendo la barrera de entrada** y la presión de comenzar en un trabajo nuevo. 
 
-Harás tus primeros despliegues automáticos a producción a las pocas horas de empezar en tu primer día con algún compañero/a con quien estarás haciendo _pair programming_.
+Harás tus primeros despliegues automáticos a producción a las pocas horas de empezar en tu primer día con algún compañera/o con quien estarás haciendo _pair programming_.
 
 ### En 1 mes...
-Habrás trabajado con varios compañeros/as del equipo y estarás acostumbrado a sus prácticas. Varias de tus tareas completadas estarán en producción y siendo utilizadas por usuarios. La refactorización no te será extraña, ya lo habrás tocado tanto el tuyo propio como el de otros compañeros.
+Habrás trabajado con varios compañeras/os del equipo y estarás acostumbrado a sus prácticas. Varias de tus tareas completadas estarán en producción y siendo utilizadas por usuarios. La refactorización no te será extraña, ya lo habrás tocado tanto el tuyo propio como el de otros compañeros.
 
 En ese momento, seguramente hayas participado en al menos una sesión de formación interna y habrás ido con tus compañeros al gimnasio de los jueves (¿hemos dicho que tienen una sesión semanal en horario de trabajo?). 
 
@@ -67,7 +67,7 @@ Aunque la mayor parte de trabajo se hace en la oficina, **podrás teletrabajar c
 
 Sus oficinas se encuentran en **Torre Espacio**, 259D del Paseo de la Castellana, en el piso 43 (unas vistas espectaculares por cierto). En AdGoClick se comparte oficina con otros equipos de NextChance Assets que desarrollan proyectos distintos. La oficina está muy bien comunicada, la parada de Begoña de la línea 10 de metro está casi en la puerta.
 
-Quieren dar **máxima flexibilidad** al equipo para poder compaginar su vida personal con el trabajo, así que en remoto no tienen ninguna restricción. Podrás trabajar tanto desde tu hogar como en un país asiático y tener diferente horario. 
+Quieren dar **máxima flexibilidad** al equipo para poder compaginar su vida personal con el trabajo, para los días que necesites teletrabajar no tienen ninguna restricción. Podrás trabajar tanto desde tu casa si van a hacerte la revisón la caldera, como desde un país asiático con diferente horario si te vas de viaje. 
 
 ## Qué piden
 
