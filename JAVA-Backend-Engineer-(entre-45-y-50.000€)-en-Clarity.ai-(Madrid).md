@@ -16,7 +16,7 @@ Para ello buscan:
 
 *   Buenos programadores. Su principal lenguaje de desarrollo es JAVA y usan Spring Boot 2, pero están dispuestos a ir evolucionando hacia herramientas que les permitan ser cada vez mejores.
 *   Técnicos con especial sensibilidad por la búsqueda de rendimiento y una gestión de los recursos (CPU, memoria) eficiente. Hay que mover muchos datos y, potencialmente, con muchos clientes concurrentemente. Eso les exige un enfoque de programación muy eficiente.
-*   No estamos hechos solo de lineas de código, los datos son nuestra vida, y hay que cuidarlos, así que esperan que al menos conozcas MongoDB y bases de fatos relacionales y las mejores prácticas para usar unas u otras.
+*   No estamos hechos solo de lineas de código, los datos son nuestra vida, y hay que cuidarlos, así que esperan que al menos conozcas MongoDB y bases de datos relacionales y las mejores prácticas para usar unas u otras.
 *   Contribuirás al desarrollo no solo de su herramienta SAAS y el API usado por Partners, sino también de **herramientas internas** que os hagan más eficaces internamente en el procesamiento y análisis de datos.
 
 ### En 1 mes...
