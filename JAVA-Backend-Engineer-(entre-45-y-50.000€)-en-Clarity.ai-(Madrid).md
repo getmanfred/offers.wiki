@@ -47,7 +47,7 @@ Tendrás (_casi_) todo bajo control y habrás realizado desde pases a producció
 
 ![claro CLARINETE](https://github.com/getmanfred/offers/blob/master/images/clarity_JAVA_backend03.gif "claro CLARINETE")
 
-**Cómo lo harás**
+## Cómo lo harás
 
 Tu día comenzará tomándote un café en la máquinas de café que hay en cada planta, y más de un día te sorprenderás con los alardes culinarios de tus compañeros. A las 10 tienen su _daily,_ que cada uno hace desde dónde quiere. Son una empresa _remote friendly_, porque quieren que sus empleados puedan conciliar, y para conseguirlo necesitan que la comunicación fluya de la forma más clara posible, sobre todo con los compañeros que están en remoto.
 
@@ -80,7 +80,7 @@ En Clarity.ai trabajan con horarios flexibles, fomentan la confianza y la concil
 
 Se encuentran en la planta 6 de Eloy Gonzalo 27, en pleno Barrio de **Chamberí**, perfectamente comunicado y en una de las zonas con más **ambiente de la ciudad**. 
 
-Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la semana, **desayuno gratis los lunes, yoga lo miércoles y barra libre de cerveza los jueves.** Además, hacen** desayunos grupales, **y si quieres, podrás comer en la cocina con tus compañeros. Y si no fuera suficiente, puedes ir a jugar al **ping-pong** a la tercera planta, o al **futbolín** en la segunda.
+Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la semana, **desayuno gratis los lunes, yoga lo miércoles y barra libre de cerveza los jueves**. Además, hacen **desayunos grupales** y, si quieres, podrás comer en la cocina con tus compañeros. Si algún día quieres discutir algo importante con tus compañeros, podrás hacerlo jugando al **ping-pong** en la tercera planta o al **futbolín** en la segunda.
 
 ## Qué piden
 
@@ -90,11 +90,10 @@ Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la sema
 *   Que te apasionen las soluciones basadas en datos.
 *   Que tengas habilidades y conocimientos sólidos de SQL.
 *   Que te encuentres cómodo trabajando con contenedores en entornos _cloud_ y estés familiarizado con la integración de APIs públicas y privadas.
-*   Que hables con fluidez en español e inglés (mínimo nivel C1).
+*   Que hables con fluidez en español e inglés (en serio).
 
-### *Nice to have*
+### _Nice to have_
 
-*   Que hayas construido data pipelines en la nube, configurado soluciones data lake y server-less.
 *   Que estés familiarizado con Redis, ElasticSearch, Druid, Cassandra y/o Hbase.
 *   Que sepas crecer en entornos colaborativos tipo startup, con requisitos y prioridades que cambian rápidamente, y estés siempre listo y deseando aprender.
 *   Que tengas una mentalidad de ingeniería de software y que te esfuerces por escribir código elegante, mantenible y no tengas problemas trabajando con diferentes stacks.
@@ -103,10 +102,10 @@ Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la sema
 
 Partiendo de la base de un entorno participativo y de compañerismo, una oficina chula y el siempre deseado horario flexible, ofrecen esto :)
 
-*   Salario máximo de 60-65K bruto anual.
+*   Salario máximo de 45-50K bruto anual.
 *   Acceso a formación.
 *   Desayunar todos los días juntos, la fruta, las galletas y el café corren de su cuenta.
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Clarity.ai ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de JAVA Back Dev en Clarity.ai ¡Graciñas!
