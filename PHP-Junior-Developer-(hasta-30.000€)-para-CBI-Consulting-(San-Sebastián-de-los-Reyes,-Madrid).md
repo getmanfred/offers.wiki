@@ -68,6 +68,7 @@ A nivel personal:
 Un **salario de hasta 30k** y, además, una lista de beneficios de la que listamos algunos de los más interesantes:
 
 * Jornada intensiva los viernes y los meses de verano, Julio y Agosto
+* Seguro médico privado
 * Acceso a formación pagada
 * Eventos internos y externos
 * Voluntariado opcional junto con algunos compañeros de la empresa
