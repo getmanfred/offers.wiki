@@ -1,9 +1,7 @@
 	 	 	
-Estamos ayudando a [CBI](https://cbiconsulting.es/cbi) a encontrar **Desarrollador Jr en PHP** que les ayude a crecer, para poder absorber el **crecimiento del 70% anual sostenido** que están disfrutando.
+Estamos ayudando a [CBI](https://cbiconsulting.es/cbi) a encontrar **Desarrollador Backend en PHP** que les ayude a crecer, para poder absorber el **crecimiento del 70% anual sostenido** que están disfrutando.
 
-En CBI Son expertos en el desarrollo de sistemas de gestión de la información, procesos de ETL y Business Intelligence; y cuentan con un producto propio, [Sygris](https://cbiconsulting.es/sygris), que han implantado con éxito en clientes nacionales e internacionales como Telefónica, Caixabank, BBVA, Repsol y Coca-cola entre muchos otros.
-
-CBI es una **empresa tecnológica española**, con más de 10 años de experiencia. Son expertos en el desarrollo de sistemas de gestión de la información, procesos de ETL y Business Intelligence; y cuentan con un producto propio, Sygris, que han implantado con éxito en clientes nacionales e internacionales como Telefónica, Caixabank, BBVA, Repsol y Coca-cola entre muchos otros. **Sygris** da soluciones a los retos de transformación digital de nuestros clientes de forma trasversal a las empresas.
+CBI es una **empresa tecnológica española**, con más de 10 años de experiencia. Son expertos en el desarrollo de sistemas de gestión de la información, procesos de ETL y Business Intelligence; y cuentan con un producto propio, [Sygris](https://cbiconsulting.es/sygris), que han implantado con éxito en clientes nacionales e internacionales como Telefónica, Caixabank, BBVA, Repsol y Coca-cola entre muchos otros. **Sygris** da soluciones a los retos de transformación digital de nuestros clientes de forma trasversal a las empresas.
 
 Son una empresa dinámica, en un **momento de gran expansión** y buscan profesionales que quieran unirse al proyecto, gente con inquietud, ganas de aprender, proactividad e iniciativa y que quieran desarrollar su carrera creciendo con ellos en el mundo de las nuevas tecnologías.
 
@@ -75,5 +73,5 @@ Un **salario de hasta 30k** y, además, una lista de beneficios de la que listam
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de 'Responsable de Sistemas de CBI' ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de 'Backend Developer de CBI' ¡Graciñas!
 
