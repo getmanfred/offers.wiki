@@ -47,7 +47,7 @@ Las oficinas de CBI están en **San Sebastián de los Reyes**, al norte de Madri
 
 ## Qué piden
 
-En CBI nos han pasado su "lista de deseos". Si tienes alguna duda sobre si das el perfil, no te eches atrás ¡Siempre puedes preguntarnos! :)
+En CBI nos han pasado su "lista de deseos". Buscan conocimientos teóricos y ganas de aprender, la experiencia profesional es un plus. Si tienes alguna duda sobre si das el perfil, no te eches atrás ¡Siempre puedes preguntarnos! :)
 
 * Linux Apache PHP MySQL (LAMP)
 * Terraform
