@@ -45,13 +45,14 @@ Las oficinas de CBI están en **San Sebastián de los Reyes**, al norte de Madri
 
 ## Qué piden
 
-En CBI nos han pasado su "lista de deseos". Buscan conocimientos teóricos y ganas de aprender, la experiencia profesional es un plus. Si tienes alguna duda sobre si das el perfil, no te eches atrás ¡Siempre puedes preguntarnos! :)
+En CBI nos han pasado su "lista de deseos". Buscan muchas ganas de aprender. Si dominas algunas de estas tecnologías y tienes ganas de aprender el resto serás más que bienvenido en el equipo. Si tienes alguna duda sobre si das el perfil, no te eches atrás ¡Siempre puedes preguntarnos! :)
 
-* Linux Apache PHP MySQL (LAMP)
-* Terraform
-* AWS: EC2, S3, Lambda, IAM, VPC, RDS
-* CI/CD: Git, Vagrant
-* Jenkins, Docker
+* PHP (Desde el script más sencillo a las librerías con OOP más complejas)
+* Frameworks MVC:  CakePHP, Laravel...
+* Bases de datos relacionales: MySQL MariaDB
+* Bases de datos no relacionales (microservicios): MongoDB, DynamoDB (AWS)...
+* Microservicios (lambda, S3, SQS, etc) 
+* Node.js (WebSockets, etc)
 
 A nivel personal:
 
