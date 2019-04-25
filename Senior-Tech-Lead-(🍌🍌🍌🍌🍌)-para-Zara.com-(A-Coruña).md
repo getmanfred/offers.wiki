@@ -112,7 +112,7 @@ Además, ganarás puntos extra si tienes…
 
 ## ¿Cómo aplico?
 
-El proceso de contratación en zara.com no es especialmente marciano. Consta de las siguientes fases, pruebas y entrevistas:
+El **proceso de contratación en zara.com** no es especialmente marciano. Consta de las siguientes fases, pruebas y entrevistas:
 
 1. La primera fase del proceso consistirá en una charla técnica por Skype, donde te pedirán que expliques brevemente tu trayectoria y querrán que les cuentes algún proyecto en el que hayas participado y del que te sientas orgulloso/a.
 2. La segunda fase consistirá en una prueba de código que podrás realizar en remoto.
