@@ -63,7 +63,7 @@ Está a 10/15 minutos en coche (hay parking para todos los empleados) o en autob
 
 ## Qué ofrecen
 
-Trabajar en una de las mayores compañías del mundo, con capacidad para influir directamente en la estrategia y objetivos -a nivel tecnológico de la misma con un salario por encima de mercado -5 plátanos (🍌🍌🍌🍌🍌), el máximo en la escala de Manfred- y un buen paquete de beneficios sociales:
+Trabajar en una de las mayores compañías del mundo, con capacidad para influir directamente en la estrategia y objetivos -a nivel tecnológico de la misma con **un salario por encima de mercado** -5 plátanos (🍌🍌🍌🍌🍌), el máximo en la escala de Manfred- y un buen paquete de beneficios sociales:
 
 ### Perks
 
@@ -108,6 +108,8 @@ Además, ganarás puntos extra si tienes…
 * Liderazgo en el sentido literal del término, pues tendrás que guiar a distintos equipos y ser capaz de transmitir el objetivo final del proyecto.
 * Capaz de monitorizar y detectar áreas de mejora en otros equipos
 
+![Currantes Inditex](https://github.com/getmanfred/offers/blob/master/images/inditexSISTEMAS04033.jpg)
+
 ## ¿Cómo aplico?
 
 El proceso de contratación en zara.com no es especialmente marciano. Consta de las siguientes fases, pruebas y entrevistas:
@@ -117,4 +119,4 @@ El proceso de contratación en zara.com no es especialmente marciano. Consta de 
 3. La tercera fase consistirá en un Skype con las personas del que sería tu equipo, que te plantearán diferentes casos de uso a los que ya se han enfrentado y te preguntan cómo lo solucionarías tú. No esperan que les resuelvas su trabajo sino saber cómo razonas.
 4. La cuarta y última fase consistirá en acercarte a las oficinas a conocer en persona el dia a dia de los equipos, a los responsables de los equipos y el entorno de trabajo.
  
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar este sencillo formulario. Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Senior Tech Lead para Zara.com** ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Senior Tech Lead para Zara.com** ¡Graciñas!
