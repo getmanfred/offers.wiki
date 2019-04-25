@@ -6,6 +6,8 @@ Zara.com cerró 2018 facturando 3.200 millones -un 27% más que en 2017- lo que 
 
 Si queréis formar parte y sumar vuestro conocimiento a uno de los proyectos de software con mayor escala e impacto del mundo, nosotros os ayudaremos a presentar vuestra candidatura y os acompañaremos durante todo el proceso.
 
+[![Zara Video](https://github.com/getmanfred/offers/blob/master/images/zara_video.png)](https://www.youtube.com/watch?v=bkcAmCqIaao)
+
 ## Qué harás
 
 Serás una pieza clave en la fase de diseño, conceptualización, construcción y mantenimiento de la plataforma, productos y aplicaciones del ecosistema encargado de la gestión del stock de una de las principales cadenas de distribución y comercialización del mundo.
@@ -26,7 +28,7 @@ Estarás involucrado en las decisiones técnicas de tu equipo, desarrollando las
 
 Ya serás un referente técnico para Zara.com y el resto de la compañía. Propondrás soluciones de arquitectura con un alcance que trascenderá tu propio equipo e involucre a todo Zara.com. Tus compañeros habrán disfrutado de tu mentorización y empuje a las buenas prácticas de desarrollo y tendrás la satisfacción de ver cómo crecen profesionalmente.
 
-![Gif Orange Telco ](https://github.com/getmanfred/offers/blob/master/images/inditex_coolbeans.gif)
+![Kowabunga](https://github.com/getmanfred/offers/blob/master/images/inditex_coolbeans.gif)
 
 ## Cómo lo harás
 
@@ -54,6 +56,10 @@ Zara.com está ubicado en [el Polígono Industrial de Sabón](https://www.google
 
 El campus corporativo de INDITEX es, probablemente, el que cuenta con mayor número de servicios a nivel nacional: tiene extensas zonas verdes, gimnasio propio, comedor, enfermería, un auditorio, parking para miles de coches y, por si esto fuese poco, playa a 5 minutos para el que quiera hacer una escapada a la hora de la comida o al salir.
 Está a 10/15 minutos en coche (hay parking para todos los empleados) o en autobús público de A Coruña. Además, disponen de lanzaderas que conectan distintos puntos de A Coruña con las oficinas centrales.
+
+![Campus Inditex 1](https://github.com/getmanfred/offers/blob/master/images/INDITEXinstalacioneszaracom01.jpg)
+![Campus Inditex 2](https://github.com/getmanfred/offers/blob/master/images/INDITEXinstalacioneszaracom02.jpg)
+![Campus Inditex 3](https://github.com/getmanfred/offers/blob/master/images/INDITEXinstalacioneszaracom03.jpg)
 
 ## Qué ofrecen
 
