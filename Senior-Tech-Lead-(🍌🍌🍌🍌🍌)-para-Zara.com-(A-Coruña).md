@@ -26,6 +26,8 @@ Estarás involucrado en las decisiones técnicas de tu equipo, desarrollando las
 
 Ya serás un referente técnico para Zara.com y el resto de la compañía. Propondrás soluciones de arquitectura con un alcance que trascenderá tu propio equipo e involucre a todo Zara.com. Tus compañeros habrán disfrutado de tu mentorización y empuje a las buenas prácticas de desarrollo y tendrás la satisfacción de ver cómo crecen profesionalmente.
 
+![Gif Orange Telco ](https://github.com/getmanfred/offers/blob/master/images/inditex_coolbeans.gif)
+
 ## Cómo lo harás
 
 Zara.com tiene una filosofía de trabajo completamente Agile. Como Technical Leader JAVA del equipo de gestión de stock prestarás apoyo a los distintos miembros de tu equipo y aportarás tu conocimiento y experiencia al resto, que trabajan en paralelo dentro de una estructura plana y que se basa en la cooperación. Esta organización se divide en:
@@ -37,6 +39,8 @@ Zara.com tiene una filosofía de trabajo completamente Agile. Como Technical Lea
 ## Con quién lo harías
 
 En Zara.com no les gusta hablar de perfiles concretos. Todos trabajan como un equipo y para el equipo, pero contarás con la ayuda de **más de 280 compañeros en general y 70 en el área de tecnología en particular** para conseguir alcanzar cualquier hito técnico que te propongas.
+
+![Equipazo Inditex](https://github.com/getmanfred/offers/blob/master/images/inditexpuntocom0362.jpg)
 
 ## Cuándo lo harás
 
