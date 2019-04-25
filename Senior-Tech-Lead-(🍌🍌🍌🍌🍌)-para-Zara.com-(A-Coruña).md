@@ -6,7 +6,7 @@ Zara.com cerró 2018 facturando 3.200 millones -un 27% más que en 2017- lo que 
 
 Si queréis formar parte y sumar vuestro conocimiento a uno de los proyectos de software con mayor escala e impacto del mundo, nosotros os ayudaremos a presentar vuestra candidatura y os acompañaremos durante todo el proceso.
 
-[![Zara Video](https://github.com/getmanfred/offers/blob/master/images/zara_video.png)](https://www.youtube.com/watch?v=bkcAmCqIaao)
+[![Zara Video](https://github.com/getmanfred/offers/blob/master/images/zara_video.png)](https://www.youtube.com/watch?v=E3OAHr28nCs)
 
 ## Qué harás
 
