@@ -42,6 +42,8 @@ Zara.com tiene una filosofía de trabajo completamente Agile. Como Technical Lea
 
 En Zara.com no les gusta hablar de perfiles concretos. Todos trabajan como un equipo y para el equipo, pero contarás con la ayuda de **más de 280 compañeros en general y 70 en el área de tecnología en particular** para conseguir alcanzar cualquier hito técnico que te propongas.
 
+![Equipo Inditex](https://github.com/getmanfred/offers/blob/master/images/inditexpuntocom0362b.jpg)
+
 ## Cuándo lo harás
 
 Actualmente el horario del equipo de tecnología de Zara.com es de 09:30 a 19:00 de lunes a viernes con jornada intensiva los viernes de junio a septiembre, porque están integrados con los equipos de producto y negocio; y han adaptado su jornada laboral a la de estos.
