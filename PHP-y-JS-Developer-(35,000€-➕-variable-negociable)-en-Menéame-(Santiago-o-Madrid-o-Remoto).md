@@ -68,7 +68,7 @@ Para conocer a nivel técnico la plataforma, está montada en diversos servicio
 
 Como buena empresa joven digital en Menéame no van detrás de la gente controlando su horario o pidiendo que calientes la silla. Se fijarán objetivos y te darán apoyo para cumplirlos al ritmo que os marquéis conjuntamente. 
 
-Además, tendrás** flexibilidad de horarios**, un clima de libertad en la elección de días libres y la posibilidad de **teletrabajo, tanto puntual como full-time**.
+Además, tendrás **flexibilidad de horarios**, un clima de libertad en la elección de días libres y la posibilidad de **teletrabajo, tanto puntual como full-time**.
 
 “Un gran poder conlleva una gran responsabilidad.” - Tío Ben 
 
