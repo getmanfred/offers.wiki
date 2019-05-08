@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Fluendo ya tiene su Developer Advocate :)
+
+***
+
 [Fluendo](https://fluendo.com/es/multimedia-codecs-gstreamer/) es un sleeper. Una compañía tecnológica que lleva 14 años construyendo soluciones multimedia basadas en [GStreamer](https://es.wikipedia.org/wiki/GStreamer), un framework _open-source_ y multiplataforma que han ayudado a crear. Su portfolio incluye desde códecs optimizados de audio y vídeo hasta complejas aplicaciones de reproducción de contenido en streaming.
 
 Para **mantener y acrecentar sus contribuciones a la comunidad open-source en general y a la de GStreamer en particular**, nos han encargado en exclusiva que busquemos un/a programador/a con experiencia en desarrollo multimedia para trabajar como **Developer Advocate** o evangelista técnico/a.
