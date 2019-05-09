@@ -49,7 +49,7 @@ En Oneclick son **remote first**, y eso se nota en su forma de trabajar.
 
 ## Con quién lo harías
 
-* **Alfredo Horna (CEO) ** – Alfredo fundó Oneclick hace ya más de 18 años, y con esa experiencia en educación y su capacidad diseñando productos digitales está llevando Oneclick cada vez más lejos.
+*  **Alfredo Horna (CEO)** – Alfredo fundó Oneclick hace ya más de 18 años, y con esa experiencia en educación y su capacidad diseñando productos digitales está llevando Oneclick cada vez más lejos.
 *  **[Camilo López](https://www.linkedin.com/in/camilolopezdefelipe/) (Arquitecto de soluciones)** – Ingeniero informático con más de 10 años diseñando productos digitales y especialista en UX. Fundó la startup [Timpik](http://www.timpik.com/) donde a día de hoy juegan miles de personas a pádel y fútbol.
 
 
