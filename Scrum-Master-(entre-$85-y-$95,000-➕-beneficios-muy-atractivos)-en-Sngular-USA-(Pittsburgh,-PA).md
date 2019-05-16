@@ -67,7 +67,7 @@ Este equipo trabaja para algunas de las mejores empresas de Pennsylvania, como d
 Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista exhaustiva y, si cumples con la mayoría de los requisitos y crees que estás capacitado/a para el puesto, no dudes en ponerte en contacto con nosotros. Si creemos que estás preparado/a te lo diremos; y si no, también. Y, por supuesto, te explicaremos por qué.
 
 * Licenciatura en informática, ingeniería, matemáticas o ciencias (¡Imprescindible para el visado!)
-* **Certificación oficial** de Scrum Master (CSM), Certificación Project Management Professional (PMP), PMI-Agile Certified Practitioner (ACP) y/o SAFe Agilist con **experiencia relevante relacionada de +2 años**.
+* **Certificación oficial** de Scrum Master (CSM), Certificación Project Management Professional (PMP), PMI-Agile Certified Practitioner (ACP) y/o SAFe Agilist con **experiencia relevante relacionada de al menos 2 años**.
 * Experiencia de al menos 5 años en la gestión de proyectos empresariales en un entorno de desarrollo de software de TI
 * Igualmente 5 años de experiencia o más en el análisis de procesos empresariales, la gestión de proyectos o la gestión de procesos.
 * Conocimiento de las herramientas y procesos de gestión de proyectos.
