@@ -6,7 +6,7 @@ Pero no creas que Sngular es “otra empresa más” de servicios informáticos.
 
 ## Qué harás
 
-**Como Scrum Master en Sngular**, serás responsable de **gestionar proyectos desde el inicio a la finalización**, asegurando que las normas de gestión de proyectos empresariales, la metodología y las mejores prácticas se sigan y se apliquen de manera consistente. Impulsarás los proyectos para garantizar que se aborden los riesgos, problemas y dependencias críticas.
+**Como Scrum Master en Sngular**, podrás **contribuir a proyectos desde el inicio a la finalización**, asegurando que las mejores prácticas de gestión se sigan y se apliquen de manera consistente. Impulsarás los proyectos para garantizar que se superen los riesgos, problemas y dependencias críticas.
 
 Actuarás como **enlace entre la parte de negocio y el equipo técnico**, siendo el responsable de comunicar el estado del proyecto, informando de los progresos en las entregas y de los riesgos y problemas con los que se vaya encontrando el equipo.
 
