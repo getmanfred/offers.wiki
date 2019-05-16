@@ -1,4 +1,4 @@
-¿Te gustaría trabajar en EEUU como Scrum Master gestionando proyectos en [Sngular](https://sngular.com/)? Pues tienes varias posiciones abiertas que te permitirán hacerlo con todas las garantías, pero ¿Quién es Sngular?
+¿Te gustaría trabajar en EEUU como Scrum Master? Pues tenemos varias posiciones abiertas que te permitirán hacerlo con todas las garantías, pero ¿Quién es [Sngular](https://sngular.com/)?
 
 Sngular es una empresa de servicios informáticos con más de 600 empleado/as y filiales en España, México y Estados Unidos, que ha desarrollado con éxito **más de 500 proyectos para 60 clientes.**
 
