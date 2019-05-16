@@ -8,9 +8,9 @@ Pero no creas que Sngular es “otra empresa más” de servicios informáticos.
 
 **Como Scrum Master en Sngular**, podrás **contribuir a proyectos desde el inicio a la finalización**, asegurando que las mejores prácticas de gestión se sigan y se apliquen de manera consistente. Impulsarás los proyectos para garantizar que se superen los riesgos, problemas y dependencias críticas.
 
-Actuarás como **enlace entre la parte de negocio y el equipo técnico**, siendo el responsable de comunicar el estado del proyecto, informando de los progresos en las entregas y de los riesgos y problemas con los que se vaya encontrando el equipo.
+Además, actuarás como **enlace entre la parte de negocio y el equipo técnico**, siendo el responsable de comunicar el estado del proyecto, informando de los progresos en las entregas y de los riesgos y problemas con los que se vaya encontrando el equipo.
 
-Colaborarás con equipos multifuncionales para garantizar que la hoja de ruta de los proyectos esté definida y capturada en el plan del proyecto. Tendrás la responsabilidad de **comprender y garantizar que las Kanban Board estén actualizadas y sean precisas** con las tablas visuales de Kanban y / o Rally.
+Colaborarás con equipos multifuncionales para garantizar que la hoja de ruta de los proyectos esté definida y capturada en el plan del proyecto. Tendrás la responsabilidad de **comprender y garantizar que los tableros Kanban estén actualizados y sean precisas**.
 
 
 ### En 1 mes…
@@ -68,8 +68,8 @@ Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista e
 
 * Licenciatura en informática, ingeniería, matemáticas o ciencias (¡Imprescindible para el visado!)
 * **Certificación oficial** de Scrum Master (CSM), Certificación Project Management Professional (PMP), PMI-Agile Certified Practitioner (ACP) y/o SAFe Agilist con **experiencia relevante relacionada de +2 años**.
-* Experiencia de + 5años en la gestión de proyectos empresariales en un entorno de desarrollo de software de TI
-* Igualmente +5años en el análisis de procesos empresariales, la gestión de proyectos o la gestión de procesos.
+* Experiencia de al menos 5 años en la gestión de proyectos empresariales en un entorno de desarrollo de software de TI
+* Igualmente 5 años de experiencia o más en el análisis de procesos empresariales, la gestión de proyectos o la gestión de procesos.
 * Conocimiento de las herramientas y procesos de gestión de proyectos.
 * Experiencia en Microsoft Project y capacidad para crear y mantener planes de proyectos de varios tamaños.
 * Capacidad para gestionar proyectos desde la iniciación hasta su finalización.
