@@ -85,7 +85,7 @@ Como persona:
 
 ## Qué ofrecen
 
-*   Salario de 30K-35K bruto anual
+*   Salario de 30K-40K bruto anual
 *   Acceso a formación externa a cargo de la empresa
 *   Horario flexible (de verdad)
 
