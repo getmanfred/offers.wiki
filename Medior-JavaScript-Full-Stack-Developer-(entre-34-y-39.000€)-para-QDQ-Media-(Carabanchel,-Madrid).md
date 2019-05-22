@@ -77,7 +77,7 @@ A nivel personal solo te piden que te guste el desarrollo web y se te note. Que 
 ## Qué ofrecen
 
 * **Salario máximo de 39K** bruto anual
-* **Variable extra **de hasta el 10% por consecución de objetivos
+* **Variable extra** de hasta el 10% por consecución de objetivos
 * Jornada intensiva
 * Seguro de vida
 * Paquete de beneficios flexible para uso en cheques de comida, abono de transporte, cheque guardería o seguro médico
