@@ -40,7 +40,7 @@ Trabajan organizándose con Scrum, el código siempre es revisado por los compa�
 
 ## Con quién lo harás
 
-Trabajarás mano a mano con Álvaro y Daniel, tus futuros compañeros de equipo. Y con Javier, el responsable del área de desarrollo.
+Trabajarás mano a mano con Álvaro y Daniel, tus futuros compañeros de equipo. Y con [Javier](https://www.linkedin.com/in/javier-pajares-ortega-06783245/), el responsable del área de desarrollo.
 
 En QDQ media son un **equipo técnico de más de 20 personas**, donde el área de desarrollo se divide en 6 equipos que colaboran continuamente entre sí. No te preocupes, porque siempre tendrás gente que te podrá enseñar y a la que le encantará que le enseñes.
 
@@ -76,7 +76,7 @@ A nivel personal solo te piden que te guste el desarrollo web y se te note. Que 
 
 ## Qué ofrecen
 
-* **Salario máximo de 39K** bruto anual
+* **Salario entre 34 y 39K** bruto anual
 * **Variable extra** de hasta el 10% por consecución de objetivos
 * Jornada intensiva
 * Seguro de vida
