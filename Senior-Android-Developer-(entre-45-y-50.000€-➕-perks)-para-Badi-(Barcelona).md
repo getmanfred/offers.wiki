@@ -62,7 +62,7 @@ Los fundadores. Verás a [Carlos](https://www.linkedin.com/in/carlos-pierre-88b1
 Además de ellos, un equipo de +70 talentosos profesionales está deseando conocerte y sumarte a la revolución del mercado inmobiliario. **El equipo tiene ahora mismo 17 nacionalidades**, por lo que el ambiente será muy internacional, al igual que el objetivo.
 
 
-![Badi Foto Equipo](https://github.com/getmanfred/offers/blob/master/images/Badi%20Equipo.png)
+![Badi Foto Equipo](https://github.com/getmanfred/offers/blob/master/images/Badi%20Calc%CC%A7otada%202019-15.jpg)
 
 
 
