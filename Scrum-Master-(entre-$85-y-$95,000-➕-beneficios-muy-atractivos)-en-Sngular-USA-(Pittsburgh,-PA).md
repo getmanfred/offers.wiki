@@ -10,7 +10,9 @@ Pero no creas que Sngular es “otra empresa más” de servicios informáticos.
 
 Además, actuarás como **enlace entre la parte de negocio y el equipo técnico**, siendo el responsable de comunicar el estado del proyecto, informando de los progresos en las entregas y de los riesgos y problemas con los que se vaya encontrando el equipo.
 
-Colaborarás con equipos multifuncionales para garantizar que la hoja de ruta de los proyectos esté definida y capturada en el plan del proyecto. Tendrás la responsabilidad de **comprender y garantizar que los tableros Kanban estén actualizados y sean precisas**.
+Colaborarás con equipos multifuncionales para garantizar que la hoja de ruta de los proyectos esté definida y capturada en el plan del proyecto. Tendrás la responsabilidad de **comprender y garantizar que los tableros Kanban estén actualizados y sean precisas** ya que comprenderás el punto de vista del proceso de negocios durante las sesiones de planificación, implementación y revisión de problemas.
+
+Serás quien **gestione el alcance del proyecto**, su presupuesto y quien controle los cambios. 
 
 
 ### En 1 mes…
@@ -67,17 +69,18 @@ Este equipo trabaja para algunas de las mejores empresas de Pennsylvania, como d
 Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista exhaustiva y, si cumples con la mayoría de los requisitos y crees que estás capacitado/a para el puesto, no dudes en ponerte en contacto con nosotros. Si creemos que estás preparado/a te lo diremos; y si no, también. Y, por supuesto, te explicaremos por qué.
 
 * Licenciatura en informática, ingeniería, matemáticas o ciencias (¡Imprescindible para el visado!)
-* **Certificación oficial** de Scrum Master (CSM), Certificación Project Management Professional (PMP), PMI-Agile Certified Practitioner (ACP) y/o SAFe Agilist con **experiencia relevante relacionada de al menos 2 años**.
-* Experiencia de al menos 5 años en la gestión de proyectos empresariales en un entorno de desarrollo de software de TI
-* Igualmente 5 años de experiencia o más en el análisis de procesos empresariales, la gestión de proyectos o la gestión de procesos.
+* **Certificación oficial** de Scrum Master (CSM),con **experiencia relevante relacionada de al menos 4 años**.
+* Experiencia de al menos 5 años en la **gestión de proyectos empresariales** en un entorno de desarrollo de software de TI
+* Experiencia en el análisis de procesos empresariales y la gestión de proyectos en un entorno de desarrollo software.
 * Conocimiento de las herramientas y procesos de gestión de proyectos.
 * Experiencia en Microsoft Project y capacidad para crear y mantener planes de proyectos de varios tamaños.
-* Capacidad para gestionar proyectos desde la iniciación hasta su finalización.
+* Capacidad para gestionar proyectos en todas sus fases.
 
 
 ### Bola extra:
 
 * El conocimiento de los entornos bancarios es un plus
+* Certificación Project Management Professional (PMP), PMI-Agile Certified Practitioner (ACP) y/o SAFe Agilist
 
 ## Qué ofrecen
 
@@ -116,4 +119,4 @@ Si ya eres Manfredita sólo tienes que pegarnos un toque. Si aún no lo eres, s�
 
 En cualquier caso, que sepas que hemos organizado todo un evento para explicar a los posibles interesados todo lo que hay que tener en cuenta antes de marcharse a trabajar a EEUU, en general, y cómo sería el día a día trabajando allí en Sngular en particular. Si te interesa ¡apúntate!
 
-[![Rumbo Al Oeste](https://github.com/getmanfred/offers/blob/master/images/rumboaloeste_twitter.png)](https://rumboaloeste.com/)
+[![Rumbo Al Oeste](https://github.com/getmanfred/offers/blob/master/images/Twitter-Sngular-Sevilla.png)](https://rumboaloeste.com/)
