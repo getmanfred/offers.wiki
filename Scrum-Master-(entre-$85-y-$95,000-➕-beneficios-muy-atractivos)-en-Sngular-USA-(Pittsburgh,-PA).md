@@ -68,9 +68,9 @@ Este equipo trabaja para algunas de las mejores empresas de Pennsylvania, como d
 
 Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista exhaustiva y, si cumples con la mayoría de los requisitos y crees que estás capacitado/a para el puesto, no dudes en ponerte en contacto con nosotros. Si creemos que estás preparado/a te lo diremos; y si no, también. Y, por supuesto, te explicaremos por qué.
 
-* Licenciatura en informática, ingeniería, matemáticas o ciencias (¡Imprescindible para el visado!)
+* **Licenciatura en informática, ingeniería, matemáticas o ciencias** (¡Imprescindible para el visado!)
 * **Certificación oficial** de Scrum Master (CSM),con **experiencia relevante relacionada de al menos 4 años**.
-* Experiencia de al menos 5 años en la **gestión de proyectos empresariales** en un entorno de desarrollo de software de TI
+* Experiencia de al menos **5 años en la gestión de proyectos empresariales** en un entorno de desarrollo de software de TI
 * Experiencia en el análisis de procesos empresariales y la gestión de proyectos en un entorno de desarrollo software.
 * Conocimiento de las herramientas y procesos de gestión de proyectos.
 * Experiencia en Microsoft Project y capacidad para crear y mantener planes de proyectos de varios tamaños.
