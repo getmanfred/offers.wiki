@@ -73,7 +73,7 @@ Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista e
 * Experiencia de al menos **5 años en la gestión de proyectos empresariales** en un entorno de desarrollo de software de TI
 * Experiencia en el análisis de procesos empresariales y la gestión de proyectos en un entorno de desarrollo software.
 * Conocimiento de las herramientas y procesos de gestión de proyectos.
-* Experiencia en Microsoft Project y capacidad para crear y mantener planes de proyectos de varios tamaños.
+* Experiencia en Microsoft Project (si, de verdad, lo piden los clientes :S) y capacidad para crear y mantener planes de proyectos de varios tamaños.
 * Capacidad para gestionar proyectos en todas sus fases.
 
 
