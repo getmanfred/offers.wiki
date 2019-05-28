@@ -10,7 +10,7 @@ Pero no creas que Sngular es “otra empresa más” de servicios informáticos.
 
 Además, actuarás como **enlace entre la parte de negocio y el equipo técnico**, siendo el responsable de comunicar el estado del proyecto, informando de los progresos en las entregas y de los riesgos y problemas con los que se vaya encontrando el equipo.
 
-Colaborarás con equipos multifuncionales para garantizar que la hoja de ruta de los proyectos esté definida y capturada en el plan del proyecto. Tendrás la responsabilidad de **comprender y garantizar que los tableros Kanban estén actualizados y sean precisas** ya que comprenderás el punto de vista del proceso de negocios durante las sesiones de planificación, implementación y revisión de problemas.
+Colaborarás con equipos multifuncionales para garantizar que la hoja de ruta de los proyectos esté definida y capturada en el plan del proyecto. Tendrás la responsabilidad de **comprender y garantizar que los tableros Kanban estén actualizados y sean precisos** ya que comprenderás el punto de vista del proceso de negocios durante las sesiones de planificación, implementación y revisión de problemas.
 
 Serás quien **gestione el alcance del proyecto**, su presupuesto y quien controle los cambios. 
 
