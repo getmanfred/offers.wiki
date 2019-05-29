@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Fonetic ya tiene a su Responsable de Cloud :)
+
+***
+
 Fonetic es una compañía en pleno crecimiento dentro del mundo fintech. Tienen sede central en **Madrid**, con subsidiarias en UK (**Londres**) y USA (**Nueva York**) y cuentan también con presencia en Australia.
 
 Son un *player* global en soluciones de Cumplimiento Regulatorio y Vigilancia del Comportamiento de los participantes en los Mercados de Capitales. Si, ya sabemos que suena a ROLLACO, pero créenos, la tecnología que han desarrollado es ALUCIFIPLANTE.
