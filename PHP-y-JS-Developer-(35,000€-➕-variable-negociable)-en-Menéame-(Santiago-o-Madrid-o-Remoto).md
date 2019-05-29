@@ -1,4 +1,4 @@
-> PROCESO FINALIZADO CON ÉXITO. Boatjump ya tiene su CTO :)
+> PROCESO FINALIZADO CON ÉXITO. Menéame ya tiene a su desarrollador :)
 
 ***
 
