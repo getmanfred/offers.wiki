@@ -1,3 +1,5 @@
+> PROCESO FINALIZADO. Adgoclick ya tiene su nuevo Developer :)
+
 
 En [AdgoClick](https://adgoclick.com/) están buscando un nuevo miembro de la familia que les ayude a seguir creciendo día a día llevando la publicidad digital a las PYMES de la manera más cercana posible. 
 Con menos de 4 meses de vida, ya cuentan con un producto completamente funcional y con clientes que confían en ellos para hacer llegar sus productos y servicios a nuevos clientes. Además, **Google ha apostado por ellos**, siendo uno de los proyectos que pertenece a Google Sales Channel Partnership en Europa, la mejor asociación posible con el gigante tecnológico para el marco de su producto.
