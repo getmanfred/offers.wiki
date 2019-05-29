@@ -79,7 +79,7 @@ Tendrás horario flexible con las restricciones propias de la naturaleza del ser
 **Las oficinas de Fonetic están situadas al Este de Madrid**, cerca del barrio de Ventas y Ciudad Lineal. Podrás llegar en metro tanto en la línea 5 como la 7, además de estar bien conectado si quieres ir en coche. Es una zona con oficinas de reciente construcción y donde podrás encontrar muchos servicios que hagan tu día a día muy fácil. Las oficinas de Fonetic por dentro lucen tal que así.
 
 
-![Fonetic Oficina](https://github.com/getmanfred/offers/blob/master/images/Fonetic%20Oficina.jpg)
+![Fonetic Oficina](https://github.com/getmanfred/offers/blob/master/images/fonetic_office.png?raw=true)
 
 
 ## Qué piden
