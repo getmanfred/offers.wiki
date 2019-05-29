@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Boatjump ya tiene su CTO :)
+
+***
+
 ¿Qué hay más importante en tiempo de elecciones que contribuir a que el votante pueda acceder a una información más democratizada? En el equipo de Menéame siguen encontrando vías para dar más poder al usuario y para lanzar los proyectos que tienen en mente necesitan a un TODOTERRENO técnico que tenga experiencia y ganas para avanzar el proyecto. 
 
 Las visitas e impactos de Menéame se cuentan por millones, siendo la 13ª web más influyente de Internet en España. Con las _fake-news_ en boca de todos, buscan reforzar la parte tecnológica de un grupo de empresas que lleva 13 años creciendo y lanzando proyectos digitales. Algunos al otro lado del charco como [_The Fish_ ><///º>](http://thefish.studio/), y otros más cercanos y con resultados muy visibles como [_Diariomotor_](https://www.diariomotor.com/) o [_¿Qué coche me compro?_](https://www.quecochemecompro.com/).
