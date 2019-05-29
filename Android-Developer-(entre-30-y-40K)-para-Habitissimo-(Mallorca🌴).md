@@ -44,7 +44,7 @@ Serás autónomo como cualquier otro compañero y conocerás a la perfección la
 
 Trabajaras en un equipo técnico de casi 40 personas que pondrán a tu disposición todo lo que necesitas, **un portátil con Linux, dos monitores, teclado mecánico y un disco duro SSD**, ¡como está mandado!
 
-Creen que la mejor manera de trabajar es en un marco Agile.** Trabajan con Scrum**, hacen Sprints de 2 semanas y Retros para ser cada día mejores y mejorar los procesos. 
+Creen que la mejor manera de trabajar es en un marco Agile.**Trabajan con Scrum**, hacen Sprints de 2 semanas y Retros para ser cada día mejores y mejorar los procesos. 
 
 Son un equipo de desarrolladores que aman el código dentro y fuera del trabajo, y que dedican un día al mes a sus proyectos personales dentro de Habitissimo porque disfrutan lo que hacen. 
 
