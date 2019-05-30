@@ -36,7 +36,7 @@ A estas alturas, habrás vivido una de las 4 fiestas que celebran al año ¡habr
 
 ### En 6 meses...
 
-Serás tan autónomo como cualquier otro miembro del equipo y conocerás a la perfección las dos aplicaciones. **Habrás hecho varios deploys** sin necesidad de ayuda y tendrás algún side-project hecho en los tiempos de hack-day, incluso habrá alguno que estará en producción :)
+Serás tan autónomo/a como cualquier otro miembro del equipo y conocerás a la perfección las dos aplicaciones. **Habrás hecho varios deploys** sin necesidad de ayuda y tendrás algún side-project hecho en los tiempos de hack-day, incluso habrá alguno que estará en producción :)
 
 ![Manitas](https://github.com/getmanfred/offers/blob/master/images/Habitissimo.gif)
 
