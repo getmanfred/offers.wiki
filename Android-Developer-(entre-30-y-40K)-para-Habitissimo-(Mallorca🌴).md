@@ -2,7 +2,7 @@ Estamos gestionando en exclusiva para nuestros amigos de [Habitissimo](https://w
 
 Habitissimo es la **plataforma online líder en el Sur de Europa y América Latina** que pone en contacto personas que quieren hacer una reforma o reparación con profesionales del sector. Cuenta con más 300.000 profesionales activos y **4 millones de personas han utilizado la plataforma** para solicitar algún servicio de reforma o reparación para su vivienda.
 
-Pero esto ¿en qué se traduce? Un particular puede publicar una solicitud de presupuesto y recibir las propuestas de hasta cuatro profesionales que están validados por otros usuarios. Así, dan seguridad y rapidez al difícil momento de elegir a la persona que te ayude a convertir tu casa en el lugar que quieres que sea. ¡Quieren transformar nuestro mundo habitación a habitación! 
+Pero esto ¿en qué se traduce? Un particular puede publicar una solicitud de presupuesto y recibir las propuestas de hasta cuatro profesionales que han sido validados por otros usuarios. Así, dan seguridad y rapidez al difícil momento de elegir a la persona que te ayude a convertir tu casa en el lugar que quieres que sea. ¡Quieren transformar nuestro mundo habitación a habitación! 
 
 **Nosotros os acompañaremos durante el proceso** y nos aseguraremos de que sea lo más cómodo posible para vosotros.
 
@@ -19,11 +19,11 @@ Es el lugar adecuado para **desplegar todo tu potencial como programador y crece
 
 ### En 1 mes...
 
-Conocerás a todo el equipo. Empezando por las casi 40 personas del equipo técnico irás viendo todos los departamentos. Te sentirás totalmente integrado, participando desde el primer dia en los Daily meetings.
+Conocerás a todo el equipo. Empezando por las casi 40 personas del equipo técnico irás viendo todos los departamentos. Te sentirás totalmente integrado, participando desde el primer día en los Daily meetings.
 
 Te configurarás tu Linux con tu entorno de desarrollo y empezarás a leer código del equipo y desarrollarás tu primera feature. 
 
-3, 2, 1.. Empieza la toma de contacto con su arquitectura multiplataforma “cleanissimo” diseñada para compartir código entre iOS y Android.
+3, 2, 1... Empieza la toma de contacto con su arquitectura multiplataforma “cleanissimo” diseñada para compartir código entre iOS y Android.
 
 ### En 3 meses...
 
@@ -31,12 +31,12 @@ Ya estarás proponiendo e implementando cambios en la arquitectura de la aplicac
 
 Además, estarás completamente inmerso en el **refinamiento de nuevas features**, aportando tus ideas para los futuros desarrollos. Tu opinión cuenta, ya habrás participado en una reunión para conocer los avances de todos los equipos.
 
-A estas alturas, habrás vivido una de las 4 fiestas que celebran al año ¡habrás disfrutado como un enano!
+A estas alturas, habrás vivido una de las 4 fiestas que celebran al año ¡habrás disfrutado como un enano/a!
 
 
 ### En 6 meses...
 
-Serás autónomo como cualquier otro compañero y conocerás a la perfección las dos aplicaciones. **Habrás hecho varios deploys** sin necesidad de ayuda y tendrás algún side-project hecho en los tiempos de hack-day, incluso habrá alguno que estará en producción :)
+Serás autónomo/a como cualquier otro miembro del equipo y conocerás a la perfección las dos aplicaciones. **Habrás hecho varios deploys** sin necesidad de ayuda y tendrás algún side-project hecho en los tiempos de hack-day, incluso habrá alguno que estará en producción :)
 
 ![Manitas](https://github.com/getmanfred/offers/blob/master/images/habitissimo.gif)
 
@@ -44,21 +44,21 @@ Serás autónomo como cualquier otro compañero y conocerás a la perfección la
 
 Trabajarás en un equipo técnico de casi 40 personas que pondrán a tu disposición todo lo que necesitas, **un portátil con Linux, dos monitores, teclado mecánico y un disco duro SSD**, ¡como está mandado!
 
-Creen que la mejor manera de trabajar es en un marco Agile.**Trabajan con Scrum**, hacen Sprints de 2 semanas y Retros para ser cada día mejores y mejorar los procesos. 
+Creen que la mejor manera de trabajar es en un marco Agile. **Trabajan con Scrum**, hacen Sprints de 2 semanas y Retros para ser cada día mejores y mejorar los procesos. 
 
 Son un equipo de desarrolladores que aman el código dentro y fuera del trabajo, y que dedican un día al mes a sus proyectos personales dentro de Habitissimo porque disfrutan lo que hacen. 
 
-Podrás aprender, pero no solo de tus compañeros. Tendrás **4 días al año a tu disposición para acudir a eventos**, conferencias y cursos y  1000 euros para gastar en formación porque la valoran tanto como tú.
+Podrás aprender, pero no solo de tus compañeros. Tendrás **4 días al año a tu disposición para acudir a eventos**, conferencias y cursos y 1000 eurazos para gastar en formación porque la valoran tanto como tú.
 
 ## Con quién lo harías
 
-[Jordi Llull](https://www.linkedin.com/in/jordillull/) (CTO): ha visto crecer habitissimo desde que gateaba, pasó una temporada por Facebook, y se volvió a la isla de nuevo. En su tiempo libre juega a Ultimate Frisbee, si compartes hobbie, ¡es tu hombre!
+[Jordi Llull](https://www.linkedin.com/in/jordillull/) (CTO): ha visto crecer Habitissimo desde que gateaba, pasó una temporada por Facebook, y se volvió a la isla de nuevo. En su tiempo libre juega a Ultimate Frisbee, si compartes hobbies ¡es tu hombre!
 
-[Eduard Bosch](https://www.linkedin.com/in/eduardboschbertran/) (Team Leader Apps): Después de fundar dos startups en Barcelona, se unió a nosotros buscando un proyecto motivador en el que seguir evolucionando. Dejó atrás el estrés de una ciudad grande y Mallorca le ha dado un lugar perfecto para su pasión, la escalada.
+[Eduard Bosch](https://www.linkedin.com/in/eduardboschbertran/) (Team Leader Apps): Después de fundar dos startups en Barcelona, se unió al equipo buscando un proyecto motivador en el que seguir evolucionando. Dejó atrás el estrés de una ciudad grande y Mallorca le ha dado un lugar perfecto para su pasión, la escalada.
 
-[Mariano Ledo](https://www.linkedin.com/in/mariano-ledo-4b2973169/) (iOS Developer): Desde que empezó a programar con 16 años siempre le ha interesado el desarrollo móvil. Le encanta aprender nuevas cosas y siempre esta interesado en escuchar diferentes puntos de vista. Cuando no está tecleando le gusta pasar tiempo con juegos de puzzles o tocando algún instrumento.
+[Mariano Ledo](https://www.linkedin.com/in/mariano-ledo-4b2973169/) (iOS Developer): Desde que empezó a programar con 16 años le ha interesado el desarrollo móvil. Le encanta aprender nuevas cosas y está deseando escuchar diferentes puntos de vista. Cuando no está tecleando, le gusta pasar tiempo con juegos de puzzles o tocando algún instrumento.
 
-[Joan Font](https://www.linkedin.com/in/joanfoont/) (Backend Developer): Si oyes hablar de un veterano, es él. Lleva 5 años en Habitissimo. Ha pasado por casi todos los equipos de desarrollo de habitissimo. Ha trabajado tanto en desarrollo como en DevOps. Su pasión es la música, toca la guitarra y el piano, pero querría tocar muchos más instrumentos.
+[Joan Font](https://www.linkedin.com/in/joanfoont/) (Backend Developer): Si oyes hablar de un veterano, es él. Lleva 5 años en Habitissimo. Ha pasado por casi todos los equipos de desarrollo de Habitissimo. Ha trabajado tanto en desarrollo como en DevOps. Su pasión es la música, toca la guitarra y el piano, pero querría tocar muchos más instrumentos.
 
 Karla (Product Owner / UX): Después de estar 7 años en Barcelona como UX tanto en agencia como en Producto volvió a su querida Roquita, ¿volvería por el pa amb oli?. En su tiempo libre hace dibujitos y Crossfit.
 
