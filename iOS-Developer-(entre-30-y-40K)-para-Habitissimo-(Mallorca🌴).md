@@ -42,7 +42,7 @@ Serás autónomo como cualquier otro compañero y conocerás a la perfección la
 
 ## Cómo lo harás
 
-Trabajaras en un equipo técnico de casi 40 personas que pondrán a tu disposición todo lo que necesitas, **un MAC con dos monitores, teclado mecánico y un disco duro SSD**, ¡como está mandado!
+Trabajarás en un equipo técnico de casi 40 personas que pondrán a tu disposición todo lo que necesitas, **un MAC con dos monitores, teclado mecánico y un disco duro SSD**, ¡como está mandado!
 
 Creen que la mejor manera de trabajar es en un marco Agile.** Trabajan con Scrum**, hacen Sprints de 2 semanas y Retros para ser cada día mejores y mejorar los procesos. 
 
@@ -57,7 +57,7 @@ Podrás aprender, pero no solo de tus compañeros. Tendrás **4 días al año a 
 
 [Jordi Llull](https://www.linkedin.com/in/jordillull/) (CTO): ha visto crecer habitissimo desde que gateaba, pasó una temporada por Facebook, y se volvió a la isla de nuevo. En su tiempo libre juega a Ultimate Frisbee, si compartes hobbie, ¡es tu hombre!
 
-[Eduard Bosch](https://www.linkedin.com/in/eduardboschbertran/) (Team Leader Apps): Después de fundar dos startups en Barcelona, se unió a nosotros buscando un proyecto motivador en el que seguir evolucionando. Dejó atrás el estrés de una ciudad grande y Mallorca le ha dado un lugar perfecto para su pasión, sus montañas.
+[Eduard Bosch](https://www.linkedin.com/in/eduardboschbertran/) (Team Leader Apps): Después de fundar dos startups en Barcelona, se unió a nosotros buscando un proyecto motivador en el que seguir evolucionando. Dejó atrás el estrés de una ciudad grande y Mallorca le ha dado un lugar perfecto para su pasión, la escalada.
 
 [Mariano Ledo](https://www.linkedin.com/in/mariano-ledo-4b2973169/) (iOS Developer): Desde que empezó a programar con 16 años siempre le ha interesado el desarrollo móvil. Le encanta aprender nuevas cosas y siempre esta interesado en escuchar diferentes puntos de vista. Cuando no está tecleando le gusta pasar tiempo con juegos de puzzles o tocando algún instrumento.
 
@@ -79,7 +79,7 @@ Tienen unas oficinas geniales en ParcBit.
 
 Hay compañeros que van en bici aprovechando que pueden ducharse al llegar en la oficina. Pero si no te ves pedaleando de buena mañana, en la zona se aparca con facilidad y existe un autobús que te lleva prácticamente hasta la puerta.
 
-Una vez en la oficina, tendrás máquinas de vending, [fruta y frutos secos para reponer fuerzas](https://www.instagram.com/p/BlA5IGAh0Ic/) y unas salas de relax en las que descansar entre línea y línea de código con pufs y sofás, futbolín, ping pong, una Xbox y muchas cosas más que irás descubriendo. Les encanta hacer equipo y celebrar cosas juntos, por eso tienen **4 fiestas al año**.
+Una vez en la oficina, tendrás máquinas de vending, [fruta y frutos secos gratis](https://www.instagram.com/p/BlA5IGAh0Ic/) para reponer fuerzas y unas salas de relax en las que descansar entre línea y línea de código con pufs y sofás, futbolín, ping pong, una Xbox y muchas cosas más que irás descubriendo. Les encanta hacer equipo y celebrar cosas juntos, por eso tienen **4 fiestas al año**.
 
 
 ## Qué piden
