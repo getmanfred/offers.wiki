@@ -91,7 +91,7 @@ La lista de lo que piden en SeQura es muy sensata, sin cosas muy locas:
 *   Que la ingeniería del software no te suene a _Afrikáans_
 *   Que no tengas piedad cuando hay que escribir código simple, limpio y eficiente
 *   Atención al detalle y que sepas hacer tuyo el producto
-*   Por supuesto, buscan a _team players y _que tengas buenas habilidades de comunicación
+*   Por supuesto, buscan a _team players_ y que tengas buenas habilidades de comunicación
 *   Permiso de trabajo en Europa
 
 Nice to have:
