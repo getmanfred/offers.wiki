@@ -44,7 +44,7 @@ Serás autónomo/a como cualquier otro miembro del equipo y conocerás a la perf
 
 ## Cómo lo harás
 
-Trabajarás en un equipo técnico de casi 40 personas que pondrán a tu disposición todo lo que necesitas, **un portátil con Linux, dos monitores, teclado mecánico y un disco duro SSD**, ¡como está mandado!
+Trabajarás en un equipo técnico de casi 40 personas que pondrán a tu disposición todo lo que necesitas, **un PC con Linux, dos monitores, teclado mecánico y un disco duro SSD**, ¡como está mandado!
 
 Creen que la mejor manera de trabajar es en un marco Agile. **Trabajan con Scrum**, hacen Sprints de 2 semanas y Retros para ser cada día mejores y mejorar los procesos. 
 
@@ -104,7 +104,7 @@ Suma puntos _hasta el infinito y más allá_
 * Jornada intensiva con entrada flexible de  8.00h a 9.00h.
 * **1000 euros al año para gastar en formación con 4 días a tu disposición** para acudir a eventos, conferencias o cursos. ¡WOW!
 * Un día al mes para dedicar a tus proyectos personales.
-* Equipo de Alta gama:  Portátil con Linux, dos monitores, teclado mecánico y disco duro SSD.
+* Equipo de Alta gama:  PC con Linux, dos monitores, teclado mecánico y disco duro SSD.
 * Salas de relax con máquinas de vending, futbolín, ping-pong y Xbox.. ¡entre otras cosas! 
 * Fruta y frutos secos a tu disposición.
 * Disfrutar en sus 4 fiestas anuales.
