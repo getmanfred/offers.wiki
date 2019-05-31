@@ -26,9 +26,7 @@ Seguro que cualquier excusa es buena y tus amigos o familiares han ido de excurs
 
 ![Cat USA Flag](https://github.com/getmanfred/offers/blob/master/images/Cat%20USA%20Flag.gif)
 
-## Cómo y cuándo lo harás
-
-**Tendrás horario flexible** sin más restricciones que coordinar reuniones y vacaciones con tus compañeros. En un ambiente que premia la autonomía y la creatividad, el pensamiento “_out of the box_” y la autogestión del trabajo, ya que trabajan enfocados a objetivos.
+## Cómo lo harás
 
 Cuando empieces a trabajar, se definirán tus responsabilidades y objetivos y, también, las competencias profesionales que tendrás que desarrollar para ir un paso más allá. **Está en tus manos crecer y evolucionar con las herramientas que te proporciona Sngular.**
  
