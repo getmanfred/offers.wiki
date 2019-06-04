@@ -119,5 +119,5 @@ Nice to have:
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de SeQura ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, por favor, cuando rellenes [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5) indica en tu "Dream Job" que aplicas para el puesto de SeQura ¡Graciñas! 
 
