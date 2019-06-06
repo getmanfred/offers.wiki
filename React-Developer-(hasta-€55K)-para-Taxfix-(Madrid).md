@@ -39,10 +39,6 @@ El producto estará en más de 3 países, el equipo de desarrollo en Madrid habr
 
 Estarás ayudando a **pleno rendimiento** a toda la gente que cada año tiene tres opciones: pagar a alguien para que le haga la renta, solo en Alemania son 320 euros de media, tomar muchas horas para asegurarte que no se te escapa nada o renunciar a cientos de euros en deducciones.  
 
-
-![Taxes DeVito](https://github.com/getmanfred/offers/blob/master/images/Taxfix%20Taxes%20gif.gif)
-
-
 ## Cómo lo harás
 
 Taxfix aúna la mentalidad de una startup y el músculo de una gran empresa. La flexibilidad de horarios y herramientas está completamente integrada en el día a día, aquí no se calienta la silla. Además, se organizan en squads, por lo que estarás **integrado/a en un equipo de dos backend, dos frontend y un UX, con un Product Manager marcando el ritmo.** Se busca que la organización sea lo más sencilla y productiva posible, sin burocracias innecesarias. ¡Agilismo al poder!
