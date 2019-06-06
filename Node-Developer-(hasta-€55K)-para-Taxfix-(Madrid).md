@@ -41,6 +41,8 @@ El producto estará en más de 3 países, el equipo de desarrollo en Madrid habr
 
 Estarás ayudando **a pleno rendimiento** a toda la gente que cada año tiene tres opciones: pagar a alguien para que le haga la renta, solo en Alemania son 320 euros de media, tomar muchas horas para asegurarte que no se te escapa nada o renunciar a cientos de euros en deducciones. 
 
+![Taxfix OK](https://github.com/getmanfred/offers/blob/master/images/Taxfix%20ok%20gif.gif)
+
 
 ## Cómo lo harás
 
