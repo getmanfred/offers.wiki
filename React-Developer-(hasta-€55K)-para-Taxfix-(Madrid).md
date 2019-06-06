@@ -23,7 +23,7 @@ Uniéndote a un grupo pequeño que te animará a crecer dentro tu rol, tu día a
 
 ### En 1 mes...
 
-Te unirás al core del equipo en Madrid, ayudando a tomar las riendas del producto y estableciendo las bases para que los equipos puedan ser escalados a medida que esta oficina crece.
+Te unirás al _core_ del equipo en Madrid, ayudando a tomar las riendas del producto y estableciendo las bases para que los equipos puedan ser escalados a medida que esta oficina crece.
 
 Habrás pasado unos días en Berlín haciendo _onboarding_, entendiendo la cultura y conociendo a todos los compañeros que trabajan desde allí.
 
