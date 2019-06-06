@@ -1,4 +1,4 @@
-Estamos ayudando a unos máquinas como el equipo de Taxfix a seguir construyendo un productazo y confirmarles como una de las luces más brillantes del panorama fintech europeo. Para ello, **están abriendo una oficina en Madrid y quieren talento del bueno.** Buscan desarrolladores tanto de Node como de React para crear squads dispuestos a todo.
+Estamos ayudando a unos máquinas como el equipo de Taxfix a seguir construyendo un productazo y confirmarles como una de las luces más brillantes del panorama fintech europeo. Para ello, **están abriendo una oficina en Madrid y quieren talento del bueno.** Buscan desarrolladores tanto de [Node](https://github.com/getmanfred/offers/wiki/Node-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid)) como de React para crear squads dispuestos a todo.
 
 **Taxfix**, fundado hace cerca de 3 años, ha encontrado un nicho muy especial, la gestión de los impuestos de manera personal. Han creado una app que permite completar el papeleo obteniendo las máximas ventajas fiscales en solo 25 minutos. Como si tuvieras a tu amigo/familiar técnico de Hacienda en la palma de la mano.
 
