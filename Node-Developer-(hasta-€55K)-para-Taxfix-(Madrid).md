@@ -1,4 +1,4 @@
-Estamos ayudando a unos máquinas como el equipo de Taxfix a seguir construyendo un productazo y confirmarles como una de las luces más brillantes del panorama fintech europeo. Para ello, **están abriendo una oficina en Madrid y quieren talento del bueno.** Buscan desarrolladores tanto de Node como de [React](https://github.com/getmanfred/offers/wiki/React-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid)) para crear squads dispuestos a todo.
+Estamos ayudando a unos máquinas como el equipo de [Taxfix](https://taxfix.de/en/) a seguir construyendo un productazo y confirmarles como una de las luces más brillantes del panorama fintech europeo. Para ello, **están abriendo una oficina en Madrid y quieren talento del bueno.** Buscan desarrolladores tanto de Node como de [React](https://github.com/getmanfred/offers/wiki/React-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid)) para crear squads dispuestos a todo.
 
 **Taxfix**, fundado hace cerca de 2 años, ha encontrado un nicho muy especial, la gestión de los impuestos de manera personal. Han creado una app que permite completar el papeleo obteniendo las máximas ventajas fiscales en solo 25 minutos. Como si tuvieras a tu amigo/familiar técnico de Hacienda en la palma de la mano.
 
@@ -53,13 +53,14 @@ Madrid es una ciudad awesómica, y por ello, han decidido abrir una nueva oficin
 
 ## Con quién lo harás
 
-El equipo es alemán en origen pero tiene **más de 20 nacionalidades en sus 80 integrantes.** Hace tiempo que solo se habla inglés en la oficina, aunque en el equipo técnico buena parte habla español :)
+El equipo es alemán en origen pero tiene **más de 20 nacionalidades en sus 80 integrantes.** Hace tiempo que solo se habla inglés en la oficina, aunque en el equipo técnico una parte habla español :)
 
 Llevan preparando su política de fichajes desde hace tiempo por lo que tienen un equipo bien compensado de profesionales ambiciosos y con ganas de disrumpir el sector de los impuestos. La comunicación será clave en todo momento, y para ello abrirán sus procesos al máximo, para que puedas crecer junto a un equipo lo más internacional posible.
 
-*   Mathis Buechi (CEO) - Nacido en Suiza. Vivió 7 años en Hong Kong y Korea. Co-fundó y escaló Smallpdf a 9 millones de usuarios sin gastar dinero en marketing. Le gusta resolver grandes problemas utilizando la tecnología.
+*   [Mathis Buechi (CEO)](https://www.linkedin.com/in/mathisbuechi/) - Nacido en Suiza. Vivió 7 años en Hong Kong y Korea. Co-fundó y escaló Smallpdf a 9 millones de usuarios sin gastar dinero en marketing. Le gusta resolver grandes problemas utilizando la tecnología.
 *   [Alexander De Leon](https://www.linkedin.com/in/alexjdl/) (CTO) - Más de 10 años de experiencia en desarrollo de software. Siempre ha estado enfocado en desarrollo de productos. Su pasión es la programación así que siempre lo verás involucrado en el desarrollo. Siempre tiene algo de tiempo para sus compañeros.
 *   [Juan Ramirez ](https://www.linkedin.com/in/r1th4/)(Engineering Manager)  - Más de 15 años de experiencia en gestión de equipos de desarrollo de software. Ha estado involucrado en visualización volumétrica, pasando por videojuegos para móviles, pagos móviles, startups, etc. Su prioridad es velar por el bien de sus equipos.
+*   [Rodrigo Fernández Romero](https://www.linkedin.com/in/rodrigofernandezromero/) (Tech lead) - Más de 10 años de experiencia en web y mobile. Empezó a programar en HTML y Javascript con 12 años y no ha parado desde entonces. Participa activamente en la comunidad, promoviendo las PWAs y Web Components.
 
 ![Taxfix Equipo](https://github.com/getmanfred/offers/blob/master/images/Taxfix%20Oficinas%20Equipo.png)
 
@@ -109,7 +110,7 @@ En Taxfix quieren que crezcas con ellos, por ello te pondrán todo para que pued
 
 *   **Un rango salarial de hasta 55K euros brutos**
 *   Un programa de stock options para que tu rendimiento sea vea reflejado como se merece
-*   Posibilidad de trabajar en remoto y flexibilidad horaria. Tú eres el dueño de tu trabajo, y tendrás autonomía como tal
+*   Posibilidad de trabajar en remoto puntualmente y flexibilidad horaria. Tú eres el dueño de tu trabajo, y tendrás autonomía como tal
 *   Una oficina en Nuevos Ministerios, con grandes conexiones en transporte público y con un montón de servicios de café, agua, duchas, parking de bici, salas de descanso, eventos y un largo etcétera
 *   Un equipo técnico lleno de grandes profesionales con ganas de enseñar y ayudar a crecer a todos sus miembros
 *   **Si no eres de Madrid**, en Taxfix te ayudarán con toda la reubicación y el permiso de trabajo si fuese necesario
