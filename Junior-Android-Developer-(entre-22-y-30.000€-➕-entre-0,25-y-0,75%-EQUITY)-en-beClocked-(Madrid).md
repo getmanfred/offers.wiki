@@ -1,3 +1,6 @@
+> PROCESO CERRADO.
+
+***
 ¿Os suena [beClocked](https://www.beclocked.com)? Seguro que todavía no, pero os sonará muy pronto porque en julio sacan la primera versión de su producto y van a conquistar el mundo de los contactos digitales.
 
 No os dejéis engañar porque sólo tenga un año de vida, tiene por detrás **inversión de [Abac Capital](http://abaccapital.com) y _business angels_**, además de un equipo con muchísima experiencia como veréis en la sección “Con quién lo haríais”.
