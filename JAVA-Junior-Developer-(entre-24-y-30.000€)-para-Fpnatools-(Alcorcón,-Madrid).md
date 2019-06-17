@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. FPNA ya tiene a su desarrollador :)
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [Fpnatools](https://www.fpnatools.com/index.html) un proceso de selección para encontrar a un/a desarrollador/a JAVA sin experiencia y que a base de actitud pueda crecer dentro de su equipo.
 
 Constituida en 2012, esta empresa de Fintech es líder en su nicho de mercado y está creciendo como un martillo pilón AÑO TRAS AÑO. Es el momento de buscar refuerzos para el departamento y, también, de subirse al barco si estáis interesados.
