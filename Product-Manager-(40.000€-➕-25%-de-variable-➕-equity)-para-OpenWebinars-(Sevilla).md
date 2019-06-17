@@ -1,3 +1,8 @@
+> PROCESO FINALIZADO. OpenWebinars ya tiene a su CPO :)
+
+***
+
+
 Estamos gestionando para nuestros amigos de [OpenWebinars](https://openwebinars.net/) un proceso de selección para encontrar un **Product Manager para que les ayude a crecer y a mejorar a un equipo ambicioso como pocos**. Manteniendo a los alumnos como centro de todo, buscan a un enamorado de la tecnología, que coordine a varios departamentos hasta obtener el mejor producto: sus cursos y su plataforma. 
 
 OpenWebinars nace en 2015 en Sevilla buscando ayudar con el problema de la falta de personal tecnológico bien cualificado. Desde entonces está creciendo a pasos agigantados, convirtiéndose en la plataforma líder de eLearning IT en español. En su 4º año es el momento de incorporar a su familia un PM que disfrute del proceso de creación del producto y lo contagie a los demás. 
