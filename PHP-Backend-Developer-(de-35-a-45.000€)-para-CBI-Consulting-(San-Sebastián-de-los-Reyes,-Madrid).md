@@ -67,7 +67,8 @@ A nivel personal:
 
 Un **salario entre 35.000 y 45.000€** y, además, una lista de beneficios de la que listamos algunos de los más interesantes:
 
-* Jornada intensiva los viernes y los meses de verano, Julio y Agosto
+* Jornada intensiva  **de 8h a 15h los viernes y los meses de verano**, Julio y Agosto
+* **Entrada flexible** entre las 8.30h y las 9.30h
 * Seguro médico privado
 * Acceso a formación pagada
 * Eventos internos y externos
