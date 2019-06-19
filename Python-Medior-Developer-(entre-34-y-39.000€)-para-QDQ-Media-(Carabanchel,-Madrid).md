@@ -10,7 +10,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 El proyecto principal es una **SPA hecha en Angular2+** que sirve a los clientes como panel de control, cuadro de estadísticas, gestor de facturación y editor de contenido de sus productos. Se trata de un proyecto que no para de crecer, y necesitan que el equipo crezca acorde.
 
-Han estructurado su stack de programación entorno a Python y TypeScript/JavaScript aunque también tiene proyectos en Django, Flask, Sanic, AIOHTTP, Node, Express, Angular, Vue.js, etc. Por su puesto, los tests y la integración continua están en su ADN, levantan aplicaciones en Heroku y están empezando a utilizar Kubernetes, y para los sistemas de colas usan RabbitMQ.
+Han estructurado su **stack de programación entorno a Python y TypeScript/JavaScript** aunque también tiene proyectos en Django, Flask, Sanic, AIOHTTP, Node, Express, Angular, Vue.js, etc. Por su puesto, los tests y la integración continua están en su ADN, levantan aplicaciones en Heroku y están empezando a utilizar Kubernetes, y para los sistemas de colas usan RabbitMQ.
 
 Además en QDQ media  se trabaja con arquitectura de microservicios, y es por eso que tienen MUCHÍSIMOS **microservicios muy especializados y para los que existe libertad para elegir los frameworks y tecnologías** que tu equipo y tú consideréis apropiados. 
 
