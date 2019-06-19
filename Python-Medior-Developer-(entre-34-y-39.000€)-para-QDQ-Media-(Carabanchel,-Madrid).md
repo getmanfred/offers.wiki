@@ -1,4 +1,4 @@
-Estamos buscando para nuestros amigos de [QDQ media](https://www.qdqmedia.com/) UN UNICORNIO: un/a desarrollador/a **Medior Full Stack enamorado de Python**. Sí, parece el típico “lo quiero todo”, pero si se tiene que inclinar la balanza más hacia algún lado, sería hacia el front end.
+Estamos buscando para nuestros amigos de [QDQ media](https://www.qdqmedia.com/) UN UNICORNIO: un/a desarrollador/a **Medior Full Stack enamorado de Python**. Sí, parece el típico “lo quiero todo”, pero si se tiene que inclinar la balanza más hacia algún lado, sería hacia el back end.
 
 QDQ media es una compañía de márketing online y desarrollo software, con central en Madrid y sedes en Barcelona, Zaragoza y Oviedo.
 
@@ -10,7 +10,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 El proyecto principal es una **SPA hecha en Angular2+** que sirve a los clientes como panel de control, cuadro de estadísticas, gestor de facturación y editor de contenido de sus productos. Se trata de un proyecto que no para de crecer, y necesitan que el equipo crezca acorde.
 
-El otro proyecto que más atención requiere en **back end está hecho en Node con Express** que sirve de API gateway para las peticiones hacia las APIs internas ¿sabrías que end points habría que exponer?
+Han estructurado su stack de programación entorno a Python y TypeScript/JavaScript aunque también tiene proyectos en Django, Flask, Sanic, AIOHTTP, Node, Express, Angular, Vue.js, etc. Por su puesto, los tests y la integración continua están en su ADN, levantan aplicaciones en Heroku y están empezando a utilizar Kubernetes, y para los sistemas de colas usan RabbitMQ.
 
 Además en QDQ media  se trabaja con arquitectura de microservicios, y es por eso que tienen MUCHÍSIMOS **microservicios muy especializados y para los que existe libertad para elegir los frameworks y tecnologías** que tu equipo y tú consideréis apropiados. 
 
@@ -31,8 +31,6 @@ Ya conocerás las interacciones con otros sistemas que tienen los proyectos de t
 ## Cómo lo harás
 
 Tendrás un portátil y dos monitores adicionales, porque TODOS sabemos que **con menos de tres pantallas no se puede trabajar**.
-
-QDQ media ha estructurado su stack de programación entorno a Python y TypeScript/JavaScript aunque también tiene proyectos en Django, Flask, Sanic, AIOHTTP, Node, Express, Angular, Vue.js, etc. Por su puesto, los tests y la integración continua están en su ADN, levantan aplicaciones en Heroku y están empezando a utilizar Kubernetes, y para los sistemas de colas usan RabbitMQ.
 
 Trabajan organizándose con Scrum, el código siempre es revisado por los compañeros, y en general, se basan en buenas prácticas ¡vamos equipo!
 
