@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO :)
+
+***
+
 Estamos ayudando a [Palco4](http://www.palco4.com/index.html) -una startup del mundo del ticketing, consolidada y rentable- a encontrar un CTO que lidere la parte tecnológica del proyecto.
 
 Palco4 desarrolla y comercializa una plataforma de venta de entradas para todo tipo de eventos -desde un pequeño teatro a un club de fútbol, tanto en internet como de manera presencial- así como el sistema de control de acceso asociado a la misma. 
