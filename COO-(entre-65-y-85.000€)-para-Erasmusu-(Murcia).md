@@ -24,11 +24,9 @@ Si has trabajado en el pasado en otros roles C-level como CEO, CPO, CMO, CTO, et
 
 Tras ser comprados por [Spotahome](https://www.spotahome.com/) cuentan con más recursos de los que han tenido nunca, y quieren invertirlos en crecer aún más rápidamente y llegar a más estudiantes a lo largo y ancho del planeta, aunque su foco inmediato está en Europa.
 
-![Equipo](https://github.com/getmanfred/offers/blob/master/fotoerasmusu.jpg)
-
 ## Dónde lo harás
 
-En sus oficinas de la [calle Fernando Alonso Navarro 12](https://www.google.es/maps/place/Calle+Fernando+Alonso+Navarro,+12,+30009+Murcia/@38.0028722,-1.1475027,17z/data=!4m13!1m7!3m6!1s0xd63818fd947da47:0xbedac95be304bf2b!2sCalle+Fernando+Alonso+Navarro,+12,+30009+Murcia!3b1!8m2!3d38.0029872!4d-1.1446804!3m4!1s0xd63818fd947da47:0xbedac95be304bf2b!8m2!3d38.0029872!4d-1.1446804?hl=en), al lado de un Carrefour, con un montón de servicios cerca y apenas a 2km del centro neurálgico de Murcia.
+En sus oficinas de la [calle Fernando Alonso Navarro 12](https://www.google.es/maps/place/Calle+Fernando+Alonso+Navarro,+12,+30009+Murcia/@38.0028722,-1.1475027,17z/data=!4m13!1m7!3m6!1s0xd63818fd947da47:0xbedac95be304bf2b!2sCalle+Fernando+Alonso+Navarro,+12,+30009+Murcia!3b1!8m2!3d38.0029872!4d-1.1446804!3m4!1s0xd63818fd947da47:0xbedac95be304bf2b!8m2!3d38.0029872!4d-1.1446804?hl=en), al lado de un Carrefour, con un montón de servicios cerca y apenas a 2km del centro neurálgico de **Murcia**.
 
 ![Oficina](https://github.com/getmanfred/offers/blob/master/2017122521575482677.jpg)
 
@@ -53,6 +51,8 @@ En sus oficinas de la [calle Fernando Alonso Navarro 12](https://www.google.es/m
 * Fluent English — most of our stakeholders will be non-Spanish speakers.
 * Grandes capacidades comunicativas explicando conceptos, planificación, tiempos. Grandes dotes en el diálogo, con capacidad de comunicarse eficientemente con todos los equipos.
 * Proactividad y toma de responsabilidad, foco en la mejora continua y excelencia en ética laboral.
+
+![Equipo](https://github.com/getmanfred/offers/blob/master/erasmusuteam.jpg)
 
 ## Qué ofrecen
 
