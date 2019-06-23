@@ -2,7 +2,7 @@ Esta no es una oferta de empleo al uso. Primero porque la estamos gestionando pa
 
 **Erasmusu** es la mayor comunidad online para estudiantes de intercambio del mundo: con contenidos en experiencias y blogs equivalente a dos veces la Enciclopedia Británica, más de 1 millón de usuarios registrados, 100.000 alojamientos para estudiantes y más de 300 ciudades repartidas a lo largo del globo.
 
-FOTO
+![Equipo](https://github.com/getmanfred/offers/blob/master/DSC_0130.jpg)
 
 En Erasmusu puedes encontrar alojamientos, experiencias, ránkings, información sobre las diferentes ciudades y universidades, guías de ciudades y mucho más. Pero aún les queda muchos retos por delante que requerirán de tu ayuda.
 
