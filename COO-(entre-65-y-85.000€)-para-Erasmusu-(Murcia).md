@@ -48,7 +48,7 @@ Tras ser comprados por [Spotahome](https://www.spotahome.com/) cuentan con más 
 * Grandes capacidades comunicativas explicando conceptos, planificación, tiempos. Grandes dotes en el diálogo, con capacidad de comunicarse eficientemente con todos los equipos.
 * Proactividad y toma de responsabilidad, foco en la mejora continua y excelencia en ética laboral.
 
-## Beneficios
+## Qué ofrecen
 
 * Salario de entre €65-68K, según experiencia, + Plan de stock options.
 * Horario digno, **sin echar nunca horas extra no pagadas**. Jornada contínua de 9:00 a 17:30. Flexibilidad y posibilidad de trabajar unos 20 días al año en remoto repartiéndolos a tu gusto.
