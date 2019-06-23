@@ -24,6 +24,8 @@ Si has trabajado en el pasado en otros roles C-level como CEO, CPO, CMO, CTO, et
 
 Tras ser comprados por [Spotahome](https://www.spotahome.com/) cuentan con más recursos de los que han tenido nunca, y quieren invertirlos en crecer aún más rápidamente y llegar a más estudiantes a lo largo y ancho del planeta, aunque su foco inmediato está en Europa.
 
+![Equipo](https://github.com/getmanfred/offers/blob/master/fotoerasmusu.jpg)
+
 ## ¿Qué es lo que buscan en la figura del COO?
 
 * **Experience Growing A Business**. Alguien que se haya peleado en las trincheras de otras startups o empresas de internet y haya escalado equipos. Por ejemplo, alguien con experiencia en la expansión y crecimiento de una pequeña empresa o startup: ¿quizás un proyecto propio que montaste e hiciste crecer desde su infancia hasta el éxito? ¿O una organización en la que entraste y ayudaste a que creciera desde el éxito medio hasta el éxito superior? Experiencia en marketplaces o clasificados sería un plus.
