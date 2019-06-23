@@ -26,6 +26,12 @@ Tras ser comprados por [Spotahome](https://www.spotahome.com/) cuentan con más 
 
 ![Equipo](https://github.com/getmanfred/offers/blob/master/fotoerasmusu.jpg)
 
+## Dónde lo harás
+
+En sus oficinas de la [calle Fernando Alonso Navarro 12](https://www.google.es/maps/place/Calle+Fernando+Alonso+Navarro,+12,+30009+Murcia/@38.0028722,-1.1475027,17z/data=!4m13!1m7!3m6!1s0xd63818fd947da47:0xbedac95be304bf2b!2sCalle+Fernando+Alonso+Navarro,+12,+30009+Murcia!3b1!8m2!3d38.0029872!4d-1.1446804!3m4!1s0xd63818fd947da47:0xbedac95be304bf2b!8m2!3d38.0029872!4d-1.1446804?hl=en), al lado de un Carrefour, con un montón de servicios cerca y apenas a 2km del centro neurálgico de Murcia.
+
+![Oficina](https://github.com/getmanfred/offers/blob/master/2017122521575482677.jpg)
+
 ## ¿Qué es lo que buscan en la figura del COO?
 
 * **Experience Growing A Business**. Alguien que se haya peleado en las trincheras de otras startups o empresas de internet y haya escalado equipos. Por ejemplo, alguien con experiencia en la expansión y crecimiento de una pequeña empresa o startup: ¿quizás un proyecto propio que montaste e hiciste crecer desde su infancia hasta el éxito? ¿O una organización en la que entraste y ayudaste a que creciera desde el éxito medio hasta el éxito superior? Experiencia en marketplaces o clasificados sería un plus.
