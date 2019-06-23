@@ -18,3 +18,48 @@ Formarás parte de **un equipo multidisciplinar de cerca de 60 personas con inte
 
 Si has trabajado en el pasado en otros roles C-level como CEO, CPO, CMO, CTO, etc. y quieres dar el salto a COO, ahora es tu oportunidad.
 
+## ¿Qué tal va Erasmusu?
+
+¡Como un cohete! Tuvieron un crecimiento orgánico tranquilo durante varios años y ahora están acelerando. Hace apenas dos años y medio eran 6 personas, ahora son 50 y creciendo muy rápidamente. Todo lo conseguido lo han hecho con cero inversión y con libertad para tomar nuestros propias decisiones. Ofreciendo el mejor servicio posible a los estudiantes y a los propietarios de alojamientos.
+
+Tras ser comprados por [Spotahome](https://www.spotahome.com/) cuentan con más recursos de los que han tenido nunca, y quieren invertirlos en crecer aún más rápidamente y llegar a más estudiantes a lo largo y ancho del planeta, aunque su foco inmediato está en Europa.
+
+## ¿Qué es lo que buscan en la figura del COO?
+
+* **Experience Growing A Business**. Alguien que se haya peleado en las trincheras de otras startups o empresas de internet y haya escalado equipos. Por ejemplo, alguien con experiencia en la expansión y crecimiento de una pequeña empresa o startup: ¿quizás un proyecto propio que montaste e hiciste crecer desde su infancia hasta el éxito? ¿O una organización en la que entraste y ayudaste a que creciera desde el éxito medio hasta el éxito superior? Experiencia en marketplaces o clasificados sería un plus.
+* **CEO’s Support**. Un apoyo directo al CEO en las operaciones y decisiones de negocio diario que ayuden a la misión de Erasmusu.
+* **Data Lover**. Fuerte en procesos, operaciones y decisiones de negocio basadas en datos.
+* **Oriented to Goals**. Alguien con capacidad de planificar y ejecutar objetivos ambiciosos. Siguen un framework de OKRs.
+* **A Beautiful Mind**. Con una mente estructurada y bien amueblada, con capacidad para priorizar. Resolutivo.
+* **A Lover Of Systems and automatism**. Alguien que ame los detalles y sea meticuloso, pero sin sacrificar la velocidad. Alguien que disfrute con la creación de sistemas para hacer que la empresa funcione mejor en conjunto y sea más eficiente, ya sea con o sin ellos. Quieren soluciones que hagan que un sistema funcione sin problemas con menos esfuerzo.
+* **Super Glue**. Que juegue un rol crucial entre los equipos de ventas, operaciones y la fuerza de ingenieros para ayudar a crear productos que conquisten el mundo. El mejor marketing es un buen producto.
+* **Strategic Vision**. Con una alta visión estratégica, que proporcione el marco para la visión de conjunto, la defina y la divida en un paso a paso que poder ejecutar.
+* **A People Person**. Alguien que conecte con las personas. La comunicación es primordial.
+* **A Bridge**. Alguien que sepa enfocarse en el impacto del negocio y las operaciones y convertirse en un puente que unifique a todos los equipos de Erasmusu.
+* **Strong**. Alguien que se mueva cómodamente en el ambiguo y altamente disruptivo ambiente de una startup, donde la reacción al mercado es esencial para evolucionar y tener éxito.
+* **Entropy Reducer**. Se encuentre cómodo en el caos. O mejor dicho, se encuentre incómodo y por tanto quiera reducir la entropía creando orden.
+
+## Requerimientos principales
+
+* Alguien que se haya peleado en las trincheras de otras empresas de internet **durante al menos 5 años** y **haya dirigido equipos de 10 o más personas**.
+* Fluent English — most of our stakeholders will be non-Spanish speakers.
+* Grandes capacidades comunicativas explicando conceptos, planificación, tiempos. Grandes dotes en el diálogo, con capacidad de comunicarse eficientemente con todos los equipos.
+* Proactividad y toma de responsabilidad, foco en la mejora continua y excelencia en ética laboral.
+
+## Beneficios
+
+* Salario de entre €65-68K, según experiencia, + Plan de stock options.
+* Horario digno, **sin echar nunca horas extra no pagadas**. Jornada contínua de 9:00 a 17:30. Flexibilidad y posibilidad de trabajar unos 20 días al año en remoto repartiéndolos a tu gusto.
+* Trabajarás codo con codo con el CEO de la compañía en la toma de decisiones de negocio y operaciones.
+* Cervecicas gratis en las “Quedadas Erasmuser” mensuales.
+* Café y algunos snacks para matar el gusanillo en la ofi :)
+* Ambiente muy internacional en la oficina con gente de muchos países distintos (USA, Francia, Italia, Portugal, Reino Unido, Polonia, Holanda, España y murcianicos).
+* Cercanía en el trato entre compañeros, el compañerismo es uno de sus valores.
+* Toma de decisiones basada en datos y pensamiento crítico y no en el autoritarismo caprichoso.
+* Transparencia entre departamentos y comunicación fluida.
+
+Sobre todo, quieren que les ayudes a **crear la empresa en la que siempre has soñado trabajar**.
+
+## ¿Cómo aplico?
+
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, **indica en tu "Dream Job" que aplicas para el puesto de Erasmusu** ¡Graciñas!
