@@ -10,7 +10,7 @@ Si os interesa el puesto, nosotros **os acompañaremos durante todo el proceso**
 
 ## Qué harás
 
-Formarás parte de **un equipo multidisciplinar de cerca de 60 personas con integrantes de más de 15 países distintos **(la mitad del equipo es internacional), te enfrentarás a retos muy complejos, pero prometen que te divertirás mucho en el proceso. Buscan **una persona que ayude y reporte al CEO en las operaciones del día a día**:
+Formarás parte de **un equipo multidisciplinar de cerca de 60 personas con integrantes de más de 15 países distintos** (la mitad del equipo es internacional), te enfrentarás a retos muy complejos, pero prometen que te divertirás mucho en el proceso. Buscan **una persona que ayude y reporte al CEO en las operaciones del día a día**:
 
 * Íntegra, honesta, optimista, valiente, humilde, eficiente que tome decisiones basadas en datos, fuerte en procesos, operaciones y con capacidad de visión de conjunto. Alguien que además congenie con nuestros valores y filosofía.
 * Alguien que haya peleado en las trincheras de otras startups o empresas de internet durante al menos 5 años y **haya dirigido equipos de 10 o más personas**.
