@@ -60,7 +60,7 @@ Y además, podrás participar en el **Denver Exchange Program y disfrutar de la 
 
 ## Cómo lo harás
 
-Trabajarás codo con codo con los** 14 miembros del equipo de ingeniería **que Glamping Hub tiene en Sevilla, donde cuentan con varios de los desarrolladores con más experiencia de la capital.
+Trabajarás codo con codo con los **14 miembros del equipo de ingeniería** que Glamping Hub tiene en Sevilla, donde cuentan con varios de los desarrolladores con más experiencia de la capital.
 
 En un ambiente relajado, tomaréis las **decisiones de ejecución del proyecto en equipo**, y ahí comprobarás que tus decisiones se valoran, y tus aportaciones tienen peso. Pero no te preocupes, tendrás a **un mentor hasta que puedas volar sólo**, y te auto-gestiones tu trabajo.
 
