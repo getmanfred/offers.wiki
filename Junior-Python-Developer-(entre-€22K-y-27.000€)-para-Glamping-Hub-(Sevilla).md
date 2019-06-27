@@ -7,7 +7,7 @@ Por si todavía no los conocéis, **[Glamping Hub](https://glampinghub.com/)** e
 
 Sus principales mercados son **EEUU, Canadá, Australia y Nueva Zelanda**, pero se están expandiendo globalmente, y necesitan gente con ganas de disfrutar haciendo crecer un producto desde Sevilla para el mundo.
 
-Han pasado ya 7 años desde que [David Troya ](https://startupxplore.com/en/blog/interview-david-troya-glamping-hub/)fundó Glamping Hub en 2012 en San Francisco. En el 2014 se trasladaron a Sevilla y en 2017 abrieron su segunda oficina en Denver, Colorado. Como veis, no han parado de crecer, y a día de hoy son más de** 65 personas de casi 20 nacionalidades diferentes**.
+Han pasado ya 7 años desde que [David Troya ](https://startupxplore.com/en/blog/interview-david-troya-glamping-hub/)fundó Glamping Hub en 2012 en San Francisco. En el 2014 se trasladaron a Sevilla y en 2017 abrieron su segunda oficina en Denver, Colorado. Como veis, no han parado de crecer, y a día de hoy son más de **65 personas de casi 20 nacionalidades diferentes**.
 
 Si queréis conocerles, desde Manfred **os vamos a ayudar y acompañar** durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
