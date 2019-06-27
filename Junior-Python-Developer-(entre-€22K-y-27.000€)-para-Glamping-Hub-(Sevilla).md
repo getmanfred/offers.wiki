@@ -88,7 +88,7 @@ Aunque se trata de una empresa con una marcada **cultura norteamericana** y, a p
 
 Además, y ya que la tendencia **glamping nació en EEUU**, también tienen una sede en Denver, Colorado. 
 
-Si decides unirte, desde el principio se van a encargar de que te sientas como **uno más de la familia**. Este equipazo ha apostado desde sus inicios por **mantener su cultura**, y a pesar de ser un equipo grande y con diferentes proyectos, hacen que todos se conozcan, ya sea mediante eventos o las numerosas actividades de _team-building _que desarrollan.
+Si decides unirte, desde el principio se van a encargar de que te sientas como **uno más de la familia**. Este equipazo ha apostado desde sus inicios por **mantener su cultura**, y a pesar de ser un equipo grande y con diferentes proyectos, hacen que todos se conozcan, ya sea mediante eventos o las numerosas actividades de _team-building_ que desarrollan.
 
 ![alt_text](https://github.com/getmanfred/offers/blob/master/glamping_hub_hiring.gif "image_tooltip")
 
