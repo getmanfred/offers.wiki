@@ -48,9 +48,7 @@ Te habrás enamorado de una empresa donde sus productos están siendo usados por
 
 ## Cómo lo harás
 
-Trabajarás mano a mano con los Arquitectos de soluciones y Product Owners, entendiendo que se trata de conseguir con cada historia de usuario, podrás dar feedback y mejorar cada historia en los Sprint Plannings. Trabajarás junto con el resto de equipo de desarrollo, siendo uno más de la familia. Somos una familia repartida desde Córdoba hasta el País Vasco y desde España hasta Argentina :)
-
-Trabajarás **mano a mano con los Arquitectos de Soluciones y Product Owners, así como con el equipo de desarrollo. **Los _issues_ tendrán ya _acceptance testing_ gracias a ti 😻 Serás un miembro más de una familia repartida desde Córdoba hasta el País Vasco y desde España hasta Argentina :)
+Trabajarás **mano a mano con los Arquitectos de Soluciones y Product Owners, así como con el equipo de desarrollo**. Los _issues_ tendrán ya _acceptance testing_ gracias a ti 😻 Serás un miembro más de una familia repartida desde Córdoba hasta el País Vasco y desde España hasta Argentina :)
 
 En Oneclick son **remote first**, y eso se nota en su forma de trabajar.
 
