@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Fluendo ya tiene sus Multimedia Engineers :)
+
+***
+
 A algunos ya os sonará esta empresa de una [oferta anterior](https://github.com/getmanfred/offers/wiki/Developer-Advocate-(entre-45-y-60.000%E2%82%AC-%E2%9E%95-mogoll%C3%B3n-de-beneficios-sociales)-en-Fluendo-(Remoto-o-Barcelona)), [Fluendo](https://fluendo.com/es/multimedia-codecs-gstreamer/). 
 
 ![Troy McClure](https://github.com/getmanfred/offers/blob/master/images/Fluendo_Media_troy.gif)
