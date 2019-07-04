@@ -96,7 +96,7 @@ Si decides unirte, desde el principio se van a encargar de que te sientas como *
 
 Nosotros siempre les dejamos pedir lo que quieran, por pedir que no quede. Aquí viene su lista de los Reyes Magos, aunque si hay algo que puedes aportar y no está aquí, no dejes de indicarlo porque ¿Cuántas veces nos han dejado algo que no esperábamos y ha sido lo que más ilusión nos ha hecho?
 
-*   Conocer **Python y Django**. En caso de no tener experiencia en Python y/o Django, conocer perfectamente cualquier otro lenguaje y querer aprender Python y Django. Al fin y al cabo es su lenguaje y framework de referencia.
+*   Conocer **Python y/o Django/Flask** (al menos 2 años de experiencia con Python)
 *   Tener conocimientos de programación orientada a objetos. No tienes que ser Martin Fowler, pero sí que saber diseñar clases y entender cómo se comunican.
 *   Tener experiencia en proyectos web, más que nada, saber lo que no se puede/debe hacer :)
 *   Si tienes experiencia en microservicios ¡perfecto! están pensando en pasar ciertas partes a microservicios.
