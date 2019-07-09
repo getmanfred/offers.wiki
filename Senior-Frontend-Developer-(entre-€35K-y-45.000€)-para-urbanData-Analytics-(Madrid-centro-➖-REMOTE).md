@@ -4,7 +4,7 @@ urbanData Analytics es una empresa establecida en Madrid que vive por y para los
 
 Todo su trabajo se centra en **dar luz y transparencia** a un sector tan -tradicionalmente- opaco, como es el de los bienes raíces, WHAT? los bienes raíces son básicamente terrenos, edificios, caminos y construcciones :) Así que estamos hablando de la ola de _PropTech_. **PropTech** se refiere a startups que están revolucionando el mundo del sector inmobiliario, uno de los pocos grandes sectores de camino a ser completamente digitalizado.
 
-Si tu pasión es el desarrollo Front Pixel perfect, [también te están buscando](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-%E2%9D%A4%EF%B8%8F-Pixel-perfect-(entre-%E2%82%AC35K-y-45.000%E2%82%AC)-para-urbanData-Analytics-(Madrid-centro-%E2%9E%96-REMOTE)) :)
+Si tu pasión es el desarrollo Front orientado a la maquetación, [también te están buscando](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-%E2%9D%A4%EF%B8%8F-Pixel-perfect-(entre-%E2%82%AC35K-y-45.000%E2%82%AC)-para-urbanData-Analytics-(Madrid-centro-%E2%9E%96-REMOTE)) :)
 
 Si te interesa el puesto, te acompañaremos durante todo el proceso y resolveremos cualquier duda que puedas tener. Estarás directamente en contacto con urbanData Analytics, pero estaremos ayudándote a resolver cualquier duda que pueda surgir.
 
