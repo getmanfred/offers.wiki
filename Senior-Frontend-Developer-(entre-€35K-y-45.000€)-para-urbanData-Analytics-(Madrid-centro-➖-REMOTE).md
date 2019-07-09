@@ -4,9 +4,7 @@ urbanData Analytics es una empresa establecida en Madrid que vive por y para los
 
 Todo su trabajo se centra en **dar luz y transparencia** a un sector tan -tradicionalmente- opaco, como es el de los bienes raíces, WHAT? los bienes raíces son básicamente terrenos, edificios, caminos y construcciones :) Así que estamos hablando de la ola de _PropTech_. **PropTech** se refiere a startups que están revolucionando el mundo del sector inmobiliario, uno de los pocos grandes sectores de camino a ser completamente digitalizado.
 
-![Search](https://github.com/getmanfred/offers/blob/master/urbandata.gif)
-
-Si te interesa el puesto, te acompañaremos durante todo el proceso y resolveremos cualquier duda que puedas tener. Estarás directamente en contacto con urbanData, pero estaremos ayudándote a resolver cualquier duda que pueda surgir.
+Si te interesa el puesto, te acompañaremos durante todo el proceso y resolveremos cualquier duda que puedas tener. Estarás directamente en contacto con urbanData Analytics, pero estaremos ayudándote a resolver cualquier duda que pueda surgir.
 
 ## Qué harás
 	 
@@ -36,7 +34,7 @@ La arquitectura habrá cambiado mejorado gracias a tus contribuciones y decision
 
 Habrás escrito tus primeras pruebas unitarias con Jest, Enzyme o React-testing-library e identificarás dependencias y la rutas crítica para la implementación.
 
-Si te animas, habrás dado alguna charla hablando de tu experiencia en el equipo, porque para urbanData, la comunidad es muy importante. 
+Si te animas, habrás dado alguna charla hablando de tu experiencia en el equipo, porque para urbanData Analytics, la comunidad es muy importante. 
 
 ![City](https://github.com/getmanfred/offers/blob/master/urbanDataHappy.gif)
 
@@ -88,4 +86,4 @@ Una posición clave en uno de los equipos más importantes de la empresa
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend developer en urbanDataAnalytics ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend developer en urbanData Analytics ¡Graciñas!
