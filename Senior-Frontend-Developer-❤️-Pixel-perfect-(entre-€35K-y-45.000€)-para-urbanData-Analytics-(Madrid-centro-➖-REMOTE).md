@@ -36,7 +36,7 @@ En este punto desplegarás a producción cada 2 ó 3 días ¡A TOPE!
 
 ### En 6 meses ...
 
-La arquitectura habrá cambiado mejorado gracias a tus contribuciones y decisiones.
+El producto mejorado gracias a tus contribuciones y decisiones.
 
 Si te animas, habrás dado alguna charla hablando de tu experiencia en el equipo, porque para urbanData Analytics, la comunidad es muy importante. 
 
