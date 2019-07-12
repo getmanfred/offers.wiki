@@ -118,7 +118,7 @@ Como persona:
 
 ## Qué ofrecen
 
-*   Salario de entre de **€27K y €36K bruto anual**
+*   Salario de entre de **€33K y €36K bruto anual**
 *   **Horario flexible** de entrada, los **viernes trabajan 5 horas** y la **jornada semanal son 37h**. 
 *   22 días de vacaciones al año (libertad de disfrute) y 3 días de asuntos propios
 *   **12 días de trabajo en remoto al año** pudiendo acumular 3 días seguidos.
