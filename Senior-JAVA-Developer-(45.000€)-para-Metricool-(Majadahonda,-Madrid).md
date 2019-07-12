@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Metricool ya tiene su Senior Java Developer :)
+
+***
+
 ¿[Metricool](https://metricool.com/)? Sip, los mismos que monitorizan la [Tarugonconf](https://www.tarugoconf.com/) y en el _dashboard_ podemos ver métricas tan chulas como [estas](https://twitter.com/Metricool_es/status/1043182496605790211):
 
 ![Dashboard Metricool](https://github.com/getmanfred/offers/blob/master/images/metricool_dashboard.jpg)
