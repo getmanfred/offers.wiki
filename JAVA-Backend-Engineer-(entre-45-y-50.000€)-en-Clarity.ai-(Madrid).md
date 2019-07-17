@@ -84,27 +84,27 @@ Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la sema
 
 ## Qué piden
 
-*   Que tengas un graduado en ciencias de la computación, telecomunicaciones, matemáticas, física o similar.
-*   Que te hayas remangado para diseñar esquemas y modelos de datos.
-*   Que por lo menos domines un lenguaje de programación de back-end como Java, Python o Scala.
-*   Que te apasionen las soluciones basadas en datos.
-*   Que tengas habilidades y conocimientos sólidos de SQL.
-*   Que te encuentres cómodo trabajando con contenedores en entornos _cloud_ y estés familiarizado con la integración de APIs públicas y privadas.
-*   Que hables con fluidez en español e inglés (en serio).
+*   Que tengas un graduado en ciencias de la computación, telecomunicaciones, matemáticas, física o similar
+*   Que te hayas remangado para diseñar esquemas y modelos de datos
+*   Que por lo menos domines un lenguaje de programación de back-end como Java, Python o Scala
+*   Que te apasionen las soluciones basadas en datos
+*   Que tengas habilidades y conocimientos sólidos de SQL
+*   Que te encuentres cómodo trabajando con contenedores en entornos _cloud_ y estés familiarizado con la integración de APIs públicas y privadas
+*   Que hables con fluidez en español e inglés (en serio)
 
 ### _Nice to have_
 
-*   Que estés familiarizado con Redis, ElasticSearch, Druid, Cassandra y/o Hbase.
-*   Que sepas crecer en entornos colaborativos tipo startup, con requisitos y prioridades que cambian rápidamente, y estés siempre listo y deseando aprender.
-*   Que tengas una mentalidad de ingeniería de software y que te esfuerces por escribir código elegante, mantenible y no tengas problemas trabajando con diferentes stacks.
+*   Que estés familiarizado con Redis, ElasticSearch, Druid, Cassandra y/o Hbase
+*   Que sepas crecer en entornos colaborativos tipo startup, con requisitos y prioridades que cambian rápidamente, y estés siempre listo y deseando aprender
+*   Que tengas una mentalidad de ingeniería de software y que te esfuerces por escribir código elegante, mantenible y no tengas problemas trabajando con diferentes stacks
 
 ## Qué ofrecen
 
 Partiendo de la base de un entorno participativo y de compañerismo, una oficina chula y el siempre deseado horario flexible, ofrecen esto :)
 
-*   Salario máximo de 45-50K bruto anual.
-*   Acceso a formación.
-*   Desayunar todos los días juntos, la fruta, las galletas y el café corren de su cuenta.
+*   Salario máximo de 45-50K bruto anual + Bonus
+*   Acceso a formación
+*   Desayunar todos los días juntos, la fruta, las galletas y el café corren de su cuenta
 
 ## ¿Cómo aplico?
 
