@@ -1,3 +1,8 @@
+> PROCESO FINALIZADO CON ÉXITO. Gesternova ya tiene su nuevo Developer :)
+
+***
+
+
 Estamos gestionando en exclusiva para los camaradas de [GESTERNOVA](https://gesternova.com/) un proceso de selección para encontrar una persona junior que haga crecer al equipo de IT, no solo su capacidad técnica sino también por su actitud y ganas de aprender de un negocio apasionante como el de la energía renovable.
 
 Gesternova nace en 2005, con dos objetivos: el primero, ser el instrumento para que los productores de energía renovable fuesen al mercado a vender su energía; y, en una segunda etapa, suministrar, a los clientes, energías renovables. Todo para cumplir una única misión: **fomentar el uso y el desarrollo de las renovables**.
