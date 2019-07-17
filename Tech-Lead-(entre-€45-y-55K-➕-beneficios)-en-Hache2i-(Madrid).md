@@ -1,6 +1,6 @@
 ¿Cuántas veces has visto una empresa que le está yendo muy bien y pensaste: ¡cómo me gustaría haber estado desde el principio! Pues esta es tu oportunidad. 
 
-Las personas que forman [Hache2i](https://www.hache2i.es) tienen una visión clara; llegar a ser una de las compañías que cambie la vida de las personas a través de la tecnología.
+Las personas que forman [Hache2i](https://www.hache2i.es) tienen una visión clara; **llegar a ser una de las compañías que cambie la vida de las personas a través de la tecnología.**
 
 El objetivo es ambicioso, pero lleva detrás un plan de crecimiento que lo acompaña y ser un Partner Premier de Google lo hace un poco más factible. Se identifican con el concepto _''Extra mile''_, dar al cliente no solo lo que pide, sino lo que realmente necesita, tener una colaboración, tanto interna como externa extraordinaria y a través de todo ello llegar a su fin último: contribuir a una sociedad mejor.
 
@@ -101,5 +101,5 @@ Y eres una persona:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Tech Lead de Hache2i **¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Tech Lead de Hache2i** ¡Graciñas!
 
