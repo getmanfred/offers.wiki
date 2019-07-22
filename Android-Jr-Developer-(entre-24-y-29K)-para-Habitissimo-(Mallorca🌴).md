@@ -1,16 +1,16 @@
-Estamos gestionando en exclusiva para nuestros amigos de [Habitissimo](https://www.habitissimo.es/) un proceso de selección para encontrar LA PIEZA QUE FALTA EN EL PUZZLE: un **DESARROLLADOR JR Android** para seguir haciendo crecer un proyecto que busca hacer mejores las casas de la gente, ¡de toda la gente! No han creado solo un producto sino una comunidad. Una comunidad de profesionales y personas que quieren mejorar sus casas. 
+Estamos gestionando en exclusiva para nuestros amigos de [Habitissimo](https://www.habitissimo.es/) un proceso de selección para encontrar LA PIEZA QUE FALTA EN EL PUZZLE: un **DESARROLLADOR JR Android** para seguir haciendo crecer un proyecto que busca hacer mejores las casas de la gente ¡de toda la gente! No solo han creado un producto, sino una comunidad entera. Una comunidad de profesionales de arquitectura e interiorismo 🏡
 
-Pero si eres Master y llevas años pegandote con el código, [también te buscan](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4)) ;)
+Pero si eres **senior** y llevas años pegándote con el código, [también te buscan](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4)) ;)
 
-Habitissimo es la **plataforma online líder en el Sur de Europa y América Latina** que pone en contacto personas que quieren hacer una reforma o reparación con profesionales del sector. Cuenta con más 300.000 profesionales activos y **4 millones de personas han utilizado la plataforma** para solicitar algún servicio de reforma o reparación para su vivienda.
+Habitissimo es la **plataforma online líder en el Sur de Europa y América Latina** que pone en contacto personas que quieren hacer una reforma o reparación con profesionales del sector. Cuenta con más **300.000* profesionales activos y **4 millones de personas han utilizado ya la plataforma** para solicitar algún servicio de reforma o reparación para su vivienda.
 
-Pero esto ¿en qué se traduce? Un particular puede publicar una solicitud de presupuesto y recibir las propuestas de hasta cuatro profesionales que han sido validados por otros usuarios. Así, dan seguridad y rapidez al difícil momento de elegir a la persona que te ayude a convertir tu casa en el lugar que quieres que sea. ¡Quieren transformar nuestro mundo habitación a habitación! 
+Pero esto ¿en qué se traduce? Pues cualquier persona particular puede solicitar un presupuesto y recibir las propuestas de hasta cuatro profesionales que han sido **validados por otros usuarios**. Así, te dan seguridad y rapidez en el difícil momento de elegir a la persona que te ayude a convertir tu casa en tu hogar 🏘️ ¡Quieren transformar nuestro mundo habitación por habitación! 
 
 **Nosotros os acompañaremos durante el proceso** y nos aseguraremos de que sea lo más cómodo posible para vosotros.
 
 ## Qué harás
 
-Desarrollarás **aplicaciones móviles nativas usando Kotlin** y parte de tu código será compartido para iOS y Android. Todo con tus propios test unitarios y funcionales. Un lugar donde aprender las mejores prácticas.
+Desarrollarás **aplicaciones móviles nativas usando Kotlin** y parte de tu código será compartido para iOS y Android. Todo con tus propios test unitarios y funcionales. Un lugar donde aprender las mejores prácticas de programación.
 
 Trabajarás codo con codo con diseñadores, UX y compañeros de producto para que la aplicación de a los usuarios la mejor experiencia posible :)
 
@@ -21,9 +21,9 @@ Es el lugar adecuado para **desplegar todo tu potencial como programador y crece
 
 ### En 1 mes...
 
-Conocerás a todo el equipo. Empezando por las casi 40 personas del equipo técnico irás viendo todos los departamentos. Te sentirás totalmente integrado, participando desde el primer día en los Daily meetings.
+Conocerás a todo el equipo. Empezando por las casi 40 personas del equipo técnico, irás viendo todos los departamentos. Te sentirás totalmente integrado, participando desde el primer día en los _daily meetings_.
 
-Te configurarás tu Linux con tu entorno de desarrollo y empezarás a leer código del equipo y desarrollarás tu primera feature. 
+Configurarás Linux con tu entorno de desarrollo, empezarás a leer código del equipo y desarrollarás tu primera funcionalidad. 
 
 3, 2, 1... Empieza la toma de contacto con su arquitectura multiplataforma “cleanissimo” diseñada para compartir código entre iOS y Android.
 
@@ -31,30 +31,29 @@ Te configurarás tu Linux con tu entorno de desarrollo y empezarás a leer códi
 
 Ya estarás colaborando en los cambios en la arquitectura de la aplicación y gestionando pequeños desarrollos de forma autónoma.
 
-Además, estarás completamente inmerso en el **refinamiento de nuevas features**, aportando tus ideas para los futuros desarrollos. Tu opinión cuenta, ya habrás participado en una reunión para conocer los avances de todos los equipos.
+Además, estarás completamente inmerso en el **refinamiento de nuevas funcionalidades**, aportando tus ideas para los futuros desarrollos. Tu opinión cuenta, ya habrás participado en alguna reunión para conocer los avances de todos los equipos.
 
-A estas alturas, habrás vivido una de las 4 fiestas que celebran al año ¡habrás disfrutado como un enano/a!
-
+A estas alturas, habrás vivido una de las 4 fiestas que celebran al año ¡habrás disfrutado como un/a enano/a!
 
 ### En 6 meses...
 
-Serás mucho mas autónomo/a porque habrás ido creciendo con el equipo y conocerás a la perfección las dos aplicaciones. **Habrás participado en varios deploys** y tendrás algún side-project hecho en los tiempos de hack-day, incluso puede que alguno que este en producción :)
+Serás mucho más autónomo/a porque habrás ido creciendo con el equipo y conocerás a la perfección las dos aplicaciones. **Habrás participado en varios deploys** y tendrás algún _side-project_ hecho en los tiempos de _hack-day_, incluso puede que alguno que esté en producción :)
 
 ![Manitas](https://github.com/getmanfred/offers/blob/master/images/habitissimoJR.gif)
 
 ## Cómo lo harás
 
-Trabajarás aprendiendo de un equipo técnico de casi 40 personas que pondrán a tu disposición todo lo que necesitas, **un sobremensa con Linux, dos monitores, teclado mecánico y un disco duro SSD**, ¡como está mandado!
+Trabajarás aprendiendo de un equipo técnico de casi 40 personas que pondrán a tu disposición todo lo que necesitas, **un sobremesa con Linux, dos monitores, teclado mecánico y un disco duro SSD** ¡como está mandado!
 
-Creen que la mejor manera de trabajar es en un marco Agile. **Trabajan con Scrum**, hacen Sprints de 2 semanas y Retros para ser cada día mejores y mejorar los procesos. 
+Creen que la mejor manera de trabajar es en un entorno ágil. **Trabajan con Scrum**, hacen _sprints_ de 2 semanas y _retros_ para ser cada día mejores y mejorar los procesos. 
 
-Son un equipo de desarrolladores que aman el código dentro y fuera del trabajo, y que dedican un día al mes a sus proyectos personales dentro de Habitissimo porque disfrutan lo que hacen. 
+Son un equipo de desarrolladores que aman el código dentro y fuera del trabajo, y que dedican **un día al mes a sus proyectos personales** dentro de Habitissimo porque disfrutan lo que hacen. 
 
-Podrás aprender, pero no solo de tus compañeros. Tendrás **4 días al año a tu disposición para acudir a eventos**, conferencias y cursos y 1000 eurazos para gastar en formación porque la valoran tanto como tú.
+Podrás aprender, pero no solo de tus compañeros. Tendrás **4 días al año a tu disposición para acudir a eventos**, conferencias y cursos; y 1000 eurazos para gastar en formación, porque la valoran tanto como tú.
 
 ## Con quién lo harías
 
-[Jordi Llull](https://www.linkedin.com/in/jordillull/) (CTO): ha visto crecer Habitissimo desde que gateaba, pasó una temporada por Facebook, y se volvió a la isla de nuevo. En su tiempo libre juega a Ultimate Frisbee, si compartes hobbies ¡es tu hombre!
+[Jordi Llull](https://www.linkedin.com/in/jordillull/) (CTO): ha visto crecer Habitissimo desde que gateaba, pasó una temporada en Facebook, y se volvió a la isla de nuevo. En su tiempo libre juega a _Ultimate Frisbee_, si compartes hobbies ¡es tu hombre!
 
 [Eduard Bosch](https://www.linkedin.com/in/eduardboschbertran/) (Team Leader Apps): Después de fundar dos startups en Barcelona, se unió al equipo buscando un proyecto motivador en el que seguir evolucionando. Dejó atrás el estrés de una ciudad grande y Mallorca le ha dado un lugar perfecto para su pasión, la escalada.
 
@@ -62,13 +61,13 @@ Podrás aprender, pero no solo de tus compañeros. Tendrás **4 días al año a 
 
 [Joan Font](https://www.linkedin.com/in/joanfoont/) (Backend Developer): Si oyes hablar de un veterano, es él. Lleva 5 años en Habitissimo. Ha pasado por casi todos los equipos de desarrollo de Habitissimo. Ha trabajado tanto en desarrollo como en DevOps. Su pasión es la música, toca la guitarra y el piano, pero querría tocar muchos más instrumentos.
 
-Karla (Product Owner / UX): Después de estar 7 años en Barcelona como UX tanto en agencia como en Producto volvió a su querida Roquita, ¿volvería por el pa amb oli?. En su tiempo libre hace dibujitos y Crossfit.
+Karla (Product Owner / UX): Después de estar 7 años en Barcelona como UX tanto en agencia como en producto, volvió a su querida "roquita", ¿volvería por el pa amb oli?. En su tiempo libre hace dibujitos y Crossfit.
 
 [![Oficinas Habitissimo](https://github.com/getmanfred/offers/blob/master/images/habitissimo-video.jpeg)](https://www.youtube.com/watch?v=5GycL8s8LeQ)
 
 ## Cuándo lo harás
 
-En Habitissimo les gusta la gente feliz, tienen **jornada intensiva y horario flexible**, podrás entrar entre las 8 y las 9, depende de lo madrugador que seas. Eso sí, el día de tu cumpleaños estarás en tu casa o en la playa, porque además de los 24 días de vacaciones, tienen libre el 24 y el 31 de diciembre y el día de tu cumpleaños.
+En Habitissimo les gusta la gente feliz, tienen **jornada intensiva y horario flexible**, podrás entrar entre las 8 y las 9, depende de lo madrugador que seas. Eso sí, el día de tu cumpleaños estarás en tu casa o en la playa, porque además de los 24 días de vacaciones, tienen libre el 24, el 31 de diciembre y el día de tu cumpleaños.
 
 ## Dónde lo harás
 
@@ -95,7 +94,6 @@ Suma puntos _hasta el infinito y más allá_
 * Experiencia con **patrones de diseño y arquitecturas** (MVC, MVVM, Clean Architecture).
 * Haber liberado algún proyecto (GitHub) o tener contribuciones a otros proyectos de software libre.
 
-
 ## Qué ofrecen
 
 * **Salario entre 24 y 29K** euros brutos anuales.
@@ -105,8 +103,8 @@ Suma puntos _hasta el infinito y más allá_
 * Jornada intensiva con entrada flexible de  8.00h a 9.00h.
 * **1000 euros al año para gastar en formación con 4 días a tu disposición** para acudir a eventos, conferencias o cursos. ¡WOW!
 * Un día al mes para dedicar a tus proyectos personales.
-* Equipo de Alta gama:  Ordenador con Linux, dos monitores, teclado mecánico y disco duro SSD.
-* Salas de relax con máquinas de vending, futbolín, ping-pong y Xbox.. ¡entre otras cosas! 
+* Equipo de alta gama: ordenador con Linux, dos monitores, teclado mecánico y disco duro SSD.
+* Salas de relax con máquinas de vending, futbolín, ping-pong, Xbox... ¡entre otras cosas! 
 * Fruta y frutos secos a tu disposición.
 * Disfrutar en sus 4 fiestas anuales.
 
