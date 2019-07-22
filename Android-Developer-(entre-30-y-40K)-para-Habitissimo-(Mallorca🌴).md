@@ -83,7 +83,8 @@ Una vez en la oficina, tendrás máquinas de vending, [fruta y frutos secos grat
 
 ## Qué piden
 
-* Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
+Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
+
 * **Tres años de experiencia** en desarrollo de aplicaciones Android en Kotlin y/o Java.
 * Experiencia usando Git u otro sistema de control de versiones.
 * Experiencia con **patrones de diseño y arquitecturas** (MVC, MVVM, Clean Architecture).
