@@ -29,6 +29,7 @@ En clarity.ai, los límites a tu desarrollo profesional, solo los pones tú.
 *   Además de un amplio conocimiento del trabajo con infraestructura clásica, que se da por sentado, la persona que se una a Clarity tendrá sólidos conocimientos en Integración y Distribución Continua (CI/CD).
 *   Experiencia trabajando con servicios Cloud (Especialmente AWS) es algo a tener muy en cuenta.
 *   Además de lo anterior, nos encantaría que tuvieras conocimientos muy sólidos en conceptos como IAC, Configuration Management, Monitorización así como observabilidad y Plataformas de Datos.
+*   Nivel alto de inglés hablado y escrito, es el idioma estándar de Clarity.
 
 ## En 1 mes...
 
