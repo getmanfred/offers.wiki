@@ -44,9 +44,6 @@ Serás un experto en el sistema, empezarás a ver la luz al final del túnel y l
 
 Trabajarás **mano a mano con tu compañera y el cliente (product owner)**. Sin olvidar que el resto de equipo de Oneclick está siempre ahí. Tendréis que escribir **historias de usuarios que de verdad aporten valor, y mejorar el proceso en cada sprint**. Serás un miembro más de una familia repartida desde Córdoba hasta el País Vasco y desde España hasta Argentina :)
 
-En Oneclick son **remote first**, y eso se nota en su forma de trabajar.
-
-
 ## Con quién lo harías
 
 *  **Alfredo Horna (CEO)** – Alfredo fundó Oneclick hace ya más de 18 años, y con esa experiencia en educación y su capacidad diseñando productos digitales está llevando Oneclick cada vez más lejos.
@@ -64,16 +61,20 @@ En Oneclick trabajan con horario flexible, así que **serás tú quien gestiones
 
 ## Dónde lo harás
 
-Puedes elegir si trabajar en remoto, o desde sus oficinas en Madrid, cerca de Cardenal Herrera Oria, aunque parte de su equipo está repartido por varias provincias de España y Argentina.
+Puedes elegir si trabajar en remoto, o desde sus oficinas en Madrid, cerca de Cardenal Herrera Oria, aunque parte de su equipo está repartido por varias provincias de España y Argentina. 
+
+Aunque para este puesto necesitan a una persona que esté **en la comunidad de MADRID**, para que pueda visitar al cliente en cualquier momento.
 
 ## Qué piden
 
 La lista de deseos es:
 
 *   Experiencia equivalente a 3 o más años con PHP
-*   Experiencia equivalente a 2 o más años con Drupal 8 
+*   Experiencia equivalente a 2 o más años con Drupal 8
+*   Experiencia también en frontend (Javascript) y que sepas maquetar lo que hagan los diseñadores
 *   Frameworks MVC (Deseable Symfony)
 *   Creyente de las metodologías ágiles
+*   Experiencia con integraciones de terceros (APIs, SOAP) en entornos reales
 *   Estar acostumbrado a usar repositorios de control de versiones (Github)
 *   Escribir código ‘elegante’. Alguien puede intentar modificar tu código en unos meses y debería entenderlo sin preguntarte :)
 
