@@ -71,7 +71,7 @@ La lista de deseos es:
 
 *   Experiencia equivalente a 3 o más años con PHP
 *   Experiencia equivalente a 2 o más años con Drupal 8
-*   Experiencia también en frontend (Javascript) y que sepas maquetar lo que hagan los diseñadores
+*   Experiencia en frontend (Javascript) y que sepas maquetar lo que hagan los diseñadores
 *   Frameworks MVC (Deseable Symfony)
 *   Creyente de las metodologías ágiles
 *   Experiencia con integraciones de terceros (APIs, SOAP) en entornos reales
