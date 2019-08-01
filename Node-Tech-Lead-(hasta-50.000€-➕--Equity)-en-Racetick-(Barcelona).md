@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Racetick ya tiene a su Tech Lead :)
+
+***
+
 Estamos gestionando para nuestros amigos de [Racetick](https://racetick.com) un proceso de selección para un Tech Lead que lidere la creación y crecimiento del equipo de tecnología y que dirija el desarrollo de una herramienta que revolucionará el mundo de los eventos deportivos.
 
 **Racetick es el buscador y calendario de pruebas deportivas más completo del mercado**. Más de 50.000 deportistas ya han usado su plataforma para competir en  Running, Trail Run, Cicloturismo, MTB, Triatlón o Natación, y ampliar sus límites físicos y mentales. 
