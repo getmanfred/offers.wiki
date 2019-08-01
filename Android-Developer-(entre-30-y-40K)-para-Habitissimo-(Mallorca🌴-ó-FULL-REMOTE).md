@@ -100,6 +100,7 @@ Suma puntos _hasta el infinito y más allá_
 
 * **Salario entre 30 y 40K** euros brutos anuales.
 * Contrato indefinido.
+* Posibilidad de **FULL REMOTE**
 * Descuento en el seguro médico, también para la pareja y la familia.
 * 24 días de vacaciones + tu cumpleaños + 24 y 31 de diciembre.
 * Jornada intensiva con entrada flexible de  8.00h a 9.00h.
