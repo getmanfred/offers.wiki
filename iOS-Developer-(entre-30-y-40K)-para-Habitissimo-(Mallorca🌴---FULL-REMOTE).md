@@ -1,6 +1,6 @@
 Estamos gestionando en exclusiva para nuestros amigos de [Habitissimo](https://www.habitissimo.es/) un proceso de selección para encontrar LA PIEZA QUE FALTA EN EL PUZZLE: un **DESARROLLADOR iOS** para seguir haciendo crecer un proyecto que busca hacer mejores las casas de la gente, ¡de toda la gente! No han creado solo un producto sino una comunidad. Una comunidad de profesionales y personas que quieren mejorar sus casas. 
 
-Pero si eres amante de Android no sufras, [también buscan esa pieza](https://github.com/getmanfred/offers/wiki/Android-Developer-%28entre-30-y-40K%29-para-Habitissimo-%28Mallorca%F0%9F%8C%B4%29/_edit) ;)
+Pero si eres amante de Android no sufras, [también buscan esa pieza](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4-%C3%B3-FULL-REMOTE)) ;)
 
 Habitissimo es la **plataforma online líder en el Sur de Europa y América Latina** que pone en contacto personas que quieren hacer una reforma o reparación con profesionales del sector. Cuenta con más 300.000 profesionales activos y **4 millones de personas han utilizado la plataforma** para solicitar algún servicio de reforma o reparación para su vivienda.
 
