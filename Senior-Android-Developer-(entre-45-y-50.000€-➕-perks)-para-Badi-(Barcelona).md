@@ -128,3 +128,5 @@ En Badi son conscientes de que construir un equipo técnico de primer orden es m
 ## ¿Cómo aplico?
 
 Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, **indica en tu "Dream Job" que aplicas para el puesto de Senior Android Developer en Badi** ¡Graciñas!
+
+Este proceso lo están gestionando [Yago](https://www.getmanfred.com/blog/presentacion-manfred-yago-cousino/) y [Jose](https://www.getmanfred.com/blog/jose-el-fichaje-del-mercado-de-verano/), así que no dudes en contactar con ellos si tienes cualquier pregunta sobre el mismo.
