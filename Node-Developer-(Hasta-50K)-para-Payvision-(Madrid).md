@@ -48,3 +48,5 @@ Si tienes interés o experiencia con arquitecturas distribuidas y escalables, pu
 ## ¿Cómo aplico?
 
 Si ya eres manfredita, péganos un toque. Si aún no lo eres, puedes convertirte en _un@ di noi_ simplemente rellenando [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de  NodeJS Developer Payvision** ¡Graciñas!
+
+Este proceso esta gestionado por [Marina](https://twitter.com/MinaMRP) y [David](https://twitter.com/david_bonilla), así que, si tienes cualquier pregunta, no dudes en contactarles :)
