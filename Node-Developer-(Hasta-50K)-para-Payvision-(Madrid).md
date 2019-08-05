@@ -24,7 +24,7 @@ Por cierto, el _core_ de negocio está desarrollado en .NET, pero no están busc
 
 En [el Polígono de las Mercedes](https://www.google.es/maps/place/Payvision+Spain+S+L/@40.4491928,-3.5825677,17z/data=!3m1!4b1!4m5!3m4!1s0xd4230290c20a08d:0x1135068e5b723520!8m2!3d40.4491887!4d-3.580379), al este de Madrid.
 
-Si te pilla bien, BIEN, y si no te pilla tan bien... _non ti preocupare_: el killer combo de horario flexible + plaza de garaje o abono transporte pagados por la empresa te facilitará enormemente llegar y salir del trabajo. Ah, y recuerda que podrás trabajar hasta dos días a la semana desde casa.
+Si te pilla bien, BIEN, y si no te pilla tan bien... _non ti preocupare_: el killer combo de **horario flexible + plaza de garaje o abono transporte pagados por la empresa** te facilitará enormemente llegar y salir del trabajo. Ah, y recuerda que podrás trabajar hasta dos días a la semana desde casa.
 
 
 ## Qué piden
