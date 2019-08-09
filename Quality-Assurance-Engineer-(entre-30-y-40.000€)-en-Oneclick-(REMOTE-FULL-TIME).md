@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Oneclick ya tiene su QA Engineer :)
+
+***
+
 ## Introducción
 
 Estamos buscando un/a **Software Quality Assurance Engineer** para nuestros amigos de Oneclick.
