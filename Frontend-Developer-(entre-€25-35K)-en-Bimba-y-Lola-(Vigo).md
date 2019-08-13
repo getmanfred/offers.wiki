@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Bimba y Lola ya tiene su Frontend Developer :)
+
+***
+
 El panorama tecnológico gallego está en auge, y cada vez tenemos más amigos allí que cuentan con nosotros para hacer crecer sus equipos. Ya sabéis que estamos enamorados de Galicia, y que una empresa como **[Bimba y Lola](https://www.bimbaylola.com/es_es/)** confíe en nosotros para buscar **a un/a nuevo/a frontend developer** para su departamento de **Digital** NOS LLENA DE ORGULLO Y SATISFACCIÓN.
 
 
