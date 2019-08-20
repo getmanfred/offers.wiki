@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de [Clarity.ai](https://clarity.ai/) un proceso de selección para encontrar un/a SENIOR SYSTEMS ENGINEER: Alguien con experiencia la filosofía de trabajo DevOps y las metodologías SRE
+Estamos gestionando en exclusiva para nuestros amigos de [Clarity.ai](https://clarity.ai/) un proceso de selección para encontrar un/a SENIOR SYSTEMS ENGINEER: alguien con experiencia con la filosofía de trabajo DevOps y las metodologías SRE
 
 Clarity.ai es una empresa constituida en USA, pero con el 90% del equipo radicado en España, cuyo objetivo es hacer que el impacto social se tenga en cuenta en los Mercados financieros. Defienden que **el capitalismo** **está roto** y ¿se os ocurre una mejor forma de arreglarlo que con datos y tecnología? Pues los valientes camaradas de Clarity quieren corregir sus deficiencias a través de la tecnología (y no, no son de Bilbao).
 
@@ -11,47 +11,32 @@ Si os interesa el puesto, nosotros **os acompañaremos durante todo el proceso**
 
 Siendo uno más dentro del equipo de SRE, tu día a día se basará en construir y mantener infraestructuras distribuidas en las que los equipos puedan confiar. Tendrás un reto real transformando la arquitectura híbrida con la que actualmente trabajan en Clarity compuesta por un monolito y algunos microservicios a algo mucho más cercano a los microservicios puros.
 
-En este momento manejan un stack compuesto por Java, Node.js (VUE) y bastante Python con MongoDB como sistema de almacenamiento principal y además están buscando añadir Redshift en la receta.
+En este momento manejan un stack compuesto por Java, Node.js (VUE) y bastante Python con MongoDB como sistema de almacenamiento principal y además están buscando añadir Redshift en la receta. Por supuesto no tienes que haber trabajado con todos estos lenguajes, esto es información :) 
 
-Emplean Docker en local y Kubernetes para los ecosistemas de producción y test. Gitlab está pluriempleado como repositorio de código, Sistema base CI/CD, sistema de revisión de código, documentación y gestor de tareas para. Además, utilizan Prometheus para la monitorización.
+Emplean Docker en local y Kubernetes para los ecosistemas de producción y test. Además, Gitlab está pluriempleado como repositorio de código, sistema base CI/CD, sistema de revisión de código, documentación y gestor de ciertas tareas. Por último, la monitorización corre a cargo de Prometheus.
 
-Lo harás mediante integración continua y Deployment Pipelines, algo que conoces de sobra desde hace tiempo
-En clarity.ai, los límites a tu desarrollo profesional, solo los pones tú.
+Clarity es una empresa de producto, y como tal, cuidan su forma de trabajar al detalle por ello trabajan com Integración Continua y Deployment Pipelines. En cualquier caso **una máxima en Clarity es que los límites a tu desarrollo profesional solo los pones tú.**
 
-![](https://github.com/getmanfred/offers/blob/master/images/Gif%20no%20limit.gif)
-
-## Para ello buscamos:
-
-*   A alguien empático y simpático, que aunque suene a topicazo, es muy relevante teniendo en cuenta que la posición implica tratar con personas y ayudar a resolver problemas.
-*   Además de un amplio conocimiento del trabajo con infraestructura clásica, que se da por sentado, la persona que se una a Clarity tendrá sólidos conocimientos en Integración y Distribución Continua (CI/CD).
-*   Experiencia trabajando con servicios Cloud (Especialmente AWS) es algo a tener muy en cuenta.
-*   Además de lo anterior, nos encantaría que tuvieras conocimientos muy sólidos en conceptos como IAC, Configuration Management, Monitorización así como observabilidad y Plataformas de Datos.
-*   Nivel alto de inglés hablado y escrito, es el idioma estándar de Clarity.
+![Clarity GIF](https://github.com/getmanfred/offers/blob/master/images/Gif%20no%20limit.gif)
 
 ## En 1 mes...
 
 Después del primer mes ya sabrás cómo está todo montado, te habrás empapado de su cultura y su visión, te habrás reunido con todos los equipos y sabrás qué es lo que hacen tus compañeros y qué necesitan.
 
-Empezarás a navegar por el código actual y ya deberías tener muy claro todas las piezas de las que se compone nuestro puzzle. Todavía no conocerás todo en profundidad, pero ya habrás empezado a familiarizarte con alguna de las componentes más importantes
+Empezarás a navegar por el código actual y ya deberías tener muy claro todas las piezas de las que se compone su puzzle. Habrás participado en varias Grooming Sessions y en al menos una Retro, donde se intentan analizar los aspectos a mejorar continuamente. Por otro lado, habrás empezado a aportar un valor diferencial al producto mediante cambios en la plataforma que realizarás junto con el resto del equipo.
 
-Habrás participado en varias Grooming Sessions y en al menos una Retro, donde intentamos analizar los aspectos a mejorar continuamente.
-
-Habrás empezado a aportar un valor diferencial al producto mediante cambios en la plataforma que realizarás junto con el resto del equipo.
-
-Te habrás ido a comer algún jueves con tus compañeros y habrás asistido a un _Tech Thursday_, el evento interno que Clarity celebra una vez al mes, para compartir conocimiento.
+Por supuesto, te habrás ido a comer algún jueves con tus compañeros y habrás asistido a un _Tech Thursday_, el evento interno que Clarity celebra una vez al mes, para compartir conocimiento.
 
 
 ## En 3 meses...
 
-Ya deberías dominar al menos 1 de las áreas principales del sistema, y posiblemente ya te hayas tomado contacto con alguna otra, ese será tu siguiente reto, dominar en los siguientes 3 meses otra pieza importante de nuestro core. 
+Ya deberías dominar al menos 1 de las áreas principales del sistema, y posiblemente ya hayas tomado contacto con alguna otra. Ese será tu siguiente reto, dominar otra pieza importante del core. 
 
-En Clarity esperan que hayas pulido algún que otro proceso automático y con tu aporte y conocimiento hayas ido mejorando todas aquellas partes del código que no hemos sabido hacer mejor hasta ahora. Habrás participado activamente en algún proceso de release.
+En Clarity esperan que hayas pulido algún que otro proceso automático y con tu aporte y conocimiento hayas ido mejorando todas aquellas partes del código que se pueden mejorar. Habrás participado activamente en algún proceso de release.
 
-Por supuesto, que ayudes al equipo a mejorar en calidad del producto y una mayor cobertura de test, tanto unitarios como funcionales
+El equipo es lo primero, por lo que **ayudar a tus compañeros a mejorar en calidad del producto y una mayor cobertura de test, tanto unitarios como funcionales, será un hito importante en tu adaptación**.
 
-Para entonces ya habrás tenido ocasión de ayudar a un buen número de tus compañeros, incluso completando procesos de on-boarding
-
-Habrás disfrutado de tu primer viaje con el equipo y habrás tenido la oportunidad de dar una charla en un _Tech Thursday_.
+Tres meses son mucho tiempo en ciertos proyectos y ya habrás disfrutado de tu primer viaje con el equipo y habrás tenido la oportunidad, si quieres, de dar una charla en un _Tech Thursday_.
 
 
 ## En 6 meses...
@@ -70,15 +55,15 @@ Trabajarás en el equipo de SRE, mano a mano con todo el equipo de **tech** y **
 
 ## Con quién lo harás
 
-*   **[Javier Juarez (DevOps Lead)](https://www.linkedin.com/in/javierjuarez/)**: Será tu responsable directo, una de las incorporaciones que les está ayudando a construir toda la infraestructura necesaria para llevar Clarity.ai al siguiente nivel.
+*   **[Javier Juarez (DevOps Lead)](https://www.linkedin.com/in/javierjuarez/)**: será tu responsable directo, una de las incorporaciones que les está ayudando a construir toda la infraestructura necesaria para llevar Clarity.ai al siguiente nivel.
 *   **[Joaquín Díez (VP of Engineering)](https://www.linkedin.com/in/joaquindiez/)**: es el VP de ingeniería. Últimamente no tira muchas líneas de código y está que se sube por las paredes. Le toca estar entre producto, research y tecnología, y se pasa el día de reuniones y entrevistas.
-*   **[Antonio Molins (Chief Data Science)](https://www.linkedin.com/in/amolins/)**: es la persona que más está empujando para tener una arquitectura de datos _como Dios manda_. Profesionalmente ¡**es una auténtica máquina**! Una de las figuras más respetadas de la empresa, y con un equipo increíble a su cargo.
+*   **[Antonio Molins (Chief Data Science)](https://www.linkedin.com/in/amolins/)**: es la persona que más está empujando para tener una arquitectura de datos _como Dios manda_. ¡**Es una auténtica máquina**! Una de las figuras más respetadas de la empresa y con un equipo increíble a su cargo.
 *   **[Álvaro Tanarro (Frontend Lead):](https://www.linkedin.com/in/atanarro/)** el líder del equipo de front-end, una de las personas que se aventuró hace un año a este reto y que está liderando con éxito el desarrollo del frontal usando VueJs.
 *   **[Jose Ignacio Dominguez (BackEnd)](https://www.linkedin.com/in/joseignaciodominguez/)**: Jose Ignacio comanda las huestes de _Javeros Backenders_, y es el responsable de que sus APIs funcionen como un reloj suizo.
 
 El equipo está compuesto por 50 personas en total, repartidos en perfiles de front-end, back-end, infraestructura, producto, _data science_ y _research_, y todos ellos con ganas de cambiar el mundo.
 
-Para finales de este 2019 se prevé que en Clarity haya unas 80 personas, por lo que la perspectiva de crecimiento y el plan de carrera de quien entre ahora son brutales. 
+Para finales de este 2019 se prevé que en Clarity haya unas 80 personas, por lo que **la perspectiva de crecimiento y el plan de carrera de quien entre ahora son brutales.**
 
 ![Team](https://github.com/getmanfred/offers/blob/master/images/clarity%20equipo.png)
 
@@ -96,11 +81,10 @@ Se encuentran en la planta 6 de Eloy Gonzalo 27, en pleno Barrio de **Chamberí*
 
 Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la semana, **desayuno gratis, yoga los miércoles y barra libre de cerveza los jueves.** Además, hacen desayunos grupales, y si quieres, podrás comer en la cocina con tus compañeros. Y si no fuera suficiente, puedes ir a jugar al **ping-pong** a la tercera planta, o al **futbolín** en la segunda.
 
-
 ## Qué piden
 
-*   Que tengas un graduado en ciencias de la computación, telecomunicaciones, matemáticas, física o similar
-*   Mínimo de 3 años de experiencia en Construcción y mantenimiento de infraestructuras distribuidas
+*   Graduado en ciencias de la computación, telecomunicaciones, matemáticas, física o similar
+*   Experiencia equivalente a 3 años de experiencia en Construcción y mantenimiento de infraestructuras distribuidas
 *   Sólidos conocimientos en IAC y CI/CD
 *   Fuerte en Configuration Management
 *   Sólidos principios de Monitoring & Observability
