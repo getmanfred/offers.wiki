@@ -1,7 +1,3 @@
-> PROCESO FINALIZADO CON ÉXITO. Nc43 ya tiene a su iOS Developer :)
-
-***
-
 Estamos ayudando a nuestros amigos de **nc43|tech** a encontrar **un/a Desarrollador/a iOS Senior**. Alguien con tiros pegaos en el mundo _mobile_ y preparado para comenzar nuevos proyectos desde cero.
 
 **nc43|tech** es una empresa madrileña enfocada en el desarrollo tecnológico de startups, filial de la _venture builder_ **NextChance**. Ya han lanzado varios productos digitales como [TheMotion](https://www.themotion.com/), [TherapyChat](https://therapychat.com/es-es/), [Boompi](http://www.boompi.com/) o [Buyviu](https://buyviu.com/). 
@@ -64,7 +60,7 @@ El micro-management lo dejan para ti 😄 En **nc43|tech** les gusta la auto-org
 
 ## Cuándo lo harás
 
-En **nc43|tech** trabajan la flexibilidad de horarios, asi que, si necesitas trabajar en remoto algún día, solo tienes que comunicarlo al equipo. El horario "oficial" suele ser de 9 a 18h, pero hay un par de cosas que comentar ;)
+En **nc43|tech** trabajan la flexibilidad de horarios, así que, si necesitas trabajar en remoto algún día, solo tienes que comunicarlo al equipo. El horario "oficial" suele ser de 9 a 18h, pero hay un par de cosas que comentar ;)
 
 * A las 10:00, justo después del desayuno, se celebran las _standup meetings_, así que toca soltar el móvil, tener preparado el “qué decir” y poner atención al resto del equipo. 
 * Los viernes a las 14:00 el equipo estará camino de sus hogares, excepto que se hayan puesto de acuerdo para tomar algo todos juntos.
@@ -77,7 +73,7 @@ Si a estas alturas ya te has preguntado de dónde viene el nombre de la compañ�
 
 ## Qué piden
 
-**nc43|tech** nos han pasado su lista de para los Reyes Magos:
+**nc43|tech** nos han pasado su lista de para los Reyes Magos, como toda oferta manfredita, no te cortes en escribirnos si crees que encajas en la posición pero no cumples por el libro algún requisito. Estaremos encantados de conocerte y de resolver tus dudas:
 
 * Experiencia en Objective-C/Swift y Cocoa Touch Frameworks
 * Conocimiento sobre los principales patrones de diseño usados en Cocoa Touch
@@ -85,7 +81,7 @@ Si a estas alturas ya te has preguntado de dónde viene el nombre de la compañ�
 * Habilidad para desarrollar test unitarios y de UI sobre tu código
 * Experiencia con estructuras de datos, concurrencia y escribir código óptimo
 * Deseable experiencia con marketplaces o productos similares
-* Deseable tener una cuenta en github con proyectos chulos
+* Deseable tener una cuenta en GitHub con proyectos chulos
 * Deseable tener al menos una app publicada en la App Store o un proyecto en el que trabajes y puedas contarles
 
 A nivel personal
