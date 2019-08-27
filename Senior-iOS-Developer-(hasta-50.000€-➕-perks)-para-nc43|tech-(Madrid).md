@@ -40,7 +40,7 @@ Tu día comenzará con un desayuno junto al equipo. Antes de su reunión diaria 
 
 En **nc43|tech** el feedback fluye entre compañeros y se predica el apoyo entre los mismos. Las decisiones tecnológicas se toman en consenso, sin importar la seniority o la antigüedad, al más puro estilo "Sons Of Anarchy”. Cada miembro, un voto.
 
-Trabajarás mano a mano con Ricardo -el CTO- y Xavi, Javi y Sergio, el resto del equipo de _mobile_. También ayudarás a Laura, la diseñadora, a redondear su trabajo. Hay una gran relación personal entre todos ellos y mucho respeto profesional por las decisiones que toma cada uno en su área. 
+Trabajarás mano a mano con Ricardo -el CTO- y Xavi, Javi y Sergio, el resto del equipo de _mobile_. También ayudarás a Violeta Cejas, la diseñadora, a redondear su trabajo. Hay una gran relación personal entre todos ellos y mucho respeto profesional por las decisiones que toma cada uno en su área. 
 
 El micro-management lo dejan para ti 😄 En **nc43|tech** les gusta la auto-organización y se preocupan de velar por ella.
 
