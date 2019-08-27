@@ -20,7 +20,7 @@ Glampinghub tiene varias **verticales**, y dependiendo de las necesidades de los
 
 **Internacionalización**: el crecimiento lleva consigo muchos retos, y uno es la internacionalización y localización. En Glamping Hub no sólo **se habla inglés, también español, portugués, francés**… Así que toca adaptarse a diferentes idiomas, regiones y componentes específicos de la aplicación.
 
-**Mantenimiento**: el crecimiento no siempre tiene que estar reñido con la estabilidad de la aplicación, propondrás mejoras, solucionarás los problemas de los usuarios y serás el guardián de nuestro bien más preciado, nuestra web ⚔️
+**Mantenimiento**: el crecimiento no siempre tiene que estar reñido con la estabilidad de la aplicación, propondrás mejoras, solucionarás los problemas de los usuarios y serás el guardián de su bien más preciado, su web ⚔️
 
 **CR (confirmation rate)**: la parte privada (para guests y hosts) es la que soporta la mayor parte de la lógica de negocio, y las mejoras ahí tienen un gran impacto. Por eso, el CR tiene su propio vertical, y nos avisan desde Glamping Hub NO APTO PARA CARDIACOS 💔
 
