@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Passporter ya tiene su Desarrollador :)
+
+***
+
 ¿Quién no ha abierto alguna vez Instagram, Facebook o Twitter y ha visto una foto de ese lugar fantástico al que le gustaría teletransportarse?
 
 Desde Manfred estamos gestionando en exclusiva una posición de backend developer para **una compañía que hace esto posible.**
