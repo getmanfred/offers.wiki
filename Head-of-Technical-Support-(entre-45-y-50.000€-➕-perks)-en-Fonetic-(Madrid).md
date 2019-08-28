@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO :)
+
+***
+
 ¿Quieres unirte a una empresa que está implantando tecnología española TOP alrededor del mundo? El equipo de [Fonetic](https://www.fonetic.com) ha conseguido montar un cohete apoyado en dos sectores, el fintech y las tecnologías relacionadas con análisis de texto y voz. Una empresa que además de su base en Madrid ya tiene sedes en Londres y Nueva York, necesita a un Responsable de Soporte que no solo gestione el departamento, sino que lidere con el ejemplo, que maneje con comodidad herramientas relacionadas y además entienda el sector. Fácil ¿no?
 
 **Uno de los mayores logros de Fonetic es crear una plataforma que ayude a las instituciones bancarias y a los reguladores a prevenir y descubrir el fraude**, detectando potenciales anomalías en el mercado a partir del análisis de las gestiones de diferentes traders. Con esta base quieren seguir implementando más funcionalidades y seguir cuidando su producto estrella.
