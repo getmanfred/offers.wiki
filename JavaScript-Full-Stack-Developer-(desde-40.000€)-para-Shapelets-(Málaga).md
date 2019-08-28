@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO :)
+
+***
+
 Estamos gestionando para los amigochos de [Shapelets](https://shapelets.io/) un proceso de selección para encontrar un desarrollador full-stack que cree **soluciones a problemas de visualizaciones de datos, en un proyecto único y disruptivo.** El objetivo final es poder analizar series temporales que se usan en sectores que van desde el internet de las cosas, finanzas, salud o geología hasta el análisis deportivo. 
 
 Shapeletes fue constituida a principios de 2018 y está ubicada en la soleada Málaga. Con inversores yankis y ya habiendo currado en el backend de la plataforma durante todo un año, es el momento de dar sentido visual a los algoritmos y analíticas que se han implementado para dar salida a su plataforma. Ya han publicado, [Khiva](https://khiva.readthedocs.io/en/latest/), una librería open-source para analizar series temporales usando algoritmos eficientes. Y esto es solo el principio. _Sky is the limit!_
