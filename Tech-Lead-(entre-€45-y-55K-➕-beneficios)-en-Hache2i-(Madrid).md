@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Hache2i ya tiene su Tech Lead :)
+
+***
+
 ¿Cuántas veces has visto una empresa que le está yendo muy bien y pensaste: ¡cómo me gustaría haber estado desde el principio! Pues esta es tu oportunidad. 
 
 Las personas que forman [Hache2i](https://www.hache2i.es) tienen una visión clara; **llegar a ser una de las compañías que cambie la vida de las personas a través de la tecnología.**
