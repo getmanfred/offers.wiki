@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO :)
+
+***
+
 Estamos buscando en exclusiva un/a **Senior Python Developer** para nuestros amigos de [Glamping Hub](https://glampinghub.com/) ¡Sí! Habéis leído bien, **Glamping Hub** está ampliando su equipazo. La plataforma de reservas de alojamientos **únicos en la naturaleza**, los sitios con los que soñamos ir algún día, y siempre vemos en Instagram o fotos virales en Facebook. 
 
 ![alt_text](https://github.com/getmanfred/offers/blob/master/glampinghub.jpg "image_tooltip")
