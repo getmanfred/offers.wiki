@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO :)
+
+***
 Hace unos días publicábamos una oferta para un puesto de **[Senior Python Developer](https://github.com/getmanfred/offers/wiki/Senior-Python-Developer-(entre-%E2%82%AC27K-y-36.000%E2%82%AC)-para-Glamping-Hub-(Sevilla))**, y ahora, buscamos también a un/a **Junior Python Developer**. Nuestros amigos de **[Glamping Hub](https://glampinghub.com/)** no paran de crecer, y quieren, además de perfiles senior, gente que esté dispuesta a aprender y crecer profesionalmente. 
 
 Por si todavía no los conocéis, **[Glamping Hub](https://glampinghub.com/)** es LA plataforma de reservas de alojamientos **únicos en la naturaleza**, esos lugares que vemos en Instagram y Facebook, y nos gustaría visitar alguna vez.
