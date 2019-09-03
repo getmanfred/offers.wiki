@@ -8,9 +8,9 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-El proyecto principal es una **SPA hecha en Angular2+** que sirve a los clientes como panel de control, cuadro de estadísticas, gestor de facturación y editor de contenido de sus productos. Se trata de un proyecto que no para de crecer, y necesitan que el equipo crezca acorde.
+El back end está hecho en Node con Express que sirve de API gateway para las peticiones hacia las APIs internas ¿sabrías que end points habría que exponer?
 
-El otro proyecto que más atención requiere en back end está hecho en Node con Express que sirve de API gateway para las peticiones hacia las APIs internas ¿sabrías que end points habría que exponer?
+El producto es una **SPA hecha en Angular2+** que sirve a los clientes como panel de control, cuadro de estadísticas, gestor de facturación y editor de contenido de sus productos. Se trata de un proyecto que no para de crecer, y necesitan que el equipo crezca acorde.
 
 Además en QDQ media  se trabaja con arquitectura de microservicios, y es por eso que tienen MUCHÍSIMOS **microservicios muy especializados y para los que existe libertad para elegir los frameworks y tecnologías** que tu equipo y tú consideréis apropiados. 
 
@@ -32,7 +32,7 @@ Ya conocerás las interacciones con otros sistemas que tienen los proyectos de t
 
 Tendrás un portátil y dos monitores adicionales, porque TODOS sabemos que **con menos de tres pantallas no se puede trabajar**.
 
-Han estructurado su **stack de programación en torno a TypeScript/JavaScript y Python** aunque también tiene proyectos en Django, Flask, Sanic, AIOHTTP, Node, Express, Angular, Vue.js, etc. Por su puesto, los tests y la integración continua están en su ADN, levantan aplicaciones en Heroku y están empezando a utilizar Kubernetes, y para los sistemas de colas usan RabbitMQ.
+Han estructurado su **stack de programación en torno a TypeScript/JavaScript y Python**. Por supuesto, los tests y la integración continua están en su ADN, levantan aplicaciones en Heroku y están empezando a utilizar Kubernetes, y para los sistemas de colas usan RabbitMQ.
 
 Trabajan organizándose con Scrum, el código siempre es revisado por los compañeros, y en general, se basan en buenas prácticas ¡vamos equipo!
 
@@ -77,7 +77,7 @@ A nivel personal solo te piden que te guste el desarrollo web y se te note. Que 
 * **Jornada intensiva**
 * Seguro de vida
 * Paquete de beneficios flexible para uso en cheques de comida, abono de transporte, cheque guardería o seguro médico
-* Acceso a formación
+* Un **plan formativo súper completo** con mentorías y formaciones tanto internas, por parte de los tech leads, como externa a cargo de la empresa. El objetivo de QdQ es que crezcas constantemente como profesional.
 
 ## ¿Cómo aplico?
 Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de QDQ-NodeJS ¡Graciñas!
