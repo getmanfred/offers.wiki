@@ -13,7 +13,7 @@ Serás el responsable del área Front y trabajarás codo con codo con el Tech Le
 
 Parte del equipo técnico sigue externalizado y aunque la transición ya avanza a buen ritmo, podrás estar en contacto continuo con el actual diseñador y maquetador, que buscará una transición suave. Actualmente está en una agencia externa, pero en un futuro se integrará en la compañía.
 
-Serás el único desarrollador Front en un inicio, pero para el año que viene llegarán refuerzos en tu área. En Racetick no quieren desaprovechar la oportunidad que tienen y por ello **esperan que en 18 meses, la parte de tecnología pase a ser de 6-7 personas.**
+Serás el único desarrollador Front en un inicio, pero para el año que viene llegarán refuerzos en tu área. En Racetick no quieren desaprovechar la oportunidad que tienen y por ello **esperan que en 18 meses, la parte de tecnología cuenta con 6-7 personas.**
 
 Entre tus tareas principales deberás poder:
 
@@ -32,7 +32,7 @@ Estarás tirando tus primeras líneas de código y continuando el trabajo ya hec
 
 Ya estarás empezando a rodar, aportando ideas y tu visión sobre diferentes aspectos del producto. Conocerás el día a día de la empresa, sus dinámicas y su mercado.
 
-Te habrás hecho al coworking y a los diferentes equipos que lo conforman. La comunidad emprendedora es muy fuerte y podrás pedir ayuda a personas que se estarán convirtiendo en tus amigos.
+Te habrás hecho al coworking, si es que eliges trabajar desde Barcelona, y a los diferentes equipos que lo conforman. La comunidad emprendedora es muy fuerte y podrás pedir ayuda a personas que se estarán convirtiendo en tus amigos.
 
 
 ### En 6 meses...
@@ -70,6 +70,8 @@ La empresa está localizada en Barcelona Activa, actualmente en las oficinas de 
 
 Además, podrás contar con la red de mentores de **SeedRocket**, un grupo de emprendedores con muchos tiros pegados en el mundo de la tecnología y que están ahí para sus invertidas.
 
+También podrás trabajar desde tu casa o desde donde consideres. **En Racetick han abrazado la cultura del remoto y tú podrás seguir la corriente.** 
+
 
 ## Qué piden
 
@@ -99,7 +101,7 @@ Pero como eso no se come, te darán además:
 
 *   Salario competitivo: **35.000 €** brutos anuales 
 *   Horario flexible
-*   **Posibilidad de teletrabajo**
+*   **Posibilidad de teletrabajo completa**
 *   Entrar a formar parte de una startup con un equipo joven, con experiencia, ambicioso y divertido
 *   Actividades de team building 
 
