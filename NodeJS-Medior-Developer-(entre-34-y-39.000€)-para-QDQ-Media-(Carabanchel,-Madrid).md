@@ -8,7 +8,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-El back end está hecho en Node con Express que sirve de API gateway para las peticiones hacia las APIs internas ¿sabrías que end points habría que exponer?
+El **back end está hecho en Node con Express** que sirve de API gateway para las peticiones hacia las APIs internas ¿sabrías que end points habría que exponer?
 
 El producto es una **SPA hecha en Angular2+** que sirve a los clientes como panel de control, cuadro de estadísticas, gestor de facturación y editor de contenido de sus productos. Se trata de un proyecto que no para de crecer, y necesitan que el equipo crezca acorde.
 
