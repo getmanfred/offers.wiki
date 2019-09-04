@@ -1,3 +1,5 @@
+> PROCESO FINALIZADO CON ÉXITO. CBI ya tiene a su nuevo Responsable de Sistemas :)
+
 Estamos ayudando a [CBI](https://cbiconsulting.es/cbi) a encontrar **un/a Responsable de Sistemas** que les ayude a crecer con raíces -y una infraestructura- solidas, para poder absorber el **crecimiento del 70% anual sostenido** que están disfrutando.
 
 Son expertos en el desarrollo de sistemas de gestión de la información, procesos de ETL y Business Intelligence; y cuentan con un producto propio, [Sygris](https://cbiconsulting.es/sygris), que han implantado con éxito en clientes nacionales e internacionales como Telefónica, Caixabank, BBVA, Repsol y Coca-cola entre muchos otros.
