@@ -61,7 +61,7 @@ Trabajarás con el resto de compañeros de producto, tecnología y diseño en la
 *   [Pablo Carro](https://www.linkedin.com/in/pablocarro) (COO) - Con más de 15 años de experiencia en marketing y desarrollo de negocio, Pablo es COO y también co-fundador de Playtomic. Sin olvidar que es un enamorado del pádel 🤟🏻
 *   [Hector Bezanilla](https://www.linkedin.com/in/hectorbezanilla) (Product manager) - Héctor conoce como nadie el dominio. Es monitor nacional de pádel, fue capitán del equipo de pádel Madrid Norte, tiene un master en dirección de organizaciones deportivas… Trabajaréis mano a mano en producto ;-)
 
-![alt_text](/getmanfred/offers/blob/master/images/playtomic.jpg "image_tooltip")
+
 
 
 ## Cuándo lo harás
