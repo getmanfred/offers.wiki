@@ -53,9 +53,9 @@ Tanto Daniel, el Tech Lead, como Luis, el CEO, y el resto del equipo estarán ah
 ## Con quién lo harías
 
 *   [Luis Genero](https://www.linkedin.com/in/luis-genero-82427918/) (CEO) – Fundador hace más de 12 años de Win Sport Factory, empresa de organización de eventos deportivos. Es un gran conocedor del mercado y de todos sus players, por lo que puede marcar el ritmo y estrategia de la empresa usando su background.
+*   [Daniel Garoz](https://www.linkedin.com/in/daniel-garoz-solis/) (Tech Lead) - Manfredita de pro que fundó una asociación universitaria llamada "La Hermandad" que por el naming no tuvieron más remedio que convertirla en una secta. Descubrió que su pasión era programar cuando empezó la carrera de teleco y no paró de inventarse situaciones para programar, hasta el punto de conseguir la transformación digital de la secta. Le encanta el código bonito, testado y fácil de entender.
 *   [Albert Perez Limón](https://www.linkedin.com/in/albertoperezlimon/) (CMO) – Experto en Marketing Digital y a cargo de toda la parte de marketing de Racetick. Tiene la experiencia y el empuje que te da haber pasado por varias startups como ScanLoteria y ITnet.
 *   Azahara Sanz (Sales B2B) - Con una extensa experiencia tratando con clientes, Azahara es la encargada de contactar con los profesionales y animarlos a trabajar con Racetick. Su reciente incorporación ya está dando sus resultados, y el volumen de clientes está creciendo a buen ritmo.
-*   [Cristina López](https://www.linkedin.com/in/cristina-l%C3%B3pez-martorell-b717a491/) (Customer Service) - Cristina lleva toda la relación con los clientes particulares y también la gestión diaria de nuestra herramienta de motor de inscripciones.
 *   [Pablo Bosch](https://www.linkedin.com/in/pablo-bosch-15642098/?originalSubdomain=es) (Responsable de contenido) - Pablo es el responsable de nutrir nuestra plataforma de contenido interesante para traer tráfico a la plataforma.
 
 ## Cuándo lo harás
