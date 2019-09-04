@@ -19,7 +19,7 @@ Si crees que este es TU puesto, te vamos a acompañar durante todo el proceso. T
 
 En Playtomic son ya 45 personas, cuatro en la parte de producto. Como **Senior Product Manager** deberás demostrar tu experiencia y dedicarte a CREAR PRODUCTO. Para ello **trabajarás junto con tu equipo para idear las estrategias que aseguren que la plataforma destaque frente a los productos de los competidores**. Así que lo primero que harás será entender a tu público objetivo: **los jugadores**.
 
-Vas a ir a los clubs, reservar pistas, **jugar al padel**, hablar con jugadores, y todo con **libertad absoluta**. Tienes que dominar y conocer el ecosistema, porque, al fin y al cabo, este **marketplace** tiene dos elementos: los **clubs y los deportistas**, así que tienes que tener contacto con los gestores de los clubs y con los jugadores.
+Vas a ir a los clubs, reservar pistas, **jugar al pádel**, hablar con jugadores, y todo con **libertad absoluta**. Tienes que dominar y conocer el ecosistema, porque, al fin y al cabo, este **marketplace** tiene dos elementos: los **clubs y los deportistas**, así que tienes que tener contacto con los gestores de los clubs y con los jugadores.
 
 Además, tendrás que desarrollar un entendimiento profundo de la plataforma, el modelo de negocio y estrategia de la compañía. Serás el **nexo de unión entre el CEO, CTO, el equipo de desarrollo y los departamentos de desarrollo de negocio y marketing**. Para ello tendrás que hablar los diferentes lenguajes de cada uno y transmitir una visión consistente del producto y su futuro: Playtomic Partners, la parte social de la aplicación, nuevas características, etc.
 
@@ -98,7 +98,7 @@ A nivel personal necesitan a una persona deportista, organizada y responsable. Q
 *   **Jornada intensiva** los meses de verano
 *   Flexibilidad horaria con **un día a la semana en remoto** si lo deseas
 *   **El mejor hardware** para llevar a cabo tu trabajo (pídeles lo que necesites)
-*   Todos los años organizamos varios **all-hands** donde nos pasamos un día entero jugando al padel, tenis, en la piscina o tomando cañas
+*   Todos los años organizamos varios **all-hands** donde nos pasamos un día entero jugando al pádel, tenis, en la piscina o tomando cañas
 *   **Café, fruta** a tu disposición en la oficina
 *   Flexibilidad para **acudir a eventos u organizar eventos** en la oficina
 *   Trabajar en un **ambiente internacional** con gente de distintos países.
