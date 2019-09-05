@@ -44,7 +44,7 @@ Habrás hablado con otros jugadores y entendido sus problemas a la hora de reser
 
 Tendrás el roadmap para los próximos meses, alineado al equipo técnico con la estrategia escogida desde la parte de negocio y habrás mejorado mucho tu revés. Ya no serás el más nuevo y habrás participado en procesos de selección para hacer crecer aún más el equipo :)
 
-![alt_text](/getmanfred/offers/blob/master/images/Playtomic_golf_cat.gif "image_tooltip")
+![Golf cat Playtomic](/getmanfred/offers/blob/master/images/Playtomic_golf_cat.gif "image_tooltip")
 
 
 **Cómo lo harás**
@@ -61,11 +61,10 @@ Trabajarás con el resto de compañeros de producto, tecnología y diseño en la
 *   [Pablo Carro](https://www.linkedin.com/in/pablocarro) (COO) - Con más de 15 años de experiencia en marketing y desarrollo de negocio, Pablo es COO y también co-fundador de Playtomic. Sin olvidar que es un enamorado del pádel 🤟🏻
 *   [Hector Bezanilla](https://www.linkedin.com/in/hectorbezanilla) (Product manager) - Héctor conoce como nadie el dominio. Es monitor nacional de pádel, fue capitán del equipo de pádel Madrid Norte, tiene un master en dirección de organizaciones deportivas… Trabajaréis mano a mano en producto ;-)
 
-
+![Playtomic team](/getmanfred/offers/blob/master/images/Playtomic_team.jpeg "Playtomic team")
 
 
 ## Cuándo lo harás
-
 
 Como habrás podido leer en los párrafos anteriores, vas a tener que jugar durante el horario de trabajo, así que disfrutarás de mucha flexibilidad. Además, ahora mismo ya cuentan con un día a la semana para trabajar en remoto :)
 
@@ -73,6 +72,8 @@ Como habrás podido leer en los párrafos anteriores, vas a tener que jugar dura
 ## Dónde lo harás
 
 Playtomic cuenta con sus oficinas en el Paseo de la Castellana 93, cerca del estadio Santiago Bernabéu. Pero visitarás diferentes pistas y clubs de toda la ciudad. Las oficinas serán tu **campo base**.
+
+![Playtomic office](/getmanfred/offers/blob/master/images/Playtomic_office.jpeg "Playtomic office")
 
 ## Qué piden
 
