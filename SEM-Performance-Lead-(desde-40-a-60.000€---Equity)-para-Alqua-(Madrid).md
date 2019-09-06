@@ -101,7 +101,7 @@ Todo esto se traduce en los siguientes requisitos, como siempre si crees que no 
 
 Además de sumarte a un proyecto y equipo que la está rompiendo y por el que te levantarás por la mañana con una sonrisa, en Alqua ofrecen:
 
-*   **Un rango salarial desde 40.000 a 50.000€**
+*   **Un rango salarial desde 40.000 a 60.000€** y la posibilidad de acceder al Equity de la empresa, quieres que te sientas parte de verdad de Alqua
 *   Acceso total a las herramientas de Big Data de Alqua, para análisis de datos y estadísticas al más alto nivel
 *   **Alqua University**, una plataforma con la que podrás formarte y mejorar día a día
 *   Horario flexible y posibilidad de hacer home office
