@@ -7,6 +7,7 @@
 * FINALIZADO [Junior iOS Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)
 * [Líder del Chapter JAVA (🍌🍌🍌🍌🍌 ➕ 20% de variable ➕ zillones de beneficios sociales) en Orange Bank (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-(entre-22-y-30.000%E2%82%AC-%E2%9E%95-entre-0,25-y-0,75%25-EQUITY)-en-beClocked-(Madrid))
 * [Mobile Development Manager (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/Mobile-Development-Manager-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
+* [Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Android-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 
 # Back End
 * FINALIZADO [.NET Developer (entre €30K y €50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer)
@@ -33,6 +34,8 @@
 * [Project Lead Java para AD Parts en Girona (Hasta 42K ➕ Variable)](https://github.com/getmanfred/offers/wiki/Project-Lead-Java-para-AD-Parts-en-Girona-(Hasta-42K-➕-Variable))
 * FINALIZADO [Python Developer (entre €40 y 45K) para Passporter App (Valencia)](https://github.com/getmanfred/offers/wiki/Python-Developer-(entre-%E2%82%AC40-y-45K)-para-Passporter-App-(Valencia))
 * FINALIZADO [Python Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)](https://github.com/getmanfred/offers/wiki/Python-Medior-Developer-(entre-34-y-39.000%E2%82%AC)-para-QDQ-Media-(Carabanchel,-Madrid))
+* [Senior Backend Architect (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$100,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
+* FINALIZADO [Senior Developer con buenas prácticas (entre 37 y 42.000€) para AdGoClick (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Developer-con-buenas-pr%C3%A1cticas-(entre-37-y-42.000%E2%82%AC)-para-AdGoClick-(Madrid))
 
 # Front End
 * FINALIZADO [Front Development Chapter Lead (🍌🍌🍌🍌🍌 ➕ poderoso variable) para Orange (Madrid)](https://github.com/getmanfred/offers/wiki/Front-Development-Chapter-Lead-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C-%E2%9E%95-poderoso-variable)-para-Orange-(Madrid))
@@ -42,6 +45,9 @@
 * FINALIZADO [Medior Front End Developer (entre 30 y 36.000€) en OpenExO (Granada)](https://github.com/getmanfred/offers/wiki/Medior-Front-End-Developer-(entre-30-y-36.000%E2%82%AC)-en-OpenExO-(Granada))
 * [Medior Frontend Angular Developer para QDQMedia (34k a 39k ➕ Variable ➕ Beneficios)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Angular-Developer-para-QDQMedia-(34k-a--39k--%E2%9E%95-Variable-%E2%9E%95--Beneficios))
 * [React Developer (hasta €55K) para Taxfix (Madrid)](https://github.com/getmanfred/offers/wiki/React-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid))
+* [Senior Frontend Architects (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$100,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
+* [Senior Frontend Developer (entre €35K y 45.000€) para urbanData Analytics (Madrid centro ➖ REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-%E2%82%AC35K-y-45.000%E2%82%AC)-para-urbanData-Analytics-(Madrid-centro-%E2%9E%96-REMOTE))
+* [Senior Frontend Developer ❤️ Pixel perfect (entre €35K y 45.000€) para urbanData Analytics (Madrid centro ➖ REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-%E2%9D%A4%EF%B8%8F-Pixel-perfect-(entre-%E2%82%AC35K-y-45.000%E2%82%AC)-para-urbanData-Analytics-(Madrid-centro-%E2%9E%96-REMOTE))
 
 # Fullstack
 * FINALIZADO [JavaScript Full Stack Developer (desde 40.000€) para Shapelets (Málaga)](https://github.com/getmanfred/offers/wiki/JavaScript-Full-Stack-Developer-(desde-40.000%E2%82%AC)-para-Shapelets-(M%C3%A1laga))
@@ -77,26 +83,14 @@
 # DevOps, SRE, SysAd
 * FINALIZADO [Responsable de Cloud con superpoderes DevOps (entre 70 y 80.000€ ➕ perks) en Fonetic (Madrid)](https://github.com/getmanfred/offers/wiki/Responsable-de-Cloud-con-superpoderes-DevOps-(entre-70-y-80.000%E2%82%AC-%E2%9E%95-perks)-en-Fonetic-(Madrid))
 * FINALIZADO [Responsable de Sistemas (entre 60 y 70.000€ brutos anuales ➕ bonus) para CBI (San Sebastian de los Reyes, Madrid)](https://github.com/getmanfred/offers/wiki/Responsable-de-Sistemas-(entre-60-y-70.000%E2%82%AC-brutos-anuales-%E2%9E%95-bonus)-para-CBI-(San-Sebastian-de-los-Reyes,-Madrid))
+* [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
+* [Senior DevOps ➖ SysAdmin para Clarity.ai en Madrid (Entre 40 y 45K)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-para-Clarity.ai-en-Madrid-(Entre-40-y-45K))
 
 # Scrum Master
 * [Scrum Master (entre $85 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(entre-$85-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 
-Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)
-Last updated on Aug 5
-Senior Backend Architect (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)
-Last updated on May 31
-Senior Developer con buenas prácticas (entre 37 y 42.000€) para AdGoClick (Madrid)
-Last updated on May 29
-Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)
-Last updated on May 31
-Senior DevOps ➖ SysAdmin para Clarity.ai en Madrid (Entre 40 y 45K)
-Last updated 19 days ago
-Senior Frontend Architects (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)
-Last updated on May 31
-Senior Frontend Developer (entre €35K y 45.000€) para urbanData Analytics (Madrid centro ➖ REMOTE)
-Last updated on Jul 9
-Senior Frontend Developer ❤️ Pixel perfect (entre €35K y 45.000€) para urbanData Analytics (Madrid centro ➖ REMOTE)
-Last updated on Jul 9
+
+
 Senior iOS Developer (hasta 50.000€ ➕ perks) para nc43|tech (Madrid)
 Last updated 12 days ago
 Senior JAVA Developer (45.000€) para Metricool (Majadahonda, Madrid)
@@ -114,4 +108,3 @@ Last updated on Apr 26
 Software Engineer (range €30K and 40.000€) in Comalatech (Bilbao)
 Last updated 27 days ago
 Tech Lead (entre €45 y 55K ➕ beneficios) en Hache2i (Madrid)
-Last updated 11 days ago
