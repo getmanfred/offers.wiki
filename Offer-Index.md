@@ -1,3 +1,6 @@
+> Si no encuentras lo que buscas ¡PREGÚNTANOS! La mayoría de los procesos los cubrimos sin llegar a publicar la oferta. Si no eres manfredita, apúntate ya [aquí](https://getmanfred.typeform.com/to/GDvgX5). Si ya nos conoces, contáctanos directamente.
+***
+
 # Mobile
 * [Android Developer (entre 30 y 40K) para Habitissimo (Mallorca🌴 ó FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4-%C3%B3-FULL-REMOTE))
 * [Android Developer (entre 40 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-40-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
