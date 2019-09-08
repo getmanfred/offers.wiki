@@ -4,10 +4,11 @@
 * [Android Jr Developer (entre 24 y 29K) para Habitissimo (Mallorca🌴)](https://github.com/getmanfred/offers/wiki/Android-Jr-Developer-(entre-24-y-29K)-para-Habitissimo-(Mallorca🌴))
 * [iOS Developer (entre 30 y 40K) para Habitissimo (Mallorca🌴 FULL REMOTE)](https://github.com/getmanfred/offers/wiki/iOS-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4---FULL-REMOTE))
 * FINALIZADO [Junior Android Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Android-Developer-(entre-22-y-30.000%E2%82%AC-%E2%9E%95-entre-0,25-y-0,75%25-EQUITY)-en-beClocked-(Madrid))
-* FINALIZADO [Junior iOS Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)
+* FINALIZADO [Junior iOS Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-(entre-22-y-30.000%E2%82%AC-%E2%9E%95-entre-0,25-y-0,75%25-EQUITY)-en-beClocked-(Madrid))
 * [Líder del Chapter JAVA (🍌🍌🍌🍌🍌 ➕ 20% de variable ➕ zillones de beneficios sociales) en Orange Bank (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-(entre-22-y-30.000%E2%82%AC-%E2%9E%95-entre-0,25-y-0,75%25-EQUITY)-en-beClocked-(Madrid))
 * [Mobile Development Manager (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/Mobile-Development-Manager-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Android-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
+* [Senior iOS Developer (hasta 50.000€ ➕ perks) para nc43|tech (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-(hasta-50.000%E2%82%AC-%E2%9E%95-perks)-para-nc43%7Ctech-(Madrid))
 
 # Back End
 * FINALIZADO [.NET Developer (entre €30K y €50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer)
@@ -36,6 +37,12 @@
 * FINALIZADO [Python Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)](https://github.com/getmanfred/offers/wiki/Python-Medior-Developer-(entre-34-y-39.000%E2%82%AC)-para-QDQ-Media-(Carabanchel,-Madrid))
 * [Senior Backend Architect (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$100,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * FINALIZADO [Senior Developer con buenas prácticas (entre 37 y 42.000€) para AdGoClick (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Developer-con-buenas-pr%C3%A1cticas-(entre-37-y-42.000%E2%82%AC)-para-AdGoClick-(Madrid))
+* FINALIZADO [Senior JAVA Developer (45.000€) para Metricool (Majadahonda, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-JAVA-Developer-(45.000%E2%82%AC)-para-Metricool-(Majadahonda,-Madrid))
+* FINALIZADO [Senior Multimedia Software Engineers (entre 45 y 60.000€ ➕ beneficios muy atractivos) en Fluendo (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Multimedia-Software-Engineers-(entre-45-y-60.000%E2%82%AC-%E2%9E%95-beneficios-muy-atractivos)-en-Fluendo-(Barcelona))
+* FINALIZADO [Senior Odoo Developer (entre 37 y 45.000€) para Factor Libre (Norte de Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Odoo-Developer-(entre-37-y-45.000€)-para-Factor-Libre-(Norte-de-Madrid))
+* FINALIZADO [Senior Python Developer (entre €33K y 36.000€) para Glamping Hub (Sevilla)](https://github.com/getmanfred/offers/wiki/Senior-Python-Developer-(entre-%E2%82%AC33K-y-36.000%E2%82%AC)-para-Glamping-Hub-(Sevilla))
+* [Senior Tech Lead (🍌🍌🍌🍌🍌) para Zara.com (A Coruña)](https://github.com/getmanfred/offers/wiki/Senior-Tech-Lead-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C)-para-Zara.com-(A-Coru%C3%B1a))
+* FINALIZADO [Tech Lead (entre €45 y 55K ➕ beneficios) en Hache2i (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC45-y-55K-%E2%9E%95-beneficios)-en-Hache2i-(Madrid))
 
 # Front End
 * FINALIZADO [Front Development Chapter Lead (🍌🍌🍌🍌🍌 ➕ poderoso variable) para Orange (Madrid)](https://github.com/getmanfred/offers/wiki/Front-Development-Chapter-Lead-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C-%E2%9E%95-poderoso-variable)-para-Orange-(Madrid))
@@ -54,12 +61,14 @@
 * FINALIZADO [Junior Developer (27.000€) para Gesternova (Aravaca, Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Developer-(27.000%E2%82%AC)-para-Gesternova-(Aravaca,-Madrid))
 * [Medior JavaScript Full Stack Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)](https://github.com/getmanfred/offers/wiki/Medior-JavaScript-Full-Stack-Developer-(entre-34-y-39.000%E2%82%AC)-para-QDQ-Media-(Carabanchel,-Madrid))
 * FINALIZADO [PHP y JS Developer (35,000€ ➕ variable negociable) en Menéame (Santiago o Madrid o Remoto)](https://github.com/getmanfred/offers/wiki/PHP-y-JS-Developer-(35,000%E2%82%AC-%E2%9E%95-variable-negociable)-en-Men%C3%A9ame-(Santiago-o-Madrid-o-Remoto))
+* [Software Engineer (range €30K and 40.000€) in Comalatech (Bilbao)](https://github.com/getmanfred/offers/wiki/Software-Engineer-(range-%E2%82%AC30K-and-40.000%E2%82%AC)-in-Comalatech-(Bilbao))
 
 # Data
 * FINALIZADO [Lead Data Engineer (entre 60 y 65.000€) en Clarity.ai (Madrid)](https://github.com/getmanfred/offers/wiki/Lead-Data-Engineer-(entre-60-y-65.000%E2%82%AC)-en-Clarity.ai-(Madrid))
 
 # Product
 * FINALIZADO [Product Manager (40.000€ ➕ 25% de variable ➕ equity) para OpenWebinars (Sevilla)](https://github.com/getmanfred/offers/wiki/Product-Manager-(40.000%E2%82%AC-%E2%9E%95-25%25-de-variable-%E2%9E%95-equity)-para-OpenWebinars-(Sevilla))
+* [Senior Product Manager (entre €45K y 60.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
 
 # UX/UI
 
@@ -88,23 +97,3 @@
 
 # Scrum Master
 * [Scrum Master (entre $85 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(entre-$85-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
-
-
-
-Senior iOS Developer (hasta 50.000€ ➕ perks) para nc43|tech (Madrid)
-Last updated 12 days ago
-Senior JAVA Developer (45.000€) para Metricool (Majadahonda, Madrid)
-Last updated on Jul 12
-Senior Multimedia Software Engineers (entre 45 y 60.000€ ➕ beneficios muy atractivos) en Fluendo (Barcelona)
-Last updated on Jun 28
-Senior Odoo Developer (entre 37 y 45.000€) para Factor Libre (Norte de Madrid)
-Last updated on Apr 16
-Senior Product Manager (entre €45K y 60.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)
-Last updated 3 days ago
-Senior Python Developer (entre €33K y 36.000€) para Glamping Hub (Sevilla)
-Last updated 6 days ago
-Senior Tech Lead (🍌🍌🍌🍌🍌) para Zara.com (A Coruña)
-Last updated on Apr 26
-Software Engineer (range €30K and 40.000€) in Comalatech (Bilbao)
-Last updated 27 days ago
-Tech Lead (entre €45 y 55K ➕ beneficios) en Hache2i (Madrid)
