@@ -6,6 +6,7 @@
 * FINALIZADO [Junior Android Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Android-Developer-(entre-22-y-30.000%E2%82%AC-%E2%9E%95-entre-0,25-y-0,75%25-EQUITY)-en-beClocked-(Madrid))
 * FINALIZADO [Junior iOS Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)
 * [Líder del Chapter JAVA (🍌🍌🍌🍌🍌 ➕ 20% de variable ➕ zillones de beneficios sociales) en Orange Bank (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-(entre-22-y-30.000%E2%82%AC-%E2%9E%95-entre-0,25-y-0,75%25-EQUITY)-en-beClocked-(Madrid))
+* [Mobile Development Manager (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/Mobile-Development-Manager-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 
 # Back End
 * FINALIZADO [.NET Developer (entre €30K y €50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer)
@@ -20,6 +21,15 @@
 * FINALIZADO [Junior Python Developer (entre €22K y 27.000€) para Glamping Hub (Sevilla)](https://github.com/getmanfred/offers/wiki/Junior-Python-Developer-(entre-%E2%82%AC22K-y-27.000%E2%82%AC)-para-Glamping-Hub-(Sevilla))
 * [Lead CMS Developer 100% Remoto para ICTI (Entre 30 y 35K)](https://github.com/getmanfred/offers/wiki/Lead-CMS-Developer-100%25-Remoto-para-ICTI-(Entre-30-y-35K))
 * [Líder del Chapter JAVA (🍌🍌🍌🍌🍌 ➕ 20% de variable ➕ zillones de beneficios sociales) en Orange Bank (Madrid)](https://github.com/getmanfred/offers/wiki/L%C3%ADder-del-Chapter-JAVA-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C-%E2%9E%95-20%25-de-variable--%E2%9E%95-zillones-de-beneficios-sociales)-en-Orange-Bank-(Madrid))
+* FINALIZADO [Node Backend Lead (entre 42 y 50.000€ ➕ entre 0,75 y 1,5% EQUITY) en beClocked (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Backend-Lead-(entre-42-y-50.000%E2%82%AC-%E2%9E%95-entre-0,75-y-1,5%25-EQUITY)-en-beClocked-(Madrid))
+* [Node Developer (Hasta 50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Developer-(Hasta-50K)-para-Payvision-(Madrid))
+* [Node Developer (hasta €55K) para Taxfix (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid))
+* FINALIZADO [Node Tech Lead (hasta 50.000€ ➕ Equity) en Racetick (Barcelona)](https://github.com/getmanfred/offers/wiki/Node-Tech-Lead-(hasta-50.000%E2%82%AC-%E2%9E%95--Equity)-en-Racetick-(Barcelona))
+* [NodeJS Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)](https://github.com/getmanfred/offers/wiki/NodeJS-Medior-Developer-(entre-34-y-39.000%E2%82%AC)-para-QDQ-Media-(Carabanchel,-Madrid))
+* [PHP Backend Developer (de 35 a 45.000€) para CBI Consulting (San Sebastián de los Reyes, Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Backend-Developer-(de-35-a-45.000%E2%82%AC)-para-CBI-Consulting-(San-Sebasti%C3%A1n-de-los-Reyes,-Madrid))
+* FINALIZADO [PHP Developer (a partir de 30.000€) para Techpump (REMOTE FULL TIME) PROCESO FINALIZADO](https://github.com/getmanfred/offers/wiki/PHP-Developer-(a-partir-de-30.000%E2%82%AC)-para-Techpump-(REMOTE-FULL-TIME)--PROCESO-FINALIZADO)
+* [PHP Developer (desde 30.000€) para Techpump (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(desde-30.000%E2%82%AC)-para-Techpump-(REMOTE-FULL-TIME))
+* [PHP Developer en Gijón (30.000€)](https://github.com/getmanfred/offers/wiki/PHP-Developer-en-Gij%C3%B3n-(30.000%E2%82%AC))
 
 # Front End
 * FINALIZADO [Front Development Chapter Lead (🍌🍌🍌🍌🍌 ➕ poderoso variable) para Orange (Madrid)](https://github.com/getmanfred/offers/wiki/Front-Development-Chapter-Lead-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C-%E2%9E%95-poderoso-variable)-para-Orange-(Madrid))
@@ -32,6 +42,8 @@
 # Fullstack
 * FINALIZADO [JavaScript Full Stack Developer (desde 40.000€) para Shapelets (Málaga)](https://github.com/getmanfred/offers/wiki/JavaScript-Full-Stack-Developer-(desde-40.000%E2%82%AC)-para-Shapelets-(M%C3%A1laga))
 * FINALIZADO [Junior Developer (27.000€) para Gesternova (Aravaca, Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Developer-(27.000%E2%82%AC)-para-Gesternova-(Aravaca,-Madrid))
+* [Medior JavaScript Full Stack Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)](https://github.com/getmanfred/offers/wiki/Medior-JavaScript-Full-Stack-Developer-(entre-34-y-39.000%E2%82%AC)-para-QDQ-Media-(Carabanchel,-Madrid))
+* FINALIZADO [PHP y JS Developer (35,000€ ➕ variable negociable) en Menéame (Santiago o Madrid o Remoto)](https://github.com/getmanfred/offers/wiki/PHP-y-JS-Developer-(35,000%E2%82%AC-%E2%9E%95-variable-negociable)-en-Men%C3%A9ame-(Santiago-o-Madrid-o-Remoto))
 
 # Data
 * FINALIZADO [Lead Data Engineer (entre 60 y 65.000€) en Clarity.ai (Madrid)](https://github.com/getmanfred/offers/wiki/Lead-Data-Engineer-(entre-60-y-65.000%E2%82%AC)-en-Clarity.ai-(Madrid))
@@ -54,33 +66,8 @@
 # QA
 
 
-
-
-
-
-Medior JavaScript Full Stack Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)
-
-Mobile Development Manager (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)
-Last updated on Jul 25
-Node Backend Lead (entre 42 y 50.000€ ➕ entre 0,75 y 1,5% EQUITY) en beClocked (Madrid)
-Last updated on May 8
-Node Developer (Hasta 50K) para Payvision (Madrid)
-Last updated on Aug 5
-Node Developer (hasta €55K) para Taxfix (Madrid)
-Last updated on Jun 7
-Node Tech Lead (hasta 50.000€ ➕ Equity) en Racetick (Barcelona)
-Last updated on Aug 1
-NodeJS Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)
-Last updated 5 days ago
-PHP Backend Developer (de 35 a 45.000€) para CBI Consulting (San Sebastián de los Reyes, Madrid)
-Last updated on Jun 18
-PHP Developer (a partir de 30.000€) para Techpump (REMOTE FULL TIME) PROCESO FINALIZADO
-Last updated on May 28
-PHP Developer (desde 30.000€) para Techpump (REMOTE FULL TIME)
-Last updated on May 25
-PHP Developer en Gijón (30.000€)
 Last updated on Mar 27
-PHP y JS Developer (35,000€ ➕ variable negociable) en Menéame (Santiago o Madrid o Remoto)
+
 Last updated on May 29
 Product Manager (40.000€ ➕ 25% de variable ➕ equity) para OpenWebinars (Sevilla)
 Last updated on Jun 17
