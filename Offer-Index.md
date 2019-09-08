@@ -2,13 +2,25 @@
 * [Android Developer (entre 30 y 40K) para Habitissimo (Mallorca🌴 ó FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4-%C3%B3-FULL-REMOTE))
 * [Android Developer (entre 40 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-40-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [Android Jr Developer (entre 24 y 29K) para Habitissimo (Mallorca🌴)](https://github.com/getmanfred/offers/wiki/Android-Jr-Developer-(entre-24-y-29K)-para-Habitissimo-(Mallorca🌴))
+* [iOS Developer (entre 30 y 40K) para Habitissimo (Mallorca🌴 FULL REMOTE)](https://github.com/getmanfred/offers/wiki/iOS-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4---FULL-REMOTE))
+
 # Back End
 * FINALIZADO [.NET Developer (entre €30K y €50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer)
 * FINALIZADO [.NET Developer (entre 20 y 30.000€) para Aracnosoft (Bergondo, Coruña)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(entre-20-y-30.000%E2%82%AC)-para-Aracnosoft-(Bergondo,-Coru%C3%B1a))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * FINALIZADO [C# Junior Developer (27.000€) para Gesternova (Aravaca, Madrid)](https://github.com/getmanfred/offers/wiki/C%23-Junior-Developer-(27.000%E2%82%AC)-para-Gesternova-(Aravaca,-Madrid))
 * [Drupal Senior Developer (entre 30 y 40.000€) en Oneclick (Madrid Remote friendly)](https://github.com/getmanfred/offers/wiki/Drupal-Senior-Developer-(entre-30-y-40.000%E2%82%AC)-en-Oneclick-(Madrid-Remote-friendly))
+* FINALIZADO [JAVA Backend Engineer (entre 45 y 50.000€) en Clarity.ai (Madrid)](https://github.com/getmanfred/offers/wiki/JAVA-Backend-Engineer-(entre-45-y-50.000%E2%82%AC)-en-Clarity.ai-(Madrid))
+* FINALIZADO [JAVA Junior Developer (entre 24 y 30.000€) para Fpnatools (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/JAVA-Junior-Developer-(entre-24-y-30.000%E2%82%AC)-para-Fpnatools-(Alcorc%C3%B3n,-Madrid))
+* FINALIZADO [JAVA Medior Developer (entre 30 y 35.000€) para Fpnatools (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/JAVA-Medior-Developer-(entre-30-y-35.000%E2%82%AC)-para-Fpnatools-(Alcorc%C3%B3n,-Madrid))
+* [JAVA Senior Developer (entre 35 y 45.000€) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/JAVA-Senior-Developer-(entre-35-y-45.000%E2%82%AC)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
+
 # Front End
+* FINALIZADO [Front Development Chapter Lead (🍌🍌🍌🍌🍌 ➕ poderoso variable) para Orange (Madrid)](https://github.com/getmanfred/offers/wiki/Front-Development-Chapter-Lead-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C-%E2%9E%95-poderoso-variable)-para-Orange-(Madrid))
+* FINALIZADO [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo))
+* [Frontend Developer (entre €38K y 50.000€) en SeQura (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC38K-y-50.000%E2%82%AC)-en-SeQura-(REMOTE-FULL-TIME))
+* [Frontend Developer con JavaScript (35.000€) para Racetick (Barcelona o Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-con-JavaScript-(35.000%E2%82%AC)-para-Racetick-(Barcelona-o-Full-Remote))
+
 # Product
 # UX/UI
 # Marketing
@@ -16,32 +28,16 @@
 * [COO (entre 65 y 85.000€) para Erasmusu (Murcia)](https://github.com/getmanfred/offers/wiki/COO-(entre-65-y-85.000%E2%82%AC)-para-Erasmusu-(Murcia))
 * FINALIZADO [CTO (60.000€ ➕ acciones) para Boatjump (Valencia)](https://github.com/getmanfred/offers/wiki/CTO-(60.000%E2%82%AC-%E2%9E%95-acciones)-para-Boatjump-(Valencia))
 * FINALIZADO [CTO (entre 40 y 60.000€) con trabajo en remoto para Palco4 (Las Rozas, Madrid)](https://github.com/getmanfred/offers/wiki/CTO-(entre-40-y-60.000%E2%82%AC)-con-trabajo-en-remoto-para-Palco4-(Las-Rozas,-Madrid))
+
 # Advocate
 * FINALIZADO [Developer Advocate (entre 45 y 60.000€ ➕ mogollón de beneficios sociales) en Fluendo (Remoto o Barcelona)](https://github.com/getmanfred/offers/wiki/Developer-Advocate-(entre-45-y-60.000%E2%82%AC-%E2%9E%95-mogoll%C3%B3n-de-beneficios-sociales)-en-Fluendo-(Remoto-o-Barcelona))
+
 # Support
+* FINALIZADO [Head of Technical Support (entre 45 y 50.000€ ➕ perks) en Fonetic (Madrid)](https://github.com/getmanfred/offers/wiki/Head-of-Technical-Support-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-en-Fonetic-(Madrid))
 # QA
 
 
-Last updated on Jul 26
-Front Development Chapter Lead (🍌🍌🍌🍌🍌 ➕ poderoso variable) para Orange (Madrid)
-Last updated on Apr 16
-Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo)
-Last updated 26 days ago
-Frontend Developer (entre €38K y 50.000€) en SeQura (REMOTE FULL TIME)
-Last updated on Jun 4
-Frontend Developer con JavaScript (35.000€) para Racetick (Barcelona o Full Remote)
-Last updated 4 days ago
-Head of Technical Support (entre 45 y 50.000€ ➕ perks) en Fonetic (Madrid)
-Last updated 11 days ago
-iOS Developer (entre 30 y 40K) para Habitissimo (Mallorca🌴 FULL REMOTE)
-Last updated on Aug 1
-JAVA Backend Engineer (entre 45 y 50.000€) en Clarity.ai (Madrid)
-Last updated 18 days ago
-JAVA Junior Developer (entre 24 y 30.000€) para Fpnatools (Alcorcón, Madrid)
-Last updated on Jun 17
-JAVA Medior Developer (entre 30 y 35.000€) para Fpnatools (Alcorcón, Madrid)
-Last updated 9 days ago
-JAVA Senior Developer (entre 35 y 45.000€) para MyValue (Alcorcón, Madrid)
+
 Last updated 5 days ago
 JavaScript Full Stack Developer (desde 40.000€) para Shapelets (Málaga)
 Last updated 11 days ago
