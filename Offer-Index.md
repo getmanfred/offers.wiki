@@ -1,0 +1,145 @@
+# Mobile
+* [Android Developer (entre 30 y 40K) para Habitissimo (Mallorca🌴 ó FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4-%C3%B3-FULL-REMOTE))
+* [Android Developer (entre 40 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-40-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
+* [Android Jr Developer (entre 24 y 29K) para Habitissimo (Mallorca🌴)](https://github.com/getmanfred/offers/wiki/Android-Jr-Developer-(entre-24-y-29K)-para-Habitissimo-(Mallorca🌴))
+# Back End
+* FINALIZADO [.NET Developer (entre €30K y €50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer)
+* FINALIZADO [.NET Developer (entre 20 y 30.000€) para Aracnosoft (Bergondo, Coruña)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(entre-20-y-30.000%E2%82%AC)-para-Aracnosoft-(Bergondo,-Coru%C3%B1a))
+* [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
+* FINALIZADO [C# Junior Developer (27.000€) para Gesternova (Aravaca, Madrid)](https://github.com/getmanfred/offers/wiki/C%23-Junior-Developer-(27.000%E2%82%AC)-para-Gesternova-(Aravaca,-Madrid))
+* [Drupal Senior Developer (entre 30 y 40.000€) en Oneclick (Madrid Remote friendly)](https://github.com/getmanfred/offers/wiki/Drupal-Senior-Developer-(entre-30-y-40.000%E2%82%AC)-en-Oneclick-(Madrid-Remote-friendly))
+# Front End
+# Product
+# UX/UI
+# Marketing
+# C Level
+* [COO (entre 65 y 85.000€) para Erasmusu (Murcia)](https://github.com/getmanfred/offers/wiki/COO-(entre-65-y-85.000%E2%82%AC)-para-Erasmusu-(Murcia))
+* FINALIZADO [CTO (60.000€ ➕ acciones) para Boatjump (Valencia)](https://github.com/getmanfred/offers/wiki/CTO-(60.000%E2%82%AC-%E2%9E%95-acciones)-para-Boatjump-(Valencia))
+* FINALIZADO [CTO (entre 40 y 60.000€) con trabajo en remoto para Palco4 (Las Rozas, Madrid)](https://github.com/getmanfred/offers/wiki/CTO-(entre-40-y-60.000%E2%82%AC)-con-trabajo-en-remoto-para-Palco4-(Las-Rozas,-Madrid))
+# Advocate
+* FINALIZADO [Developer Advocate (entre 45 y 60.000€ ➕ mogollón de beneficios sociales) en Fluendo (Remoto o Barcelona)](https://github.com/getmanfred/offers/wiki/Developer-Advocate-(entre-45-y-60.000%E2%82%AC-%E2%9E%95-mogoll%C3%B3n-de-beneficios-sociales)-en-Fluendo-(Remoto-o-Barcelona))
+# Support
+# QA
+
+
+Last updated on Jul 26
+Front Development Chapter Lead (🍌🍌🍌🍌🍌 ➕ poderoso variable) para Orange (Madrid)
+Last updated on Apr 16
+Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo)
+Last updated 26 days ago
+Frontend Developer (entre €38K y 50.000€) en SeQura (REMOTE FULL TIME)
+Last updated on Jun 4
+Frontend Developer con JavaScript (35.000€) para Racetick (Barcelona o Full Remote)
+Last updated 4 days ago
+Head of Technical Support (entre 45 y 50.000€ ➕ perks) en Fonetic (Madrid)
+Last updated 11 days ago
+iOS Developer (entre 30 y 40K) para Habitissimo (Mallorca🌴 FULL REMOTE)
+Last updated on Aug 1
+JAVA Backend Engineer (entre 45 y 50.000€) en Clarity.ai (Madrid)
+Last updated 18 days ago
+JAVA Junior Developer (entre 24 y 30.000€) para Fpnatools (Alcorcón, Madrid)
+Last updated on Jun 17
+JAVA Medior Developer (entre 30 y 35.000€) para Fpnatools (Alcorcón, Madrid)
+Last updated 9 days ago
+JAVA Senior Developer (entre 35 y 45.000€) para MyValue (Alcorcón, Madrid)
+Last updated 5 days ago
+JavaScript Full Stack Developer (desde 40.000€) para Shapelets (Málaga)
+Last updated 11 days ago
+Junior Android Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)
+Last updated on Jun 11
+Junior Developer (27.000€) para Gesternova (Aravaca, Madrid)
+Last updated on Jul 17
+Junior iOS Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)
+Last updated on Jun 11
+Junior Python Developer (entre €22K y 27.000€) para Glamping Hub (Sevilla)
+Last updated 6 days ago
+Lead CMS Developer 100% Remoto para ICTI (Entre 30 y 35K)
+Last updated on Aug 8
+Lead Data Engineer (entre 60 y 65.000€) en Clarity.ai (Madrid)
+Last updated on Jul 23
+Líder del Chapter JAVA (🍌🍌🍌🍌🍌 ➕ 20% de variable ➕ zillones de beneficios sociales) en Orange Bank (Madrid)
+Last updated on Mar 25
+Manfred
+Last updated 3 days ago
+Medior Front End Developer (entre 30 y 36.000€) en OpenExO (Granada)
+Last updated on Mar 28
+Medior Frontend Angular Developer para QDQMedia (34k a 39k ➕ Variable ➕ Beneficios)
+Last updated 4 days ago
+Medior JavaScript Full Stack Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)
+Last updated on May 23
+Mobile Development Manager (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)
+Last updated on Jul 25
+Node Backend Lead (entre 42 y 50.000€ ➕ entre 0,75 y 1,5% EQUITY) en beClocked (Madrid)
+Last updated on May 8
+Node Developer (Hasta 50K) para Payvision (Madrid)
+Last updated on Aug 5
+Node Developer (hasta €55K) para Taxfix (Madrid)
+Last updated on Jun 7
+Node Tech Lead (hasta 50.000€ ➕ Equity) en Racetick (Barcelona)
+Last updated on Aug 1
+NodeJS Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)
+Last updated 5 days ago
+PHP Backend Developer (de 35 a 45.000€) para CBI Consulting (San Sebastián de los Reyes, Madrid)
+Last updated on Jun 18
+PHP Developer (a partir de 30.000€) para Techpump (REMOTE FULL TIME) PROCESO FINALIZADO
+Last updated on May 28
+PHP Developer (desde 30.000€) para Techpump (REMOTE FULL TIME)
+Last updated on May 25
+PHP Developer en Gijón (30.000€)
+Last updated on Mar 27
+PHP y JS Developer (35,000€ ➕ variable negociable) en Menéame (Santiago o Madrid o Remoto)
+Last updated on May 29
+Product Manager (40.000€ ➕ 25% de variable ➕ equity) para OpenWebinars (Sevilla)
+Last updated on Jun 17
+Project Lead Java para AD Parts en Girona (Hasta 42K ➕ Variable)
+Last updated 26 days ago
+Python Developer (entre €40 y 45K) para Passporter App (Valencia)
+Last updated 11 days ago
+Python Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)
+Last updated 5 days ago
+Quality Assurance Engineer (entre 30 y 40.000€) en Oneclick (REMOTE FULL TIME)
+Last updated on Aug 9
+React Developer (hasta €55K) para Taxfix (Madrid)
+Last updated on Jun 7
+Responsable de Cloud con superpoderes DevOps (entre 70 y 80.000€ ➕ perks) en Fonetic (Madrid)
+Last updated on May 29
+Responsable de Sistemas (entre 60 y 70.000€ brutos anuales ➕ bonus) para CBI (San Sebastian de los Reyes, Madrid)
+Last updated 4 days ago
+Scrum Master (entre $85 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)
+Last updated on May 31
+SEM Performance Lead (desde 40 a 60.000€ ➕ Equity) para Alqua (Madrid)
+Last updated 2 days ago
+Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)
+Last updated on Aug 5
+Senior Backend Architect (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)
+Last updated on May 31
+Senior Developer con buenas prácticas (entre 37 y 42.000€) para AdGoClick (Madrid)
+Last updated on May 29
+Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)
+Last updated on May 31
+Senior DevOps ➖ SysAdmin para Clarity.ai en Madrid (Entre 40 y 45K)
+Last updated 19 days ago
+Senior Frontend Architects (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)
+Last updated on May 31
+Senior Frontend Developer (entre €35K y 45.000€) para urbanData Analytics (Madrid centro ➖ REMOTE)
+Last updated on Jul 9
+Senior Frontend Developer ❤️ Pixel perfect (entre €35K y 45.000€) para urbanData Analytics (Madrid centro ➖ REMOTE)
+Last updated on Jul 9
+Senior iOS Developer (hasta 50.000€ ➕ perks) para nc43|tech (Madrid)
+Last updated 12 days ago
+Senior JAVA Developer (45.000€) para Metricool (Majadahonda, Madrid)
+Last updated on Jul 12
+Senior Multimedia Software Engineers (entre 45 y 60.000€ ➕ beneficios muy atractivos) en Fluendo (Barcelona)
+Last updated on Jun 28
+Senior Odoo Developer (entre 37 y 45.000€) para Factor Libre (Norte de Madrid)
+Last updated on Apr 16
+Senior Product Manager (entre €45K y 60.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)
+Last updated 3 days ago
+Senior Python Developer (entre €33K y 36.000€) para Glamping Hub (Sevilla)
+Last updated 6 days ago
+Senior Tech Lead (🍌🍌🍌🍌🍌) para Zara.com (A Coruña)
+Last updated on Apr 26
+Software Engineer (range €30K and 40.000€) in Comalatech (Bilbao)
+Last updated 27 days ago
+Tech Lead (entre €45 y 55K ➕ beneficios) en Hache2i (Madrid)
+Last updated 11 days ago
