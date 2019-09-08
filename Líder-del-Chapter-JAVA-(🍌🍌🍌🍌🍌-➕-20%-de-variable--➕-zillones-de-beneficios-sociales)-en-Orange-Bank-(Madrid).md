@@ -1,5 +1,9 @@
 > Por la publicación de esta oferta, Orange Bank ha donado 500€ al [Madrid JUG](https://www.meetup.com/es-ES/MadridJUG/) para apoyar sus actividades a favor de la Comunidad. Si quieres más información acerca de la política de transparencia salarial de Manfred, tienes más info [aquí](https://www.getmanfred.com/blog/salarios-manfred/).
 
+> PROCESO FINALIZADO CON ÉXITO. Orange Bank ya tiene su Líder del Chapter Java :)
+
+***
+
 Estamos ayudando a nuestros amigos de [Orange Bank](https://www.orange.es/) a encontrar un/a **Tech Lead para su Chapter de JAVA**. Un/a experto/a en el lenguaje de James Gosling que, junto a sus compañeros, lidere tecnicamente un proyecto que aspira a revolucionar el sector financiero español :)
 
 Después de petarlo en Francia, Orange Bank desembarca en España para LIARLA. Se trata de una oportunidad profesional única, que te permitirá ver nacer un banco digital desde 0 y donde compartirás experiencias con el mejor equipo de profesionales que lo harán posible.
