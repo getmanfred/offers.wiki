@@ -3,6 +3,9 @@
 * [Android Developer (entre 40 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-40-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [Android Jr Developer (entre 24 y 29K) para Habitissimo (Mallorca🌴)](https://github.com/getmanfred/offers/wiki/Android-Jr-Developer-(entre-24-y-29K)-para-Habitissimo-(Mallorca🌴))
 * [iOS Developer (entre 30 y 40K) para Habitissimo (Mallorca🌴 FULL REMOTE)](https://github.com/getmanfred/offers/wiki/iOS-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4---FULL-REMOTE))
+* FINALIZADO [Junior Android Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Android-Developer-(entre-22-y-30.000%E2%82%AC-%E2%9E%95-entre-0,25-y-0,75%25-EQUITY)-en-beClocked-(Madrid))
+* FINALIZADO [Junior iOS Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)
+* [Líder del Chapter JAVA (🍌🍌🍌🍌🍌 ➕ 20% de variable ➕ zillones de beneficios sociales) en Orange Bank (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-(entre-22-y-30.000%E2%82%AC-%E2%9E%95-entre-0,25-y-0,75%25-EQUITY)-en-beClocked-(Madrid))
 
 # Back End
 * FINALIZADO [.NET Developer (entre €30K y €50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer)
@@ -14,16 +17,30 @@
 * FINALIZADO [JAVA Junior Developer (entre 24 y 30.000€) para Fpnatools (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/JAVA-Junior-Developer-(entre-24-y-30.000%E2%82%AC)-para-Fpnatools-(Alcorc%C3%B3n,-Madrid))
 * FINALIZADO [JAVA Medior Developer (entre 30 y 35.000€) para Fpnatools (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/JAVA-Medior-Developer-(entre-30-y-35.000%E2%82%AC)-para-Fpnatools-(Alcorc%C3%B3n,-Madrid))
 * [JAVA Senior Developer (entre 35 y 45.000€) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/JAVA-Senior-Developer-(entre-35-y-45.000%E2%82%AC)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
+* FINALIZADO [Junior Python Developer (entre €22K y 27.000€) para Glamping Hub (Sevilla)](https://github.com/getmanfred/offers/wiki/Junior-Python-Developer-(entre-%E2%82%AC22K-y-27.000%E2%82%AC)-para-Glamping-Hub-(Sevilla))
+* [Lead CMS Developer 100% Remoto para ICTI (Entre 30 y 35K)](https://github.com/getmanfred/offers/wiki/Lead-CMS-Developer-100%25-Remoto-para-ICTI-(Entre-30-y-35K))
+* [Líder del Chapter JAVA (🍌🍌🍌🍌🍌 ➕ 20% de variable ➕ zillones de beneficios sociales) en Orange Bank (Madrid)](https://github.com/getmanfred/offers/wiki/L%C3%ADder-del-Chapter-JAVA-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C-%E2%9E%95-20%25-de-variable--%E2%9E%95-zillones-de-beneficios-sociales)-en-Orange-Bank-(Madrid))
 
 # Front End
 * FINALIZADO [Front Development Chapter Lead (🍌🍌🍌🍌🍌 ➕ poderoso variable) para Orange (Madrid)](https://github.com/getmanfred/offers/wiki/Front-Development-Chapter-Lead-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C-%E2%9E%95-poderoso-variable)-para-Orange-(Madrid))
 * FINALIZADO [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo))
 * [Frontend Developer (entre €38K y 50.000€) en SeQura (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC38K-y-50.000%E2%82%AC)-en-SeQura-(REMOTE-FULL-TIME))
 * [Frontend Developer con JavaScript (35.000€) para Racetick (Barcelona o Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-con-JavaScript-(35.000%E2%82%AC)-para-Racetick-(Barcelona-o-Full-Remote))
+* FINALIZADO [Medior Front End Developer (entre 30 y 36.000€) en OpenExO (Granada)](https://github.com/getmanfred/offers/wiki/Medior-Front-End-Developer-(entre-30-y-36.000%E2%82%AC)-en-OpenExO-(Granada))
+* [Medior Frontend Angular Developer para QDQMedia (34k a 39k ➕ Variable ➕ Beneficios)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Angular-Developer-para-QDQMedia-(34k-a--39k--%E2%9E%95-Variable-%E2%9E%95--Beneficios))
 
+# Fullstack
+* FINALIZADO [JavaScript Full Stack Developer (desde 40.000€) para Shapelets (Málaga)](https://github.com/getmanfred/offers/wiki/JavaScript-Full-Stack-Developer-(desde-40.000%E2%82%AC)-para-Shapelets-(M%C3%A1laga))
+* FINALIZADO [Junior Developer (27.000€) para Gesternova (Aravaca, Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Developer-(27.000%E2%82%AC)-para-Gesternova-(Aravaca,-Madrid))
+
+# Data
+* FINALIZADO [Lead Data Engineer (entre 60 y 65.000€) en Clarity.ai (Madrid)](https://github.com/getmanfred/offers/wiki/Lead-Data-Engineer-(entre-60-y-65.000%E2%82%AC)-en-Clarity.ai-(Madrid))
 # Product
+
 # UX/UI
+
 # Marketing
+
 # C Level
 * [COO (entre 65 y 85.000€) para Erasmusu (Murcia)](https://github.com/getmanfred/offers/wiki/COO-(entre-65-y-85.000%E2%82%AC)-para-Erasmusu-(Murcia))
 * FINALIZADO [CTO (60.000€ ➕ acciones) para Boatjump (Valencia)](https://github.com/getmanfred/offers/wiki/CTO-(60.000%E2%82%AC-%E2%9E%95-acciones)-para-Boatjump-(Valencia))
@@ -38,31 +55,11 @@
 
 
 
-Last updated 5 days ago
-JavaScript Full Stack Developer (desde 40.000€) para Shapelets (Málaga)
-Last updated 11 days ago
-Junior Android Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)
-Last updated on Jun 11
-Junior Developer (27.000€) para Gesternova (Aravaca, Madrid)
-Last updated on Jul 17
-Junior iOS Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)
-Last updated on Jun 11
-Junior Python Developer (entre €22K y 27.000€) para Glamping Hub (Sevilla)
-Last updated 6 days ago
-Lead CMS Developer 100% Remoto para ICTI (Entre 30 y 35K)
-Last updated on Aug 8
-Lead Data Engineer (entre 60 y 65.000€) en Clarity.ai (Madrid)
-Last updated on Jul 23
-Líder del Chapter JAVA (🍌🍌🍌🍌🍌 ➕ 20% de variable ➕ zillones de beneficios sociales) en Orange Bank (Madrid)
-Last updated on Mar 25
-Manfred
-Last updated 3 days ago
-Medior Front End Developer (entre 30 y 36.000€) en OpenExO (Granada)
-Last updated on Mar 28
-Medior Frontend Angular Developer para QDQMedia (34k a 39k ➕ Variable ➕ Beneficios)
-Last updated 4 days ago
+
+
+
 Medior JavaScript Full Stack Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)
-Last updated on May 23
+
 Mobile Development Manager (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)
 Last updated on Jul 25
 Node Backend Lead (entre 42 y 50.000€ ➕ entre 0,75 y 1,5% EQUITY) en beClocked (Madrid)
