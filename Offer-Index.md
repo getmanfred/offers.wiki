@@ -30,6 +30,9 @@
 * FINALIZADO [PHP Developer (a partir de 30.000€) para Techpump (REMOTE FULL TIME) PROCESO FINALIZADO](https://github.com/getmanfred/offers/wiki/PHP-Developer-(a-partir-de-30.000%E2%82%AC)-para-Techpump-(REMOTE-FULL-TIME)--PROCESO-FINALIZADO)
 * [PHP Developer (desde 30.000€) para Techpump (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(desde-30.000%E2%82%AC)-para-Techpump-(REMOTE-FULL-TIME))
 * [PHP Developer en Gijón (30.000€)](https://github.com/getmanfred/offers/wiki/PHP-Developer-en-Gij%C3%B3n-(30.000%E2%82%AC))
+* [Project Lead Java para AD Parts en Girona (Hasta 42K ➕ Variable)](https://github.com/getmanfred/offers/wiki/Project-Lead-Java-para-AD-Parts-en-Girona-(Hasta-42K-➕-Variable))
+* FINALIZADO [Python Developer (entre €40 y 45K) para Passporter App (Valencia)](https://github.com/getmanfred/offers/wiki/Python-Developer-(entre-%E2%82%AC40-y-45K)-para-Passporter-App-(Valencia))
+* FINALIZADO [Python Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)](https://github.com/getmanfred/offers/wiki/Python-Medior-Developer-(entre-34-y-39.000%E2%82%AC)-para-QDQ-Media-(Carabanchel,-Madrid))
 
 # Front End
 * FINALIZADO [Front Development Chapter Lead (🍌🍌🍌🍌🍌 ➕ poderoso variable) para Orange (Madrid)](https://github.com/getmanfred/offers/wiki/Front-Development-Chapter-Lead-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C-%E2%9E%95-poderoso-variable)-para-Orange-(Madrid))
@@ -38,6 +41,7 @@
 * [Frontend Developer con JavaScript (35.000€) para Racetick (Barcelona o Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-con-JavaScript-(35.000%E2%82%AC)-para-Racetick-(Barcelona-o-Full-Remote))
 * FINALIZADO [Medior Front End Developer (entre 30 y 36.000€) en OpenExO (Granada)](https://github.com/getmanfred/offers/wiki/Medior-Front-End-Developer-(entre-30-y-36.000%E2%82%AC)-en-OpenExO-(Granada))
 * [Medior Frontend Angular Developer para QDQMedia (34k a 39k ➕ Variable ➕ Beneficios)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Angular-Developer-para-QDQMedia-(34k-a--39k--%E2%9E%95-Variable-%E2%9E%95--Beneficios))
+* [React Developer (hasta €55K) para Taxfix (Madrid)](https://github.com/getmanfred/offers/wiki/React-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid))
 
 # Fullstack
 * FINALIZADO [JavaScript Full Stack Developer (desde 40.000€) para Shapelets (Málaga)](https://github.com/getmanfred/offers/wiki/JavaScript-Full-Stack-Developer-(desde-40.000%E2%82%AC)-para-Shapelets-(M%C3%A1laga))
@@ -47,11 +51,14 @@
 
 # Data
 * FINALIZADO [Lead Data Engineer (entre 60 y 65.000€) en Clarity.ai (Madrid)](https://github.com/getmanfred/offers/wiki/Lead-Data-Engineer-(entre-60-y-65.000%E2%82%AC)-en-Clarity.ai-(Madrid))
+
 # Product
+* FINALIZADO [Product Manager (40.000€ ➕ 25% de variable ➕ equity) para OpenWebinars (Sevilla)](https://github.com/getmanfred/offers/wiki/Product-Manager-(40.000%E2%82%AC-%E2%9E%95-25%25-de-variable-%E2%9E%95-equity)-para-OpenWebinars-(Sevilla))
 
 # UX/UI
 
 # Marketing
+* [SEM Performance Lead (desde 40 a 60.000€ ➕ Equity) para Alqua (Madrid)](https://github.com/getmanfred/offers/wiki/SEM-Performance-Lead-(desde-40-a-60.000%E2%82%AC-%E2%9E%95--Equity)-para-Alqua-(Madrid))
 
 # C Level
 * [COO (entre 65 y 85.000€) para Erasmusu (Murcia)](https://github.com/getmanfred/offers/wiki/COO-(entre-65-y-85.000%E2%82%AC)-para-Erasmusu-(Murcia))
@@ -63,32 +70,17 @@
 
 # Support
 * FINALIZADO [Head of Technical Support (entre 45 y 50.000€ ➕ perks) en Fonetic (Madrid)](https://github.com/getmanfred/offers/wiki/Head-of-Technical-Support-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-en-Fonetic-(Madrid))
+
 # QA
+* FINALIZADO [Quality Assurance Engineer (entre 30 y 40.000€) en Oneclick (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-Engineer-(entre-30-y-40.000%E2%82%AC)-en-Oneclick-(REMOTE-FULL-TIME))
 
+# DevOps, SRE, SysAd
+* FINALIZADO [Responsable de Cloud con superpoderes DevOps (entre 70 y 80.000€ ➕ perks) en Fonetic (Madrid)](https://github.com/getmanfred/offers/wiki/Responsable-de-Cloud-con-superpoderes-DevOps-(entre-70-y-80.000%E2%82%AC-%E2%9E%95-perks)-en-Fonetic-(Madrid))
+* FINALIZADO [Responsable de Sistemas (entre 60 y 70.000€ brutos anuales ➕ bonus) para CBI (San Sebastian de los Reyes, Madrid)](https://github.com/getmanfred/offers/wiki/Responsable-de-Sistemas-(entre-60-y-70.000%E2%82%AC-brutos-anuales-%E2%9E%95-bonus)-para-CBI-(San-Sebastian-de-los-Reyes,-Madrid))
 
-Last updated on Mar 27
+# Scrum Master
+* [Scrum Master (entre $85 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(entre-$85-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 
-Last updated on May 29
-Product Manager (40.000€ ➕ 25% de variable ➕ equity) para OpenWebinars (Sevilla)
-Last updated on Jun 17
-Project Lead Java para AD Parts en Girona (Hasta 42K ➕ Variable)
-Last updated 26 days ago
-Python Developer (entre €40 y 45K) para Passporter App (Valencia)
-Last updated 11 days ago
-Python Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)
-Last updated 5 days ago
-Quality Assurance Engineer (entre 30 y 40.000€) en Oneclick (REMOTE FULL TIME)
-Last updated on Aug 9
-React Developer (hasta €55K) para Taxfix (Madrid)
-Last updated on Jun 7
-Responsable de Cloud con superpoderes DevOps (entre 70 y 80.000€ ➕ perks) en Fonetic (Madrid)
-Last updated on May 29
-Responsable de Sistemas (entre 60 y 70.000€ brutos anuales ➕ bonus) para CBI (San Sebastian de los Reyes, Madrid)
-Last updated 4 days ago
-Scrum Master (entre $85 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)
-Last updated on May 31
-SEM Performance Lead (desde 40 a 60.000€ ➕ Equity) para Alqua (Madrid)
-Last updated 2 days ago
 Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)
 Last updated on Aug 5
 Senior Backend Architect (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)
