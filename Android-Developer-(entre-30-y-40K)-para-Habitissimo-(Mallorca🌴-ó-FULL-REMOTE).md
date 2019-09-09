@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Habitissimo ya tiene su nuevo Developer :)
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [Habitissimo](https://www.habitissimo.es/) un proceso de selección para encontrar LA PIEZA QUE FALTA EN EL PUZZLE: un **DESARROLLADOR Android** para seguir haciendo crecer un proyecto que busca hacer mejores las casas de la gente, ¡de toda la gente! No han creado solo un producto sino una comunidad. Una comunidad de profesionales y personas que quieren mejorar sus casas. 
 
 Pero si eres amante de iOS no sufras, [también buscan esa pieza](https://github.com/getmanfred/offers/wiki/iOS-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4---FULL-REMOTE)) ;)
