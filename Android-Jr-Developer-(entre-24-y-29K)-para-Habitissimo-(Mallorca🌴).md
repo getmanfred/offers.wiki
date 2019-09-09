@@ -1,3 +1,6 @@
+> PROCESO CERRADO
+****
+
 Estamos gestionando en exclusiva para nuestros amigos de [Habitissimo](https://www.habitissimo.es/) un proceso de selección para encontrar LA PIEZA QUE FALTA EN EL PUZZLE: un **DESARROLLADOR JR Android** para seguir haciendo crecer un proyecto que busca hacer mejores las casas de la gente ¡de toda la gente! No solo han creado un producto, sino una comunidad entera. Una comunidad de profesionales de arquitectura e interiorismo 🏡
 
 Pero si eres **senior** y llevas años pegándote con el código, [también te buscan](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4)) ;)
