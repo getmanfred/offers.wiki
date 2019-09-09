@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. urbanData Analytics ya tiene su nuevo Developer :)
+
+***
+
 Estamos buscando a Wally para nuestros amigos de [urbanDataAnalytics](http://www.urbandataanalytics.com/en/): un **Senior Frontend Developer**.
 
 urbanData Analytics es una empresa establecida en Madrid que vive por y para los datos. Para ellos Big Data & Machine Learning no son palabras de moda, sino su día a día: **visualizaciones de datos, sets & insights, análisis e interpretación de gráficos**, desarrollos de productos a partir de datos…. pero mejor que te lo cuenten ellos en [esta charla](https://www.youtube.com/watch?v=jEub0bKgjlk) ;)
