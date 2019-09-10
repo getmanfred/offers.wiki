@@ -103,6 +103,13 @@ Como en toda oferta de Manfred, si no cumples algún requisito pero crees que es
 *   Deseable tener una cuenta en github con proyectos chulos
 *   Experiencia de trabajo en entornos con teletrabajo
 
+***
+
+> Si estás interesado en su Oferta Medior, te la dejamos por [aquí](https://github.com/getmanfred/offers/wiki/Medior-Vue-Developer-(hasta-40.000%E2%82%AC-%E2%9E%95-perks)-para-nc43%7Ctech-(Madrid))
+
+***
+
+
 ## Qué ofrecen
 
 Partiendo de la base de un entorno participativo y de compañerismo y una oficina tan chula, ofrecen esto :)
