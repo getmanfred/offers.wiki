@@ -102,6 +102,8 @@ Como en toda oferta de Manfred, si no cumples algún requisito pero crees que es
 *   Deseable tener una cuenta en github con proyectos chulos
 *   Experiencia de trabajo en entornos con teletrabajo
 
+***
+
 > Si estás interesado en su Oferta Senior, te la dejamos por [aquí](https://github.com/getmanfred/offers/wiki/Senior-Vue-Developer-(hasta-50.000%E2%82%AC-%E2%9E%95-perks)-para-nc43%7Ctech-(Madrid))
 
 ***
