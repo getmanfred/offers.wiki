@@ -10,7 +10,7 @@
 * FINALIZADO [Junior iOS Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-(entre-22-y-30.000%E2%82%AC-%E2%9E%95-entre-0,25-y-0,75%25-EQUITY)-en-beClocked-(Madrid))
 * [Mobile Development Manager (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/Mobile-Development-Manager-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Android-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
-* [Senior iOS Developer (hasta 50.000€ ➕ perks) para nc43|tech (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-(hasta-50.000%E2%82%AC-%E2%9E%95-perks)-para-nc43%7Ctech-(Madrid))
+* FINALIZADO [Senior iOS Developer (hasta 50.000€ ➕ perks) para nc43|tech (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-(hasta-50.000%E2%82%AC-%E2%9E%95-perks)-para-nc43%7Ctech-(Madrid))
 
 # Back End
 * FINALIZADO [.NET Developer (entre €30K y €50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer)
@@ -57,6 +57,8 @@
 * [Senior Frontend Architects (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$100,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 * FINALIZADO [Senior Frontend Developer (entre €35K y 45.000€) para urbanData Analytics (Madrid centro ➖ REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-%E2%82%AC35K-y-45.000%E2%82%AC)-para-urbanData-Analytics-(Madrid-centro-%E2%9E%96-REMOTE))
 * FINALIZADO [Senior Frontend Developer ❤️ Pixel perfect (entre €35K y 45.000€) para urbanData Analytics (Madrid centro ➖ REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-%E2%9D%A4%EF%B8%8F-Pixel-perfect-(entre-%E2%82%AC35K-y-45.000%E2%82%AC)-para-urbanData-Analytics-(Madrid-centro-%E2%9E%96-REMOTE))
+* [Senior Vue Developer (hasta €50.000K ➕ perks) para nc43|tech (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Vue-Developer-(hasta-50.000%E2%82%AC-%E2%9E%95-perks)-para-nc43%7Ctech-(Madrid))
+* [Medior Vue Developer (hasta €40.000K ➕ perks) para nc43|tech (Madrid)](https://github.com/getmanfred/offers/wiki/Medior-Vue-Developer-(hasta-40.000%E2%82%AC-%E2%9E%95-perks)-para-nc43%7Ctech-(Madrid))
 
 # Fullstack
 * FINALIZADO [JavaScript Full Stack Developer (desde 40.000€) para Shapelets (Málaga)](https://github.com/getmanfred/offers/wiki/JavaScript-Full-Stack-Developer-(desde-40.000%E2%82%AC)-para-Shapelets-(M%C3%A1laga))
