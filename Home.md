@@ -78,6 +78,7 @@
 
 # Marketing
 * [SEM Performance Lead (desde 40 a 60.000€ ➕ Equity) para Alqua (Madrid)](https://github.com/getmanfred/offers/wiki/SEM-Performance-Lead-(desde-40-a-60.000%E2%82%AC-%E2%9E%95--Equity)-para-Alqua-(Madrid))
+* [Social Media Manager (entre 30 y 40.000€) para Alqua (Madrid)](https://github.com/getmanfred/offers/wiki/Social-Media-Manager-(entre-30-y-40.000%E2%82%AC)-para-Alqua-(Madrid))
 
 # C Level
 * [COO (entre 65 y 85.000€) para Erasmusu (Murcia)](https://github.com/getmanfred/offers/wiki/COO-(entre-65-y-85.000%E2%82%AC)-para-Erasmusu-(Murcia))
