@@ -75,6 +75,7 @@
 * [Senior Product Manager (entre €45K y 60.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
 
 # UX/UI
+* [Senior UX UI Designer (entre €40K y 50.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-UX-UI-Designer-(entre-%E2%82%AC40K-y-50.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
 
 # Marketing
 * [SEM Performance Lead (desde 40 a 60.000€ ➕ Equity) para Alqua (Madrid)](https://github.com/getmanfred/offers/wiki/SEM-Performance-Lead-(desde-40-a-60.000%E2%82%AC-%E2%9E%95--Equity)-para-Alqua-(Madrid))
