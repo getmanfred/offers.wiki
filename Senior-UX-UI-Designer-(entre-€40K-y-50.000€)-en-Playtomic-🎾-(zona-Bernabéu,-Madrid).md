@@ -1,6 +1,6 @@
 ## Introducción
 
-Hace muy poquito publicábamos [una oferta muy especial](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)) 🎾 en la que buscábamos a **un/a apasionada del pádel, tenis o fútbol** para un puesto de Senior Product Manager y hoy volvemos de nuevo con [Playtomic](https://playtomic.io/), pero esta vez buscando a **un/a Senior UX/UI Designer. **Una oportunidad profesional awesómica**, especialmente para diseñadores/as deportistas :) 
+Hace muy poquito publicábamos [una oferta muy especial](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)) 🎾 en la que buscábamos a **un/a apasionada del pádel, tenis o fútbol** para un puesto de Senior Product Manager y hoy volvemos de nuevo con [Playtomic](https://playtomic.io/), pero esta vez buscando a **un/a Senior UX/UI Designer**. Una oportunidad profesional **awesómica**, especialmente para diseñadores/as deportistas :) 
 
 Playtomic es la **mayor plataforma social que hay en España** alrededor del pádel, tenis y fútbol. Puedes hacer reservas de pistas de tenis y pádel, o campos de fútbol, pero sobre todo, te permite **relacionarte con gente con tus mismas pasiones**. Siempre de la forma más sencilla, cómoda y rápida para los jugadores ¡y al mismo precio!
 
