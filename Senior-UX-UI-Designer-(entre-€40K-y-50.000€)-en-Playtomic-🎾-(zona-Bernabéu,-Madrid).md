@@ -96,7 +96,7 @@ A nivel personal necesitan a una persona deportista, organizada y responsable. Q
 *   **Tickets restaurante o su equivalente en un seguro médico**
 *   22 días de vacaciones + los días libres que necesites sin problema
 *   **Jornada intensiva** los meses de verano
-*   Flexibilidad horaria con **un día a la semana en remoto **si lo deseas
+*   Flexibilidad horaria con **un día a la semana en remoto** si lo deseas
 *   **El mejor hardware** para llevar a cabo tu trabajo (pídeles lo que necesites)
 *   Todos los años organizamos varios **all-hands** donde nos pasamos un día entero jugando al padel, tenis, en la piscina o tomando cañas
 *   **Café, fruta** a tu disposición en la oficina
