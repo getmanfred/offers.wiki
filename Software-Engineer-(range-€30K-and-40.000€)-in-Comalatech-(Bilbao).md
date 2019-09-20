@@ -1,3 +1,7 @@
+> PROCESS ENDED SUCCESSFULLY. Comalatech has a new Software Engineer :)
+
+***
+
 ## Introduction
 
 Our first EVER job posting in English is for our friends of [Comalatech](https://comalatech.com/). David and [Gorka](https://www.getmanfred.com/blog/uno-mas-en-el-equipo-gorka/) know very well this amazing company, because they both worked there 🤟🏻 Comalatech is an international company with the **team members spread around the world**: Business, marketing and support members are based in Canada, the CTO is in Australia, and the product and development team is in Spain.
