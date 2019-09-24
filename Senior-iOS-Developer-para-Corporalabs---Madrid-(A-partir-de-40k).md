@@ -85,7 +85,7 @@ En la zona de Diego de León, en el centro de Madrid. Las oficinas de Corporalab
 
 Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
-**Buscan un desarrollador con experiencia profesional en iOS de al menos 3 años **aunque eso es relativo, claro**. **Lo que quieren es que desarrolles de forma limpia y eficiente, priorizando calidad, escalabilidad y mantenibilidad, por encima del número de líneas de código escritas. **Necesitas tener tiros pegados con Swift** y, si ya has pegado alguno en Objective-C, mejor que mejor.
+Buscan un desarrollador con experiencia profesional en iOS de al menos 3 años **aunque eso es relativo, claro**. Lo que quieren es que desarrolles de forma limpia y eficiente, priorizando calidad, escalabilidad y mantenibilidad, por encima del número de líneas de código escritas. **Necesitas tener tiros pegados con Swift** y, si ya has pegado alguno en Objective-C, mejor que mejor.
 
 No piden conocer nada marciano, sino la típica “caja de herramientas! que atesora un/a programador/a iOS:
 
