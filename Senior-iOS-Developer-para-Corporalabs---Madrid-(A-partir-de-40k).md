@@ -96,7 +96,7 @@ No piden conocer nada marciano, sino la típica “caja de herramientas! que ate
 *   Usan Core Data para la persistencia de datos, así que preferirían que manejes la librería con soltura o que estés dispuesto/a a manejarla en poco tiempo.
 *   Y, por supuesto, esperan que tengas experiencia con procesos de debugging con Xcode o Charles, publicación en App Store, gestión de certificados y provisioning profiles.
 
-Por darte más info sobre como trabajan, gestionan las librerías con Cocoapods y su código con Git, así que, si tienes experiencia con ambas herramientas mejor que mejor. Si además tienes un nivel de inglés aceptable, sería muy awesómico.
+Por darte más info sobre cómo trabajan, gestionan las librerías con Cocoapods y su código con Git, así que, si tienes experiencia con ambas herramientas mejor que mejor. Si además tienes un nivel de inglés aceptable, sería muy awesómico.
 
 
 ## Qué ofrecen
@@ -105,7 +105,7 @@ Por darte más info sobre como trabajan, gestionan las librerías con Cocoapods 
 
 *   Salario a partir de 40.000€ brutos al año. Si crees que puedes encajar con un proyecto como este, quieren conocerte. Sobre el dinero están seguros de que llegaréis a un acuerdo ;)
 *   Acceso a formación, les encanta que la gente se mantenga siempre formada y al día.
-*   Horario muy flexible y autogestión del tiempo de trabajo. Confían en que todos somos _mayorcitos _y sabemos cómo, cuándo y dónde somos más productivos.
+*   Horario muy flexible y autogestión del tiempo de trabajo. Confían en que todos somos _mayorcitos_ y sabemos cómo, cuándo y dónde somos más productivos.
 *   Teletrabajo (Por lo del “dónde” del punto anterior).
 *   Pasados los 6 primeros meses de la empresa, tendrás acceso a un seguro médico.
 *   Al cabo de 1 año, negociarás tu bonus anual
