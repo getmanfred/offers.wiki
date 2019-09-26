@@ -82,7 +82,7 @@ Para ir a por el 10:
 
 ## Qué ofrecen
 
-* Salario **entre 30 - 40K**
+* Salario **entre €30-40K**
 * **Horario flexible con posibilidad de remoto según tus necesidades** :)
 * Día libre en tu cumpleaños
 * Parking gratuito
