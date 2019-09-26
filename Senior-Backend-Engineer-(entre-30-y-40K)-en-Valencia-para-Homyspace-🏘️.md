@@ -85,6 +85,7 @@ Para ir a por el 10:
 * Salario **entre €30-40K**
 * **Horario flexible con posibilidad de remoto según tus necesidades** :)
 * Día libre en tu cumpleaños
+* Clases de ingles ¡De todos los niveles! _Do you speak english?_
 * Parking gratuito
 * Descuentos en las instalaciones del campus
 
