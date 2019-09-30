@@ -86,7 +86,7 @@ Encontrarás café e infusiones gratis, fruta fresca dos días a la semana, desa
 
 * Que tengas un graduado en ciencias de la computación, telecomunicaciones, matemáticas, física o similar.
 * Que te hayas remangado para diseñar esquemas y modelos de datos.
-* Que por lo menos domines **un lenguaje de programación de back-end como Java, Python o Scala**... pero tampoco te vamos a decir que no si dominas otras cosas como Cobol, Smalltalck o Erlang. Somos informáticos y nos apasiona controlar los distintos idiomas que dominan a las máquinas :-) 
+* Que por lo menos domines **un lenguaje de programación de back-end como Java, Python o Scala**... pero tampoco te vamos a decir que no si dominas otras cosas como Cobol, Smalltalk o Erlang. Somos informáticos y nos apasiona controlar los distintos idiomas que dominan a las máquinas :-) 
 * **Que te apasionen las soluciones basadas en datos.**
 * Que tengas habilidades y conocimientos sólidos de SQL.
 * Que te encuentres cómodo trabajando con contenedores en entornos _cloud_ y estés familiarizado con la integración de APIs públicas y privadas.
