@@ -28,6 +28,7 @@
 
 # Front End
 
+* [Senior Frontend (entre 45.000€ y 50.000€) en Clarity.ai (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-(entre-45.000%E2%82%AC-y-50.000%E2%82%AC)-en-Clarity.ai-(Madrid))
 * [Frontend Developer (entre €38K y 50.000€) en SeQura (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC38K-y-50.000%E2%82%AC)-en-SeQura-(REMOTE-FULL-TIME))
 * [Frontend Developer con JavaScript (35.000€) para Racetick (Barcelona o Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-con-JavaScript-(35.000%E2%82%AC)-para-Racetick-(Barcelona-o-Full-Remote))
 * [Medior Frontend Angular Developer para QDQMedia (34k a 39k ➕ Variable ➕ Beneficios)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Angular-Developer-para-QDQMedia-(34k-a--39k--%E2%9E%95-Variable-%E2%9E%95--Beneficios))
