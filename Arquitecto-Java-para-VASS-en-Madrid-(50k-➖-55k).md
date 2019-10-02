@@ -6,7 +6,7 @@
 
 Firefly es [una de las mejores series de ciencia-ficción de la historia](https://es.wikipedia.org/wiki/Firefly) y TAMBIÉN la reconstrucción tecnológica completa de un gigante multinacional del retail como El Corte Inglés, que está apostando por la innovación como pocas multinacionales en España. Se trata de la nueva **plataforma de comercio omnicanal diseñada de forma modular, escalable, distribuida y flexible** que, manteniendo la esencia de marketplace de El Corte Inglés, se convierta en algo disruptivo dentro del sector.
 
-El proyecto cuenta con todos los recursos necesarios para triunfar y, desde Manfred, estamos buscando a las personas que hagan esto posible. Para ello, estamos buscando a su [Lead de Arquitectura](https://github.com/getmanfred/offers/wiki/Lead-de-Arquitectura-Java-para-VASS-en-Madrid-(60k-➖-65k).), Arquitectos, Desarrolladores y QAs.
+El proyecto cuenta con todos los recursos necesarios para triunfar y, desde Manfred, estamos buscando a las personas que hagan esto posible. Para ello, estamos buscando a su [Lead de Arquitectura](https://github.com/getmanfred/offers/wiki/Lead-de-Arquitectura-Java-para-VASS-en-Madrid-(60k-➖-65k).), Arquitectos, [Desarrolladores ](https://github.com/getmanfred/offers/wiki/Desarrollador-Java-Senior-para-VASS-en-Madrid-(45.000€))y QAs.
 
 Es un proyecto de nueva creación, sólido y sobre todo muy ambicioso que pretende llevar a El Corte Inglés a la primera línea tecnológica dentro del sector retail a nivel internacional. Están apostando por una arquitectura asíncrona basada en eventos de Microservicios Java y cientos de _topics_ de Kafka.
 
