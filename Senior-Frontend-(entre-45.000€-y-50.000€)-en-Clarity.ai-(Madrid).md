@@ -115,7 +115,7 @@ Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la sema
 
 Partiendo de la base de un entorno participativo y de compañerismo, una oficina chula y el siempre deseado horario flexible, ofrecen esto :)
 
-*   **Rango salarial de 40 - 45K bruto anual** + Phantom stocks.
+*   **Rango salarial de 45 - 50K bruto anual** + Phantom stocks.
 *   Bolsa económica para formación de 600€ al año.
 *   Opción de teletrabajo, aunque después de ver el buen rollo de la ofi en pleno barrio de Chamberí, no querrás quedarte en casa.
 *   Desayunar todos los días juntos, la fruta, las galletas y el café corren de su cuenta.
