@@ -9,11 +9,11 @@ Si os interesa el puesto, nosotros **os acompañaremos durante todo el proceso**
 
 ## Qué harás
 
-Formarás parte del grupo de **front-end** integrado en el equipo Tech. Éste está integrado por 15 profesionales que se dividen en **back-end, front-end** e **infraestructura**.
+Formarás parte del grupo de **front-end** integrado en el equipo Tech. Éste está integrado por 21 profesionales que se dividen en **back-end, front-end** e **infraestructura**.
 
 En el área de front-end tienen el control de la **visualización de todos los datos y métricas que necesitan sus clientes para tomar sus decisiones**, haciendo que cada vez sea más sencilla la interacción con el producto :)
 
-Contribuirás en el desarrollo no solo de **la herramienta SAAS** que usan sus Partners, si no también de **herramientas internas que contribuyan a la eficiencia** de Clarity.ai.
+Contribuirás en el desarrollo no solo de **la herramienta SAAS** que usan sus partners, si no también de **herramientas internas que contribuyan a la eficiencia** de Clarity.ai.
 
 Para ello buscan:
 
@@ -21,7 +21,7 @@ Para ello buscan:
 
 * Programadores con un gusto exquisito por la búsqueda de rendimiento y una gestión de los recursos. El objetivo es pintar los datos de la manera más visual y eficiente y eso exige un enfoque de programación muy eficiente.
 
-* No están hechos solo de líneas de código, los datos son su vida, y hay que cuidarlos, conocer MongoDB y Bases de Datos relacionales y las mejores prácticas para usar unas u otras.
+* No están hechos solo de líneas de código, los datos estan en su ADN, y hay que cuidarlos.
 
 
 ![Clarity GIF](https://github.com/getmanfred/offers/blob/master/images/Clarity-Front.gif)
@@ -30,7 +30,7 @@ Para ello buscan:
 
 Después del primer mes ya **sabrás cómo está todo montado**, te habrás empapado de su cultura y su visión, habrás tenido reuniones con todos los equipos y sabrás qué es lo que hacen tus compañeros y qué necesitan.
 
-Empezarás a navegar por el código actual y cada vez tendrás mas claro todas las piezas de las que se compone nuestro puzzle. Todavía no conoceras todo en profundidad, pero ya habrás empezado a familiarizarte.
+Empezarás a navegar por el código actual y cada vez tendrás mas claro todas las piezas de las que se compone su puzzle. Todavía no conoceras todo en profundidad, pero ya habrás empezado a familiarizarte.
 
 Habrás participado en varias Grooming Sesions y en al menos una Retro, donde habrás visto de primera mano como intentan mejorar continuamente.
 
@@ -41,9 +41,11 @@ Habrás ido a comer algún jueves con tus compañeros y habrás asistido a un **
 
 ## En 3 meses...
 
-Habrás ido realizando funcionalidades nuevas además de mejorando todas aquellas partes del código que no han podido hacer mejor hasta ahora :)
+Sentirás que llevas mucho tiempo trabajando allí :)
 
-Por supuesto, **habrá mejorado la calidad del producto con tu visión** y tendrá una mayor cobertura de test, unitarios, de integración, de aceptación.. 
+Habrás ido realizando funcionalidades nuevas además de mejorando todas aquellas partes del código que no han podido hacer mejor hasta ahora.
+
+Por supuesto, **habrá mejorado la calidad del producto con tu visión** y tendrá una mayor cobertura de test, funcionales, unitarios, de integración.. 
 
 Habrás disfrutado de tu primer viaje con el equipo y habrás tenido la oportunidad de dar una charla en un _Tech Thursday_.
 
@@ -61,7 +63,7 @@ Tu día comenzará tomándote un café en la máquinas que hay en cada planta, y
 
 En Clarity.ai las reuniones y decisiones se hacen de forma colaborativa, el _feedback_ fluye entre diferentes departamentos y se predica el apoyo entre compañeros. Las decisiones tecnológicas se toman en consenso, sin importar la antigüedad, al más puro estilo **Sons Of Anarchy**. Un miembro un voto.
 
-Trabajarás mano a mano con todo el equipo de **tech** y **producto**. Hay una muy buena relación personal entre todos ellos y mucho respeto profesional por las decisiones que cada uno toma en su área. Esperan de ti que te auto gestiones, y busques la excelencia en tu trabajo.
+Trabajarás mano a mano con todo el equipo de **tech** y **producto**. Hay una muy buena relación personal entre todos ellos y mucho respeto profesional por las decisiones que cada uno toma en su área. Esperan de ti que te autogestiones, y busques la excelencia en tu trabajo.
 
 
 ## Con quién lo harás
@@ -74,7 +76,7 @@ Trabajarás mano a mano con todo el equipo de **tech** y **producto**. Hay una m
 
 El equipo está compuesto por 50 personas en total, repartidos en perfiles de front-end, back-end, infraestructura, producto, _data science_ y _research_, y todos ellos con ganas de cambiar el mundo.
 
-Para finales de este 2019 se prevé que en Clarity haya unas 80 personas, por lo que **la perspectiva de crecimiento y el plan de carrera de quien entre ahora son brutales.**
+Para finales de este 2019 se prevé que en Clarity haya unas 80 personas, y crecerá mucho mas a lo largo de 2020, por lo que **la perspectiva de crecimiento y el plan de carrera de quien entre ahora son brutales.**
 
 ![Team](https://github.com/getmanfred/offers/blob/master/images/clarity%20equipo.png)
 
@@ -94,18 +96,18 @@ Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la sema
 
 ## Qué piden
 
-* Que tengas un graduado en ciencias de la computación, telecomunicaciones, matemáticas, física o similar.
-* Que tengas conocimientos sólidos de HTML y CSS
 * Que te hayas pegado con JavaScript hasta dominarlo :p.
+* Que tengas conocimientos sólidos de HTML y CSS
 * Que por lo menos domines un framework, ellos trabajan con Vue pero te quieren con ellos si dominas React, Angular...
-* Que te apasionen las soluciones basadas en datos.
-* Que comprendas las bases de Cloud Computing (AWS o similar)
 * Que estés familiarizado con la integración de APIs públicas y privadas.
 * Que hables con fluidez en español e inglés (mínimo nivel C1).
+* Que te apasionen las soluciones basadas en datos.
+* Que comprendas las bases de Cloud Computing (AWS o similar)
 
 
 ### Nice to have
 
+* Que tengas un graduado en ciencias de la computación, telecomunicaciones, matemáticas, física o similar.
 * Que te encanten los ambientes diversos e internacionales y seas una persona comunicativa.
 * Que sepas crecer en entornos colaborativos tipo startup, con requisitos y prioridades que cambian rápidamente, y estés siempre listo y deseando aprender.
 * Que tengas una mentalidad de ingeniería de software y que te esfuerces por escribir código elegante, mantenible y no tengas problemas trabajando con diferentes stacks.
@@ -117,6 +119,7 @@ Partiendo de la base de un entorno participativo y de compañerismo, una oficina
 
 *   **Rango salarial de 45 - 50K bruto anual** + Phantom stocks.
 *   Bolsa económica para formación de 600€ al año.
+* Retribución flexible.
 *   Opción de teletrabajo, aunque después de ver el buen rollo de la ofi en pleno barrio de Chamberí, no querrás quedarte en casa.
 *   Desayunar todos los días juntos, la fruta, las galletas y el café corren de su cuenta.
 *   ¿A quién no le gusta despejarse jugando una partida de Ping Pong o un futbolín?
