@@ -66,10 +66,10 @@ Trabajarás mano a mano con todo el equipo de **tech** y **producto**. Hay una m
 
 ## Con quién lo harás
 
-*   **[Javier Juarez (DevOps Lead)](https://www.linkedin.com/in/javierjuarez/)**: será tu responsable directo, una de las incorporaciones que les está ayudando a construir toda la infraestructura necesaria para llevar Clarity.ai al siguiente nivel.
+*   **[Álvaro Tanarro (Frontend Lead):](https://www.linkedin.com/in/atanarro/)**  será tu responsable directo, en el equipo de front-end, una de las personas que se aventuró hace un año a este reto y que está liderando con éxito el desarrollo del frontal usando VueJs.
+*   **[Javier Juarez (DevOps Lead)](https://www.linkedin.com/in/javierjuarez/)**: Uno de los profesionales que esta haciendo real la infraestructura necesaria para llevar Clarity.ai al siguiente nivel.
 *   **[Joaquín Díez (VP of Engineering)](https://www.linkedin.com/in/joaquindiez/)**: es el VP de ingeniería. Últimamente no tira muchas líneas de código y está que se sube por las paredes. Le toca estar entre producto, research y tecnología, y se pasa el día de reuniones y entrevistas.
 *   **[Antonio Molins (Chief Data Science)](https://www.linkedin.com/in/amolins/)**: es la persona que más está empujando para tener una arquitectura de datos _como Dios manda_. ¡**Es una auténtica máquina**! Una de las figuras más respetadas de la empresa y con un equipo increíble a su cargo.
-*   **[Álvaro Tanarro (Frontend Lead):](https://www.linkedin.com/in/atanarro/)** el líder del equipo de front-end, una de las personas que se aventuró hace un año a este reto y que está liderando con éxito el desarrollo del frontal usando VueJs.
 *   **[Jose Ignacio Dominguez (BackEnd)](https://www.linkedin.com/in/joseignaciodominguez/)**: Jose Ignacio comanda las huestes de _Javeros Backenders_, y es el responsable de que sus APIs funcionen como un reloj suizo.
 
 El equipo está compuesto por 50 personas en total, repartidos en perfiles de front-end, back-end, infraestructura, producto, _data science_ y _research_, y todos ellos con ganas de cambiar el mundo.
