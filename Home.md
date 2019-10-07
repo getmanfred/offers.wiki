@@ -63,7 +63,6 @@
 # DevOps, SRE, SysAd
 
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
-* [Senior DevOps ➖ SysAdmin para Clarity.ai en Madrid (Entre 40 y 45K)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-para-Clarity.ai-en-Madrid-(Entre-40-y-45K))
 
 # Scrum Master
 * [Scrum Master (entre $85 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(entre-$85-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
@@ -136,3 +135,4 @@
 ## DevOps, SRE, SysAd
 * FINALIZADO [Responsable de Cloud con superpoderes DevOps (entre 70 y 80.000€ ➕ perks) en Fonetic (Madrid)](https://github.com/getmanfred/offers/wiki/Responsable-de-Cloud-con-superpoderes-DevOps-(entre-70-y-80.000%E2%82%AC-%E2%9E%95-perks)-en-Fonetic-(Madrid))
 * FINALIZADO [Responsable de Sistemas (entre 60 y 70.000€ brutos anuales ➕ bonus) para CBI (San Sebastian de los Reyes, Madrid)](https://github.com/getmanfred/offers/wiki/Responsable-de-Sistemas-(entre-60-y-70.000%E2%82%AC-brutos-anuales-%E2%9E%95-bonus)-para-CBI-(San-Sebastian-de-los-Reyes,-Madrid))
+* FINALIZADO [Senior DevOps ➖ SysAdmin para Clarity.ai en Madrid (Entre 40 y 45K)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-para-Clarity.ai-en-Madrid-(Entre-40-y-45K))
