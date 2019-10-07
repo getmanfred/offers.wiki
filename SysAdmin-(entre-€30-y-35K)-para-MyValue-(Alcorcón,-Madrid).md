@@ -32,14 +32,14 @@ Con 6 meses en la empresa ya te habrás hecho con todas las maneras de la empres
 
 ## Cómo lo harás
 
-Trabajarás mano a mano con el resto de empleados de la empresa, y en particular con el administrador de sistemas, **Sergio Blanco**, que será con quien trabajes codo con codo. Hay una gran relación entre todos ellos y tendrás todo el apoyo del equipo para lo que necesites. 
+Trabajarás mano a mano con el resto de empleados de la empresa, y en particular con el administrador de sistemas, **Sergio Blanco**, que estará contigo codo con codo. Hay una gran relación entre todos ellos y tendrás todo el apoyo del equipo para lo que necesites. 
 
 El equipo es pequeño por lo que trabajarás de manera ágil, en el sentido más amplio de la palabra :). Tus ideas no tendrán que pasar con varios jefes y los tiempos de subida a producción desde el diseño de una necesidad serán cuanto más cortos mejor. 
 
 
 ## Con quién lo harás
 
-Saber algo más de los creadores y artífices de MyValue, te ayudará a entender un poco más la empresa. Ya rozan las 20 personas en un equipo que cuando empezamos a trabajar con ellos era de 10:
+Saber algo más de los creadores y artífices de MyValue te ayudará a entender un poco más la empresa. Ya rozan las 20 personas en un equipo que cuando empezamos a trabajar con ellos era de 10:
 
 *   [Andrés Romerales](https://www.linkedin.com/in/andres-romerales/) (CEO y cofundador) – Ingeniero industrial especializado en finanzas. Extensa experiencia en consultoría y gestión de proyectos e implementando sistemas de tesorería en grandes compañías
 *   [Jesús Besada](https://www.linkedin.com/in/jbesada/) (socio) – Ingeniero industrial, Doctor, Especializado en inteligencia artificial, ingeniería de software, consultoría tecnológica y gestión de proyectos
