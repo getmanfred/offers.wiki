@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. MyValue ya tiene a su JAVA Senior Developer :)
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [MyValue](https://www.myvalue.com/index.jsp#0) - [Fpnatools](https://www.fpnatools.com/index.html) un proceso de selección para encontrar a **un/a desarrollador/a JAVA que aporte talento, experiencia y “sentidiño” a un equipo que sigue creciendo.**
 
 Constituida en 2015, esta empresa de Fintech es líder en su nicho de mercado y está creciendo como un martillo pilón AÑO TRAS AÑO. Es el momento de que el equipo dé un paso adelante a nivel técnico, buscando mantener (y mejorar) la calidad del código y de las buenas prácticas. De hecho, por su crecimiento la empresa se ha renombrado como MyValue, así que usaremos su nombre de ahora en adelante.
