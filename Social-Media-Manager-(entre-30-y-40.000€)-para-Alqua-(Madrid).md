@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO. Alqua ya tiene a su Social Media Manager :)
+
+***
+
 Estamos ayudando al equipazo de [Alqua](https://alqua.co/en/home/) a buscar un **Social Media Manager** que ayude y lidere a su equipo de redes sociales a seguir expandiéndose. Porque la guerra del contenido digital contra el ruido está en su punto álgido y Alqua se ha puesto del lado de empresas de calidad para que los medios centrados en la viralidad y el clickbait no tomen por asalto las RRSS y las búsquedas de Google. 
 
 Nacida como una empresa eminentemente tecnológica, en Alqua han creado un set de herramientas que buscan poner al alcance de la mano de sus clientes la información necesaria para tomar cada decisión de marketing basándose en datos. **Grandes empresas como Atresmedia, Mercedes Benz o el Grupo Planeta ya se han puesto en sus manos.** 
