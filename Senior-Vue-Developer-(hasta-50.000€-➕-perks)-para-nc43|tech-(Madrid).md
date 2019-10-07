@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. nc43|tech ya tiene a su Vue Senior Developer :)
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [nc43|tech](https://www.google.com/url?q=https://billionhands.com&sa=D&ust=1568052337664000&usg=AFQjCNEEfwvMtU2_8B3oelPH6vtkTb_hfw) un proceso de selección para encontrar un SENIOR VUE DEVELOPER: un desarrollador con muchos tiros pegados y con conocimientos de arquitectura en frontend.
 
 **nc43|tech** es una empresa madrileña enfocada en el desarrollo tecnológico de startups; filial de la venture builder NextChance. Ya han montado varios productos digitales de los que están muy orgullosos: TheMotion, TherapyChat, World Chefs Tour, Buyviu o el último proyecto en marcha: [BillionHands](https://billionhands.com/). Siempre tienen una idea en el tintero y les sobran ganas para empujarlas.
