@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO. Alqua ya tiene su SEM Performance Lead :)
+
+***
+
 Estamos ayudando al equipazo de [Alqua](https://alqua.co/en/home/) a buscar un **SEM Perfomance Lead** que aporte experiencia y saber hacer a un equipo que está creciendo a pasos agigantados. Porque la guerra del contenido digital contra el ruido está en su punto álgido y Alqua se ha puesto del lado de empresas de calidad para que los medios centrados en la viralidad y el clickbait no tomen por asalto las RRSS y las búsquedas de Google. 
 
 Nacida como una empresa eminentemente tecnológica, han creado un set de herramientas que buscan poner al alcance de la mano de sus clientes la información necesaria para tomar cada decisión basándose en datos. **Grandes empresas como Atresmedia, Mercedes Benz o el Grupo Planeta ya se han puesto en sus manos.** 
