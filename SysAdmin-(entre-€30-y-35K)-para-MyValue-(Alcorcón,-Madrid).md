@@ -71,7 +71,7 @@ Para sumarte al equipo de MyValue no necesitas cumplir a pies juntillas todos lo
 
 *   Experiencia destacada en administración de sistema de virtualización Vmware
 *   **Conocimientos prácticos con Linux, principalmente Ubuntu**. Especialmente en los aspectos de seguridad, networking y alta disponibilidad.
-*   Administración de Servicios: Nginx Apache Webserver, Apache Tomcat, Docker
+*   Administración de Servicios: Nginx, Apache Webserver, Apache Tomcat, Docker
 *   Experiencia como responsable de redes y firewall 
 
 
