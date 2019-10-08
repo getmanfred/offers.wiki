@@ -10,6 +10,7 @@
 
 # Back End
 
+* [Ruby Developer (hasta 42.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(hasta-42.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [Senior Backend Engineer (30 40K) en Valencia para Homyspace 🏘️](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(entre-30-y-40K)-en-Valencia-para-Homyspace-%F0%9F%8F%98%EF%B8%8F)
 * ☕[Lead de Arquitectura Java para VASS en Madrid (60k ➖ 65k).](https://github.com/getmanfred/offers/wiki/Lead-de-Arquitectura-Java-para-VASS-en-Madrid-(60k-➖-65k).)
 * ☕[Arquitecto Java para VASS en Madrid (50k ➖ 55k)](https://github.com/getmanfred/offers/wiki/Arquitecto-Java-para-VASS-en-Madrid-(50k-➖-55k))
