@@ -23,7 +23,7 @@ Además de todo esto, podrás:
 
 ### En 1 mes...
 
-Te habrás integrado dentro del equipo de Badi y estarás en contacto con los retos de las integraciones que tienes por delante. No te dejarán solo. 
+Te habrás integrado dentro del equipo de Badi y estarás en contacto con los retos de las integraciones que tienes por delante. No te dejarán solo/a. 
 
 Ya habrás participado en un _afterwork_ con tu nuevo equipo, que está deseando recibirte. 
 
