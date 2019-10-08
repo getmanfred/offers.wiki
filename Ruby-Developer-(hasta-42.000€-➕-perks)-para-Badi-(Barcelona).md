@@ -82,7 +82,7 @@ Echa un ojo a este vídeo para enamorarte 👇
 
 ## Qué piden
 
-Sumarte a un equipo unido y ambicioso requiere de tener una mentalidad abierta y la capacidad para sumar a tus compañeros. **Podrás ser tan importante como quieras dentro del equipo de mobile** y te pondrán todo para ello.
+Sumarte a un equipo unido y ambicioso requiere de tener una mentalidad abierta y la capacidad para sumar a tus compañeros. **Podrás ser tan importante como quieras dentro del equipo** y te pondrán todo para ello.
 
 Con todo, hemos hecho la lista de los Reyes Magos, pero ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho? Como siempre, si tienes dudas de que cumples un requisito, no dudes en contactarnos, estaremos encantados de ayudarte. 
 
