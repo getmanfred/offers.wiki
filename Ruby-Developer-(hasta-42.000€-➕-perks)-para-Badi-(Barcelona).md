@@ -71,11 +71,10 @@ Un equipo cohesionado y con buenas herramientas de comunicación no necesita est
 
 ## Dónde lo harás
 
-En una oficina con unas vistas espectaculares en lo alto de un edificio al lado del centro comercial de Glòries. La guinda del pastel la pone la increíble terraza, donde se hacen un montón de reuniones en verano, barbacoas incluidas. Además ¡están a 15 minutos de la playa!
+Hasta Navidades estarán en esta oficina con unas vistas espectaculares al lado de la playa, en el [Aticco Med de Poblenou](https://aticco.com/en/aticco-med-your-coworking-in-barcelona-poblenou/). Porque no se puede vivir mejor una ciudad con mar que viendo un horizonte azul todos los días. La guinda del pastel la pone la increíble piscina, donde se hacen un montón de reuniones en el verano.
 
-Están comenzando a montar meetups en sus oficinas así que podrás conocer gente y aprender de otras tecnologías sin enfrentarte al tráfico de Barcelona.
+Se han mudado de sus oficinas originales pero te será muy útil echar un ojo a este vídeo para enamorarte 👇
 
-Echa un ojo a este vídeo para enamorarte 👇
 
 [![Portada Vídeo](https://github.com/getmanfred/offers/blob/master/images/Badi%20Vi%CC%81deo%20Portada.png)](https://www.youtube.com/watch?v=8sY5uZOaiys)
 
