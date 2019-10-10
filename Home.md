@@ -40,6 +40,7 @@
 * [Medior Vue Developer (hasta €40.000K ➕ perks) para nc43|tech (Madrid)](https://github.com/getmanfred/offers/wiki/Medior-Vue-Developer-(hasta-40.000%E2%82%AC-%E2%9E%95-perks)-para-nc43%7Ctech-(Madrid))
 
 # Fullstack
+* [JavaScript Developer (entre €35 y 45K) para Badi (Barcelona ☀️)](https://github.com/getmanfred/offers/wiki/JavaScript-Developer-(entre-%E2%82%AC35-y-45K)-para-Badi-(Barcelona-%E2%98%80%EF%B8%8F))
 
 
 # Data
