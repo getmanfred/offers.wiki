@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO. Sngular ya tiene Mobile Manager :)
+
+***
+
 ¿Te gustaría trabajar en EEUU como Mobile Development Manager diseñando e implementando soluciones en el equipo _Mobile_ de Sngular? Pues ahora tienes la oportunidad para hacerlo, pero ¿Quién es [Sngular](https://www.sngular.com/)?
 
 Sngular es una empresa de servicios informáticos con más de 600 empleado/as y filiales en España, México y Estados Unidos, que ha desarrollado con éxito **más de 500 proyectos para 60 clientes.**
