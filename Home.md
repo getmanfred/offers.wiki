@@ -49,7 +49,6 @@
 * [Senior Product Manager (entre €45K y 60.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
 
 # UX/UI
-* [Senior UX UI Designer (entre €40K y 50.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-UX-UI-Designer-(entre-%E2%82%AC40K-y-50.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
 
 # Marketing
 
@@ -120,6 +119,9 @@
 ## Marketing
 * FINALIZADO [SEM Performance Lead (desde 40 a 60.000€ ➕ Equity) para Alqua (Madrid)](https://github.com/getmanfred/offers/wiki/SEM-Performance-Lead-(desde-40-a-60.000%E2%82%AC-%E2%9E%95--Equity)-para-Alqua-(Madrid))
 * FINALIZADO [Social Media Manager (entre 30 y 40.000€) para Alqua (Madrid)](https://github.com/getmanfred/offers/wiki/Social-Media-Manager-(entre-30-y-40.000%E2%82%AC)-para-Alqua-(Madrid))
+
+# UX/UI
+* FINALIZADO [Senior UX UI Designer (entre €40K y 50.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-UX-UI-Designer-(entre-%E2%82%AC40K-y-50.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
 
 ## C Level
 * FINALIZADO [CTO (60.000€ ➕ acciones) para Boatjump (Valencia)](https://github.com/getmanfred/offers/wiki/CTO-(60.000%E2%82%AC-%E2%9E%95-acciones)-para-Boatjump-(Valencia))
