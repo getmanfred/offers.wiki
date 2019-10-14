@@ -54,7 +54,8 @@
 
 # C Level
 * [COO (entre 65 y 85.000€) para Erasmusu (Murcia)](https://github.com/getmanfred/offers/wiki/COO-(entre-65-y-85.000%E2%82%AC)-para-Erasmusu-(Murcia))
-[CTO para Eltiempo.es en Madrid centro (Entre 65k y 80k ➕ Variable ➕ Perks)](https://github.com/getmanfred/offers/wiki/CTO-para-Eltiempo.es-en-Madrid-centro-(Entre-65k-y-80k-➕-Variable-➕-Perks))
+
+* [CTO para Eltiempo.es en Madrid centro (Entre 65k y 80k ➕ Variable ➕ Perks)](https://github.com/getmanfred/offers/wiki/CTO-para-Eltiempo.es-en-Madrid-centro-(Entre-65k-y-80k-➕-Variable-➕-Perks))
 # Advocate
 
 # Support
