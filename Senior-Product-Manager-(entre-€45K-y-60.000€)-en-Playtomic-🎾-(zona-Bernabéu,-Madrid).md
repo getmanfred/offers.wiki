@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Playtomic ya tiene a su nuevo Senior Product Manager :)
+
+***
+
 ## Introducción
 
 Esta vez buscamos a **un/a apasionada del pádel, tenis o fútbol**. Alguien que sea (o quiera ser) un/a jugador/a habitual y se haya peleado con las webs o apps de reserva de pistas.
