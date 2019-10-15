@@ -34,28 +34,25 @@ Además trabajarás y colaborarás  en proyectos con el equipo de tecnología de
 
 ### En 1 mes...
 
-Te van a recibir con los brazos abiertos. Conocerás a todos los miembros del equipo de tecnología y a gran parte del total de 50 personas que conforman la gran familia de ElTiempo en Madrid. Sabes lo que hace cada departamento, los retos técnicos y de negocio y tendrás una idea  de cómo quieres abordar el proyecto de replanteamiento de la arquitectura, rediseño de las Apps y “refresh” del de la web.
-
+Te van a recibir con los brazos abiertos. Conocerás a todos los miembros del equipo de tecnología y a las 50 personas que conforman la gran familia de ElTiempo en Madrid.
+* Sabrás lo que hace cada departamento, los retos técnicos y de negocio; y tendrás una idea  de cómo quieres abordar el proyecto de replanteamiento de la arquitectura, rediseño de las Apps y el “refresh” del de la web.
 
 ### En 3 meses...
 
-**Viajarás a Toronto, Canadá,** para conocer al equipo tecnológico de la central y discutir la estrategia en temas de arquitectura, desarrollo y QA con el CTO mundial y su equipo.
-
-Conocerás perfectamente la empresa en España, los departamentos y proyectos y tendrás una idea formada de cuál será la línea a seguir en el medio plazo.
-
-En lo personal, estás totalmente integrado en la compañía, disfrutas del ambiente joven y dinámico de trabajo.
-
+* **Viajarás a Toronto, Canadá,** para conocer al equipo tecnológico de la central y discutir la estrategia en temas de arquitectura, desarrollo y QA con el CTO mundial y su equipo.
+* Conocerás perfectamente la empresa en España, los departamentos y proyectos y tendrás una idea formada de cuál será la línea a seguir en el medio plazo.
+* En lo personal, estás totalmente integrado en la compañía, disfrutas del ambiente joven y dinámico de trabajo.
 
 ### En 6 meses...
 
-Los nuevos proyecto de arquitectura, rediseño de la App y refresh de la web ya se ha iniciado, has participado en varias reuniones del comité ejecutivo de la compañía, del que eres miembro.
+* Los nuevos proyecto de arquitectura, rediseño de la App y refresh de la web ya se habrán iniciado, habrás participado en varias reuniones del comité ejecutivo de la compañía, del que eres miembro.
 
-Por supuesto, continúas aprendiendo. Los equipos de negocio, monetización y  técnico están inmersos en un proceso de desarrollo de proyectos Big Data del que se espera que también seas partícipe.
+* Por supuesto, continuarás aprendiendo. Los equipos de negocio, monetización y  técnico están inmersos en un proceso de desarrollo de proyectos Big Data del que se espera que también seas partícipe.
 
 
 ## Cómo lo harás
 
-Trabajarás en un entorno de metodología Ágil, que necesitarás pulir según tu criterio,  empoderando a tu equipo, alineándote con el equipo de producto y analítica/SEO y trabajando también de forma muy cercana con el equipo de Monetización.
+Trabajarás en un entorno de metodología Ágil, que necesitarás pulir según tu criterio, empoderando a tu equipo, alineándote con el equipo de producto y analítica/SEO y trabajando también de forma muy cercana con el equipo de Monetización.
 
 
 ## Con quién lo harás
@@ -73,10 +70,9 @@ Actualmente la empresa cuenta con un  departamento de IT de 10 personas en plant
 
 ## Cuándo lo harás
 
-
 Eltiempo tiene los beneficios de una startup pero también el respaldo de una gran multinacional. 
 
-Existe un ambiente de autogestión del trabajo y el tiempo con el que quieren continuar. Hay gran flexibilidad de horarios y los viernes y en verano tienen jornada intensiva hasta las 15h.
+Existe un ambiente de autogestión del trabajo y el tiempo con el que quieren continuar. **Hay gran flexibilidad de horarios y los viernes y en verano tienen jornada intensiva hasta las 15h**.
 
 
 ## Dónde lo harás
