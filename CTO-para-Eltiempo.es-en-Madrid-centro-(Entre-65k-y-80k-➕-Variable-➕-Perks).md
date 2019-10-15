@@ -77,37 +77,30 @@ Existe un ambiente de autogestión del trabajo y el tiempo con el que quieren co
 
 ## Dónde lo harás
 
-En la zona centro de Madrid, en la Calle Príncipe de Vergara donde además, contarás con una plaza de parking.
-
-En un entorno Open space , sin despachos y con mucha luz
+En la zona centro de Madrid -en un entorno _Open Space_, sin despachos y con mucha luz- en la Calle Príncipe de Vergara- donde además, **contarás con una plaza de parking**.
 
 Continuando con la línea de autogestión del trabajo, podrás teletrabajar cuando sea necesario.
 
 
 ## Qué piden
 
-Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿Cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
+Por pedir que no quede. Esta es **su la lista de los Reyes Magos**, pero ¿Cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
+Principalmente, buscan a alguien con background técnico en las siguientes áreas:
 
-
-*   Principalmente alguien con un background técnico en las siguientes áreas
-*   Desarrollo backend
-*   Desarrollo frontend
-*   Proyectos mobile
+*   Desarrollo backend, frontend y mobile
 *   Experiencia trabajando con plataformas cloud.
 *   Experiencia en automatización, integración continua, Jenkins, Docker, Kubernetes...
-*   SOAP/REST
+*   Experiencia integrándose con sistemas externos: SOAP, REST...
 *   Experiencia de al menos 5 años gestionando equipos medianos de desarrollo.
 *   Experiencia en interlocución con negocio
-*   Tener experiencia en proyectos Big Data y en diseño de arquitecturas es muy valorable.
 *   Nivel alto de inglés, ya que además de la interlocución con negocio a nivel nacional, la comunicación con el CTO mundial, en Canadá, será frecuente.
+
+Además, tener experiencia en proyectos Big Data y en diseño de arquitecturas será muy valorable.
 
 ## Qué ofrecen
 
-
-Sabemos que tú también tienes tu lista de los reyes magos al valorar nuevas oportunidades y estos son algunos de los aspectos de ElTiempo.es que esperan cumplir con tus expectativas.
-
-
+Sabemos que tú también tienes **tu lista de los reyes magos** al valorar nuevas oportunidades y estos son algunos de los aspectos de ElTiempo.es que esperan cumplir con tus expectativas.
 
 *   Salario entre 65.000 y 80.000€ brutos anuales + 10% variable.
 *   Presupuesto de 500€ al año para formación individual.
@@ -120,6 +113,5 @@ Sabemos que tú también tienes tu lista de los reyes magos al valorar nuevas op
 *   Flexibilidad horaria y teletrabajo.
 
 ## ¿Cómo aplico?
-
 
 Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Eltiempo.es. Tanto [Jose](https://www.getmanfred.com/blog/jose-el-fichaje-del-mercado-de-verano/) como [David](https://twitter.com/david_bonilla) estaremos pendientes de este proceso para echar una mano en todo lo que podamos. ¡Graciñas! 
