@@ -54,7 +54,7 @@
 # Advocate
 
 # Support
-
+* [Técnico de Soporte ➖ Sysadmin para Aracnosoft en Bergondo (Entre 18k y 22k)](https://github.com/getmanfred/offers/wiki/Técnico-de-Soporte-➖-Sysadmin-para-Aracnosoft-en-Bergondo-(Entre-18k-y-22k))
 # QA
 
 # DevOps, SRE, SysAd
