@@ -14,7 +14,7 @@ Eltiempo está en un momento muy dulce, pero no se puede dormir por lo que neces
 ![Eltiempo](https://github.com/getmanfred/offers/blob/master/images/Eltiempo%20intro.gif)
 ## Qué harás
 
-**Serás el/la máximo/a responsable técnico de la compañía**, trabajando día a día con los  directivos en España y los colegas en Canadá, actuando de bisagra entre la parte de negocio y la parte técnica. **Es un puesto estratégico y de gestión**. No vas a programar de manera habitual, de hecho, no se espera que lo hagas, pero tendrás que asesorar y validar las decisiones de tu equipo y liderar el cambio tecnológico de la compañía
+**Serás el/la máximo/a responsable técnico de la compañía**, trabajando día a día con los  directivos en España y los colegas en Canadá, actuando de bisagra entre la parte de negocio y la parte técnica. **Es un puesto estratégico y de gestión**. No tendrás que programar de manera habitual, de hecho, no se espera que lo hagas, pero tendrás que asesorar y validar las decisiones de tu equipo y liderar el cambio tecnológico de la compañía
 
 Actualmente el departamento de tecnología está compuesto por las áreas de backend, frontend, mobile nativo dividido en iOS y Android, sistemas y QA. En total 14 personas que forman un equipazo, con las que transcurrirá tu día a día.
 **Tendrás un presupuesto amplio para contratar talento**,  externalizando los servicios que no aporten valor y capacidad para diseñar la estructura departamental.
