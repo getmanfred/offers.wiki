@@ -11,9 +11,6 @@
 
 * [Ruby Developer (hasta 42.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(hasta-42.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [Senior Backend Engineer (30 40K) en Valencia para Homyspace 🏘️](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(entre-30-y-40K)-en-Valencia-para-Homyspace-%F0%9F%8F%98%EF%B8%8F)
-* ☕[Lead de Arquitectura Java para VASS en Madrid (60k ➖ 65k).](https://github.com/getmanfred/offers/wiki/Lead-de-Arquitectura-Java-para-VASS-en-Madrid-(60k-➖-65k).)
-* ☕[Arquitecto Java para VASS en Madrid (50k ➖ 55k)](https://github.com/getmanfred/offers/wiki/Arquitecto-Java-para-VASS-en-Madrid-(50k-➖-55k))
-* ☕[Desarrollador Java Senior para VASS en Madrid (Entre 40.000 y 45.000€)](https://github.com/getmanfred/offers/wiki/Desarrollador-Java-Senior-para-VASS-en-Madrid-(Entre-40.000-y-45.000€))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Drupal Senior Developer (entre 30 y 40.000€) en Oneclick (Madrid Remote friendly)](https://github.com/getmanfred/offers/wiki/Drupal-Senior-Developer-(entre-30-y-40.000%E2%82%AC)-en-Oneclick-(Madrid-Remote-friendly))
 * [Lead CMS Developer 100% Remoto para ICTI (Entre 30 y 35K)](https://github.com/getmanfred/offers/wiki/Lead-CMS-Developer-100%25-Remoto-para-ICTI-(Entre-30-y-35K))
