@@ -68,6 +68,12 @@ En Badi prestan especial atención a la conciliación laboral. **Tendrás flexib
 
 Un equipo cohesionado y con buenas herramientas de comunicación no necesita estar en la misma oficina para trabajar. Por ello, **podrás tomar hasta 15 días de remoto al año, de los cuales 5 pueden ser seguidos.** Su sugerencia favorita es que trabajes una semana desde el sur de Francia para aprovechar esta ventaja como se merece.
 
+El resto del año podrás disfrutar de estas oficinas. 
+
+![Nuevas Oficinas Badi 1](https://github.com/getmanfred/offers/blob/master/images/Badi%20New%20Offices%201.jpg)
+
+![Nuevas Oficinas Badi 2](https://github.com/getmanfred/offers/blob/master/images/Badi%20New%20Offices%202.jpg)
+
 
 ## Dónde lo harás
 
