@@ -17,10 +17,8 @@
 * [Líder del Chapter JAVA (🍌🍌🍌🍌🍌 ➕ 20% de variable ➕ zillones de beneficios sociales) en Orange Bank (Madrid)](https://github.com/getmanfred/offers/wiki/L%C3%ADder-del-Chapter-JAVA-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C-%E2%9E%95-20%25-de-variable--%E2%9E%95-zillones-de-beneficios-sociales)-en-Orange-Bank-(Madrid))
 * [Node Developer (Hasta 50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Developer-(Hasta-50K)-para-Payvision-(Madrid))
 * [Node Developer (hasta €55K) para Taxfix (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid))
-* [NodeJS Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)](https://github.com/getmanfred/offers/wiki/NodeJS-Medior-Developer-(entre-34-y-39.000%E2%82%AC)-para-QDQ-Media-(Carabanchel,-Madrid))
 * [PHP Backend Developer (de 35 a 45.000€) para CBI Consulting (San Sebastián de los Reyes, Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Backend-Developer-(de-35-a-45.000%E2%82%AC)-para-CBI-Consulting-(San-Sebasti%C3%A1n-de-los-Reyes,-Madrid))
 * [PHP Developer (desde 30.000€) para Techpump (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(desde-30.000%E2%82%AC)-para-Techpump-(REMOTE-FULL-TIME))
-* [PHP Developer en Gijón (30.000€)](https://github.com/getmanfred/offers/wiki/PHP-Developer-en-Gij%C3%B3n-(30.000%E2%82%AC))
 * [Project Lead Java para AD Parts en Girona (Hasta 42K ➕ Variable)](https://github.com/getmanfred/offers/wiki/Project-Lead-Java-para-AD-Parts-en-Girona-(Hasta-42K-➕-Variable))
 * [Senior Backend Architect (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$100,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [Senior Tech Lead (🍌🍌🍌🍌🍌) para Zara.com (A Coruña)](https://github.com/getmanfred/offers/wiki/Senior-Tech-Lead-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C)-para-Zara.com-(A-Coru%C3%B1a))
@@ -83,6 +81,7 @@
 * FINALIZADO [Junior Python Developer (entre €22K y 27.000€) para Glamping Hub (Sevilla)](https://github.com/getmanfred/offers/wiki/Junior-Python-Developer-(entre-%E2%82%AC22K-y-27.000%E2%82%AC)-para-Glamping-Hub-(Sevilla))
 * FINALIZADO [Node Backend Lead (entre 42 y 50.000€ ➕ entre 0,75 y 1,5% EQUITY) en beClocked (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Backend-Lead-(entre-42-y-50.000%E2%82%AC-%E2%9E%95-entre-0,75-y-1,5%25-EQUITY)-en-beClocked-(Madrid))
 * FINALIZADO [Node Tech Lead (hasta 50.000€ ➕ Equity) en Racetick (Barcelona)](https://github.com/getmanfred/offers/wiki/Node-Tech-Lead-(hasta-50.000%E2%82%AC-%E2%9E%95--Equity)-en-Racetick-(Barcelona))
+* FINALIZADO [NodeJS Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)](https://github.com/getmanfred/offers/wiki/NodeJS-Medior-Developer-(entre-34-y-39.000%E2%82%AC)-para-QDQ-Media-(Carabanchel,-Madrid))
 * FINALIZADO [PHP Developer (a partir de 30.000€) para Techpump (REMOTE FULL TIME) PROCESO FINALIZADO](https://github.com/getmanfred/offers/wiki/PHP-Developer-(a-partir-de-30.000%E2%82%AC)-para-Techpump-(REMOTE-FULL-TIME)--PROCESO-FINALIZADO)
 * FINALIZADO [Python Developer (entre €40 y 45K) para Passporter App (Valencia)](https://github.com/getmanfred/offers/wiki/Python-Developer-(entre-%E2%82%AC40-y-45K)-para-Passporter-App-(Valencia))
 * FINALIZADO [Python Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)](https://github.com/getmanfred/offers/wiki/Python-Medior-Developer-(entre-34-y-39.000%E2%82%AC)-para-QDQ-Media-(Carabanchel,-Madrid))
@@ -92,7 +91,8 @@
 * FINALIZADO [Senior Odoo Developer (entre 37 y 45.000€) para Factor Libre (Norte de Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Odoo-Developer-(entre-37-y-45.000€)-para-Factor-Libre-(Norte-de-Madrid))
 * FINALIZADO [Senior Python Developer (entre €33K y 36.000€) para Glamping Hub (Sevilla)](https://github.com/getmanfred/offers/wiki/Senior-Python-Developer-(entre-%E2%82%AC33K-y-36.000%E2%82%AC)-para-Glamping-Hub-(Sevilla))
 * FINALIZADO [Tech Lead (entre €45 y 55K ➕ beneficios) en Hache2i (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC45-y-55K-%E2%9E%95-beneficios)-en-Hache2i-(Madrid))
-* [JAVA Senior Developer (entre 35 y 45.000€) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/JAVA-Senior-Developer-(entre-35-y-45.000%E2%82%AC)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
+* FINALIZADO [JAVA Senior Developer (entre 35 y 45.000€) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/JAVA-Senior-Developer-(entre-35-y-45.000%E2%82%AC)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
+* FINALIZADO [PHP Developer en Gijón (30.000€)](https://github.com/getmanfred/offers/wiki/PHP-Developer-en-Gij%C3%B3n-(30.000%E2%82%AC))
 
 ## Front End
 * FINALIZADO [Medior Front End Developer (entre 30 y 36.000€) en OpenExO (Granada)](https://github.com/getmanfred/offers/wiki/Medior-Front-End-Developer-(entre-30-y-36.000%E2%82%AC)-en-OpenExO-(Granada))
