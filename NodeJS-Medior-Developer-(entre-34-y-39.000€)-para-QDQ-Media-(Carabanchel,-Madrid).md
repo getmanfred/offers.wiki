@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO. QDQ ya tiene su nuevo Developer :)
+
+***
+
 Estamos buscando para nuestros amigos de [QDQ media](https://www.qdqmedia.com/) un _MATCH_: un/a desarrollador/a **Medior Full Stack enamorado JavaScript**. Sí, parece el típico “lo quiero todo”, pero si se tiene que inclinar la balanza más hacia algún lado, sería hacia el **back end**.
 
 QDQ media es una compañía de márketing online y desarrollo software, con central en Madrid y sedes en Barcelona, Zaragoza y Oviedo.
