@@ -1,0 +1,89 @@
+
+Estamos gestionando en exclusiva para nuestros amigos de **Addentra** un proceso de selección para encontrar SU RATONCITO PÉREZ: un/a **desarrollador/a FrontEnd** que quiera dar forma a su plataforma.
+
+¿Eres de backend? No pasa nada, también están buscando a **un/a desarrollador/a backend**.
+
+¿Por qué decimos esto? ADDENTRA nace para el desarrollo de proyectos en el sector sanitario. Fueron **los primeros en dar soluciones Cloud para la gestión de clínica**s dentales con [Gestiona by Klinikare](https://www.gestiondeclinica.es/) que da servicio a más de **600 clínicas** en toda españa ¡WOW! solucionando todas las necesidades como la firma digital, app, wiki, citas online...
+
+Además, han desarrollado otras herramientas para ir un paso por delante de la competencia, como [Gioconda Orthoceph](https://www.gestiondeclinica.es/gioconda.html) una **herramienta puntera en el ámbito de la ortodoncia**, con ella pueden interpretar patologías y hacer seguimiento de los tratamientos.
+
+¿Donde tienen puesto ahora el foco? En una nueva plataforma que ofrezca un servicio 360º con proyección internacional y **especial cuidado en proporcionar la mejor experiencia para los usuarios**.
+
+Si crees que este es **TU puesto**, Marina te va a acompañar durante todo el proceso. Te informaremos sobre las diferentes entrevistas y te ayudaremos a que lo consigas :)
+
+## Qué harás
+
+Te integrarás en **el equipo de frontend** y te sumergirás junto a ellos en la aplicación que lleva años siendo líder de sus sector, para mejorar y construir las nuevas funcionalidades que le permita seguir en lo más alto.
+
+En su ambicioso proyecto quieren crear una plataforma donde el Front es una de las grandes prioridades, será una **herramienta mobile first que desarrollaréis en Angular**, orientando el desarrollo a test (TDD), con NodeJS en el Back, con persistencia en MariaDB y desplegando en la nube de Amazon (AWS).
+
+Cuando te unes a un equipo inquieto, siempre hay cosas que hacer e **integrar ambas plataformas** será una de ellas 👩‍💻 :) 
+
+![Addentra](https://github.com/getmanfred/offers/blob/master/images/Addentra-tomjerry.gif)
+
+### En 1 mes...
+Conocerás a todos los trabajadores de la empresa, lo que hace cada departamento, los retos técnicos y de negocio
+
+### En 3 meses...
+Ya estarás completamente integrado con el equipo, el producto y la visión de futuro y estarás desarrollando funcionalidades nuevas para que el producto estrella de la compañía cada vez esté más cerca de ese futuro.
+
+### En 6 meses...
+Realizarás el analisis de requisitos y participarás activamente en la toma de decisiones para hacer el mejor producto. Decidirás  la arquitectura de las nuevas funcionalidades, aportando tu experiencia y tu visión.
+
+Realizarás la prospección de nuevas tecnologías para mejorar cada dia el producto y valorarás la viabilidad de nuevas integraciones.
+
+Te habrás convertido en referente, mentorizarás a nuevos juniors y les guiarás en su desarrollo profesional. Además serás uno de los responsables de las revisiones de código dentro del equipo de FrontEnd
+
+
+## Cómo lo harás
+
+Fomarás parte del departamento más importante de la empresa, en el trabajan ahora mismo 21 personas, más de la mitad de la plantilla y sigue creciendo :)
+
+Estarás integrado en un equipo en el que se valora el desarrollo profesional, la formación y que te facilitará todo los medios para que estés agusto. En cuanto a metodologías, utilizan Scrum, con sprints de dos semanas, daily standups, retrospectivas para mejorar el proceso, sprint reviews...
+
+
+## Con Quién lo harás
+
+![Addentra-Team](https://github.com/getmanfred/offers/blob/master/images/Addentra.jpeg)
+
+## Cuándo lo harás
+
+En Addentra valoran la conciliación familiar ¡y eso se nota! tienen **horario flexible, jornada continua y posibilidad de teletrabajar** cuando surja la necesidad.
+
+
+## Dónde lo harás
+
+La empresa tiene su sede en Guadalajara, en pleno corazón de la ciudad.. Si vives en el corredor del Henares Win-Win, nada de atasco y fácil aparcamiento :)
+Además, tienen oficina en Madrid, en la Avenida del Panteón, junto a IFEMA.
+
+
+## Qué piden
+
+Por pedir que no quede. Hemos hecho la **lista de los Reyes Magos**, pero ¿Cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
+
+* **Bases sólidas de JavaScript**
+* Conocimientos de HTML5 y CSS3
+* Experiencia con **Angular2+**
+* Experiencia con Testing en JavaScript
+* Experiencia con TypeScript
+* Haber trabajado en entornos con metodologías ágiles, ellos trabajan con Scrum :)
+
+Si quieres sumar hasta el infinito...
+
+* Haber trabajado con AngularJS
+* Conocimientos de MariaDB
+
+
+## Qué ofrecen
+
+* Salario **entre 30 y 35K**
+* Jornada continua, ¡tendrás todas las tardes libres!
+* Contrato indefinido
+* **Flexibilidad horaria y posibilidad de teletrabajo..** todo pensado para la conciliación de la vida personal.
+* Plan de carrera y formación.
+* Un equipo de verdad en el que celebrar los éxitos juntos y disfrutar cumpleaños, Navidad.. Todos los años montan un dia en que disfrutar todos juntos fuera de la oficina haciendo actividades :)
+
+
+## ¿Cómo aplico?
+
+Si ya eres manfredita, péganos un toque. Si aún no lo eres, puedes convertirte en uno simplemente rellenando [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend en Addentra** ¡Graciñas!
