@@ -6,6 +6,8 @@ Corpora está especializada en la creación de soluciones para el sector retail 
 
 Algo muy chulo de su forma de trabajar es que **no presupuestan sus proyectos por horas de trabajo sino por entregas de valor**. Es decir, no tendrás unos deadlines IMPOSIBLES ni una presión MEGA ESTRESANTE sino que trabajarás para hacer un producto fiable y de calidad del que te sentirás orgulloso y querrás enseñar a tus nietos 😄
 
+Y además, ¡podrás hacerlo en remoto!
+
 ![Grandpa](https://github.com/getmanfred/offers/blob/master/images/grandpa.gif)
 
 
@@ -74,7 +76,7 @@ Siempre saldrás a tu hora, como ya te hemos contado, la filosofía de empresa n
 
 En la zona de Diego de León, en el centro de Madrid. Las oficinas de Corporalabs son un sitio donde realmente trabajar a gusto, con mucha luz y un bonito jardín.
 
-**Son _remote friendly_**, así que habrá días que trabajes sin ningún problema desde tu casa o desde una isla en medio del Pacífico (si pillas Wifi).
+**Son _remote friendly_**, así que podrás trabajar sin ningún problema desde tu casa o desde una isla en medio del Pacífico (si pillas Wifi). Contemplan la posibilidad de un modelo casi full-remote en el que te pases por la ofi un día por semana para hacer update y un intercambio de ideas con tu compañeros.
 
 
 ![Office](https://github.com/getmanfred/offers/blob/master/images/Corporalabs.jpg)
