@@ -1,7 +1,7 @@
 
 Estamos gestionando en exclusiva para nuestros amigos de **Addentra** un proceso de selección para encontrar SU RATONCITO PÉREZ: un/a **desarrollador/a FrontEnd** que quiera dar forma a su plataforma.
 
-¿Eres de backend? No pasa nada, también están buscando a **un/a desarrollador/a backend**.
+¿Eres de BackEnd? No pasa nada, también están buscando a **[un/a desarrollador/a backend](https://github.com/getmanfred/offers/wiki/NodeJS-Senior-Developer-(entre-40-y-50K)-para-Addentra-(Guadalajara))**.
 
 ¿Por qué decimos esto? ADDENTRA nace para el desarrollo de proyectos en el sector sanitario. Fueron **los primeros en dar soluciones Cloud para la gestión de clínica**s dentales con [Gestiona by Klinikare](https://www.gestiondeclinica.es/) que da servicio a más de **600 clínicas** en toda españa ¡WOW! solucionando todas las necesidades como la firma digital, app, wiki, citas online...
 
