@@ -1,3 +1,5 @@
+> PROCESO CERRADO.
+
 Esta no es una oferta de empleo al uso. Primero porque la estamos gestionando para nuestros amigos de [Erasmusu,](https://erasmusu.com/es/) a los que hemos visto crecer, consolidarse y expandirse desde sus inicios. Segundo, porque es un puesto con unas características que lo hacen realmente especial.
 
 **Erasmusu** es la mayor comunidad online para estudiantes de intercambio del mundo: con contenidos en experiencias y blogs equivalente a dos veces la Enciclopedia Británica, más de 1 millón de usuarios registrados, 100.000 alojamientos para estudiantes y más de 300 ciudades repartidas a lo largo del globo.
