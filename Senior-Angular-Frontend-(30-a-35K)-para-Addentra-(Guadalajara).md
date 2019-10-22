@@ -44,6 +44,15 @@ Estarás integrado en un equipo en el que se valora el desarrollo profesional, l
 
 ## Con Quién lo harás
 
+* Enrique Pizarro. CEO/Product Owner. Visionario, decidió subirse al carro de los _SaaS_ cuando nadie daba un duro por ellos. Muchos años de experiencia gestionando equipos y construyendo productos.
+* Juan Pane Arregui. Inversor/Product Owner/Consultor. Gran experiencia en el sector con grandes éxitos en su mochila. Fue uno de los que lideró el proyecto de BuyVip, el cual fue vendido a Amazon por una cifra superior a los 50M€. Se puede decir que es aquella persona que sabe de todo, y de lo que no sabe no dudará en preguntar hasta saber.
+* Alberto González. CTO/Scrum Master/Full Stack. Le encanta la tecnología y lleva ya más de 10 años constuyendo productos web. En los últimos años se ha formado en la dirección de proyectos, aunque su día a día se mueve entre líneas de código, pull requests y code reviews. Ama el trabajo bien hecho y el SW de calidad. Su labor es formar un equipo de calidad en Guadalajara! Y que decir... ¡lo están consiguiendo!
+* José Luis Hernández. Frontender con más de 10 años de experiencia. Fichaje de hace algo más de un año, un _killer_ del CSS y un gran mentor. Es capaz de enseñar frontend al más purista backender.
+* Jéssika de Sousa. Otra gran Addentralover, lleva toda la vida trabajando aquí. Es una de las desarrolladoras que ha contribuido a posicionar _Gestiona_ entre los SW de referencia en el mercado dental nacional. Se centra más en tareas de maquetación pero no le tiene miedo a trabajar con Javascript.
+* Raquel Martínez. Addentralover por excelencia. Es otra de los pilares de sus productos. Su día a día gira entre lineas de código y análisis de datos.
+* José Luis Gallardo. Perfil con gran experiencia en el sector. Ha desarrollado producto propio y ha trabajado en grandes consultoras. Otro gran fichaje de Addentra en los últimos años. Gran aporte de sabiduría en muchas ocasiones.
+* José Román. Backender puro. Perfil joven pero con mucho que enseñar. Investigador nato, es uno de sus cohetes a la Inteligencia Artificial.
+
 ![Addentra-Team](https://github.com/getmanfred/offers/blob/master/images/Addentra.jpeg)
 
 ## Cuándo lo harás
