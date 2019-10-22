@@ -23,6 +23,7 @@
 * [Project Lead Java para AD Parts en Girona (Hasta 42K ➕ Variable)](https://github.com/getmanfred/offers/wiki/Project-Lead-Java-para-AD-Parts-en-Girona-(Hasta-42K-➕-Variable))
 * [Senior Backend Architect (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$100,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [Senior Tech Lead (🍌🍌🍌🍌🍌) para Zara.com (A Coruña)](https://github.com/getmanfred/offers/wiki/Senior-Tech-Lead-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C)-para-Zara.com-(A-Coru%C3%B1a))
+* [NodeJS Senior Developer (entre 40 y 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/NodeJS-Senior-Developer-(entre-40-y-50K)-para-Addentra-(Guadalajara))
 
 # Front End
 
@@ -33,6 +34,7 @@
 * [React Developer (hasta €55K) para Taxfix (Madrid)](https://github.com/getmanfred/offers/wiki/React-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid))
 * [Senior Frontend Architects (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$100,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 * [Medior Vue Developer (hasta €40.000K ➕ perks) para nc43|tech (Madrid)](https://github.com/getmanfred/offers/wiki/Medior-Vue-Developer-(hasta-40.000%E2%82%AC-%E2%9E%95-perks)-para-nc43%7Ctech-(Madrid))
+* [Senior Angular Frontend (30 a 35K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Senior-Angular-Frontend-(30-a-35K)-para-Addentra-(Guadalajara))
 
 # Fullstack
 * [JavaScript Developer (entre €35 y 45K) para Badi (Barcelona ☀️)](https://github.com/getmanfred/offers/wiki/JavaScript-Developer-(entre-%E2%82%AC35-y-45K)-para-Badi-(Barcelona-%E2%98%80%EF%B8%8F))
