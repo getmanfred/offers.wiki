@@ -55,6 +55,7 @@ Los fundadores. Verás a [Carlos](https://www.linkedin.com/in/carlos-pierre-88b1
 
 *   [Miguel Andrés](https://www.linkedin.com/in/gueles/) (CTO) - Llegó a Badi desde una posición de mucho peso en Google. Trae una experiencia clave a nivel de gestión de equipos de software con metodología Agile y un compromiso con la diversidad y empoderamiento de cada empleado.
 * [Eze Cura](https://www.linkedin.com/in/ecura/) (VP of Engineering) - Otro fichaje reciente que viene del buscador más famoso del mundo. Casi 10 años le contemplan desde su graduación en Buenos Aires, habiendo pasado por proyectos del tamaño de Google Pay o Google Photos. Cuanto mayor es el reto, mejor responde.
+*   [Guillem](https://www.linkedin.com/in/guillemroca/), [Joan](https://www.linkedin.com/in/joanfuentes/) y [Andrés](https://www.linkedin.com/in/andr%C3%A9s-hern%C3%A1ndez-06a50b13a/) (Equipo Android) - Puedes encontrarlo asistiendo a meetups de Android o viajando al Google I/O juntos, siempre buscando mejorar como equipo y como desarrolladores. Son un grupo muy majo que les encanta probar nuevas herramientas y recetas de Cheesecake. 
 
 Además de ellos, un equipo de +100 talentosos profesionales está deseando conocerte y sumarte a la revolución del mercado inmobiliario. **El equipo tiene ahora mismo 20 nacionalidades**, por lo que el ambiente será muy internacional, al igual que el objetivo.
 
