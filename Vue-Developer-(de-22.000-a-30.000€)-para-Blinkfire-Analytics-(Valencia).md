@@ -59,9 +59,9 @@ Además de tus 6 compañeros del equipo técnico de Valencia, otras 11 personas 
 *   [Johnny Kutnowski](https://www.linkedin.com/in/johnnykb/) Product Manager y una de las piedras angulares de Blinkfire Analytics. Es uno de los miembros del equipo con más antigüedad de la oficina de Valencia. Estarás en contacto cercano con él y con sus +10 años de experiencia en desarrollo front, con fuerte enfoque en UX y UI, será perfecto para guiarte en tus primeros pasos en la empresa.
 *   **[Juan Luis Hortelano](https://www.linkedin.com/in/juanluishortelano/)**. COO y cofundador de la empresa. Más de 20 años en el mundo startupero le han labrado un gran nombre a nivel nacional, llevando a cabo operaciones internacionales y procesos de _exit_. 
 *   **[Steve Olechowski](https://www.linkedin.com/in/steveobd/)**. CEO. Nadie mejor podría estar al mando de este cohete. Emprendedor de pedigrí con más de dos décadas creando proyectos en el sector tecnológico. Al igual que Juan Luis, muy involucrado con Plug and Play España. Antes, vendió su primer gran proyecto a Google, formando parte del equipo del buscador durante 6 años. 
-*   **[Nan Jiang](https://www.linkedin.com/in/nan-jiang-42578461/). **VP of Engineering. Uno de los referentes técnicos de la compañía, con un currículum impresionante en lo académico y profesional, doctora en _Computer Vision. _Desde la oficina de Chicago prepara junto al resto del equipo los siguientes pasos de la tecnología por detrás de Blinkfire.
+*   **[Nan Jiang](https://www.linkedin.com/in/nan-jiang-42578461/).** VP of Engineering. Uno de los referentes técnicos de la compañía, con un currículum impresionante en lo académico y profesional, doctora en _Computer Vision._ Desde la oficina de Chicago prepara junto al resto del equipo los siguientes pasos de la tecnología por detrás de Blinkfire.
 
-Para darte un ejemplo del buen rollo que hay en el equipo, el finde pasado hicieron una paella en casa de Johnny y siempre están buscando planes para hacer juntos. Karts, _Escape Rooms_, comidas y cenas de empresa… Todo se hace por iniciativa propia. Últimamente están metiéndose en el tema de e-sports.
+Para darte un ejemplo del buen rollo que hay en el equipo, el finde pasado hicieron una paella en casa de Johnny y siempre están buscando planes para hacer juntos. Karts, _Escape Rooms_, comidas y cenas de empresa… Todo se hace por iniciativa propia. Últimamente están metiéndose en el terreno de los esports.
 
 El ambiente es inmejorable y la jerarquía es muy llana. Hasta tienen sus propias normas para los cumpleaños en una pizarra. En ese día especial, cada compañero tendrá que traer el almuerzo para el equipo y será juzgado/a por ello. Cosas que rompen con la rutina y ayudan a la productividad de todo el equipo.
 
@@ -112,7 +112,7 @@ En Blinkfire buscan a una persona que quiera aprender con ellos y crecer dentro 
 *   Un paquete de _stock options_ que te ayuden a sentirte parte de un proyecto que se está siguiendo con mucho interés en el mundo de recopilación de datos deportivos desde el minuto 1
 *   Presupuesto para formación y congresos
 *   **Conciliación familiar**, con posibilidad de trabajar en remoto ocasionalmente
-*   Horario flexible (8:00 a 9:30)
+*   Horario flexible, entrada de 8:00 a 9:30 y salida acorde
 
 ## ¿Cómo aplico?
 
