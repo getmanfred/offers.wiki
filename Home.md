@@ -3,7 +3,7 @@
 
 # Mobile
 * [Android Developer (entre 40 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-40-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
-* [iOS Developer (entre 30 y 40K) para Habitissimo (Mallorca🌴)]https://github.com/getmanfred/offers/wiki/iOS-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4))
+* [iOS Developer (entre 30 y 40K) para Habitissimo (Mallorca🌴)](https://github.com/getmanfred/offers/wiki/iOS-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4))
 * [Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Android-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [Senior iOS Developer para Corporalabs Madrid/Remoto (A partir de 40k)](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-para-Corporalabs---Madrid-(A-partir-de-40k))
 
