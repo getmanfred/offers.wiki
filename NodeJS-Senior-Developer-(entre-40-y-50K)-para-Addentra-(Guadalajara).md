@@ -1,6 +1,6 @@
 Estamos gestionando en exclusiva para nuestros amigos de **Addentra** un proceso de selección para encontrar SU RATONCITO PÉREZ: un/a **desarrollador/a BackEnd** que quiera dar forma a su plataforma.
 
-¿Eres de FrontEnd? No pasa nada, también están buscando a **[un/a desarrollador/a FrontEnd](https://github.com/getmanfred/offers/wiki/Senior-Angular-Frontend-(30-a-35K)-para-Addentra-(Guadalajara))**.
+**¿Eres de FrontEnd?** No pasa nada, también están buscando a **[un/a desarrollador/a FrontEnd](https://github.com/getmanfred/offers/wiki/Senior-Angular-Frontend-(30-a-35K)-para-Addentra-(Guadalajara))**.
 
 ¿Por qué decimos esto? ADDENTRA nace para el desarrollo de proyectos en el sector sanitario. Fueron **los primeros en dar soluciones Cloud para la gestión de clínica**s dentales con [Gestiona by Klinikare](https://www.gestiondeclinica.es/) que da servicio a más de **600 clínicas** en toda españa ¡WOW! solucionando todas las necesidades como la firma digital, app, wiki, citas online...
 
@@ -91,9 +91,9 @@ Suma y sigue si...
 ## Qué ofrecen
 
 * Salario **entre 40 y 50K**
-* Jornada continua, ¡tendrás todas las tardes libres!
+* **Jornada continua**, ¡tendrás todas las tardes libres!
 * Contrato indefinido
-* **Flexibilidad horaria y posibilidad de teletrabajo..** todo pensado para la conciliación de la vida personal.
+* **Flexibilidad horaria y posibilidad de teletrabajo..** Entrarás entre las 7 y las 9 y a partir de los 6 meses tendrás un dia a la semana trabajando desde el salón de tu casa. Todo pensado para la conciliación de la vida personal.
 * Plan de carrera y formación.
 * Un equipo de verdad en el que celebrar los éxitos juntos y disfrutar cumpleaños, Navidad.. Todos los años montan un dia en que disfrutar todos juntos fuera de la oficina haciendo actividades :)
 
