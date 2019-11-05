@@ -56,7 +56,7 @@ In Comalatech they enjoy a flexible schedule, you only need to worry about stayi
 
 ## Where you’ll do it
 
-Comalatech Bilbao office is located in the ** Gran Via**, right in the city center, close to bars, shops, gyms… In the office you’ll find **fresh fruit, coffee, teas, milk, (and sometimes wine…)**. Anything you need for having breakfast or a snack during the morning. 
+Comalatech Bilbao office is located in the **Gran Via**, right in the city center, close to bars, shops, gyms… In the office you’ll find **fresh fruit, coffee, teas, milk, (and sometimes wine…)**. Anything you need for having breakfast or a snack during the morning. 
 
 And every Tuesday the team that is not in Bilbao (colleagues from Pamplona, Cantabria, Donostia and Vitoria-Gasteiz) gather to see each other, discuss important matters and have a pintxo (or two... or three).
 
