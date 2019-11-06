@@ -74,7 +74,7 @@ Todo el equipo está junto en [sus oficinas de Barcelona](https://goo.gl/maps/WP
 
 ## Qué piden
 
-Han pensado muy muy bien lo que buscan en su developer. Lo que de verdad importa es el conocimiento:
+Han pensado muy muy bien lo que buscan. Lo que de verdad importa es el conocimiento:
 
 * Que d**omines UN LENGUAJE de programación de backend** como PHP, Java o Python... pero les encanta si dominas otras cosas como Go, Rust o Erlang. 
 * Que tengas **habilidades y conocimientos de BBDD relacionales**.
