@@ -102,7 +102,7 @@ Todo suma, asique si tienes alguna de estas cosas SUMA Y SIGUE:
 * **Horario flexible**, son un equipo orientado a objetivos y promueven la responsabilidad y la autonomía.
 * Están **certificados como Baby friendly Company**, igualan la baja paternal a la maternal, tienen guardería y "casals" esas semanas del año que hay que compaginar vacaciones escolares y trabajo. Todo para facilitar la conciliación real de la vida familiar, 
 * Biblioteca de libros técnicos y no técnicos - podrás sugerir cualquiera que aporte valor - 📚 
-*** Clases de inglés y catalán en la oficina**. La formación es básica en Holaluz por lo que imparten formaciones internas, cursos y asisten a eventos y conferencias.
+* **Clases de inglés y catalán en la oficina**. La formación es básica en Holaluz por lo que imparten formaciones internas, cursos y asisten a eventos y conferencias.
 * Suscripción con cuota reducida a G4L (incluye actividades como Yoga y Crossfit en la oficina) ¡Mens sana in corpore sano! 🧘🏾
 * Cuota muy reducida de mutua médica.
 * Una empresa donde las personas son lo primero y que juntas quieren cambiar el mundo 🌎
