@@ -9,6 +9,7 @@
 
 # Back End
 
+* [Senior Backend Developer (hasta 50K) para Holaluz 💡💚 en Barcelona](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(hasta-50K)-para-Holaluz-%F0%9F%92%A1%F0%9F%92%9A-en-Barcelona)
 * [Ruby Developer (hasta 42.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(hasta-42.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [Senior Backend Engineer (30 40K) en Valencia para Homyspace 🏘️](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(entre-30-y-40K)-en-Valencia-para-Homyspace-%F0%9F%8F%98%EF%B8%8F)
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
