@@ -74,11 +74,11 @@ Todo el equipo está junto en [sus oficinas de Barcelona](https://goo.gl/maps/WP
 
 ## Qué piden
 
-Han pensado muy muy bien lo que buscan. Lo que de verdad importa es el conocimiento:
+Han pensado muy muy bien lo que buscan y lo que de verdad importa:
 
 * Que d**omines UN LENGUAJE de programación de backend** como PHP, Java o Python... pero les encanta si dominas otras cosas como Go, Rust o Erlang. 
 * Que tengas **habilidades y conocimientos de BBDD relacionales**.
-* No hace falta que seas Shakespeare, pero si que puedas comunicarte en Inglés
+* No hace falta que seas Shakespeare, pero sí que puedas comunicarte en Inglés
 
 
 Todo suma, asique si tienes alguna de estas cosas SUMA Y SIGUE:
