@@ -94,7 +94,7 @@
 * FINALIZADO [Tech Lead (entre €45 y 55K ➕ beneficios) en Hache2i (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC45-y-55K-%E2%9E%95-beneficios)-en-Hache2i-(Madrid))
 * FINALIZADO [JAVA Senior Developer (entre 35 y 45.000€) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/JAVA-Senior-Developer-(entre-35-y-45.000%E2%82%AC)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
 * FINALIZADO [PHP Developer en Gijón (30.000€)](https://github.com/getmanfred/offers/wiki/PHP-Developer-en-Gij%C3%B3n-(30.000%E2%82%AC))
-* FINALIZADO [Drupal Senior Developer (entre 30 y 40.000€) en Oneclick (Madrid Remote friendly)](https://github.com/getmanfred/offers/wiki/Drupal-Senior-Developer-(entre-30-y-40.000%E2%82%AC)-en-Oneclick-(Madrid-Remote-friendly))
+* FINALIZADO [Drupal Senior Developer (entre 30 y 45.000€) en Oneclick (Madrid Remote friendly)](https://github.com/getmanfred/offers/wiki/Drupal-Senior-Developer-(entre-30-y-45.000%E2%82%AC)-en-Oneclick-(Madrid-%F0%9F%8F%A1-Remote-friendly))
 
 ## Front End
 * FINALIZADO [Medior Front End Developer (entre 30 y 36.000€) en OpenExO (Granada)](https://github.com/getmanfred/offers/wiki/Medior-Front-End-Developer-(entre-30-y-36.000%E2%82%AC)-en-OpenExO-(Granada))
