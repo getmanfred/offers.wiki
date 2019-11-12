@@ -47,7 +47,7 @@ Estarás en sintonía con las personas de Geoblink (algún _offsite_ habrá ayud
 
 Ya podrás echar la vista atrás y serás un referente técnico en cuanto a diseño de arquitectura e implementación de nuevos proyectos.
 
-![Geoblink GIF Will Smith](https://github.com/getmanfred/offers/blob/master/images/Geoblink%20Gif.gif)
+![Equipo Geoblink Oficina 1](https://github.com/getmanfred/offers/blob/master/images/Geoblink%20Equipo%20Oficina.jpeg)
 
 ## Cómo lo harás
 
@@ -100,8 +100,6 @@ Como buena startup, tendrás unos perks que valen su peso en oro:
 **Sus oficinas están en la Glorieta de Quevedo, en el corazón de Madrid**. En esta oficina está todo el equipo de Geoblink, teniendo una segunda oficina en Londres.
 
 Tendrás todas las comodidades en un espacio pensado para que todo el equipo esté cómodo e interactúe en su día a día. El centro de operaciones perfecto para una empresa centrada en crear un productazo. 
-
-![Equipo Geoblink Oficina 1](https://github.com/getmanfred/offers/blob/master/images/Geoblink%20Equipo%20Oficina.jpeg)
 
 ![Equipo Geoblink Oficina 2](https://github.com/getmanfred/offers/blob/master/images/Geoblink%20Reunio%CC%81n%20Postits.jpeg)
 
