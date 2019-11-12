@@ -57,7 +57,9 @@ Estarás integrado en un equipo en el que se valora el desarrollo profesional, l
 
 ## Cuándo lo harás
 
-En Addentra valoran la conciliación familiar ¡y eso se nota! tienen **horario flexible, jornada continua y posibilidad de teletrabajar** cuando surja la necesidad.
+**¡¡¡¡EN JORNADA INTENSIVA DURANTE TODO EL AÑO!!!!** 
+
+En Addentra valoran la conciliación familiar ¡y eso se nota! tienen **horario flexible, jornada continua y posibilidad de teletrabajar cuando es necesario** cuando surja la necesidad.
 
 
 ## Dónde lo harás
