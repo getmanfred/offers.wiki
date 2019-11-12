@@ -92,9 +92,9 @@ En la zona de Diego de León, en el centro de Madrid. Las oficinas de Corporalab
 
 Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
-**Buscan un desarrollador con experiencia profesional en PHP de al menos 5  años, con al menos 1 año trabajando con Symfony** Lo que quieren es que desarrolles de forma limpia y eficiente, priorizando calidad, escalabilidad y mantenibilidad, por encima del número de líneas de código escritas. **Necesitas tener tiros pegados con Javascript** y, si ya has pegado alguno en alguno de sus frameworks (Angular, React o Vue), mejor que mejor.
+**Buscan un desarrollador con experiencia profesional en PHP de al menos 5  años, con al menos 1 año trabajando con Symfony.** Lo que quieren es que desarrolles de forma limpia y eficiente, priorizando calidad, escalabilidad y mantenibilidad, por encima del número de líneas de código escritas. **Necesitas tener tiros pegados con Javascript** y, si ya has pegado alguno en alguno de sus frameworks (Angular, React o Vue), mejor que mejor.
 
-No piden conocer nada marciano, sino la típica “caja de herramientas! que atesora un/a programador/a mid - senior.
+No piden conocer nada marciano, sino la típica “caja de herramientas" que atesora un/a programador/a mid - senior.
 
 Si además tienes un nivel de inglés aceptable, sería muy awesómico.
 
