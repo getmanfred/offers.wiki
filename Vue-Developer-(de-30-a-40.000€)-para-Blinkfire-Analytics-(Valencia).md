@@ -108,7 +108,7 @@ Como siempre, si crees que encajas en el puesto pero hay algún detalle que no c
 
 En Blinkfire buscan a una persona que quiera aprender con ellos y crecer dentro de un equipo preparado para todo. Para ello están dispuestos a poner sobre la mesa estas condiciones:
 
-*   Un rango salarial de **22.000 a 30.000 euros brutos anuales**
+*   Un rango salarial de **30.000 a 40.000 euros brutos anuales**
 *   Un paquete de _stock options_ que te ayuden a sentirte parte de un proyecto que se está siguiendo con mucho interés en el mundo de recopilación de datos deportivos desde el minuto 1
 *   Presupuesto para formación y congresos
 *   **Conciliación familiar**, con posibilidad de trabajar en remoto ocasionalmente
