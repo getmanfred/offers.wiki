@@ -61,6 +61,7 @@
 # QA
 
 # DevOps, SRE, SysAd
+* [Senior DevOps ➖ SysAdmin (entre 45 y 50.000€) para Clarity.ai en Madrid](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-(entre-45-y-50.000%E2%82%AC)-para-Clarity.ai-en-Madrid)
 
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
 
