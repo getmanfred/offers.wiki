@@ -74,7 +74,7 @@ Y muchos otros compañeros/as que están deseando conocerte 🔽
 
 ## Cuándo lo harás
 
-En Ipglobal podrás conciliar trabajo y tu vida no profesional. Por eso plantean un esquema de **trabajo flexible**, sujeto a reuniones y necesidades de negocio. Una vez que estés asentado en la empresa y hayas demostrado tu valía y enfoque a resultados, podrás **trabajar en remoto**, algo que seguro te ayudará conciliar. 
+En Ipglobal podrás conciliar trabajo y tu vida no profesional. Por eso plantean un esquema de **trabajo flexible**, sujeto a reuniones y necesidades de negocio, para que puedas adaptar el horario a tu vida fuera de la oficina.   
 
 
 ## Dónde lo harás
@@ -121,8 +121,6 @@ En Ipglobal quieren que encuentres tu sitio y puedas crecer dentro de la empresa
 *   Plan de formación que podrás diseñar junto a la empresa
 *   Fruta y cafés a gogó 
 *   Sistema de promoción interna transparente y reglado
-*   Posibilidad de trabajo remoto una vez acreditada valía, compromiso y resultados
-
 
 ## ¿Cómo aplico?
 
