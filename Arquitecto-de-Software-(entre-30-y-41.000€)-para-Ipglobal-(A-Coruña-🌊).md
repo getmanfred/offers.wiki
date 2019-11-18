@@ -116,7 +116,6 @@ En Ipglobal quieren que encuentres tu sitio y puedas crecer dentro de la empresa
 *   **Rango salarial de entre 30 y 41.000€**
 *   Horario flexible
 *   Clases de inglés gratuitas
-*   Seguro médico
 *   Una oficina a 20 metros de la playa de Orzán y en pleno centro de A Coruña
 *   Plan de formación que podrás diseñar junto a la empresa
 *   Fruta y cafés a gogó 
