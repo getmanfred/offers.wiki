@@ -120,6 +120,7 @@ En Ipglobal quieren que encuentres tu sitio y puedas crecer dentro de la empresa
 *   Plan de formación que podrás diseñar junto a la empresa
 *   Fruta y cafés a gogó 
 *   Sistema de promoción interna transparente y reglado
+*   Ofertas corporativas preferentes (seguro médico + parking)
 
 ## ¿Cómo aplico?
 
