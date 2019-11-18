@@ -9,11 +9,11 @@ Si os interesa el puesto, nosotros **os acompañaremos durante todo el proceso**
 
 ## Qué harás
 
-Siendo uno más dentro del equipo de SRE, tu día a día se basará en construir y mantener infraestructuras distribuidas en las que los equipos puedan confiar. Tendrás un reto real transformando la arquitectura híbrida con la que actualmente trabajan en Clarity compuesta por un monolito y algunos microservicios a algo mucho más cercano a los microservicios puros.
+Siendo uno más dentro del equipo de SRE, tu día a día se basará en construir, mantener y evolucionar la plataforma de infraestructura distribuidas en las que los equipos puedan confiar. Tendrás un reto real transformando la arquitectura híbrida con la que actualmente trabajan en Clarity compuesta por un monolito y algunos microservicios a algo mucho más cercano a los microservicios puros.
 
-En este momento tienen un stack compuesto por Java, Node.js (VUE) y bastante Python, con MongoDB como sistema de almacenamiento principal. Por si todo esto fuera poco, están buscando añadir Redshift en la receta. Por supuesto no tienes que haber trabajado con todos estos lenguajes, esto es información :) 
+En este momento tienen un stack compuesto por Java, nodeJS (vue.js) y bastante Python, con MongoDB, Amazon RDS Aurora y redShift como sistemas de almacenamiento principal. Por supuesto no tienes que haber trabajado con todos estos lenguajes, esto es información :)
 
-Emplean Docker en local y Kubernetes para los ecosistemas de producción y test. Además, Gitlab está pluriempleado como repositorio de código, sistema base CI/CD, sistema de revisión de código, documentación y gestor de ciertas tareas. Por último, la monitorización corre a cargo de Prometheus.
+Emplean Docker en local y Kubernetes para los ecosistemas de producción y test. Además, Gitlab está pluriempleado como repositorio de código, sistema base CI/CD, sistema de revisión de código, documentación y gestor de ciertas tareas. Por último, la monitorización corre a cargo de Prometheus, la plataforma es cloud-native y no se despliega ni una pieza de infraestructura sin su correspodiente código.
 
 Clarity es una empresa de producto, y como tal, cuidan su forma de trabajar al detalle por ello trabajan com Integración Continua y _Deployment Pipelines_. En cualquier caso **una máxima en Clarity es que los límites a tu desarrollo profesional solo los pones tú.** 
 
@@ -23,7 +23,7 @@ Clarity es una empresa de producto, y como tal, cuidan su forma de trabajar al d
 
 Después del primer mes ya sabrás cómo está todo montado, te habrás empapado de su cultura y su visión, te habrás reunido con todos los equipos y sabrás qué es lo que hacen tus compañeros y qué necesitan. Leticia y el equipo de HR te habrán ayudado con cada paso de tus primeros días, para sientas Clarity como tuyo cuanto antes. 
 
-Con un poco de tiempo a tus espaldas, empezarás a navegar por el código actual y tendrás claro todas las piezas de las que se compone su puzzle. Habrás participado en varias Grooming Sessions y en al menos una Retro, donde se intentan analizar los aspectos a mejorar continuamente. Por otro lado, habrás empezado a aportar un valor diferencial al producto mediante cambios en la plataforma que realizarás junto con el resto del equipo.
+Con un poco de tiempo a tus espaldas, empezarás a navegar por el código actual y tendrás claro todas las piezas de las que se compone su puzzle. Habrás participado en varias SRE Weekly y en al menos una Retro, donde se intentan analizar los aspectos a mejorar continuamente. Por otro lado, habrás empezado a aportar un valor diferencial al producto mediante cambios en la plataforma que realizarás junto con el resto del equipo.
 
 Por supuesto, te habrás ido a comer algún jueves con tus compañeros y habrás asistido a un _Tech Thursday_, el evento interno que Clarity celebra una vez al mes, para compartir conocimiento.
 
@@ -34,7 +34,7 @@ Ya deberías dominar al menos 1 de las áreas principales del sistema, y posible
 
 En Clarity esperan que hayas pulido algún que otro proceso automático y con tu aporte y conocimiento hayas ido mejorando todas aquellas partes del código que se pueden mejorar. Habrás participado activamente en algún proceso de release.
 
-El equipo es lo primero, por lo que **ayudar a tus compañeros a mejorar en calidad del producto y una mayor cobertura de test, tanto unitarios como funcionales, será un hito importante en tu adaptación**.
+El equipo es lo primero, por lo que ayudar a tus compañeros a mejorar en calidad la plataforma a nivel de resiliencia, observabilidad y/o automatización, será un hito importante en tu adaptación.
 
 Tres meses son mucho tiempo en ciertos proyectos y ya habrás disfrutado de tu primer viaje con el equipo y habrás tenido la oportunidad, si quieres, de dar una charla en un _Tech Thursday_.
 
@@ -55,7 +55,7 @@ Trabajarás en el equipo de SRE, mano a mano con todo el departamento de **tech*
 
 ## Con quién lo harás
 
-*   **[Javier Juarez (DevOps Lead)](https://www.linkedin.com/in/javierjuarez/)**: será tu responsable directo, una de las incorporaciones que les está ayudando a construir toda la infraestructura necesaria para llevar Clarity.ai al siguiente nivel.
+*   **[Javier Juarez (SRE Lead)](https://www.linkedin.com/in/javierjuarez/)**: será tu responsable directo, una de las incorporaciones que les está ayudando a construir toda la infraestructura necesaria para llevar Clarity.ai al siguiente nivel.
 *   **[Joaquín Díez (VP of Engineering)](https://www.linkedin.com/in/joaquindiez/)**: es el VP de ingeniería. Últimamente no tira muchas líneas de código y está que se sube por las paredes. Le toca estar entre producto, research y tecnología, y se pasa el día de reuniones y entrevistas.
 *   **[Antonio Molins (Chief Data Science)](https://www.linkedin.com/in/amolins/)**: es la persona que más está empujando para tener una arquitectura de datos _como Dios manda_. ¡**Es una auténtica máquina**! Una de las figuras más respetadas de la empresa y con un equipo increíble a su cargo.
 *   **[Álvaro Tanarro (Frontend Lead):](https://www.linkedin.com/in/atanarro/)** el líder del equipo de front-end, una de las personas que se aventuró hace un año a este reto y que está liderando con éxito el desarrollo del frontal usando VueJs.
@@ -95,7 +95,7 @@ Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la sema
 *   Conocimientos en servicios cloud, especialmente AWS
 *   Será muy valorable el conocimiento de plataformas de datos
 *   Docker y Kubernetes
-*   Bases de datos NoSQL
+*   Bases de datos SQL y NoSQL
 
 ## Qué ofrecen
 
