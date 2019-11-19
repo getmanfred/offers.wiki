@@ -1,3 +1,7 @@
+
+> PROCESO FINALIZADO. Homyspace ya tiene su nuevo Developer :)
+
+***
 Estamos gestionando en exclusiva para nuestros amigos de [Homyspace](https://www.homyspace.com/) un proceso de selección para encontrar SU MEDIA NARANJA: un **Backend Developer** que quiera crecer con ellos y hacer crecer el producto.
 
 Homyspace nace en 2016, es una plataforma para alquilar tu vivienda. Pero no cualquier plataforma, **en tres años ya son líderes en alojamiento temporal para empresas**. Conectan particulares con empresas que necesitan alojamiento para sus trabajadores temporalmente con una agilidad increíble. **¡Un _win-win_!** Los trabajadores están cómodos durante su estancia y la empresa ahorra desplazamientos o gastos de alojamiento en hotel.
