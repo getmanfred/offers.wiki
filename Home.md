@@ -11,7 +11,6 @@
 
 * [Senior Backend Developer (hasta 50K) para Holaluz 💡💚 en Barcelona](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(hasta-50K)-para-Holaluz-%F0%9F%92%A1%F0%9F%92%9A-en-Barcelona)
 * [Ruby Developer (hasta 42.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(hasta-42.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
-* [Senior Backend Engineer (30 40K) en Valencia para Homyspace 🏘️](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(entre-30-y-40K)-en-Valencia-para-Homyspace-%F0%9F%8F%98%EF%B8%8F)
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Lead CMS Developer 100% Remoto para ICTI (Entre 30 y 35K)](https://github.com/getmanfred/offers/wiki/Lead-CMS-Developer-100%25-Remoto-para-ICTI-(Entre-30-y-35K))
 * [Líder del Chapter JAVA (🍌🍌🍌🍌🍌 ➕ 20% de variable ➕ zillones de beneficios sociales) en Orange Bank (Madrid)](https://github.com/getmanfred/offers/wiki/L%C3%ADder-del-Chapter-JAVA-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C-%E2%9E%95-20%25-de-variable--%E2%9E%95-zillones-de-beneficios-sociales)-en-Orange-Bank-(Madrid))
@@ -80,6 +79,7 @@
 
 ## Back End
 * FINALIZADO [.NET Developer (entre €30K y €50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer)
+* FINALIZADO [Senior Backend Engineer (30 40K) en Valencia para Homyspace 🏘️](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(entre-30-y-40K)-en-Valencia-para-Homyspace-%F0%9F%8F%98%EF%B8%8F)
 * FINALIZADO [.NET Developer (entre 20 y 30.000€) para Aracnosoft (Bergondo, Coruña)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(entre-20-y-30.000%E2%82%AC)-para-Aracnosoft-(Bergondo,-Coru%C3%B1a))
 * FINALIZADO [C# Junior Developer (27.000€) para Gesternova (Aravaca, Madrid)](https://github.com/getmanfred/offers/wiki/C%23-Junior-Developer-(27.000%E2%82%AC)-para-Gesternova-(Aravaca,-Madrid))
 * FINALIZADO [JAVA Backend Engineer (entre 45 y 50.000€) en Clarity.ai (Madrid)](https://github.com/getmanfred/offers/wiki/JAVA-Backend-Engineer-(entre-45-y-50.000%E2%82%AC)-en-Clarity.ai-(Madrid))
