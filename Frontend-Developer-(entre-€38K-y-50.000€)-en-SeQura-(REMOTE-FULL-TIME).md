@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO.
+
+***
+
 Una de las primeras empresas con las que empezamos a trabajar, [SeQura](https://www.sequra.es/), nos ha pedido que les echemos una mano para encontrar a **un/a desarrollador/a frontend** para un nuevo equipo que están formando.
 
 Les conocimos en nuestra peor época, justo cuando empezamos, y no pudimos ayudarles en aquel momento, pero Francesc, su CTO, que es más majo que las pesetas, volvió a confiar en nosotros :)
