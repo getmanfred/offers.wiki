@@ -61,7 +61,11 @@ Trabajarás en el equipo de SRE, mano a mano con todo el departamento de **tech*
 *   **[Álvaro Tanarro (Frontend Lead):](https://www.linkedin.com/in/atanarro/)** el líder del equipo de front-end, una de las personas que se aventuró hace un año a este reto y que está liderando con éxito el desarrollo del frontal usando VueJs.
 *   **[Jose Ignacio Dominguez (BackEnd)](https://www.linkedin.com/in/joseignaciodominguez/)**: Jose Ignacio comanda las huestes de _Javeros Backenders_, y es el responsable de que sus APIs funcionen como un reloj suizo.
 
-El equipo está compuesto por 50 personas en total, repartidos en perfiles de front-end, back-end, infraestructura, producto, _data science_ y _research_, y todos ellos con ganas de cambiar el mundo.
+Ya hemos trabajado antes con ellos así que hemos preguntado a un manfredita que será compañero en el día a día cómo es trabajar con ellos. Este es el resultado:
+
+⭐ **Enrique Paredes:** “Trabajar en Clarity es juntarte con gente brillante, sincera y vital para construir codo con codo algo que cambiará la forma en la que la sociedad se relaciona con el dinero. Todos, absolutamente  todos, son mentes privilegiadas. Es un honor para mí trabajar con ellos en un trabajo que puedo decir que creo en lo que hace.”
+
+El equipo está compuesto por 60 personas en total, repartidos en perfiles de front-end, back-end, infraestructura, producto, _data science_ y _research_, y todos ellos con ganas de cambiar el mundo.
 
 Para finales de este 2019 se prevé que en Clarity haya unas 80 personas, por lo que **la perspectiva de crecimiento y el plan de carrera de quien entre ahora son brutales.**
 
