@@ -45,7 +45,7 @@
 
 
 # Data
-
+* [Marketing Data Specialist (entre 43 y 48.000€) para Eltiempo.es ➖ Grupo Pelmorex (Madrid)](https://github.com/getmanfred/offers/wiki/Marketing-Data-Specialist-(entre-43-y-48.000€)-para-Eltiempo.es-➖-Grupo-Pelmorex-(Madrid))
 # Product
 
 # UX/UI
