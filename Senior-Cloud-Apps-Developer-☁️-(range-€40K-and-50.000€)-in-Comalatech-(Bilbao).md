@@ -78,7 +78,7 @@ Ideally (love-to-have 😻):
 
 ## What they offer
 
-*   **€40K-50.000€** gross salary depending on your experience and skills (they’d consider higher ranges for top engineers)
+*   **€40K-50.000€** gross salary depending on your experience and skills
 *   Work with an **international team** and global customers from Bilbao
 *   Work in a **company with profitable products**, always building new features and looking for ways to improve, learn and apply new technologies and techniques
 *   **Paid assistance** to developer events, conferences, and training
