@@ -117,4 +117,4 @@ Si ya eres Manfredita sólo tienes que pegarnos un toque. Si aún no lo eres, s�
 
 En cualquier caso, que sepas que hemos organizado todo un evento para explicar a los posibles interesados todo lo que hay que tener en cuenta antes de marcharse a trabajar a EEUU, en general, y cómo sería el día a día trabajando allí en Sngular en particular. Si te interesa ¡apúntate!
 
-[![Rumbo Al Oeste](https://github.com/getmanfred/offers/blob/master/images/Twitter-Sngular-Sevilla.png)](https://rumboaloeste.com/)
+[![Rumbo Al Oeste](https://github.com/getmanfred/offers/blob/master/images/Sngular-Rumbo.png)](https://rumboaloeste.com/)
