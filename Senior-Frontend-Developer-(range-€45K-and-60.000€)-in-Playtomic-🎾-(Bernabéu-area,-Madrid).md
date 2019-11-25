@@ -66,6 +66,7 @@ They are both fans of the flexible schedule and open to remote time, the perfect
 
 Playtomic’s offices are close to the Santiago Bernabéu football stadium (Paseo de la Castellana 93), maybe the most renowned sports stadium in Spain. Although to play a match with your teammates you’ll visit different clubs in the city :)
 
+![Playtomic office](/getmanfred/offers/blob/master/images/Playtomic_office.jpeg "Playtomic office")
 
 ## What they ask for
 
