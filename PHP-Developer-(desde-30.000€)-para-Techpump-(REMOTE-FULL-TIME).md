@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO. Techpump ya tiene su nuevo Developer :)
+
+***
 
 ¿Te gustaría tener un **trabajo puntero desde donde quieras** y colaborando con un equipazo? Vamos bien :)
 La gente de Techpump nos ha encargado que les ayudemos a encontrar un/a desarrollador/a que **programe en PHP** para trabajar en REMOTO junto al equipazo que ya tienen en Gijón.
