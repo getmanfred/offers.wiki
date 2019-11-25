@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO. 
 
+***
 Estamos ayudando a [CBI](https://cbiconsulting.es/cbi) a encontrar un **Desarrollador Backend en PHP** que les ayude a crecer, para poder absorber el **crecimiento del 70% anual sostenido** que están disfrutando.
 
 CBI es una empresa tecnológica española, con más de 10 años de experiencia. Son expertos en el desarrollo de sistemas de gestión de la información, procesos de ETL y Business Intelligence; y cuentan con un producto propio, [Sygris](https://cbiconsulting.es/sygris), que han implantado con éxito en clientes nacionales e internacionales como Telefónica, Caixabank, BBVA, Repsol y Coca-Cola entre muchos otros. **Sygris** da soluciones a los retos de transformación digital de nuestros clientes de forma transversal a las empresas.
