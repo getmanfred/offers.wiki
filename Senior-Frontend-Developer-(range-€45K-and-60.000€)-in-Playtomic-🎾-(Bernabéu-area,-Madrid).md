@@ -104,4 +104,4 @@ And they’d love if you have:
 
 If you are already in Manfred, just call us. If you are not, fill out[ this form](https://getmanfred.typeform.com/to/GDvgX5). Please, indicate in your “Dream Job” that you apply for the Senior Frontend position at Playtomic, thanks!
 
-This process is managed by Gorka so if you have any questions don’t hesitate to ping him (gorka \AT/ getmanfred \DOT/ com.
+This process is managed by Gorka so if you have any questions don’t hesitate to ping him gorka@getmanfred.com.
