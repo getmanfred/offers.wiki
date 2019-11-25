@@ -14,10 +14,7 @@
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Lead CMS Developer 100% Remoto para ICTI (Entre 30 y 35K)](https://github.com/getmanfred/offers/wiki/Lead-CMS-Developer-100%25-Remoto-para-ICTI-(Entre-30-y-35K))
 * [Líder del Chapter JAVA (🍌🍌🍌🍌🍌 ➕ 20% de variable ➕ zillones de beneficios sociales) en Orange Bank (Madrid)](https://github.com/getmanfred/offers/wiki/L%C3%ADder-del-Chapter-JAVA-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C-%E2%9E%95-20%25-de-variable--%E2%9E%95-zillones-de-beneficios-sociales)-en-Orange-Bank-(Madrid))
-* [Node Developer (Hasta 50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Developer-(Hasta-50K)-para-Payvision-(Madrid))
 * [Node Developer (hasta €55K) para Taxfix (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid))
-* [PHP Backend Developer (de 35 a 45.000€) para CBI Consulting (San Sebastián de los Reyes, Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Backend-Developer-(de-35-a-45.000%E2%82%AC)-para-CBI-Consulting-(San-Sebasti%C3%A1n-de-los-Reyes,-Madrid))
-* [PHP Developer (desde 30.000€) para Techpump (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(desde-30.000%E2%82%AC)-para-Techpump-(REMOTE-FULL-TIME))
 * [Python Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel,Madrid)](https://github.com/getmanfred/offers/wiki/Python-Medior-Developer-(entre-34-y-39.000€)-para-QDQ-Media-(Carabanchel,-Madrid))
 * [Project Lead Java para AD Parts en Girona (Hasta 42K ➕ Variable)](https://github.com/getmanfred/offers/wiki/Project-Lead-Java-para-AD-Parts-en-Girona-(Hasta-42K-➕-Variable))
 * [Senior Backend Architect (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$100,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
@@ -79,6 +76,7 @@
 * FINALIZADO [Mobile Development Manager (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/Mobile-Development-Manager-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 
 ## Back End
+* FINALIZADO [Node Developer (Hasta 50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Developer-(Hasta-50K)-para-Payvision-(Madrid))
 * FINALIZADO [.NET Developer (entre €30K y €50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer)
 * FINALIZADO [Senior Backend Engineer (30 40K) en Valencia para Homyspace 🏘️](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(entre-30-y-40K)-en-Valencia-para-Homyspace-%F0%9F%8F%98%EF%B8%8F)
 * FINALIZADO [.NET Developer (entre 20 y 30.000€) para Aracnosoft (Bergondo, Coruña)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(entre-20-y-30.000%E2%82%AC)-para-Aracnosoft-(Bergondo,-Coru%C3%B1a))
@@ -101,6 +99,8 @@
 * FINALIZADO [Tech Lead (entre €45 y 55K ➕ beneficios) en Hache2i (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC45-y-55K-%E2%9E%95-beneficios)-en-Hache2i-(Madrid))
 * FINALIZADO [JAVA Senior Developer (entre 35 y 45.000€) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/JAVA-Senior-Developer-(entre-35-y-45.000%E2%82%AC)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
 * FINALIZADO [PHP Developer en Gijón (30.000€)](https://github.com/getmanfred/offers/wiki/PHP-Developer-en-Gij%C3%B3n-(30.000%E2%82%AC))
+* FINALIZADO [PHP Developer (desde 30.000€) para Techpump (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(desde-30.000%E2%82%AC)-para-Techpump-(REMOTE-FULL-TIME))
+* FINALIZADO [PHP Backend Developer (de 35 a 45.000€) para CBI Consulting (San Sebastián de los Reyes, Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Backend-Developer-(de-35-a-45.000%E2%82%AC)-para-CBI-Consulting-(San-Sebasti%C3%A1n-de-los-Reyes,-Madrid))
 
 ## Front End
 * FINALIZADO [Medior Front End Developer (entre 30 y 36.000€) en OpenExO (Granada)](https://github.com/getmanfred/offers/wiki/Medior-Front-End-Developer-(entre-30-y-36.000%E2%82%AC)-en-OpenExO-(Granada))
