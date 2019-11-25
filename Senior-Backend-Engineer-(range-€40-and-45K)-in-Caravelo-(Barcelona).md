@@ -93,4 +93,4 @@ Nice to have (but not mandatory)
 
 If you are already belong to Manfred, just call us. If you are not, fill out[ this form](https://getmanfred.typeform.com/to/GDvgX5). Please, indicate in your “Dream Job” that you apply for the senior position at Caravelo, thanks!
 
-This process is managed by [Gorka](mailto:gorka@getmanfred.com) so if you have any questions don’t hesitate to ping any of them.
+This process is managed by [Gorka](mailto:gorka@getmanfred.com) so if you have any questions don’t hesitate to ping him.
