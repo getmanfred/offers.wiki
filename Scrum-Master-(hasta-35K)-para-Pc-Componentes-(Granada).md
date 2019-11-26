@@ -70,7 +70,7 @@ Por pedir que no quede. Hemos hecho la lista de los Reyes Magos, pero ¿Cuántas
 
 * Al menos **2 años de experiencia** gestionando equipos bajo metodología agile. 
 * Conocimientos o experiencia como Scrum Master y/o Product Owner 
-* Conocimientos técnicos en tecnología. 
+* Conocimientos técnicos. 
 * Gestión de proyectos.
 * Ser un motivador nato, ¡el equipo te seguirá al fin del mundo!
 * Ser capaz de comunicar y, sobre todo, de escuchar y entender las necesidades de los miembros del equipo.
