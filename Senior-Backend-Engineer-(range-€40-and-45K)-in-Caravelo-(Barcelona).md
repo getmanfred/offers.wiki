@@ -51,9 +51,13 @@ Passion, authenticity and attitude are the most important traits of people they 
 
 ![Caravelo](/getmanfred/offers/blob/master/images/Caravelo_office.jpg "Caravelo")
 
+## Who you’ll do it with 
+
+*   [Jose Luis Vilar](https://www.linkedin.com/in/joseluis-vilar/): Founder and CIO. Former strategy and innovation consultant. Design lover.
+*   [Iñaki Uriz](https://www.linkedin.com/in/ium/): Founder and CEO. He has an engineering mindset, entrepreneurial approach and finance awareness and understanding.
+*   [Alejandro García Seco](https://www.linkedin.com/in/alejandrogarciaseco/) (Lead developer): He loves to work in and create useful things that matter, paying special attention to detail, focused on maintainability and quality while keeping simplicity. 
 
 ## When you’ll do it
-
 
 In Caravelo you’ll enjoy a flexible schedule and the opportunity to work remotely when you need it, but in short stints. They believe that work and personal life have to be balanced. And here’s a nice perk, the weekend starts earlier than in other places :) The Friday afternoon is part of the weekend!
 
