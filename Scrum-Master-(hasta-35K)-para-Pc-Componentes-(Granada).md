@@ -25,13 +25,13 @@ Te van a recibir con los brazos abiertos. Conocerás a todos los trabajadores de
 
 ### En 3 meses...
 
-Estás integrado en tu equipo y facilitarás que cada dia el funcionamiento de los equipos sea más conjunto. Eliminarás obstáculos para que todos los participantes sigan el proceso Scrum y sus reglas de manera que las sinergias y el rendimiento cada vez será mayor.
+Estás integrado en tu equipo y facilitarás día a día el funcionamiento de los equipos. Eliminarás obstáculos para que todos los participantes puedan obtener valor del proceso Scrum y lo adaptarás para que las sinergias y el rendimiento sea cada vez será mayor.
  
 ### En 6 meses...
 
-El equipo estará ya a pleno rendimiento y adaptado. Habrás guiado a tu equipo a la autogestión y a solucionar los conflictos y blockers que van surgiendo en el dia a dia de manera eficiente y constructiva.
+El equipo estará ya a pleno rendimiento y adaptado. Habrás guiado a tu equipo a la autogestión y a eliminar los conflictos y blockers que van surgiendo en el día a día de manera eficiente y constructiva.
 
-Además, junto con el resto del equipo, habrás identificado las áreas donde el equipo puede mejorar para conseguir ser más ágil.
+Además, junto con el resto de tus compañeros, habrás identificado las áreas donde el equipo puede mejorar para conseguir ser más ágil.
 
 ![Pc Componentes GIF](https://github.com/getmanfred/offers/blob/master/PcComponentes.gif)
  
