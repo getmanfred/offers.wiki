@@ -15,7 +15,7 @@ Como Scrum Master estarás integrado en un **equipo multidisciplinar** integrado
 
 Ayudarás a que todos los integrantes del equipo estén motivados y superen sus bloqueos para crecer como equipo e individualmente. Serás la persona que les guiará para eliminar los impedimentos para llegar a los objetivos de cada iteración, mejorando en cada una la productividad.
 
-Dirigirás las Dailys y guiarás al equipo en las Retrospectivas para encontrar las áreas de mejora. 
+Dirigirás las *dailys* y guiarás al equipo en las Retrospectivas para encontrar las áreas de mejora. 
 
 [![Portada Vídeo](https://github.com/getmanfred/offers/blob/master/PcComponentes-video.png)](https://www.youtube.com/watch?time_continue=4&v=orCcdrkoXzE&feature=emb_title)
 
