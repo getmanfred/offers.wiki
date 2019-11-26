@@ -4,7 +4,7 @@ Estamos gestionando en exclusiva para nuestros amigos de **PcComponentes** la b�
 
 PcComponentes nació en 2005 con una tienda y 3 empleados. A día de hoy son mas de 400 y distribuyen a España y Portugal y según nos cuentan, ESTO NO HA HECHO MÁS QUE EMPEZAR.
 
-Están haciendo crecer la familia, principalmente en el área de tecnología y para ello buscan a un Scrum Master que haga las veces de faro-guía de un equipo de desarroll,o a la vez que saca su yo más estratégico identificando -junto con el resto de Scrum Masters de la compañía- las áreas de mejora e implementando las medidas que considere necesarias.
+Están haciendo crecer la familia, principalmente en el área de tecnología y para ello buscan a un Scrum Master que haga las veces de faro-guía de un equipo de desarrollo a la vez que saca su yo más estratégico identificando -junto con el resto de Scrum Masters de la compañía- las áreas de mejora e implementando las medidas que considere necesarias.
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
