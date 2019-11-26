@@ -13,7 +13,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 Como Scrum Master estarás integrado en un **equipo multidisciplinar** integrado por **desarrolladores Backend, Frontend, Product Owner y QA con los que irás de la mano** para hacer que el equipo esté cada vez más cohesionado.
 
-Ayudarás a que todos los integrantes del equipo estén motivados y superen sus bloqueos para crecer como equipo e individualmente. Serás la persona que les guiará para eliminar los impedimentos para llegar a los objetivos de cada iteración. Mejorando en cada una la productividad.
+Ayudarás a que todos los integrantes del equipo estén motivados y superen sus bloqueos para crecer como equipo e individualmente. Serás la persona que les guiará para eliminar los impedimentos para llegar a los objetivos de cada iteración, mejorando en cada una la productividad.
 
 Dirigirás las Dailys y guiarás al equipo en las Retrospectivas para encontrar las áreas de mejora. 
 
