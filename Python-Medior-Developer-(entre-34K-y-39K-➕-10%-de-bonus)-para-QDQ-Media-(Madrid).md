@@ -1,15 +1,17 @@
 
-Estamos buscando para nuestros amigos de [QDQ media](https://www.qdqmedia.com/) UN UNICORNIO: un/a desarrollador/a **Medior Full Stack enamorado de Python**. Sí, parece el típico “lo quiero todo”, pero si se tiene que inclinar la balanza más hacia algún lado, sería hacia el back end.
+Estamos echando una mano a nuestros amigos de [QDQ media](https://www.qdqmedia.com/) agencia de producto digital súper potente a nivel técnico, al nuevo miembro de su equipo de desarrollo back. Un Medior Python Developer que idealmente haya tocado Django y que quiera seguir aprendiendo a un ritmo brutal.
 
-QDQ media es una compañía de márketing online y desarrollo software, con central en Madrid y sedes en Barcelona, Zaragoza y Oviedo.
+QDQ media se dedica al desarrollo de productos propios, generalmente software orientado al área del marketing digital, la publicidad online y el posicionamiento.
 
-Crean productos **SaaS** para ayudar a PYMEs a optimizar su presencia y visibilidad online. Cierran la brecha entre las más sofisticadas tecnologías en **publicidad online** y los pequeños negocios que quieren dar un paso más allá y promocionarse online.
+Dentro de su portfolio cuentan con productos **SaaS** para ayudar a PYMEs a optimizar su presencia y visibilidad online. Cierran la brecha entre las últimas tecnologías orientadas a la visibilidad en internet y las pequeñas y medianas empresas para las que, hasta ahora, había sido muy difícil competir con compañías con mayor presupuesto.
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
+![](https://github.com/getmanfred/offers/blob/master/images/QdQ_Rocky.gif)
+
 ## Qué harás
 
-El proyecto principal es una **SPA hecha en Angular2+** que sirve a los clientes como panel de control, cuadro de estadísticas, gestor de facturación y editor de contenido de sus productos. Se trata de un proyecto que no para de crecer, y necesitan que el equipo crezca acorde.
+Trabajarás en el equipo de Backend con Python a través de Django y muy cerca de los Javascripteros que lo hacen con Node. Puedes pegarte a ellos todo lo que quieras y aprender otra tecnología super interesante y demandada.
 
 Han estructurado su **stack de programación en torno a Python y TypeScript/JavaScript** aunque también tiene proyectos en Django, Flask, Sanic, AIOHTTP, Node, Express, Angular, Vue.js, etc. Por su puesto, los tests y la integración continua están en su ADN, levantan aplicaciones en Heroku y están empezando a utilizar Kubernetes, y para los sistemas de colas usan RabbitMQ.
 
@@ -17,11 +19,12 @@ Además en QDQ media  se trabaja con arquitectura de microservicios, y es por es
 
 ### En 1 mes...
 
-Habrás conocido a todos tus compañeros del área de desarrollo YAY! y ya te habrás familiarizado con los proyectos, forma de trabajar y tecnologías que usan usais.
+Te van a recibir con los brazos abiertos. Conocerás a los más de 20 técnicos que forman el equipo y ya te habrás tomado alguna que otra caña con ellos.
+Ya te habrás empapado del buen rollo y la flexibilidad de QdQ, cuentan con planes como guardería en la oficina para los días en los que los papis trabajan pero los peques no tienen cole.
 
 ### En 3 meses...
 
-Ya habrá adquirido autonomía, entenderás los proyectos principales de tu equipo, podrás empezar a trabajar desde tu casa ¡ya desde el segundo mes! y tus estimaciones serán cada vez más acertadas, solo es cuestión de unos pocos sprint plannings.
+Ya habrás adquirido autonomía, entenderás los proyectos principales de tu equipo, podrás empezar a trabajar desde tu casa ¡ya desde el segundo mes! y tus estimaciones serán cada vez más acertadas, solo es cuestión de unos pocos sprint plannings.
 
 ### En 6 meses...
 
@@ -43,7 +46,7 @@ En QDQ media son un **equipo técnico de más de 20 personas**, donde el área d
 
 En QDQ media han apostado por la conciliación y ofrecen a su área de desarrollo un **horario de 08:00 a 15:00** todos los días, TODO EL AÑO, excepto un día, a acordar, de “guardia” a la semana que es de 09:00 a 18:00 (para tener presencia técnica en caso de incidencias hasta las 18h). En julio y agosto no hay “guardia”, podrás pasar todas las tardes en la piscina :)
 
-Se puede elegir además **un día a la semana para teletrabajo**.
+Se puede elegir además **un día a la semana para teletrabajo**. Y por supuesto, si en ciertas ocasiones necesitas más flexibilidad en este aspecto por cualquier motivo, no habrá problema.
 
 ## Dónde lo harás
 
@@ -52,10 +55,8 @@ El espacio de trabajo es amplio y luminoso pero con proximidad entre los compañ
 
 ## Qué piden
 
-* **Sólidos conocimientos de desarrollo web en Python** (3 años de experiencia o más)
+* **Sólidos conocimientos de desarrollo web en Python** (2 años de experiencia o más)
 * **Destreza con Django**
-* Dominio de **JavaScript ES6**
-* Conocer algún framework moderno JavaScript (AngularJS, Angular, Vue, React…)
 * Desenvoltura en **entornos Linux**
 * BBDD, empleo de índices y optimización de consultas.
 * Conocimientos de testing e integración continua.
@@ -68,15 +69,13 @@ Puntos extra:
 * TypeScript
 * Despliegue de aplicaciones en contenedores Docker
 * Creación y uso de microservicios (expuestos mediante apis REST) 
-* FP Grado Superior o Grado en Ingeniería
 
 A nivel personal solo te piden que te guste el desarrollo web y se te note. Que te apasione aprender cosas nuevas y compartirlas con tus compañeros. 
 
 ## Qué ofrecen
 
-* **Salario entre 34 y 39K** bruto anual
-* **Variable extra de hasta el 10%** por consecución de objetivos
-* **Jornada intensiva**
+* **Salario entre 34 y 39K** bruto anual + un 10% de bonus anual.
+* **Jornada intensiva durante todo el año de 8 a 15h**
 * Seguro de vida
 * Paquete de beneficios flexible para uso en cheques de comida, abono de transporte, cheque guardería o seguro médico
 * Acceso a formación
