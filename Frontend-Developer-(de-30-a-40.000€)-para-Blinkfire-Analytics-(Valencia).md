@@ -116,4 +116,4 @@ En Blinkfire buscan a una persona que quiera aprender con ellos y crecer dentro 
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Vue Developer de Blinkfire Analytics** ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend Developer de Blinkfire Analytics** ¡Graciñas!
