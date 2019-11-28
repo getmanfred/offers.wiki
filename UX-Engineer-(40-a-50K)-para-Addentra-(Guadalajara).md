@@ -13,11 +13,11 @@ Si crees que este es **TU puesto**, Marina te va a acompañar durante todo el pr
 
 ## Qué harás
 
-Te integrarás en **el equipo de diseño y empezareis a crear el nuevo producto** que Addentra tiene en el punto de mira. Un producto con proyección internacional cuyo pilar será un diseño moderno, elegante y equilibrado. Se trata de un proyecto que será el nuevo modelo de negocio de la empresa para los próximos años.
+Liderarás **el equipo de diseño** y empezareis a **crear el nuevo producto** que Addentra tiene en el punto de mira. Un producto con proyección internacional cuyo pilar será un diseño moderno, elegante y equilibrado. Se trata de un proyecto que será el nuevo modelo de negocio de la empresa para los próximos años.
 
 Elegirás las herramientas que consideres optimas para tu equipo, actualmente trabajan con Photoshop, Illustrator, Skecth y Zeplin pero será parte de tu trabajo decididr si hay otras mas optimas.
 
-Como referencia en el equipo, tendrás que ayudar a organizar y ejecutar su trabajo de la forma más eficiente posible y conseguir que el mismo esté siempre alineado tanto con producto como con tecnología para ofrecer la mejor experiencia posible. 
+Como referencia en el equipo, tendrás que ayudar a organizar y ejecutar su trabajo de la forma más eficiente posible y conseguir que el mismo esté siempre alineado tanto con producto como con tecnología para **ofrecer la mejor experiencia posible a los usuarios**. 
 
 
 Cuando te unes a un equipo inquieto, siempre hay cosas que hacer e **integrar ambas plataformas en un diseño elegante** será una de ellas 👩‍💻 :) 
