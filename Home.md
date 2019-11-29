@@ -6,6 +6,7 @@
 * [iOS Developer (entre 30 y 40K) para Habitissimo (Mallorca🌴)](https://github.com/getmanfred/offers/wiki/iOS-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4))
 * [Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Android-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [Senior iOS Developer para Corporalabs Madrid/Remoto (A partir de 40k)](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-para-Corporalabs---Madrid-(A-partir-de-40k))
+* [Medior iOS Developer para Badi en Barcelona (Entre 45 y 50K)](https://github.com/getmanfred/offers/wiki/Medior-iOS-Developer-para-Badi-en-Barcelona-(Entre-45-y-50K))
 
 # Backend
 
@@ -45,7 +46,7 @@
 # Data
 * [Marketing Data Specialist (entre 43 y 48.000€) para Eltiempo.es ➖ Grupo Pelmorex (Madrid)](https://github.com/getmanfred/offers/wiki/Marketing-Data-Specialist-(entre-43-y-48.000€)-para-Eltiempo.es-➖-Grupo-Pelmorex-(Madrid))
 # Product
-
+[Tech Lead para Extramile Cloud en Madrid (45 a 55K ➕ Perks)](https://github.com/getmanfred/offers/wiki/Tech-Lead-para-Extramile-Cloud-en-Madrid-(45-a-55K-➕-Perks))
 # UX/UI
 * [UX Engineer (40 a 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/UX-Engineer-(40-a-50K)-para-Addentra-(Guadalajara))
 
