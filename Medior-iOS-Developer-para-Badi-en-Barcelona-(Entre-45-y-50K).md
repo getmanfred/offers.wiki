@@ -1,4 +1,4 @@
-Estamos ayudando a nuestros amigos de Badi a hacer crecer su equipo técnico para seguir escalando un producto que lo tiene  todo para ser un estándar a nivel internacional. Buscan a un **iOS Developer** que entre a trabajar con lo mejor de lo mejor a nivel técnico para seguir mejorando una idea cada vez más pulida. 
+Estamos ayudando a nuestros amigos de [Badi](https://badi.com) a hacer crecer su equipo técnico para seguir escalando un producto que lo tiene  todo para ser un estándar a nivel internacional. Buscan a un **iOS Developer** que entre a trabajar con lo mejor de lo mejor a nivel técnico para seguir mejorando una idea cada vez más pulida. 
 
 Fundado en 2015 en Barcelona, Badi está formado por un grupo de diseñadores, desarrolladores, científicos, creadores de contenido, ejecutores operativos y creadores de primer nivel. Un grupo de gente muy inteligente y con ese punto de locura para poner patas arriba un sector.
 
