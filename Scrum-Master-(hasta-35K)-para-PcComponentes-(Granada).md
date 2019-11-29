@@ -1,6 +1,6 @@
 
 
-Estamos gestionando en exclusiva para nuestros amigos de **PcComponentes** la búsqueda de un **Scrum Master con vistas a la Alhambra**.
+Estamos gestionando en exclusiva para nuestros amigos de **[PcComponentes](https://www.pccomponentes.com/quienes-somos)** la búsqueda de un **Scrum Master con vistas a la Alhambra**.
 
 PcComponentes nació en 2005 con una tienda y 3 empleados. A día de hoy son mas de 400 y distribuyen a España y Portugal y según nos cuentan, ESTO NO HA HECHO MÁS QUE EMPEZAR.
 
