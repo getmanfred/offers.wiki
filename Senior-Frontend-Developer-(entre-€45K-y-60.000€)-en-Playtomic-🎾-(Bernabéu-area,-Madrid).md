@@ -67,6 +67,8 @@ En Playtomic disfrutan de horario flexible y además están abiertos a trabajar 
 
 Las oficinas de Playtomic están cerca del Santiago Bernabéu (Paseo de la Castellana 93), aunque para jugar con tus compañeros recorrerás diferentes clubs por la ciudad :)
 
+![Playtomic office](/getmanfred/offers/blob/master/images/Playtomic_office.jpeg "Playtomic office")
+
 
 ## Qué piden
 
