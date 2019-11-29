@@ -1,28 +1,28 @@
 
 
-¿Cuántas veces has visto una empresa a la que le está yendo muy bien has pensado: ¡cómo me gustaría haber estado desde el principio! Pues esta es tu oportunidad: participar en el despegue de una empresa con diez años de trayectoria y espíritu de startup.  
+¿Cuántas veces has visto una empresa a la que le está yendo muy bien has pensado: **¡cómo me gustaría haber estado desde el principio!** Pues esta es tu oportunidad: participar en el despegue de una empresa con diez años de trayectoria y espíritu de startup.  
 
 ![](https://github.com/getmanfred/offers/blob/master/images/hache2i%20rocket.gif)
 
 En [Extramile](https://extramilecloud.com) quieren ser uno de los referentes en la aplicación de las tecnologías geoespaciales de Google Cloud para mejorar las experiencias de usuario y las capacidades analíticas para una mejor comprensión del entorno.
 
-El objetivo no es modesto. Para alcanzarlo han diseñado un plan de crecimiento ambicioso que se apalanca en sus diez años como Partner de Google Cloud y en ser el primer partner especializado en Google Maps de España. El primer paso de este plan ha sido cambiar su nombre a ExtraMile Cloud y el segundo es buscar alguien como tú que lidere el área técnica para alcanzar su objetivo de excelencia. Han creado el motto “Success as a Service”, y pretenden estar a la altura.
+**El objetivo no es modesto**. Para alcanzarlo han diseñado un plan de crecimiento ambicioso que se apalanca en sus diez años como Partner de Google Cloud y en ser el primer partner especializado en Google Maps de España. El primer paso de este plan ha sido cambiar su nombre a ExtraMile Cloud y el segundo es buscar alguien como tú que lidere el área técnica para alcanzar su objetivo de excelencia. Han creado el motto “Success as a Service”, y pretenden estar a la altura.
 
 Son un equipo pequeño con mucha energía, construyendo un proyecto innovador alejado de la cultura y las jerarquías propias de las organizaciones tradicionales. quieren ser una “plataforma de crecimiento”  que permita que todos - miembros del equipo, clientes y colaboradores- crezcan profesional y económicamente gracias a la constante innovación y formación. Se identifican con el concepto ‘’Extra mile’: una forma de hacer las cosas que significa superar las expectativas de quienes les rodean: clientes, colaboradores, compañeros, en un ambiente de respeto, confianza, innovación y “fair play” para contribuir a una sociedad mejor.
 
-Además de Google Maps y Cloud Platform trabajan con G Suite. La compañía genera sus propios recursos y van a cerrar este año por encima de € 1,5M de facturación. 
+Además de Google Maps y Cloud Platform trabajan con G Suite. La compañía genera sus propios recursos y van a cerrar este año **por encima de € 1,5M de facturación.**
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Hache2i_Mapas.gif)
 
 ## Qué harás
 
-Serás el referente técnico de la empresa. 
+**Serás el referente técnico de la empresa.** 
 
 Trabajarás codo con codo con el responsable de Google Cloud para juntos transformar las necesidades de los clientes en soluciones concretas. Esperan, no solo tu opinión, sino también tus aportaciones sobre el roadmap técnico, la incorporación o no de nuevos productos, las decisiones de invertir en tecnologías emergentes, etc. 
 
-Con Google Cloud no hay descanso. Tendrás la libertad de crear el departamento que hoy cuenta con sólo un desarrollador. Inicialmente tendrás que ser un poco hombre orquesta, hasta que tengas todo completamente montado, por supuesto vas a tener todo el apoyo y los recursos que necesites.  Si bien no se espera que programes, seguramente algunas líneas caerán para alguna prueba de concepto, emergencia, proyecto corto, etc. Y si te apetece, siempre podrás dejarte un hueco para que no se oxiden tus habilidades.   
+Con Google Cloud no hay descanso. **Tendrás la libertad de crear el departamento** que hoy cuenta con sólo un desarrollador. Inicialmente tendrás que ser un poco hombre orquesta, hasta que tengas todo completamente montado, por supuesto vas a tener todo el apoyo y los recursos que necesites.  Si bien no se espera que programes, seguramente algunas líneas caerán para alguna prueba de concepto, emergencia, proyecto corto, etc. Y si te apetece, siempre podrás dejarte un hueco para que no se oxiden tus habilidades.   
 
-Conjuga técnica, estrategia y gestión. Queremos incorporar una persona que comparta su visión y les ayude a hacer realidad su plan de crecimiento liderando el área técnica. 
+**Conjuga técnica, estrategia y gestión**. Queremos incorporar una persona que comparta su visión y les ayude a hacer realidad su plan de crecimiento liderando el área técnica. 
 
 Para ello tendrás que:
 
@@ -46,7 +46,7 @@ Habrás asistido a algún que otro Meetup, que nunca faltan. Te habrán liado co
 
 ### En 3 meses...
 
-Después de tanto estudio estarás cerca de obtener una Professional Certification y de que te regalen una de esas chaquetas molonas. Dependiendo del calendario, o habrás ido o estará cerca alguno de los eventos clave: Google Next, Cloud Summit. Si hubo coincidencia, a lo mejor habrás asistido a algún curso de Cloud. Ya habrás aterrizado más de una idea para su presupuestación. Habrás logrado alguna demo para mostrarle a los clientes la potencia de nuestros productos y servicios y Marketing te habrá liado para que escribas algo en la newsletter. 
+Después de tanto estudio e**starás cerca de obtener una Professional Certification** y de que te regalen una de esas chaquetas molonas. Dependiendo del calendario, o habrás ido o estará cerca alguno de los eventos clave: Google Next, Cloud Summit. Si hubo coincidencia, a lo mejor habrás asistido a algún curso de Cloud. Ya habrás aterrizado más de una idea para su presupuestación. Habrás logrado alguna demo para mostrarle a los clientes la potencia de nuestros productos y servicios y Marketing te habrá liado para que escribas algo en la newsletter. 
 
 Probablemente ya habrás trabajado en algún proyecto, incluso con otro partner de Google Cloud. 
 
@@ -55,7 +55,7 @@ Y ya habrás lanzado el portfolio inicial de servicios y habrás realizado tu pr
 
 ### En 6 meses...
 
-Estarás orgulloso de tu Certificación profesional de Google Cloud y estarás impulsando que tu primera incorporación se certifique también. Estarás preparando alguna presentación para algún Meetup o evento donde mostrar lo que somos capaces de hacer. Te habrás sentado a planificar los siguientes seis meses, que serán aún más vertiginosos.
+Estarás orgulloso de tu **Certificación profesional de Google Cloud** y estarás impulsando que tu primera incorporación se certifique también. Estarás preparando alguna presentación para algún Meetup o evento donde mostrar lo que somos capaces de hacer. Te habrás sentado a planificar los siguientes seis meses, que serán aún más vertiginosos.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Hache2i_run.gif)
 
@@ -63,11 +63,11 @@ Estarás orgulloso de tu Certificación profesional de Google Cloud y estarás i
 
 Trabajarás de una manera u otra, con diferentes niveles de intensidad, con todo el equipo: técnico, comercial, marketing, etc. Son un equipo joven que necesita aterrizar los procesos para ser más eficientes. Interactuarás con clientes, colaboradores, Googlers, y tu curiosidad te llevará a absorber y procesar la ingente cantidad de información técnica que les llega diariamente, no solo de Google, sino de muchísimas fuentes. 
 
-El negocio actual de Extramile está enfocado en la venta de licencias que les da una cierta tranquilidad de abordar este proyecto sin la presión de tener que facturar el 120% de las horas para alcanzar el punto de equilibrio. Desde el punto de vista comercial ofrecen todo el portfolio de Google, pero en el delivery se concentran en Google Maps y Data, colaborando con otros partners para el resto. 
+El negocio actual de Extramile está enfocado en la venta de licencias que les da una cierta tranquilidad de abordar este proyecto **sin la presión de tener que facturar el 120% de las horas** para alcanzar el punto de equilibrio. Desde el punto de vista comercial ofrecen todo el portfolio de Google, pero en el delivery se concentran en Google Maps y Data, colaborando con otros partners para el resto. 
 
 El objetivo es posicionarse como el mejor asesor para sus clientes. Quieren  incrementar el valor que aportan, no solo vendiendo esas licencias sino también desarrollando los productos que cubran los gaps de esas aplicaciones.     
 
-Entre sus clientes cuentan con representantes potentes de cada sector: Vodafone, Iberdrola, Telefónica, Generalitat de Catalunya, Santander Global Tech, Línea Directa, Prosegur, etc, quienes han reconocido la excelencia aportada por Extramile.
+Entre sus clientes cuentan con representantes potentes de cada sector: **Vodafone, Iberdrola, Telefónica, Generalitat de Catalunya, Santander Global Tech, Línea Directa, Prosegur**, etc, quienes han reconocido la excelencia aportada por Extramile.
 
 
 ## Con quién lo harías
@@ -78,7 +78,7 @@ Trabajarás también con el resto del equipo: Carlos, Elena, Mari Carmen, Alba y
 
 ## Cuándo lo harás
 
-En ExtraMile la confianza en las personas es lo primero. Compartir el espacio es importante, sobre todo al principio hasta que te integres, pero son muy flexibles para ajustar horarios o lugar de trabajo según las necesidades. 
+En ExtraMile la confianza en las personas es lo primero. Compartir el espacio es importante, sobre todo al principio hasta que te integres, **pero son muy flexibles para ajustar horarios o lugar de trabajo según las necesidades. **
 
 Trabajan bajo una filosofía de compromiso en la que la premisa es que todo el mundo está dando el 100% en todo momento.
 
@@ -92,7 +92,7 @@ La oficina está en un coworking en Méndez Álvaro, pegado a la M30 y al parque
 
 Pues...un todo terreno. Para sus clientes son “Google” y llegan las peticiones más insólitas (e interesantes). Si bien no es necesario dominar todo, sí necesitan tener una “cultura general” técnica que les permita conversar con los clientes de lo humano y lo divino, entender qué necesitan y ser capaces de ofrecerles una solución, bien porque la tienen, o bien porque se apoyan en la red de partners de Google Cloud. En la búsqueda de valor se crean alianzas con compañías que proveen imágenes satelitales, desarrollos GIS complejos, datos geolocalizables de los tipos más variados y la curiosidad es el motor.
 
-Pensamos en que tienes más de cinco años de experiencia en desarrollo de aplicaciones en la nube, te gusta trabajar con Google Cloud, tienes una visión integral del desarrollo de una aplicación, has trabajado con lenguajes como Python, PHP, Javascript, Java, frameworks como Angular, las bases de datos ya no tienen misterios para ti ...y hablas inglés, por supuesto. ¿Tienes experiencia en aplicaciones y tratamiento de datos geoespaciales? Sería genial.
+Pensamos en que tienes unos cinco años de experiencia en **desarrollo de aplicaciones en la nube**, te gusta trabajar con Google Cloud, tienes una visión integral del desarrollo de una aplicación, **has trabajado con lenguajes como Python, PHP, Javascript, Java, frameworks como Angular**, las bases de datos ya no tienen misterios para ti ...y hablas inglés, por supuesto. ¿Tienes experiencia en aplicaciones y tratamiento de datos geoespaciales? Sería genial.
 
 Y si además tienes alguna/s de estas experiencias, no eres humano:
 
@@ -108,20 +108,15 @@ Y eres una persona:
 
 
 *   Autónoma, con iniciativa y tolerancia a la incertidumbre
-*   Orientada a facilitarle las cosas a los demás
-*   Experta en resolver problemas.
-*   Curiosa, ávida por aprender e innovadora
-*   Con una gran capacidad de aprendizaje
-*   Con una gran capacidad de enseñar
-*   Que te motivan los desafíos profesionales y no te rindes a la primera
-*   Que te sientes cómoda en estructuras horizontales
-*   Optimista y empática
-*   Que te relacionas fácilmente tanto con clientes como con colaboradores
-*   Que te enorgulleces del trabajo bien hecho y quiere un cliente satisfecho 
+*   Experta en resolver problemas
+*   Te encanta aprender y compartir
+*   Te motivan los desafíos profesionales y no te rindes a la primera
+*   Te gustan las estructuras horizontales huyendo de jerarquías
+*   Te relacionas fácilmente tanto con clientes como con colaboradores
 
 ## Qué ofrecen
 
-*   Remuneración: banda inicial de 45/55k fijo + variable/participación en beneficios. Plan de incremento salarial en función de evolución de la empresa. Stock options a partir del tercer año.
+*   Salario de entrada entre 45 y 55K fijo + variable/participación en beneficios. Plan de incremento salarial en función de evolución de la empresa. Stock options a partir del tercer año.
 *   Contrato indefinido
 *   Plan de formación intenso en tecnologías de Google Cloud (culminando en certificaciones profesionales).
 *   Oficina en Madrid (Zona Méndez Álvaro)
@@ -131,6 +126,5 @@ Y eres una persona:
 *   Asistencia a los principales eventos de Google Cloud (Summit y Next San Francisco)
 
 ## ¿Cómo aplico?
-
 
 Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de ExtraMile ¡Graciñas!
