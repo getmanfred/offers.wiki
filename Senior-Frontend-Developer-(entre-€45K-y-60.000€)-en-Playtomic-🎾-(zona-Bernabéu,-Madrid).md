@@ -16,14 +16,14 @@ Trabajarás en el frontend del equipo de Playtomic para su **nueva herramienta B
 
 Además de eso, también tendrás que mejorar otras herramientas internas que utilizan en Playtomic para seguir sirviendo las necesidades de sus clientes.
 
-Así que como verás, tu papel es CRÍTICO por lo que tendrás que **liderar todas las decisiones relacionadas con el frontend en este equipo.** Necesitarás todo tu conocimiento de JavaScript, React/Redux y Typescript para ello, y para ayudar a tus compañeros con menos experiencia.
+Como ves, tu papel es CRÍTICO por lo que tendrás que **liderar todas las decisiones relacionadas con el frontend en este equipo.** Necesitarás todo tu conocimiento de JavaScript, React/Redux y Typescript para ello, y para ayudar a tus compañeros con menos experiencia.
 
 
 ### En 1 mes...
 
 Ya tendrás una visión más clara de la plataforma actual, las diferentes características y los retos técnicos para los siguientes meses.
 
-Conocerás a todos tus compañeros, quién prefiere pádel al tenis y ya te sentirás parte del equipo, son gente maja así que no costará mucho. Y por supuesto, tu código ya estará en las instancias de los clientes, porque vas a empezar casi desde la primera semana a hacer pull requests.
+Conocerás a todos tus compañeros, sabrás quién prefiere el pádel al tenis y ya te sentirás parte del equipo, son gente maja así que no costará mucho. Y por supuesto, tu código ya estará en las instancias de los clientes, porque vas a empezar casi desde la primera semana a hacer pull requests.
 
 
 ### En 3 meses...
@@ -35,14 +35,14 @@ Seguramente ya hayas jugado y GANADO algún partido contra tus compañeros, pero
 
 ### En 6 meses...
 
-En estos seis meses ya habrás hecho algún lanzamiento importante, y la primera versión de la nueva herramienta estará funcionando :) Además, ya no eres el “nuevo” porque el equipo sigue creciendo, y con un poco de suerte, tu revés no es tan malo ya 🎾
+En estos seis meses ya habrás hecho algún lanzamiento importante, y la primera versión de la nueva herramienta estará funcionando :) Además, ya no eres el “nuevo” porque el equipo sigue creciendo, y con un poco de suerte, tu revés no será tan malo ya 🎾
 
 ![Playtomic](/getmanfred/offers/blob/master/images/cat_ball_playtomic.gif "Playtomic")
 
 
 ## Cómo lo harás
 
-Te unirás a un nuevo equipo con **colegas de las oficinas de Helsinki y Madrid**, pero no te preocupes, tendrás ocasión de jugar con todos ellos, porque viajan a menudo a Madrid.
+Te unirás a un nuevo equipo con **colegas de las oficinas de Helsinki y Madrid**. No te preocupes, tendrás ocasión de jugar con todos ellos, porque viajan a menudo a Madrid.
 
 Este nuevo **equipo está a cargo de crear la nueva versión de la herramienta B2B**, así que vas a ser parte clave de las decisiones de arquitectura y de su implementación.
 
@@ -94,7 +94,7 @@ Para el pleno al 15:
 *   **Jornada intensiva los meses de verano** 🌠
 *   Flexibilidad horaria con un día a la semana en remoto si lo deseas
 *   El mejor hardware para llevar a cabo tu trabajo (pídeles lo que necesites)
-*   Todos los años organizamos varios all-hands donde nos pasamos un día entero jugando al pádel, tenis, en la piscina o tomando cañas
+*   Todos los años organizan varios all-hands donde pasan un día entero jugando al pádel, al tenis, en la piscina o tomando cañas
 *   Café, fruta a tu disposición en la oficina
 *   Flexibilidad para acudir a eventos u organizar eventos en la oficina
 *   Trabajar en un ambiente internacional con gente de distintos países.
