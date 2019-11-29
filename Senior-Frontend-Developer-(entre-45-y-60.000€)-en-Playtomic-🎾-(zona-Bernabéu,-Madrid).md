@@ -89,7 +89,7 @@ Para el pleno al 15:
 
 *   **Salario bruto de entre €45K y €60K** anuales según experiencia
 *   Oportunidad de trabajar en un **equipo top a nivel internacional, además de divertido** (¿quién juega al pádel en el trabajo?)
-*   **Tickets restaurante o su equivalente en un seguro médico**
+*   **Tickets restaurante**
 *   22 días de vacaciones + los días libres que necesites sin problema
 *   **Jornada intensiva los meses de verano** 🌠
 *   Flexibilidad horaria con un día a la semana en remoto si lo deseas
