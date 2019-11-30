@@ -103,7 +103,7 @@ Como persona:
 
 ## Qué ofrecen
 
-*   **Salario de €25K-€30K bruto anual**, dependiendo de tus habilidades y experiencia
+*   **Salario de €25K-€32K bruto anual**, dependiendo de tus habilidades y experiencia
 *   Contrato indefinido
 *   **Trabajo remoto**
 *   **Trabajar con las tecnologías más actuales en el mundo del testing**
