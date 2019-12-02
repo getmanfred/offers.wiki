@@ -46,7 +46,7 @@ Conocerás en detalle los principales procesos y metodologías. El aprendizaje s
 
 ### En 6 meses...
 
-**Trabajarás de forma autónoma** en las tareas asignadas y serás responsable de algunos procesos internos, pero siempre contando con el apoyo del resto del equipo. En medio año habrás crecido como nunca antes, y estarás deseoso/a de dar el siguiente` paso. 
+**Trabajarás de forma autónoma** en las tareas asignadas y serás responsable de algunos procesos internos, pero siempre contando con el apoyo del resto del equipo. En medio año habrás crecido como nunca antes, y estarás deseoso/a de dar el siguiente paso. 
 
 ![Stackscale Offer GIF](https://github.com/getmanfred/offers/blob/master/images/Stackscale%20GIF%20Okay.gif)
 
