@@ -16,11 +16,11 @@ Cuando una editorial lanza un proyecto educativo, Oneclick crea un **producto di
 
 De esta forma, se consigue que los más pequeños adquieran esos conocimientos, a la vez que experimentan una experiencia tanto en las aulas, como en sus casas. Una vez diseñada la solución, el resto del equipo se pone manos a la obra e implementa el producto.
 
-Serás parte del **equipo que se asegura de que tanto los nuevos productos que lanzan, como los existentes, funcionan correctamente**, identificando cuanto antes posibles bugs así como posibles problemas de comunicación entre sistemas. Así como encargarte de **automatizar todas las pruebas.**
+Serás parte del **equipo que se asegura de que tanto los nuevos productos que lanzan, como los existentes, funcionan correctamente**, identificando cuanto antes posibles bugs así como posibles problemas de comunicación entre sistemas. Así como encargarte de **automatizar pruebas.**
 
-Además, tendrás que trabajar en las **buenas prácticas, metodologías y nuevas herramientas que de manera transversal se instaurarán el los equipos de desarrollo** para poder **detectar cualquier fallo antes de su llegada a producción**.
+Además, **contribuirás activamente en la mejora de los procesos y tendrás espacio para proponer el uso de nuevas herramientas** que, de manera transversal, se instaurarán en los equipos de desarrollo para poder detectar cualquier fallo antes de su llegada a producción.
 
-El objetivo final, es que **construyas junto a tus compañeros el equipo de QA** ¿te atreves? ¿ya lo has hecho? Entonces este es tu puesto 😎
+El objetivo final es que **contribuyas al crecimiento del equipo de QA a la vez que mejoras tus habilidades profesionales** y personales ¿suena interesante? Entonces este es tu puesto. 😎
 
 
 ### En 1 mes...
@@ -41,7 +41,7 @@ Conocerás el día a día de la empresa. Habrás asistido a alguno de sus “All
 
 ### En 6 meses...
 
-Tu equipo y tú habréis automatizado parte de las pruebas, mejorado todos los procesos y la calidad del código :) Serás **parte activa del ciclo de construcción de todos los productos**, y serás el guardián de las _releases_.
+Tu equipo y tú habréis automatizado parte de las pruebas, mejorado todos los procesos y la calidad del código :) Serás parte activa del ciclo de construcción de todos los productos.
 
 Te habrás enamorado de una empresa donde sus productos están siendo usados por miles de niños y niñas en las escuelas a diario y estos aprenden más y mejor gracias a ellas. La verdad, **es difícil encontrar algo en la vida tan gratificante como eso** :)
 
@@ -55,7 +55,7 @@ En Oneclick son **remote first**, y eso se nota en su forma de trabajar.
 
 ## Con quién lo harías
 
-
+* **[Mario Álvarez](https://www.linkedin.com/in/marioalvarezmiyar) (QA Manager)** - Apasionado del mundo de la calidad, ha trabajado en importantes proyectos nacionales e internacionales (retail, telecomunicaciones, banca... y ahora educación :) ) y además posee una amplia experiencia en el ámbito de automatización de pruebas a distintos niveles.
 *   **Alfredo Horna (CEO)** – Alfredo fundó Oneclick hace ya más de 18 años, y con esa experiencia en educación y su capacidad diseñando productos digitales está llevando Oneclick cada vez más lejos.
 *   **[Camilo López](https://www.linkedin.com/in/camilolopezdefelipe/) (Arquitecto de soluciones)** – Ingeniero informático con más de 10 años diseñando productos digitales y especialista en UX. Fundó la startup [Timpik](http://www.timpik.com/) donde a día de hoy juegan miles de personas a pádel y fútbol.
 
@@ -82,18 +82,18 @@ La lista de deseos es:
 *   Experiencia en frameworks de automatización de pruebas (Selenium, Serenity BDD, Appium, Rest-Assured …)
 *   Proactividad y ganas de aprender
 *   Alta capacidad de organización
+*   Experiencia trabajando con repositorios Git o SVN
+*   Conocimientos de Maven/Gradle
+*   Experiencia con JIRA, TestLink, HP ALM u otras herramientas de gestión de pruebas
+*   Experiencia trabajando bajo metodologías ágiles
+*   Buenas habilidades comunicativas
 
 Y en la parte de ojala-supieras-esto-también:
 
 *   Experiencia en testing de aplicaciones móviles
 *   Uso de entornos de integración continua (Jenkins, Bamboo, Hudson, etc.)
 *   Experiencias en frameworks de ejecución de pruebas (Cucumber, TestNG, JUnit …)
-*   Experiencia trabajando con repositorios Git o SVN
-*   Conocimientos de Maven/Gradle
 *   Conocimientos de Docker
-*   Experiencia con JIRA, TestLink, HP ALM u otras herramientas de gestión de pruebas
-*   Experiencia trabajando bajo metodologías ágiles
-*   Buenas habilidades comunicativas
 
 Como persona:
 
