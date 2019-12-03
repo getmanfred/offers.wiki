@@ -1,4 +1,4 @@
-En Manfred estamos especializados en proyectos molones en A Coruña y nos faltaba trabajar con uno que está lleno de conocidos y amigos. Estamos ayudando a [Ipglobal](https://www.ipglobal.es/) a sumar a un Arquitecto de Software para reforzar el equipo técnico de uno de sus mayores productos tecnológicos. 
+En Manfred estamos especializados en proyectos molones en A Coruña y nos faltaba trabajar con uno que está lleno de conocidos y amigos. Estamos ayudando a [Ipglobal](https://www.ipglobal.es/) a sumar a un/a Arquitecto/a de Software para reforzar el equipo técnico de uno de sus mayores productos tecnológicos. 
 
 Productos propios, servicios e inversión e impulso de empresas tecnológicas. Esas son las tres grandes patas de un grupo tecnológico “con sentidiño”. Con un equipo de 52 personas, ya son una referencia en el ecosistema coruñés y gallego y siguen creciendo año a año. 
 
@@ -9,11 +9,11 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 Formarás parte del núcleo técnico de Ipglobal. **Tu principal responsabilidad será la toma de requisitos, diseño técnico e implantación de las mejoras de uno de los productos principales de Ipglobal, Webphone**.
 
-Webphone es un producto relacionado con el ámbito del marketing digital, call centers y equipos de venta. El objetivo es convertirse en un referente nacional e internacional como plataforma de comunicaciones unificada que permita a sus usuarios integrar en una única herramienta servicios de voz, vídeo-llamadas, chats, sms y emails. Casi nada :D
+Webphone es un producto relacionado con el ámbito del marketing digital, call centers y equipos de venta. El objetivo es convertirse en un referente nacional e internacional como plataforma de comunicaciones unificada que permita a sus usuarios integrar en una única herramienta servicios de voz, vídeo-llamadas, chats, SMS y emails. Casi nada :D
 
-Por si fuera poco, uno de los retos a futuro es dar entrada a elementos de Inteligencia Artificial que permitan la toma decisiones en base a predicciones sobre los datos almacenados, lo que abre muchas posibilidades. También habrá espacio para diseñar y construir bots para automatizar tareas y para explorar las integraciones con sistemas de terceros. Todo esto manteniendo los mayores estándares de calidad en un entorno de alta disponibilidad. 
+Por si fuera poco, uno de los retos a futuro es dar entrada a elementos de Inteligencia Artificial que permitan la toma de decisiones en base a predicciones sobre los datos almacenados, lo que abre muchas posibilidades. También habrá espacio para diseñar y construir bots para automatizar tareas y para explorar las integraciones con sistemas de terceros. Todo esto manteniendo los mayores estándares de calidad en un entorno de alta disponibilidad. 
 
-**Para llevar a cabo todas estas ideas, trabajarás con tecnologías JavaScript, especialmente Node,** aunque puede que te encuentres PHP en proyectos legacy, ahí estará el equipo para ayudarte en estos últimos. Tu día a día se dividirá en tres grandes patas: dirección técnica, análisis funcional y coordinación del equipo.
+**Para llevar a cabo todas estas ideas, trabajarás con tecnologías JavaScript, especialmente Node**, aunque puede que te encuentres PHP en proyectos _legacy_ pero ahí estará el equipo para ayudarte. Tu día a día se dividirá en tres grandes patas: dirección técnica, análisis funcional y coordinación del equipo.
 
 
 #### Dirección técnica
@@ -38,7 +38,7 @@ Conocerás a todos los trabajadores de la empresa, lo que hace cada departamento
 
 ### En 3 meses...
 
-**Habrás implementado alguna de las mejoras y te habrás hecho con el roadmap del producto**. El período de aprendizaje estará acabando y ya estarás empezando a rodar. El equipo de Ipglobal te habrá ayudado a conocer el día a día de la empresa y los productos y grandes proyectos que se está llevando a cabo.
+**Habrás implementado alguna de las mejoras y te habrás hecho con el _roadmap_ del producto**. El período de aprendizaje estará acabando y ya estarás empezando a rodar. El equipo de Ipglobal te habrá ayudado a conocer el día a día de la empresa y los productos y grandes proyectos que se está llevando a cabo.
 
 
 ### En 6 meses...
@@ -54,14 +54,14 @@ La unión con el equipo será total y ya estaréis dando el 100%. Echarás la vi
 
 Ante todo, en equipo, las 52 personas de Ipglobal se esfuerzan para que haya una cultura de apoyo entre compañeros y donde el buen rollo domine. La opinión de todo el mundo cuenta y esto se transmite a todas las acciones de la empresa. Destaca la transparencia con la que se realizan ascensos y valoraciones, basándolos en resultados y en feedback que recibirás de manera continuada. 
 
-Además de un _teambuilding_ anual donde conocerás a compañeros/as que no tengas tan presentes en tu día a día, los aperitivos mensuales (y las demos semanales) son muy importantes para la cultura de la empresa. 
+Además de un _team building_ anual donde conocerás a compañeros/as que no tengas tan presentes en tu día a día, los aperitivos mensuales (y las demos semanales) son muy importantes para la cultura de la empresa. 
 
 
 ## Con quién lo harás
 
 *   [David Bello (CEO)](https://www.linkedin.com/in/davidbellogacio/) – El gran gurú de negocio de la empresa, con más de 10 años de experiencia creando empresas y haciendo negocios rentables. Cerca del mundo telco y de las startups desde hace mucho tiempo. Después de liderar uno de los proyectos ganadores del Campus Seedrocket 2010 con Webphone, lleva 12 años siendo referencia en Ipglobal.
 *   [Belén París (MD)](https://www.linkedin.com/in/belnpars/) – Es la guía y timón de Ipglobal. Acumula más de 10 años de experiencia en posiciones directivas en el ámbito financiero y tiene un background amplio en desarrollo de negocio y marketing. 
-*   [Bosco López (CIO)](https://www.linkedin.com/in/boscolopez/) – Incansable e insaciable. La tecnología es lo suyo y lleva cerca de 15 años tocando desde entornos Windows y Linux hasta programación en PHP, Python o  C++. Un responsable de sistemas como pocos quedan.
+*   [Bosco López (CIO)](https://www.linkedin.com/in/boscolopez/) – Incansable e insaciable. La tecnología es lo suyo y lleva cerca de 15 años tocando desde entornos Windows y Linux hasta programación en PHP, Python o C++. Un responsable de sistemas como pocos quedan.
 *   [Fabio Bermúdez (PO/PM)](https://www.linkedin.com/in/fabio-bermudez-bua/) – Detallista y adicto a la tecnología. Ingeniero técnico con extensa experiencia en productos digitales orientados al marketing, conversión y venta. Estará ahí para lo que necesites. 
 *   [Pablo Cerqueiro](https://www.linkedin.com/in/pablo-cerqueiro-9ab66153/) (Full-Stack Developer) – El compañero perfecto, un programador de front y back que no te deja tirado. Formado en A Coruña, ha pasado por distintos puestos en sus cerca de 8 años en Ipglobal, desde e-commerce hasta productos Saas. Su dedicación es envidiable. 
 *   [Marta García](https://www.linkedin.com/in/martamariagarcia/) (WS) – No se le escapa un detalle, ni a ti una risa estando cerca de ella. Más de 13 años cuidando de los clientes, midiendo los resultados para la toma de decisiones del equipo de dirección, desarrollo y gestión. Conoce Webphone como la palma de su mano.
