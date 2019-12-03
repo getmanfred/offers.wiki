@@ -104,7 +104,7 @@ Dependiendo de tus intereses, facultades y necesidades, podrás tener un rol má
 ## ¿Qué ofrecen?
 
 * Un **rango salarial de 25 a 35.000€** con salario extra si realizas las guardias opcionales
-* Horario flexible, no tendrás a nadie detrás de ti controlando tus horas
+* Podrás elegir tu horario junto a la empresa en la contratación
 * Un equipo de gran calidad técnica y humana junto al que crecer
 * Jornada intensiva los viernes
 * Acceso, y ayuda, para formarte y mejorar 
