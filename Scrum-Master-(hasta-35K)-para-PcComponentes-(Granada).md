@@ -13,19 +13,16 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-Si has llegado a este punto, probablemente ya sabrás en qué consiste el puesto de Scrum Master y que no hay dos empresas que apliquen Scrum de la misma manera. En PcComponentes no hay dos días iguales, pero queremos darte unas pinceladas sobre cómo podrás ayudarnos durante los próximos meses :)
+Si has llegado a este punto, probablemente ya sabrás en qué consiste el puesto de Scrum Master y que no hay dos empresas que apliquen Scrum de la misma manera. 
 
-Como Scrum Master estarás integrado en un **equipo multidisciplinar** integrado por **desarrolladores Backend, Frontend, Product Owner y QA con los que irás de la mano** para hacer que el equipo esté cada vez más cohesionado.
+En PcComponentes no hay dos días iguales, pero queremos darte unas pinceladas sobre cómo podrás ayudarnos durante los próximos meses :)
 
-Ayudarás a que todos los **integrantes del equipo estén motivados y superen sus bloqueos para crecer como equipo** e individualmente. Serás la persona que les guiará para eliminar los impedimentos para llegar a los objetivos de cada iteración, mejorando en cada una la productividad.
-
-Dirigirás las *dailys* y guiarás al equipo en las Retrospectivas para encontrar las áreas de mejora. 
 
 [![Portada Vídeo](https://github.com/getmanfred/offers/blob/master/PcComponentes-video.png)](https://www.youtube.com/watch?time_continue=4&v=orCcdrkoXzE&feature=emb_title)
 
 ### En 1 mes...
 
-Conocerás el e**ntorno y a tus compañeros, y empezarás a entender el contexto de negocio** en el que nos movemos. Conocerás las herramientas con las que trabajamos, y tendrás una visión global de las necesidades de la compañía y del departamento en términos de agilidad y las iniciativas que tenemos en marcha para tratar de satisfacerlas.
+Conocerás el **entorno y a tus compañeros, y empezarás a entender el contexto de negocio** en el que nos movemos. Conocerás las herramientas con las que trabajamos, y tendrás una visión global de las necesidades de la compañía y del departamento en términos de agilidad y las iniciativas que tenemos en marcha para tratar de satisfacerlas.
 
 ### En 3 meses...
 
@@ -43,10 +40,6 @@ Junto con el equipo de Scrum Masters, cada vez más tus esfuerzos se **dirigirá
 ## Cómo lo harás
 
 Desde el primer día serás **uno más en el equipo de Scrum Master y ellos te acompañarán en todo el proceso**, desde que te incorpores hasta que tengas tu propio equipo y puedas desarrollar tus funciones con total autonomía. 
-
-Trabajarás **codo con codo con el resto de Scrum Masters para implementar las mejoras** en el proceso que se vayan identificando. Esta será la parte más estratégica de la posición.
-
-Por supuesto, con tu equipo para que cada día el trabajo y la comunicación fluyan de manera más productiva y los esfuerzos sean gradualmente más efectivos.
 
 
 
@@ -75,7 +68,7 @@ Tendrás la posibilidad de teletrabajar si lo necesitas aunque como Scrum Master
 
 Pc Componentes tiene sus oficinas en el Centro Cultural Caja Granada, en la Avenida de la Ciencia. Junto al Río :)
 
-Cuándo lo necesites, podrás hacerlo desde tu casa o desde cualquier otra parte, como ya te hemos dicho, son una empresa _remote friendly_.
+Cuándo lo necesites, teniendo en cuenta las necesidades, podrás hacerlo desde tu casa o desde cualquier otra parte,  como ya te hemos dicho, son una empresa _remote friendly_.
 
 ## Qué piden
 
@@ -89,7 +82,7 @@ Por pedir que no quede. Hemos hecho la lista de los Reyes Magos, pero ¿Cuántas
 A nivel personal
 
 * Ser un **motivador nato**, ¡el equipo te seguirá al fin del mundo!
-* Ser capaz de comunicar y, sobre todo, de escuchar y entender las necesidades de los miembros del equipo.
+* Ser capaz de comunicar y, sobre todo, de escuchar y entender las necesidades de los miembros del equipo desde la empatía.
 * Flexibilidad y reactividad ante los cambios. Como en toda compañía del sector de las tecnologías, el aprendizaje constante y la adaptación al cambio son algo cotidiano para ti.
 * Capacidad de autocritica y humildad ante ella.
 * Atención al detalle y organización.
