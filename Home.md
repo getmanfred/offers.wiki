@@ -35,6 +35,7 @@
 * [Medior Vue Developer (hasta €40.000K ➕ perks) para nc43|tech (Madrid)](https://github.com/getmanfred/offers/wiki/Medior-Vue-Developer-(hasta-40.000%E2%82%AC-%E2%9E%95-perks)-para-nc43%7Ctech-(Madrid))
 * [Senior Angular Frontend (30 a 35K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Senior-Angular-Frontend-(30-a-35K)-para-Addentra-(Guadalajara))
 * [Senior Frontend Developer (range €45K and 60.000€) in Playtomic 🎾 (Bernabéu area, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(range-%E2%82%AC45K-and-60.000%E2%82%AC)-in-Playtomic-%F0%9F%8E%BE-(Bernab%C3%A9u-area,-Madrid))
+* [Senior Frontend Developer (entre 45 y 60.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-45-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
 
 # Full-Stack
 * [JavaScript Developer (entre €35 y 45K) para Badi (Barcelona ☀️)](https://github.com/getmanfred/offers/wiki/JavaScript-Developer-(entre-%E2%82%AC35-y-45K)-para-Badi-(Barcelona-%E2%98%80%EF%B8%8F))
