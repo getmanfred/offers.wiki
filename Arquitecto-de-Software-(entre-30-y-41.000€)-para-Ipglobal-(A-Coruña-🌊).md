@@ -1,34 +1,25 @@
-En Manfred estamos especializados en proyectos molones en A Coruña y nos faltaba trabajar con uno que está lleno de conocidos y amigos. Estamos ayudando a [Ipglobal](https://www.ipglobal.es/) a sumar a un/a Arquitecto/a de Software para reforzar el equipo técnico de uno de sus mayores productos tecnológicos. 
+En Manfred estamos especializados en proyectos molones en A Coruña y nos faltaba trabajar con uno lleno de conocidos y amigos. Estamos ayudando a [Ipglobal](https://www.ipglobal.es/) a sumar a un/a Arquitecto/a de Software para reforzar el equipo técnico de uno de sus mayores productos tecnológicos. 
 
-Productos propios, servicios e inversión e impulso de empresas tecnológicas. Esas son las tres grandes patas de un grupo tecnológico “con sentidiño”. Con un equipo de 52 personas, ya son una referencia en el ecosistema coruñés y gallego y siguen creciendo año a año. 
+Productos propios, servicios e impulso de empresas tecnológicas. Esas son las tres grandes patas de un grupo tecnológico “con sentidiño”. Con un equipo de 52 personas, ya son una referencia en el ecosistema coruñés y gallego y siguen creciendo año a año. 
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo estaremos atentos a lo que necesites y dando apoyo cuando sea necesario, también nos aseguraremos de que todos los pasos del proceso sean justos y estés propiamente informado/a de ellos. Así podrás demostrar todo lo que vales. 
 
 
 ## Qué harás
 
-Formarás parte del núcleo técnico de Ipglobal. **Tu principal responsabilidad será la toma de requisitos, diseño técnico e implantación de las mejoras de uno de los productos principales de Ipglobal, Webphone**.
+Formarás parte del núcleo técnico de Ipglobal. **Tu principal responsabilidad será el diseño técnico e implantación de las mejoras de uno de los productos principales de Ipglobal, [Webphone](https://www.webphone.net/)**. 
 
-Webphone es un producto relacionado con el ámbito del marketing digital, call centers y equipos de venta. El objetivo es convertirse en un referente nacional e internacional como plataforma de comunicaciones unificada que permita a sus usuarios integrar en una única herramienta servicios de voz, vídeo-llamadas, chats, SMS y emails. Casi nada :D
+Webphone es un producto relacionado con el ámbito del marketing digital, call centers y equipos de venta. Es una tecnología “click to call”, mediante la cual el potencial cliente es capaz de realizar una llamada con un solo click. Algo sencillo, pero que aumenta de media un 30% las ventas de sus clientes, algunos del tamaño de Evo Banco, Zurich o Jazztel. 
 
-Por si fuera poco, uno de los retos a futuro es dar entrada a elementos de Inteligencia Artificial que permitan la toma de decisiones en base a predicciones sobre los datos almacenados, lo que abre muchas posibilidades. También habrá espacio para diseñar y construir bots para automatizar tareas y para explorar las integraciones con sistemas de terceros. Todo esto manteniendo los mayores estándares de calidad en un entorno de alta disponibilidad. 
+El objetivo es convertirse en un referente nacional e internacional como plataforma de comunicaciones unificada, que permita a sus usuarios integrar en una única herramienta servicios de voz, vídeo-llamadas, chats, SMS y emails. La inclusión de Inteligencia Artificial y de automatización de tareas están en un roadmap preparado para todo. Casi nada :D
 
-**Para llevar a cabo todas estas ideas, trabajarás con tecnologías JavaScript, especialmente Node**, aunque puede que te encuentres PHP en proyectos _legacy_ pero ahí estará el equipo para ayudarte. Tu día a día se dividirá en tres grandes patas: dirección técnica, análisis funcional y coordinación del equipo.
+**Para llevar a cabo todas estas ideas, trabajarás con tecnologías JavaScript, especialmente Node** y Angular para la parte frontend aunque te encontrarás PHP en proyectos legacy. Por ello necesitarás conocimientos de JavaScript pero no tiene que ser tu lenguaje principal, **en Ipglobal buscan a un arquitecto de backend con grandes capacidades técnicas**
 
+Tu día a día estará centrado en los grandes aspectos técnicos del producto, siendo clave el diseño de la arquitectura. En cuanto te hagas con el producto, podrás replantear, si lo crees necesario, los siguientes pasos en cuanto a funcionalidades y arquitectura. A partir de ahí dividirás esos planes y los convertirás junto a tu equipo en objetivos accionables. 
 
-#### Dirección técnica
+La implantación técnica y el control del testing serán claves para poder avanzar con paso firme. **Tendrás espacio para delegar y “mancharte las manos”, pero serás uno de los responsables técnicos del producto, desde la definición de funcionalidades hasta la documentación.** 
 
-En cuanto te hagas con el producto, podrás replantear, si lo crees necesario, los siguientes pasos en cuanto a funcionalidades y arquitectura. A partir de ahí dividirás esos planes y los convertirás junto a tu equipo en objetivos accionables. La implantación técnica y el control del testing serán claves para poder avanzar con paso firme. **Tendrás espacio para delegar y “mancharte las manos”, pero serás uno de los responsables técnicos del producto, desde la definición de funcionalidades hasta la documentación.** 
-
-
-#### Análisis funcional
-
-Entre tus responsabilidades se contará el contacto con el cliente y la adaptación del producto en función de necesidades. Estarás involucrado en esa toma de decisiones y podrás dirigir la toma de requisitos e implementación, todo con un control exhaustivo de la calidad del código.  
-
-
-#### Coordinación
-
-Como habrás adivinado, todas estas tareas llevan consigo una parte de labores de gestión. Serás referencia técnica para muchos reportes y podrás implementar junto al responsable de producto las medidas que creáis necesarias en función del rendimiento del equipo y del producto. Todo en un ambiente cercano y de mejora continua, en el que todos los miembros del equipo conocen su rol y sus objetivos. 
+Por último, sumarás en el control y análisis del código y su calidad. Las buenas prácticas y la forma de trabajar el código forman parte del buen hacer del equipo y todos estaréis centrado en mejorar y avanzar en ese sentido. 
 
 
 ### En 1 mes...
@@ -74,7 +65,7 @@ Y muchos otros compañeros/as que están deseando conocerte 🔽
 
 ## Cuándo lo harás
 
-En Ipglobal podrás conciliar trabajo y tu vida no profesional. Por eso plantean un esquema de **trabajo flexible**, sujeto a reuniones y necesidades de negocio, para que puedas adaptar el horario a tu vida fuera de la oficina.   
+En Ipglobal podrás conciliar trabajo y tu vida no profesional. Por eso plantean la posibilidad de poder adherirse a un horario flexible en las horas de entrada y salida de tu jornada laboral para que puedas adaptarlo a tu vida fuera de la oficina.
 
 
 ## Dónde lo harás
@@ -91,22 +82,19 @@ Tendrás ayuda con el parking si es que te acercas en coche y decides no usar la
 
 En Ipglobal piensan que esta posición tiene mucho margen para crecer y hacer tuyo el producto, pero requiere unas cualificaciones mínimas. Esta es la base que creen necesaria para poder dominar el puesto, **su carta a los Reyes Magos.**
 
-*   Al menos 3 años de experiencia realizando tareas de **análisis funcional y creación de arquitecturas software** en entornos web escalables, preferiblemente SaaS.
-*   Gran base de programación en **Node** y conocimientos de frameworks de front como Angular o React 
+*   Al menos 3 años de experiencia en arquitectura de software en entornos escalables, preferiblemente SaaS
+*   Capacidad y experiencia en la definición e implementación de medidas para el control de la calidad de software
+*   Experiencia y conocimiento en diseño de arquitectura basada en Javascript
 *   Conocimientos de tecnologías como Webrtc, Websockets y MongoDB
-*   Aplicación de conocimientos en metodologías de gestión de proyectos IT (ejecución y seguimiento de planes, presupuestos, fases, etc)
-*   Al menos **2 años de experiencia en definición e implementación de medidas para el control de la calidad de software** (test, refactoring, entornos de integración continua, etc)
-*   Experiencia en toma de requisitos con cliente y elaboración de documentos funcionales y de análisis de riesgos
-*   Persona proactiva, organizada, con capacidad analítica, liderazgo, trabajo en equipo y orientación a resultados
 
 
 ### Para ir a por el 10 (Opcional)
 
 *   Conocimientos de PHP
-*   Experiencia en uso Jira y Git. Gestión y liderazgo de equipos técnicos y de producto
+*   Conocimientos de frameworks de frontend de JavaScript
+*   Aplicación de conocimientos en metodologías de gestión de proyectos IT (ejecución y seguimiento de planes, presupuestos, fases, etc)
 *   Conocimiento de sistemas de VoIP (Especialmente Asterisk)
 *   Experiencia en tratamiento de información multimedia
-*   Experiencia en proyectos escalables
 
 
 ## Qué ofrecen
