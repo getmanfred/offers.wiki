@@ -41,7 +41,7 @@ Además, trabajarás en un entorno de trabajo amigable donde podrás compartir t
 
 * **[Xisco Palou](https://www.linkedin.com/in/xisco-palou-aa4860a6/)** (Director del proyecto de Camper): es uno de los veteranos ya que lleva más de 10 años en EasyDevel. Será la persona que guiará el nuevo proyecto, ayudando a que desarrolladores y proyecto crezcan juntos :)
 
-* **[Joan Miquel Perelló Puig](https://www.linkedin.com/in/joan-miquel-perell%C3%B3-puig-89323b71/)** (Senior Developer en el proyecto de Camper): después de casi 6 años en EasyDevel, es un mentor de quien aprender. Esa puerta a la que llamar cuando Google no tiene la respuesta :P
+* **[Joan Miquel Perelló Puig](https://www.linkedin.com/in/joan-miquel-perell%C3%B3-puig-89323b71/)** (Senior Developer en el proyecto de Camper): después de casi 6 años en EasyDevel, es un mentor de quien aprender. Esa puerta a la que llamar cuando Google no tiene la  respuesta :P
 
 Alguna vez se juntan y comparten unas cervezas, como en la celebración de su 10º aniversario como empresa.
 
