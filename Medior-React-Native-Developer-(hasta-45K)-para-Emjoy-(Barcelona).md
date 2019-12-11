@@ -49,7 +49,7 @@ Cuando quieras compartir un problema con tus compañeros podrás hacerlo con un 
 
 ## Cuándo lo harás
 
-Tendrás **flexibilidad horaria para ser el/la madrugador/a de la oficina o arañar minutos de sueño**. Entran entre las 8:30 y las 10h y terminar tu jornada laboral igualmente entre las 17:30 y las 19h.
+Tendrás **flexibilidad horaria para ser el/la  madrugador/a de la oficina o arañar minutos de sueño**. Entran entre las 8:30 y las 10h y terminar tu jornada laboral igualmente entre las 17:30 y las 19h.
 
 Un día a la semana se hace un reunión semanal que empieza a las 9:30. Todo lo que no es urgente se comunica a través de Slack y Trello, para no romper la concentración de tus compañeros.
 
