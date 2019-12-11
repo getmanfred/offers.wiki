@@ -60,7 +60,7 @@ Estarás en **pleno centro de Barcelona**, muy cerca del metro Diagonal, donde e
 
 En Emjoy tienen unas oficinas luminosas y muy chulas donde disfrutar el proyecto, la compañía ¡y enfrentar los nuevos retos!
 
-![Oficinas Emjoy](https://github.com/getmanfred/offers/blob/master/images/Emjoy-team.jpeg)
+![Oficinas Emjoy](https://github.com/getmanfred/offers/blob/master/images/Emjoy%20Team%20Definitivo.png)
 
 ## Qué piden
 
