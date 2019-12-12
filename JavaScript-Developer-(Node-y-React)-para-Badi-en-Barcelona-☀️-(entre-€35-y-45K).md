@@ -10,7 +10,7 @@ No tenemos exclusividad así que, si lo prefieres, puedes puentearnos y aplicar 
 
 La gestión de viviendas para empresas y fondos es un mercado jugoso en el que Badi ya está entrando. Buscando mejorar la calidad y cantidad de la oferta de su marketplace, Badi Homes será un siguiente paso muy importante para diversificar el modelo de negocio. 
 
-Serás una de las personas de referencia para que la nueva plataforma eche a andar desde un equipo pequeño que trabajará con distintas partes de la empresa. **A pesar de que la gran parte del equipo técnico de Badi “hable” en Ruby, JavaScript, y más concretamente Node y React, serán tus lenguajes de referencia.**
+Serás una de las personas de referencia para que la nueva plataforma eche a andar desde un equipo pequeño que trabajará con distintas partes de la empresa. A pesar de que la gran parte del equipo técnico de Badi trabaje con Ruby, JavaScript, y más concretamente **Node y React, serán tus lenguajes de referencia.**
 
 Interactuarás tanto con el backend como con la parte web, por lo que dentro de un roadmap pautado, podrás tratar las tripas de la plataforma desde el día uno. Te darán peso para que tomes las decisiones que creas oportunas aunque estarás integrado en el equipo.
 
