@@ -92,7 +92,9 @@ En Clarity.ai trabajan con horarios flexibles, fomentan la confianza y la concil
 
 Se encuentran en la planta 6 de Eloy Gonzalo 27, en pleno Barrio de **Chamberí**, perfectamente comunicado y en una de las zonas con más **ambiente de la ciudad**. 
 
-Tendrás **café e infusiones gratis**, **fruta fresca** dos días a la semana, **desayuno gratis, yoga los miércoles y barra libre de cerveza los jueves.** Además, hacen desayunos grupales, y si quieres, podrás comer en la cocina con tus compañeros. Y si no fuera suficiente, puedes ir a jugar al **ping-pong** a la tercera planta, o al **futbolín** en la segunda, si te apetece, claro.
+Tendrás **café e infusiones gratis**, **fruta fresca** dos días a la semana, **desayuno gratis, yoga los miércoles y barra libre de cerveza los jueves.** Además, hacen desayunos grupales, y si quieres, podrás comer en la cocina con tus compañeros. 
+
+Y por si no fuera suficiente, puedes ir a jugar al **ping-pong** a la tercera planta, o al **futbolín** en la segunda. Si te apetece, claro.
 
 ## Qué piden
 
@@ -117,7 +119,7 @@ Tendrás **café e infusiones gratis**, **fruta fresca** dos días a la semana, 
 
 Partiendo de la base de un entorno participativo y de compañerismo, una oficina chula y el siempre deseado horario flexible, ofrecen esto :)
 
-*   **Rango salarial de 45 - 50K bruto anual** + Phantom stocks
+*   **Rango salarial de 45-50K bruto anual** + _Phantom Stocks_
 *   Bolsa económica para formación de 600€ al año
 *   Retribución flexible
 *   Opción de teletrabajo, aunque después de ver el buen rollo de la oficina en pleno barrio de Chamberí, no querrás quedarte en casa
