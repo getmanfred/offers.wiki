@@ -1,4 +1,4 @@
-
+> PROCESO FINALIZADO CON ÉXITO. Beam ya tiene su CTO :)
 ## Introducción
 
 Estamos gestionando en exclusiva para nuestros amigos de [Beam](https://beamhr.com/es/index.html) un proceso de selección para encontrar UN UNICORNIO: un CTO para seguir haciendo crecer un proyecto que está actualizando tecnológicamente la gestión de las personas en las compañías del sector retail gracias a su _digital workplace._
