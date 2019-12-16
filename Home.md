@@ -40,7 +40,7 @@
 * [Senior Frontend Developer (range €45K and 60.000€) in Playtomic 🎾 (Bernabéu area, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(range-%E2%82%AC45K-and-60.000%E2%82%AC)-in-Playtomic-%F0%9F%8E%BE-(Bernab%C3%A9u-area,-Madrid))
 * [Senior Frontend Developer (entre 45 y 60.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-45-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
 * [Frontend Jr (hasta 28K) para EasyDevel (Mallorca) 🌊](https://github.com/getmanfred/offers/wiki/Frontend-Jr-(hasta-28K)-para-EasyDevel-(Mallorca)-%F0%9F%8C%8A)
-* [Senior Frontend Developer Angular (entre €30K y €37K) para Corunet (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-Angular-(entre-%E2%82%AC30K-y-%E2%82%AC37K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A))
+* [Senior Frontend Developer Angular (entre €30K y €37K) para Corunet (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-Angular-(entre-%E2%82%AC30-y-37K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A))
 
 # Full-Stack
 * [JavaScript Developer (entre €35 y 45K) para Badi (Barcelona ☀️)](https://github.com/getmanfred/offers/wiki/JavaScript-Developer-(entre-%E2%82%AC35-y-45K)-para-Badi-(Barcelona-%E2%98%80%EF%B8%8F))
