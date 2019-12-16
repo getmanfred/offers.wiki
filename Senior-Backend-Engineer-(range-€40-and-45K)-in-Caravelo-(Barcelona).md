@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Caravelo ya tiene su Senior Backend Engineer :)
+
+***
+
 ## Introduction
 
 Hi there! This time we are helping out our friends from [Caravelo](https://www.caravelo.com/) to find a new member for their family: an **experienced Backend Engineer** with Java superpowers 🔥
