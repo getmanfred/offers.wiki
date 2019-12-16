@@ -27,7 +27,6 @@
 * [Senior PHP Symfony Developer para Corporalabs Remote Friendly (Entre €35 y 40k)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Symfony-Developer-para-Corporalabs-Remote-Friendly-(Entre-€35-y-40k))
 * [Drupal Senior Developer (entre 30 y 45.000€) en Oneclick (Madrid Remote friendly)](https://github.com/getmanfred/offers/wiki/Drupal-Senior-Developer-(entre-30-y-45.000%E2%82%AC)-en-Oneclick-(Madrid-%F0%9F%8F%A1-Remote-friendly))
 * [Arquitecto de Software (entre 30 y 41.000€) para Ipglobal (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Arquitecto-de-Software-(entre-30-y-41.000%E2%82%AC)-para-Ipglobal-(A-Coru%C3%B1a-%F0%9F%8C%8A))
-* [Senior Backend Engineer (range from €40 to 45K) in Caravelo (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(range-%E2%82%AC40-and-45K)-in-Caravelo-(Barcelona))
 * [Principal Software Engineer (entre 50 y 80.000€ ➕ Perks ➕ Equity) para Geoblink en Madrid](https://github.com/getmanfred/offers/wiki/Principal-Software-Engineer-(entre-50-y-80.000%E2%82%AC-%E2%9E%95-Perks-%E2%9E%95-Equity)-para-Geoblink-en-Madrid)
 
 # Frontend
@@ -117,6 +116,7 @@
 * FINALIZADO [PHP Developer en Gijón (30.000€)](https://github.com/getmanfred/offers/wiki/PHP-Developer-en-Gij%C3%B3n-(30.000%E2%82%AC))
 * FINALIZADO [PHP Developer (desde 30.000€) para Techpump (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(desde-30.000%E2%82%AC)-para-Techpump-(REMOTE-FULL-TIME))
 * FINALIZADO [PHP Backend Developer (de 35 a 45.000€) para CBI Consulting (San Sebastián de los Reyes, Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Backend-Developer-(de-35-a-45.000%E2%82%AC)-para-CBI-Consulting-(San-Sebasti%C3%A1n-de-los-Reyes,-Madrid))
+* FINALIZADO [Senior Backend Engineer (range from €40 to 45K) in Caravelo (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(range-%E2%82%AC40-and-45K)-in-Caravelo-(Barcelona))
 
 ## Frontend
 * FINALIZADO [Medior Front End Developer (entre 30 y 36.000€) en OpenExO (Granada)](https://github.com/getmanfred/offers/wiki/Medior-Front-End-Developer-(entre-30-y-36.000%E2%82%AC)-en-OpenExO-(Granada))
