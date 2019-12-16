@@ -76,7 +76,7 @@ Trabajarás mano a mano con todo el equipo de **Tech** y **Producto**. Hay una m
 
 El equipo está compuesto por 70 personas en total, repartidos en perfiles de Frontend, Backend, Infraestructura, Producto, _Data Science_ y _Research_. Todos ellos con ganas de cambiar el mundo.
 
-Para finales de este 2019 se prevé que en Clarity haya unas 80 personas, y crecerá mucho mas a lo largo de 2020, por lo que **la perspectiva de crecimiento y el plan de carrera de quien entre ahora son brutales.**
+Para finales de este 2019 se prevé que en Clarity haya unas 80 personas, y crecerá mucho más a lo largo de 2020, por lo que **la perspectiva de crecimiento y el plan de carrera de quien entre ahora son brutales.**
 
 ![Team](https://github.com/getmanfred/offers/blob/master/images/clarity%20equipo.png)
 
