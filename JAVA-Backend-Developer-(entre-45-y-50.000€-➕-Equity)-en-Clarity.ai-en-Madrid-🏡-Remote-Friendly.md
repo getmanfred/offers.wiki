@@ -57,11 +57,10 @@ Trabajarás mano a mano con todo el equipo de **Tech** y **Producto**. Hay una m
 
 ## Con quién lo harías
 
-* **[Rebeca Minguela (CEO)](https://www.linkedin.com/in/rebecaminguela)**: Lider de Davos, CEO de Blink... la que tiene toda la visión de la empresa.
-*   **[Joaquín Díez (VP of Engineering)](https://www.linkedin.com/in/joaquindiez/)**: será tu responsable directo y es el VP de ingeniería. Últimamente no tira muchas líneas de código y esta que se sube por las paredes. Le toca estar entre Producto, Research y Tecnología, y se pasa el día de reuniones y entrevistas.
-*   **[Antonio Molins (Chief Data Science)](https://www.linkedin.com/in/amolins/)**: es la persona que más está empujando para tener una arquitectura de datos _como dios manda_. Profesionalmente ¡**es una auténtica máquina**! Una de las figuras más respetadas de la empresa, y con un equipo increíble a su cargo.
-*   **[Javier Juarez (DevOps Lead)](https://www.linkedin.com/in/javierjuarez/)**: una de las últimas incorporaciones y que les está ayudando a construir toda la infraestructura necesaria para llevar Clarity.ai al siguiente nivel.
-*   **[Álvaro Tanarro (Frontend Lead)](https://www.linkedin.com/in/atanarro/)**: el líder del equipo de front-end, una de las personas que se aventuró hace tiempo a este reto y que está liderando el desarrollo del frontal usando VueJs.
+*   **[Joaquín Díez (VP of Engineering)](https://www.linkedin.com/in/joaquindiez/)**: será tu responsable directo y es el VP de ingeniería. Últimamente no tira muchas líneas de código y está que se sube por las paredes. Le toca estar entre Producto, Research y Tecnología, y se pasa el día de reuniones y entrevistas.
+*   **[Antonio Molins (Chief Data Science)](https://www.linkedin.com/in/amolins/)**: es la persona que más está empujando para tener una arquitectura de datos _como Dios manda_. Una de las figuras más respetadas de la empresa, y con un equipo increíble a su cargo. Este año ha sido ponente de la TarugoConf, no te digo más 😃 
+*   **[Javier Juarez (DevOps Lead)](https://www.linkedin.com/in/javierjuarez/)**: una de las últimas incorporaciones y que les está ayudando a construir toda la infraestructura necesaria para llevar Clarity al siguiente nivel.
+*   **[Álvaro Tanarro (Frontend Lead)](https://www.linkedin.com/in/atanarro/)**: el líder del equipo de Frontend, una de las personas que se aventuró hace tiempo a este reto y que está liderando el desarrollo del frontal usando VueJs.
 *   **[Jose Ignacio Domínguez (BackEnd)](https://www.linkedin.com/in/joseignaciodominguez/)**: Jose Ignacio comanda las huestes de _Javeros Backenders_, y es el responsable de que sus APIs funcionen como un reloj suizo.
 
 **Además cuentan con varios manfreditas entre sus filas**, dos de ellos son:
