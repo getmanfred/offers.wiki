@@ -102,8 +102,11 @@ Están deseando conocerte si...
 *   Eres capaz de hacer estimaciones más (o menos) precisas, comprender y enriquecer requisitos
 *   Sabes elegir la tecnología adecuada para el proyecto actual
 *   Resuelves problemas de forma eficiente y sabes gestionarlos con dirección, equipo y cliente
+
+Y para el a por el diez...
+
 *   Mejoras la calidad de productos, métodos y procesos empleados
-*   Tienes buena actitud, capacidad analítica, organizativa, resolutiva y comunicativa.
+*   Tienes buena actitud, capacidad analítica, organizativa, resolutiva y comunicativa
 *   Eficiencia en la gestión y resolución de conflictos que puedan surgir en el proyecto
 
 ## Qué ofrecen
