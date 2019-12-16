@@ -53,14 +53,17 @@
 # Data
 * [Marketing Data Specialist (entre 43 y 48.000€) para Eltiempo.es ➖ Grupo Pelmorex (Madrid)](https://github.com/getmanfred/offers/wiki/Marketing-Data-Specialist-(entre-43-y-48.000€)-para-Eltiempo.es-➖-Grupo-Pelmorex-(Madrid))
 # Product
-[Tech Lead para Extramile Cloud en Madrid (45 a 55K ➕ Perks)](https://github.com/getmanfred/offers/wiki/Tech-Lead-para-Extramile-Cloud-en-Madrid-(45-a-55K-➕-Perks))
+
+* 
+
 # UX/UI
 * [UX Engineer (40 a 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/UX-Engineer-(40-a-50K)-para-Addentra-(Guadalajara))
 
 # Marketing
 
 # C Level
-* [CTO ➖ Cofounder técnico con PHP y JS para Beam en Barcelona (Hasta 50k ➕ Equity)](https://github.com/getmanfred/offers/wiki/CTO-➖-Cofounder-técnico-con-PHP-y-JS-para-Beam-en-Barcelona-(Hasta-50k-➕-Equity))
+
+* [CTO para Extramile Cloud en Madrid (45 a 55K ➕ Perks)](https://github.com/getmanfred/offers/wiki/CTO-para-Extramile-Cloud-en-Madrid-(45-a-55K-➕-Perks))
 # Advocate
 
 # Support
@@ -144,6 +147,7 @@
 * FINALIZADO [CTO (60.000€ ➕ acciones) para Boatjump (Valencia)](https://github.com/getmanfred/offers/wiki/CTO-(60.000%E2%82%AC-%E2%9E%95-acciones)-para-Boatjump-(Valencia))
 * FINALIZADO [CTO (entre 40 y 60.000€) con trabajo en remoto para Palco4 (Las Rozas, Madrid)](https://github.com/getmanfred/offers/wiki/CTO-(entre-40-y-60.000%E2%82%AC)-con-trabajo-en-remoto-para-Palco4-(Las-Rozas,-Madrid))
 * FINALIZADO [COO (entre 65 y 80.000€) para Erasmusu (Murcia)](https://github.com/getmanfred/offers/wiki/COO-(entre-65-y-85.000%E2%82%AC)-para-Erasmusu-(Murcia))
+* FINALIZADO [CTO ➖ Cofounder técnico con PHP y JS para Beam en Barcelona (Hasta 50k ➕ Equity)](https://github.com/getmanfred/offers/wiki/CTO-➖-Cofounder-técnico-con-PHP-y-JS-para-Beam-en-Barcelona-(Hasta-50k-➕-Equity))
 
 ## Advocate
 * FINALIZADO [Developer Advocate (entre 45 y 60.000€ ➕ mogollón de beneficios sociales) en Fluendo (Remoto o Barcelona)](https://github.com/getmanfred/offers/wiki/Developer-Advocate-(entre-45-y-60.000%E2%82%AC-%E2%9E%95-mogoll%C3%B3n-de-beneficios-sociales)-en-Fluendo-(Remoto-o-Barcelona))
