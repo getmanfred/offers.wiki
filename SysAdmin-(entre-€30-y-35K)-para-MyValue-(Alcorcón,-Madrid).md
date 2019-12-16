@@ -1,3 +1,8 @@
+> PROCESO FINALIZADO :)
+
+***
+
+
 En [MyValue](https://www.myvalue.com/index.jsp#0) - [FPNA](https://www.fpnatools.com/index.html) siguen creciendo y por ello les estamos ayudando a sumar a un **Administrador de Sistemas que refuerce toda la "ingeniería" por detrás del productazo que siguen escalando**. Alguien que sume desde el minuto 1 a un equipo que está cogiendo velocidad de crucero. 
 
 Constituida en 2015, esta empresa de Fintech es líder en su nicho de mercado y está creciendo como un martillo pilón AÑO TRAS AÑO. Es el momento de que el equipo dé un paso adelante a nivel técnico, buscando mantener (y mejorar) la calidad del código y de las buenas prácticas. De hecho, por su crecimiento la empresa se ha renombrado como MyValue, así que usaremos su nombre de ahora en adelante.
