@@ -1,7 +1,5 @@
 Estamos gestionando en exclusiva para nuestros amigos de [Habitissimo](https://www.habitissimo.es/) un proceso de selección para encontrar LA PIEZA QUE FALTA EN EL PUZZLE: un **DESARROLLADOR iOS** para seguir haciendo crecer un proyecto que busca hacer mejores las casas de la gente, ¡de toda la gente! No han creado solo un producto sino una comunidad. Una comunidad de profesionales y personas que quieren mejorar sus casas. 
 
-Pero si eres amante de Android no sufras, [también buscan esa pieza](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4-%C3%B3-FULL-REMOTE)) ;)
-
 Habitissimo es la **plataforma online líder en el Sur de Europa y América Latina** que pone en contacto personas que quieren hacer una reforma o reparación con profesionales del sector. Cuenta con más 300.000 profesionales activos y **4 millones de personas han utilizado la plataforma** para solicitar algún servicio de reforma o reparación para su vivienda.
 
 Pero esto ¿en qué se traduce? Un particular puede publicar una solicitud de presupuesto y recibir las propuestas de hasta cuatro profesionales que han sido validados por otros usuarios. Así, dan seguridad y rapidez al difícil momento de elegir a la persona que te ayude a convertir tu casa en el lugar que quieres que sea. ¡Quieren transformar nuestro mundo habitación a habitación! 
@@ -62,7 +60,9 @@ Podrás aprender, pero no solo de tus compañeros. Tendrás **4 días al año a 
 
 [Mariano Ledo](https://www.linkedin.com/in/mariano-ledo-4b2973169/) (iOS Developer): desde que empezó a programar con 16 años, le ha interesado el desarrollo móvil. Le encanta aprender nuevas cosas y siempre está deseando escuchar diferentes puntos de vista. Cuando no está tecleando, le gusta pasar tiempo con juegos de puzzles o tocando algún instrumento.
 
-[Joan Font](https://www.linkedin.com/in/joanfoont/) (Backend Developer): si oyes hablar de un veterano, es él. Lleva 5 años en Habitissimo. Ha pasado por casi todos los equipos de desarrollo de Habitissimo. Ha trabajado tanto en desarrollo como en DevOps. Su pasión es la música, toca la guitarra y el piano, pero querría tocar muchos más instrumentos.
+[Joan Font](https://www.linkedin.com/in/joanfoont/) (Backend Developer): Si oyes hablar de un veterano, es él. Lleva 5 años en Habitissimo. Ha pasado por casi todos los equipos de desarrollo de Habitissimo. Ha trabajado tanto en desarrollo como en DevOps. Su pasión es la música, toca la guitarra y el piano, pero querría tocar muchos más instrumentos.
+
+[Rocío Ortega](https://www.linkedin.com/in/rocio-ortega-priego/) (Android Developer): Lleva pegando tiros en Android desde 2015 y se ha enfrentado a un montón de retos, ¿el último? Ser la pionera en Remoto en Habitissimo 😍
 
 Karla (Product Owner / UX): Después de estar 7 años en Barcelona como UX tanto en agencia como en Producto volvió a su querida Roquita, ¿volvería por el pa amb oli?. En su tiempo libre hace dibujitos y Crossfit.
 
@@ -101,6 +101,7 @@ Suma puntos _hasta el infinito y más allá_
 
 * **Salario entre 30 y 40K** euros brutos anuales
 * Contrato indefinido
+* Posibilidad de **FULL REMOTE**
 * Descuento en el seguro médico, también para la pareja y la familia
 * 24 días de vacaciones + tu cumpleaños + 24 y 31 de diciembre
 * Jornada intensiva con entrada flexible de  8.00h a 9.00h
