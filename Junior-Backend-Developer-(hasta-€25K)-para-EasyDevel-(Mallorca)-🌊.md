@@ -65,12 +65,11 @@ Trabajarás en las [oficinas de EasyDevel](https://goo.gl/maps/fxyC3FUhguPGjoH39
 
 Tienen claro que lo importante es lo importante, por eso la lista es sencilla :)
 
-* Ellos trabajan con **JAVA**, pero si dominas otro lenguaje de programación orientada a objetos quieren conocerte :)
-* Experiencia con Spring, JSF, Ibartis, Jersey..
+* Ellos trabajan con **JAVA**, pero si dominas otro lenguaje y quieren conocerte :)
 
 ## Qué ofrecen
 
-* Salario **máximo de 28K bruto anual** según la experiencia
+* Salario **máximo de 25K bruto anual** según la experiencia
 * **Acceso a formación.** Valoran tanto la formación continua y las ganas que la pagan ellos
 * **Entrada flexible y posibilidad de jornada continua** para ir a la playa por la tarde cuando el tiempo lo permita :)
 * Buen ambiente de trabajo
