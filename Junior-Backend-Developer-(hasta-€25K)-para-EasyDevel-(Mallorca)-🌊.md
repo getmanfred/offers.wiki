@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de [EasyDevel](http://www.easydevel.com/) un proceso de selección para encontrar A SU MEDIA NARANJA: un **junior Backend JAVA-Lover** 😍
+Estamos gestionando en exclusiva para nuestros amigos de [EasyDevel](http://www.easydevel.com/) un proceso de selección para encontrar A SU MEDIA NARANJA: un **junior Backend developer** 
 
 Pero [si eres Frontend... También te buscan](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(hasta-%E2%82%AC28K)-para-EasyDevel-(Mallorca)-%F0%9F%8C%8A) ¡Yupi!
 
@@ -30,7 +30,7 @@ Estaréis completamente metidos en harina. El proyecto irá creciendo y el equip
 
 ## Cómo lo harás
 
-Contarás con un portátil equipado hasta los dientes y un monitor adicional ¡WOW!
+Contarás con un portátil equipado hasta los dientes y un monitor adicional 😍
 
 Además, trabajarás en un entorno de trabajo amigable donde **podrás compartir tus inquietudes tecnológicas y desarrollarte profesionalmente**. Trabajarás codo con codo con el equipo y podrás aprender de todos ellos. Buscan a junior y lo más importante será la actitud y unas buenas bases de programación, el resto será poner tiempo y dedicación.
 
