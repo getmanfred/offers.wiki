@@ -14,6 +14,7 @@
 # Backend
 
 * [Senior Backend Developer (hasta 50K) para Holaluz 💡💚 en Barcelona](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(hasta-50K)-para-Holaluz-%F0%9F%92%A1%F0%9F%92%9A-en-Barcelona)
+* [Junior Backend Developer (hasta €28K) para EasyDevel (Mallorca) 🌊](https://github.com/getmanfred/offers/wiki/Junior-Backend-Developer-(hasta-%E2%82%AC28K)-para-EasyDevel-(Mallorca)-%F0%9F%8C%8A)
 * [Ruby Developer (hasta 42.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(hasta-42.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Lead CMS Developer 100% Remoto para ICTI (Entre 30 y 35K)](https://github.com/getmanfred/offers/wiki/Lead-CMS-Developer-100%25-Remoto-para-ICTI-(Entre-30-y-35K))
