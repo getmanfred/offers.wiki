@@ -1,5 +1,7 @@
 Estamos gestionando en exclusiva para nuestros amigos de [EasyDevel](http://www.easydevel.com/) un proceso de selección para encontrar A SU MEDIA NARANJA: un **junior Backend JAVA-Lover** 😍
 
+Pero [si eres Frontend... También te buscan](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-%28hasta-%E2%82%AC28K%29-para-EasyDevel-%28Mallorca%29-%F0%9F%8C%8A/_edit) ¡Yupi!
+
 EasyDevel nace en 2007 y desde entonces han estado ayudando a sus clientes con soluciones a medida a sus necesidades. **Desarrollan desde e-commerce hasta aplicaciones nativas para sus clientes :)**
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas, sino que os ayudaremos a afrontarlas con todas las garantías posibles para que puedas BRILLAR en ellas.
