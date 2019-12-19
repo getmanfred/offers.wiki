@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO. 
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de **Addentra** un proceso de selección para encontrar SU RATONCITO PÉREZ: un/a **desarrollador/a BackEnd** que quiera dar forma a su plataforma.
 
 **¿Eres de FrontEnd?** No pasa nada, también están buscando a **[un/a desarrollador/a FrontEnd](https://github.com/getmanfred/offers/wiki/Senior-Angular-Frontend-(30-a-35K)-para-Addentra-(Guadalajara))**.
