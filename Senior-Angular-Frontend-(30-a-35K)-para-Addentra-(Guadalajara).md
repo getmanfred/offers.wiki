@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO. 
+
+***
 
 Estamos gestionando en exclusiva para nuestros amigos de **Addentra** un proceso de selección para encontrar SU RATONCITO PÉREZ: un/a **desarrollador/a FrontEnd** que quiera dar forma a su plataforma.
 
