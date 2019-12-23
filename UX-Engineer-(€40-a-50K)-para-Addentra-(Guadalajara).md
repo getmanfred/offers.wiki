@@ -84,7 +84,7 @@ Por pedir que no quede. Hemos hecho la **lista de los Reyes Magos**, pero ¿Cuá
 
 Si quieres sumar hasta el infinito...
 
-* **Los conocimiento de UI son bien recibidos **👏🏼
+* **Los conocimiento de UI son bien recibidos**👏🏼
 * Conocimientos de HTML5, CSS3 y Angular
 * Manejo de Sketch
 
