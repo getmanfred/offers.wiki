@@ -22,7 +22,7 @@
 * [Node Developer (hasta €55K) para Taxfix (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid))
 * [Python Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel,Madrid)](https://github.com/getmanfred/offers/wiki/Python-Medior-Developer-(entre-34-y-39.000€)-para-QDQ-Media-(Carabanchel,-Madrid))
 * [Project Lead Java para AD Parts en Girona (Hasta 42K ➕ Variable)](https://github.com/getmanfred/offers/wiki/Project-Lead-Java-para-AD-Parts-en-Girona-(Hasta-42K-➕-Variable))
-* [Senior Backend Architect (entre $90 y $100,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$100,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
+* [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [Senior Tech Lead (🍌🍌🍌🍌🍌) para Zara.com (A Coruña)](https://github.com/getmanfred/offers/wiki/Senior-Tech-Lead-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C)-para-Zara.com-(A-Coru%C3%B1a))
 * [Senior PHP Symfony Developer para Corporalabs Remote Friendly (Entre €35 y 40k)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Symfony-Developer-para-Corporalabs-Remote-Friendly-(Entre-€35-y-40k))
 * [Drupal Senior Developer (entre 30 y 45.000€) en Oneclick (Madrid Remote friendly)](https://github.com/getmanfred/offers/wiki/Drupal-Senior-Developer-(entre-30-y-45.000%E2%82%AC)-en-Oneclick-(Madrid-%F0%9F%8F%A1-Remote-friendly))
