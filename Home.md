@@ -56,7 +56,7 @@
 * 
 
 # UX/UI
-* [UX Engineer (40 a 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/UX-Engineer-(40-a-50K)-para-Addentra-(Guadalajara))
+* [UX Engineer (40 a 50K) para Addentra (https://github.com/getmanfred/offers/wiki/UX-Engineer-(%E2%82%AC40-a-50K)-para-Addentra-(Guadalajara))
 
 # Marketing
 
