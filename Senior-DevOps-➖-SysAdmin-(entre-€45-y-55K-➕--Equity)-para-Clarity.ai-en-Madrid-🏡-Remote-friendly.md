@@ -88,16 +88,16 @@ Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la sema
 ## Qué piden
 
 *   Graduado en ciencias de la computación, telecomunicaciones, matemáticas, física o similar
-*   Experiencia equivalente a 3 años de experiencia en Construcción y mantenimiento de infraestructuras distribuidas
-*   Sólidos conocimientos en IAC y CI/CD
-*   Fuerte en Configuration Management
-*   Sólidos principios de Monitoring & Observability
+*   Experiencia equivalente a 3 años de experiencia en construcción y mantenimiento de infraestructuras distribuidas
+*   Sólidos conocimientos en IaC y CI/CD
+*   Fuerte en _Configuration Management_
+*   Sólidos principios de _Monitoring & Observability_
 *   Nivel alto de inglés hablado y escrito, es el idioma estándar de Clarity
 
 ### Nice to have
 
 *   Conocimientos en servicios cloud, especialmente AWS
-*   Será muy valorable el conocimiento de plataformas de datos
+*   Será muy valorado el conocimiento de plataformas de datos
 *   Docker y Kubernetes
 *   Bases de datos SQL y NoSQL
 
