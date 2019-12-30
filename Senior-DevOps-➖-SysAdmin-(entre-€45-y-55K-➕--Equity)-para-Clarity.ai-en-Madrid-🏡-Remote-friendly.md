@@ -75,7 +75,7 @@ Para finales de este 2019 se prevé que en Clarity haya unas 80 personas, por lo
 
 En Clarity.ai trabajan con horarios flexibles, fomentan la confianza y la conciliación, por lo que si necesitas trabajar en **remoto**, solo tienes que comunicarlo al equipo. El horario base es de 9 a 18, pero hay varias cosas que comentar ;)
 
-*   El horario es sumamente flexible, todos somos diferentes y por consiguiente tenemos distintas necesidades, en Clarity tienen un hueco para ti.
+*   El horario es sumamente flexible, todos son diferentes y por consiguiente tienen distintas necesidades, en Clarity tienen un hueco para ti.
 *   A las 10:00, justo después del desayuno, es el _daily standup_, así que toca **soltar el móvil**, tener preparado qué vas a decir, y estar atento al resto del equipo.
 *   Los jueves es el día de la comida _Tech_, por lo que suelen irse todos juntos a comer. Por la tarde, hay barra libre de cerveza en el _coworking_ ¡la mejor excusa para relacionarse con los compañeros!
 
