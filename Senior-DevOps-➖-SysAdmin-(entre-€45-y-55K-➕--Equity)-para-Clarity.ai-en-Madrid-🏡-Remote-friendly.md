@@ -11,7 +11,7 @@ Si os interesa el puesto, nosotros **os acompañaremos durante todo el proceso**
 
 Siendo uno más dentro del equipo de SRE, tu día a día se basará en construir, mantener y evolucionar la plataforma de infraestructura distribuidas en las que los equipos puedan confiar. Tendrás un reto real transformando la arquitectura híbrida con la que actualmente trabajan en Clarity compuesta por un monolito y algunos microservicios a algo mucho más cercano a los microservicios puros.
 
-En este momento tienen un stack compuesto por Java, nodeJS (vue.js) y bastante Python, con MongoDB, Amazon RDS Aurora y redShift como sistemas de almacenamiento principal. Por supuesto no tienes que haber trabajado con todos estos lenguajes, esto es información :)
+En este momento tienen un stack compuesto por Java, Node.js (y Vue.js) y bastante Python, con MongoDB, Amazon RDS Aurora y redShift como sistemas de almacenamiento principal. Por supuesto no tienes que haber trabajado con todos estos lenguajes, esto es información :)
 
 Emplean Docker en local y Kubernetes para los ecosistemas de producción y test. Además, Gitlab está pluriempleado como repositorio de código, sistema base CI/CD, sistema de revisión de código, documentación y gestor de ciertas tareas. Por último, la monitorización corre a cargo de Prometheus, la plataforma es cloud-native y no se despliega ni una pieza de infraestructura sin su correspodiente código.
 
