@@ -37,7 +37,7 @@ Además, trabajarás en un entorno de trabajo amigable donde podrás compartir t
 
 ## Con quién lo harías
 
-12 años de experiencia dan para mucho y el equipo de Emjoy es un grupo pequeño y aguerrido de 8 personas. La comunicación y el aprendizaje fluye con rapidez y todos estarán muy atentos a tu aprendizaje. Las personas con las que tendrás más contacto son:
+12 años de experiencia dan para mucho y el equipo de EasyDevel es un grupo pequeño y aguerrido de 8 personas. La comunicación y el aprendizaje fluye con rapidez y todos estarán muy atentos a tu aprendizaje. Las personas con las que tendrás más contacto son:
 
 * **Cristina Martín** (Directora de Proyectos): constructiva y motivadora, está siempre al lado de los proyectos a cada paso, atenta a cada pequeño detalle para que todo funcione con normalidad.
 
