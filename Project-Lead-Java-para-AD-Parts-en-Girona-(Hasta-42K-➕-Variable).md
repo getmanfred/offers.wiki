@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. AD Parts ya tiene a su Project Lead :)
 
+***
 ## **Introducción**
 
 Estamos gestionando en exclusiva para nuestros amigos de [AD Parts](http://www.adparts.com) un proceso de selección para encontrar un Project Lead para la aplicación estrella de la compañía: La web que surgió como una pequeña herramienta B2B para realizar pedidos online  y que hoy factura más de 90 millones al año.
