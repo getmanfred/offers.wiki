@@ -21,7 +21,7 @@ Clarity es una empresa de producto, y como tal, cuidan su forma de trabajar al d
 
 ## En 1 mes...
 
-Después del primer mes ya sabrás cómo está todo montado, te habrás empapado de su cultura y su visión, te habrás reunido con todos los equipos y sabrás qué es lo que hacen tus compañeros y qué necesitan. Leticia y el equipo de HR te habrán ayudado con cada paso de tus primeros días, para sientas Clarity como tuyo cuanto antes. 
+Después del primer mes ya sabrás cómo está todo montado, te habrás empapado de su cultura y su visión, te habrás reunido con todos los equipos y sabrás qué es lo que hacen tus compañeros y qué necesitan. Leticia y el equipo de HR te habrán ayudado con cada paso de tus primeros días, para que sientas Clarity como tuyo cuanto antes. 
 
 Con un poco de tiempo a tus espaldas, empezarás a navegar por el código actual y tendrás claro todas las piezas de las que se compone su puzzle. Habrás participado en varias SRE Weekly y en al menos una Retro, donde se intentan analizar los aspectos a mejorar continuamente. Por otro lado, habrás empezado a aportar un valor diferencial al producto mediante cambios en la plataforma que realizarás junto con el resto del equipo.
 
@@ -41,7 +41,7 @@ Tres meses son mucho tiempo en ciertos proyectos y ya habrás disfrutado de tu p
 
 ## En 6 meses...
 
-Tendrás (_casi_) todo bajo control y habrás realizado desde pases a producción como ciclos de Test completos de aquellos test funcionales que aún no hayan automatizado. Además, habrás tenido varias de las reuniones mensuales one-and-one con Javier y habrás compartido con él tus propuestas e inquietudes.
+Tendrás (_casi_) todo bajo control y habrás realizado desde pases a producción como ciclos de Test completos de aquellos test funcionales que aún no hayan automatizado. Además, habrás tenido varias de las reuniones mensuales one-on-one con Javier y habrás compartido con él tus propuestas e inquietudes.
 
 
 ## Cómo lo harás
@@ -61,7 +61,7 @@ Trabajarás en el equipo de SRE, mano a mano con todo el departamento de **tech*
 *   **[Álvaro Tanarro (Frontend Lead):](https://www.linkedin.com/in/atanarro/)** el líder del equipo de front-end, una de las personas que se aventuró hace un año a este reto y que está liderando con éxito el desarrollo del frontal usando VueJs.
 *   **[Jose Ignacio Dominguez (BackEnd)](https://www.linkedin.com/in/joseignaciodominguez/)**: Jose Ignacio comanda las huestes de _Javeros Backenders_, y es el responsable de que sus APIs funcionen como un reloj suizo.
 
-Ya hemos trabajado antes con ellos así que hemos preguntado a un manfredita que será compañero en el día a día cómo es trabajar con ellos. Este es el resultado:
+Ya hemos trabajado antes con ellos así que **hemos preguntado a un manfredita que será compañero en el día a día cómo es trabajar con ellos**. Este es el resultado:
 
 ⭐ **Enrique Paredes:** “Trabajar en Clarity es juntarte con gente brillante, sincera y vital para construir codo con codo algo que cambiará la forma en la que la sociedad se relaciona con el dinero. Todos, absolutamente  todos, son mentes privilegiadas. Es un honor para mí trabajar con ellos en un trabajo que puedo decir que creo en lo que hace.”
 
@@ -105,7 +105,7 @@ Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la sema
 
 Partiendo de la base de un entorno participativo y de compañerismo, una oficina chula y el siempre deseado horario flexible, ofrecen esto :)
 
-*   **Rango salarial de 45-50K bruto anual** + Phantom stocks.
+*   **Rango salarial de 45-55K bruto anual** + Phantom stocks.
 *   Bolsa económica para formación de 600€ al año.
 *   Opción de teletrabajo, aunque después de ver el buen rollo de la ofi en pleno barrio de Chamberí, no querrás quedarte en casa.
 *   Desayunar todos los días juntos, la fruta, las galletas y el café corren de su cuenta.
