@@ -19,7 +19,7 @@ Además de todo eso, tendrás varios frentes abiertos que podrás priorizar y tr
 
 *   Diseñar y evolucionar el _data lake_ (Google Storage)
 *   Mantener, evolucionar y crear nuevos procesos ETL: reducir el _pipeline debt_, gestionar los metadatos, mejorar la cobertura de tests (a nivel unitario, integración, etc.), añadir monitorización y alertas, etc.
-*   Elegir e implementar la siguiente base de datos en función de necesidades de negocio. Algunas ideas que tienen son Clickhouse y Bigquery. 
+*   Elegir e implementar la siguiente base de datos en función de necesidades de negocio. Algunas ideas que tienen son Clickhouse y BigQuery. 
 *   Operar y evolucionar la infraestructura en Google Cloud tocando Docker o Kubernetes
 *   Evolucionar el actual ciclo de vida de los modelos y experimentos de Machine Learning. Evaluar herramientas como [MLflow](https://mlflow.org/) o [Michelangelo](https://eng.uber.com/michelangelo/).
 *   Automatizar el despliegue de datos: en urbanData buscan desplegar sus datasets con el mismo nivel de confianza y control que con su código. Esto significa versionar, testear y mantener la trazabilidad de datasets con un nivel de confianza similar al del código 
