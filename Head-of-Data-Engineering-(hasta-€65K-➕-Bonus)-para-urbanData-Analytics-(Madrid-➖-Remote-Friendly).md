@@ -1,10 +1,10 @@
 Estamos buscando a un game-changer para nuestros amigos de [urbanData Analytics](http://www.urbandataanalytics.com/): un **Head of Data Engineering**
 
-UrbanData Analytics es una empresa establecida en Madrid que **vive por y para los datos**. Para ellos _Big Data_ & _Machine Learning_ no son palabras de moda, sino su día a día: **visualizaciones de datos, _sets & insights_, análisis e interpretación de gráficos**, desarrollos de productos a partir de datos…. pero mejor que te lo cuenten ellos en [esta charla](https://www.youtube.com/watch?v=jEub0bKgjlk) ;)
+UrbanData Analytics es una empresa establecida en Madrid que **vive por y para los datos**. Para ellos _Big Data_ & _Machine Learning_ no son palabras de moda, sino su día a día: **visualizaciones de datos, _sets & insights_, análisis e interpretación de gráficos**, desarrollos de productos a partir de datos… pero mejor que te lo cuenten ellos en [esta charla](https://www.youtube.com/watch?v=jEub0bKgjlk) ;)
 
-Todo su trabajo se centra en **dar luz y transparencia** a un sector tan -tradicionalmente- opaco, como es el de los _bienes raíces_, WHAT? los bienes raíces son básicamente terrenos, edificios, caminos y construcciones :) Así que estamos hablando del novedoso sector _PropTech_. **PropTech** se refiere a startups que están revolucionando el mundo del sector inmobiliario, uno de los pocos grandes sectores en camino a ser completamente digitalizado.
+Todo su trabajo se centra en producir, gestionar, entregar y visualizar datos relacionados con el sector del urbanismo e inmobiliario. Toda esta información es clave para la toma de decisiones de grandes administraciones, empresas con canales físicos de venta e iniciativas inmobiliarias entre otros. Estás revolucionando un sector hasta ahora opaco con tecnología de la buena. 
 
-La disciplina de Data Engineering es posiblemente la más crítica de todo el equipo de ingeniería. Proporcionalmente un 30% de los desarrolladores de urbanData son Data Engineers, lo cual es un porcentaje mucho más alto que lo que te puedes encontrar por ahí.
+Dentro de urbanData Analytics, la disciplina de Data Engineering es posiblemente la más crítica de todo el equipo de ingeniería. Proporcionalmente un 30% de los desarrolladores de urbanData son Data Engineers, lo cual es un porcentaje mucho más alto que lo que te puedes encontrar por ahí.
 
 Si te interesa el puesto, te acompañaremos durante todo el proceso y resolveremos cualquier duda que puedas tener. Estarás directamente en contacto con urbanData, pero estaremos ayudándote a resolver cualquier duda que pueda surgir.
 
