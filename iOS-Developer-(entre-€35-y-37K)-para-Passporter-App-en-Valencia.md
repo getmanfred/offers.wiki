@@ -2,6 +2,8 @@
 
 Desde Manfred estamos gestionando en exclusiva una posición de iOS Lead Developer para **una compañía que hace esto posible.**
 
+Después del éxito del proceso de [Python Developer](https://github.com/getmanfred/offers/wiki/Python-Developer-(entre-€40-y-45K)-para-Passporter-App-(Valencia)) en el que pudimos conocer y ayudar a los chicos de Passporter, nos han vuelto a pedir que les echemos una mano a seguir creciendo.
+
 No, de momento no te teletransportan, pero casi. Passporter une mediante una app a una Comunidad de viajeros donde todo gira en torno a un pasaporte virtual, a través del cual, los usuarios registran los viajes realizados o previstos, mediante fotografías únicas geolocalizadas del punto exacto donde se tomó, para que otro viajero pueda visitar ese mismo lugar. 
 
 En un año, **Passporter se ha colocado varias veces en el top 1 de descargas en la App Store de Apple** en distintas categorías (Top 1 Travel App en España 8 veces consecutivas durante el 2019)
