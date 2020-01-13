@@ -91,7 +91,7 @@ Alguien resolutivo tanto en desarrollo como en la parte de infraestructura de de
 *   Amplios conocimientos en el desarrollo en Swift
 *   Aplicar buenas prácticas de programación
 *   Clean Code, SOLID...).
-*   Experiencia en creación de interfaces de usuario para IPhone.
+*   Experiencia en creación de interfaces de usuario para iPhone.
 *   Experiencia en el integración y uso de APIs REST.
 *   Experiencia en gestión de subida de apps a Apple Store.
 *   Conocimientos de trabajo en Scrum / Agile
