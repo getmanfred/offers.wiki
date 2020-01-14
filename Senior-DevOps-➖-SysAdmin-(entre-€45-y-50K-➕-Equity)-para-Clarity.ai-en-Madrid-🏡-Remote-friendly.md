@@ -69,7 +69,7 @@ El equipo está compuesto por 60 personas en total, repartidos en perfiles de fr
 
 Para finales de este 2019 se prevé que en Clarity haya unas 80 personas, por lo que **la perspectiva de crecimiento y el plan de carrera de quien entre ahora son brutales.**
 
-![Team](https://github.com/getmanfred/offers/blob/master/images/clarity%20equipo.png)
+![Team](https://github.com/getmanfred/offers/blob/master/images/clarity-team.jpg)
 
 ## Cuándo lo harás
 
