@@ -38,6 +38,7 @@
 * [Frontend Jr (hasta €28K) para EasyDevel (Mallorca) 🌊](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(hasta-%E2%82%AC28K)-para-EasyDevel-(Mallorca)-%F0%9F%8C%8A)
 * [Senior Frontend Developer Angular (entre €30 y 37K) para Corunet (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-Angular-(entre-%E2%82%AC30-y-37K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A))
 * [Frontend Developer (de €30 a 40K) para Blinkfire Analytics (Valencia)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(de-30-a-40.000%E2%82%AC)-para-Blinkfire-Analytics-(Valencia))
+* [https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
 
 # Full-Stack
 * [JavaScript Developer (Node y React) para Badi en Barcelona ☀️ (entre €35 y 45K)](https://github.com/getmanfred/offers/wiki/JavaScript-Developer-(Node-y-React)-para-Badi-en-Barcelona-%E2%98%80%EF%B8%8F-(entre-%E2%82%AC35-y-45K))
@@ -49,28 +50,20 @@
 # Data
 * [Marketing Data Specialist (entre 43 y 48.000€) para Eltiempo.es ➖ Grupo Pelmorex (Madrid)](https://github.com/getmanfred/offers/wiki/Marketing-Data-Specialist-(entre-43-y-48.000€)-para-Eltiempo.es-➖-Grupo-Pelmorex-(Madrid))
 # Product
-
 * 
-
 # UX/UI
 * [UX Engineer (40 a 50K) para Addentra](https://github.com/getmanfred/offers/wiki/UX-Engineer-(%E2%82%AC40-a-50K)-para-Addentra-(Guadalajara))
 
 # Marketing
-
 # C Level
-
 * [CTO para Extramile Cloud en Madrid (45 a 55K ➕ Perks)](https://github.com/getmanfred/offers/wiki/CTO-para-Extramile-Cloud-en-Madrid-(45-a-55K-➕-Perks))
 # Advocate
-
 # Support
 * [Técnico de Soporte ➖ Sysadmin para Aracnosoft en Bergondo (Entre 18k y 22k)](https://github.com/getmanfred/offers/wiki/Técnico-de-Soporte-➖-Sysadmin-para-Aracnosoft-en-Bergondo-(Entre-18k-y-22k))
 # QA
-
 # DevOps, SRE, SysAd
 * [Senior DevOps ➖ SysAdmin (entre €45 y 55K + Equity) para Clarity.ai en Madrid / Remote-Friendly](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-(entre-%E2%82%AC45-y-55K-%E2%9E%95--Equity)-para-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-friendly)
-
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
-
 * [Linux SysAdmin (entre 25 y 35.000€) para Stackscale (Elda, Alicante)](https://github.com/getmanfred/offers/wiki/Linux-SysAdmin-(entre-25-y-35.000%E2%82%AC)-para-Stackscale-(Elda,-Alicante))
 
 # Scrum Master
