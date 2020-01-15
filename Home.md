@@ -127,6 +127,7 @@
 * FINALIZADO [Frontend Developer con JavaScript (35.000€) para Racetick (Barcelona o Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-con-JavaScript-(35.000%E2%82%AC)-para-Racetick-(Barcelona-o-Full-Remote))
 * FINALIZADO [Frontend Developer (entre €38K y 50.000€) en SeQura (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC38K-y-50.000%E2%82%AC)-en-SeQura-(REMOTE-FULL-TIME))
 * FINALIZADO [Senior Frontend (entre 45.000€ y 50.000€) en Clarity.ai (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-(entre-45.000%E2%82%AC-y-50.000%E2%82%AC)-en-Clarity.ai-(Madrid))
+* FINALIZADO [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo))
 
 ## Fullstack
 * FINALIZADO [JavaScript Full Stack Developer (desde 40.000€) para Shapelets (Málaga)](https://github.com/getmanfred/offers/wiki/JavaScript-Full-Stack-Developer-(desde-40.000%E2%82%AC)-para-Shapelets-(M%C3%A1laga))
