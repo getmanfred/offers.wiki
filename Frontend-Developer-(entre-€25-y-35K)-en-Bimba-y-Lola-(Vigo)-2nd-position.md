@@ -1,8 +1,7 @@
 Estamos de vuelta con una empresa que nos encanta: **[Bimba y Lola](https://www.bimbaylola.com/es_es/)**. Tenemos muchas razones para quererlos:
 
-
 1. Tienen 100 puntos de galleguismo (nivel empanada de pulpo).
-2. Este es el tercer proceso que tienen con nosotros, uno no llegamos a hacerlo público (no nos dió tiempo, se cerró muy rápido ;-) ) y el otro lo tenéis [aquí](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)).
+2. Este es la segunda posición para frontend developer (el primero [aquí](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo))) y el tercer proceso que tienen con nosotros, uno no llegamos a hacerlo público porque no nos dió tiempo, se cerró muy rápido ;-)
 3. El departamento digital no tiene nada que envidiar a las startups más de moda de la capital del reino y lo hacen DESDE VIGO.
 4. Están triunfando con su moda en TODO EL MUNDO.
 
