@@ -26,6 +26,7 @@
 * [Drupal Senior Developer (entre 30 y 45.000€) en Oneclick (Madrid Remote friendly)](https://github.com/getmanfred/offers/wiki/Drupal-Senior-Developer-(entre-30-y-45.000%E2%82%AC)-en-Oneclick-(Madrid-%F0%9F%8F%A1-Remote-friendly))
 * [Arquitecto de Software (entre 30 y 41.000€) para Ipglobal (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Arquitecto-de-Software-(entre-30-y-41.000%E2%82%AC)-para-Ipglobal-(A-Coru%C3%B1a-%F0%9F%8C%8A))
 * [Principal Software Engineer (entre 50 y 80.000€ ➕ Perks ➕ Equity) para Geoblink en Madrid](https://github.com/getmanfred/offers/wiki/Principal-Software-Engineer-(entre-50-y-80.000%E2%82%AC-%E2%9E%95-Perks-%E2%9E%95-Equity)-para-Geoblink-en-Madrid)
+* [Medior Node.js Developer para Salesland (Entre €35 y 40K) en Madrid](https://github.com/getmanfred/offers/wiki/Medior-Node.js-Developer-para-Salesland-(Entre-€35-y-40K)-en-Madrid)
 
 # Frontend
 
@@ -57,6 +58,7 @@
 # Marketing
 # C Level
 * [CTO para Extramile Cloud en Madrid (45 a 55K ➕ Perks)](https://github.com/getmanfred/offers/wiki/CTO-para-Extramile-Cloud-en-Madrid-(45-a-55K-➕-Perks))
+* [VP de Tecnología para Galp España y Portugal (Entre €70 y 85K) Igeneris](https://github.com/getmanfred/offers/wiki/VP-de-Tecnolog%C3%ADa-para-Galp-España-y-Portugal-(Entre-€70-y-85K)-Igeneris)
 # Advocate
 # Support
 * [Técnico de Soporte ➖ Sysadmin para Aracnosoft en Bergondo (Entre 18k y 22k)](https://github.com/getmanfred/offers/wiki/Técnico-de-Soporte-➖-Sysadmin-para-Aracnosoft-en-Bergondo-(Entre-18k-y-22k))
