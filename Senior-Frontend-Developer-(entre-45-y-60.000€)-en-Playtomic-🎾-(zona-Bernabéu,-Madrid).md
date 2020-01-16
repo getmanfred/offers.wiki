@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Playtomic ya tiene su Senior Frontend Developer :)
+
+***
 
 ## Introducción
 
