@@ -61,7 +61,7 @@ Trabajarás mano a mano con todo el equipo de **Tech** y **Producto**. Hay una m
 *   **[Antonio Molins (Chief Data Science)](https://www.linkedin.com/in/amolins/)**: es la persona que más está empujando para tener una arquitectura de datos _como Dios manda_. Una de las figuras más respetadas de la empresa, y con un equipo increíble a su cargo. Este año ha sido ponente de la TarugoConf, no te digo más 😃 
 *   **[Javier Juarez (DevOps Lead)](https://www.linkedin.com/in/javierjuarez/)**: una de las últimas incorporaciones y que les está ayudando a construir toda la infraestructura necesaria para llevar Clarity al siguiente nivel.
 *   **[Álvaro Tanarro (Frontend Lead)](https://www.linkedin.com/in/atanarro/)**: el líder del equipo de Frontend, una de las personas que se aventuró hace tiempo a este reto y que está liderando el desarrollo del frontal usando VueJs.
-*   **[Jose Ignacio Domínguez (BackEnd)](https://www.linkedin.com/in/joseignaciodominguez/)**: Jose Ignacio comanda las huestes de _Javeros Backenders_, y es el responsable de que sus APIs funcionen como un reloj suizo.
+*   **[Alfredo Díaz (BackEnd)](https://www.linkedin.com/in/alfredodiaztherore/)**: Alfredo comanda las huestes de _Javeros Backenders_, y es el responsable de que sus APIs funcionen como un reloj suizo.
 
 **Además cuentan con varios manfreditas entre sus filas**, dos de ellos son:
 
@@ -103,7 +103,9 @@ Y por si no fuera suficiente, puedes ir a jugar al **ping-pong** a la tercera pl
 
 *   Que tengas un graduado en ciencias de la computación, telecomunicaciones, matemáticas, física o similar
 *   Que estés familiarizado con Redis, ElasticSearch, Druid, Cassandra y/o Hbase
-*   Que sepas crecer en entornos colaborativos tipo startup, con requisitos y prioridades que cambian rápidamente, y estés siempre listo y deseando aprender
+*   Que sepas crecer en entornos colaborativos tipo startup, con requisitos y prioridades que cambian rápidamente
+*   Experiencia con Mongo DB y RabbitMQ
+*   Que compartas conocimiento y quieras descubrir nuevas formas de hacer mejor tu trabajo
 *   Que tengas una mentalidad de ingeniería de software y que te esfuerces por escribir código elegante, mantenible y no tengas problemas trabajando con diferentes stacks
 
 ## Qué ofrecen
