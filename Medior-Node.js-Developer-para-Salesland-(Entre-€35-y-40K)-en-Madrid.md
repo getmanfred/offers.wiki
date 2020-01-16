@@ -24,7 +24,7 @@ Tu día a día se basará en el desarrollo desde cero de aplicaciones de primer 
 
 Algo muy interesante es que **desarrollarás aplicaciones tanto B2C como B2B, lo que te permitirá adquirir una experiencia global, **es decir, podrás tocar todos los palos dentro del mundillo digital.
 
-
+![Salesland](https://github.com/getmanfred/offers/blob/master/images/SALESLAND-145.jpg)
 ### En 1 mes...
 
 **Te van a recibir con los brazos abiertos** y te sentirás como en casa desde el primer momento. 
@@ -53,7 +53,7 @@ Trabajarás codo con codo con Rafa y Antonio, responsables del departamento de d
 Además, están incorporando a otra persona que te apoyará con la parte frontend de los desarrollos.
 
 Hasta ahora se han apoyado en un partner externo que les ha ayudado a arrancar los desarrollos. Será este partner, además de Rafa y Antonio quien se encargará de introducirte en lo que está hecho hasta ahora además de seguir formándote en lo que sea necesario.
-
+![Salesland](https://github.com/getmanfred/offers/blob/master/images/SALESLAND-139.jpg)
 
 ## Con quién lo harás
 
@@ -95,7 +95,7 @@ No piden conocer nada marciano, sino la típica “caja de herramientas” que a
 *   Flexibilidad horaria y trabajo por objetivos, han superado la filosofía de calentar la silla.
 *   Teletrabajo hasta 3 días por semana una vez tengas todo el know how para trabajar desde donde quieras.
 *   Ambiente jóven, muy buen rollo, no vas a querer utilizar los 3 días del punto anterior.
-
+![Salesland](https://github.com/getmanfred/offers/blob/master/images/SALESLAND-134.jpg)
 ## ¿Cómo aplico?
 
 
