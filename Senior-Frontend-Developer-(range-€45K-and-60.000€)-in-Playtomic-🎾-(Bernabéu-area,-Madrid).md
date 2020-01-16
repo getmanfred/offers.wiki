@@ -1,3 +1,7 @@
+> PROCESS ENDED SUCCESSFULLY. Playtomic has a new Senior Frontend Developer :)
+
+***
+
 ## Introduction
 
 You probably remember [Playtomic](https://playtomic.io/) from the two offers we published in September: [Senior Product Manager](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)) and [Senior UX Designer](https://github.com/getmanfred/offers/wiki/Senior-UX-UI-Designer-(entre-%E2%82%AC40K-y-50.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)). But if you don’t, let me introduce you the **largest sports booking app and SaaS for sport venues in Europe**: more than 100,000 active users, 3,000 courts available to book at 850 clubs, in Spain they’ve got 80% of the paddle tennis market, reaching the 100% in Madrid… Amazing numbers!
