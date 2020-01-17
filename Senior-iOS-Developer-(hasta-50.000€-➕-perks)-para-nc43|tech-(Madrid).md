@@ -1,10 +1,6 @@
-> PROCESO FINALIZADO. nc43|tech ya tiene a su Desarrollador :)
-
-***
-
 Estamos ayudando a nuestros amigos de **nc43|tech** a encontrar **un/a Desarrollador/a iOS Senior**. Alguien con tiros pegaos en el mundo _mobile_ y preparado para comenzar nuevos proyectos desde cero.
 
-**nc43|tech** es una empresa madrileña enfocada en el desarrollo tecnológico de startups, filial de la _venture builder_ **NextChance**. Ya han lanzado varios productos digitales como [TheMotion](https://www.themotion.com/), [TherapyChat](https://therapychat.com/es-es/), [Boompi](http://www.boompi.com/) o [Buyviu](https://buyviu.com/). 
+**nc43|tech** es una empresa madrileña enfocada en el desarrollo tecnológico de startups, filial de la _venture builder_ **NextChance**. Ya han lanzado varios productos digitales como [TheMotion](https://www.themotion.com/), [TherapyChat](https://therapychat.com/es-es/), [Boompi](http://www.boompi.com/), [Buyviu](https://buyviu.com/) o [Billionhands](https://billionhands.com/es?coordinates=40.4169019&coordinates=-3.7056721&radius=150000&address=Madrid&limit=16&offset=0&page=0)
 
 Siempre tienen una idea en el tintero y les sobran ganas para empujarlas. Tocan muchos palos, desde plataformas de comunicación con vídeo en streaming para el sector de la psicología, hasta herramientas de alta disponibilidad para sistemas complejos de video ads generados al vuelo, o eCommerce, con catálogo dinámico y promocionado _automágicamente_. No parece que en nc43|tech haya mucho tiempo para aburrirse.
 
@@ -24,7 +20,7 @@ Te tocará **involucrarte en la definición de producto**, porque tus ideas y su
 
 Sabrás cómo lo tienen todo montado, habrán compartido contigo su visión de “atomic design”, habrás aportado tus primeros granitos de arena y participado en un par de retrospectivas para ayudar a crecer al departamento.
 
-Con un poco de suerte, no habrás rayado la pantalla de tu nuevo iPhone XS ;)
+Con un poco de suerte, no habrás rayado la pantalla de tu nuevo iPhone ;)
 
 ### En 3 meses...
 
@@ -44,7 +40,7 @@ Tu día comenzará con un desayuno junto al equipo. Antes de su reunión diaria 
 
 En **nc43|tech** el feedback fluye entre compañeros y se predica el apoyo entre los mismos. Las decisiones tecnológicas se toman en consenso, sin importar la seniority o la antigüedad, al más puro estilo "Sons Of Anarchy”. Cada miembro, un voto.
 
-Trabajarás mano a mano con Ricardo -el CTO- y Xavi, Javi y Sergio, el resto del equipo de _mobile_. También ayudarás a Violeta Cejas, la diseñadora, a redondear su trabajo. Hay una gran relación personal entre todos ellos y mucho respeto profesional por las decisiones que toma cada uno en su área. 
+Trabajarás mano a mano con Ricardo -el CTO- y Xavi, Javi y Sergio, el resto del equipo de _mobile_. También ayudarás a Violeta Cejas, la Product Designer, a redondear su trabajo. Hay una gran relación personal entre todos ellos y mucho respeto profesional por las decisiones que toma cada uno en su área. 
 
 El micro-management lo dejan para ti 😄 En **nc43|tech** les gusta la auto-organización y se preocupan de velar por ella.
 
@@ -52,13 +48,12 @@ El micro-management lo dejan para ti 😄 En **nc43|tech** les gusta la auto-org
 
 [Ricardo García-Duarte](https://www.linkedin.com/in/ricardo-garc%C3%ADa-duarte-manteca-9757a915/) (CTO): será tu responsable directo. Pasea por la oficina y siempre está rebotando entre negocio y tecnología. Es el único que no habla en las dailys y lleva el "síndrome del impostor" agarrado al hombro. Cuenta la leyenda que él tiene la última palabra. 
 
-[Sergio Fernández Durán](https://www.linkedin.com/in/fdzsergio/) (iOS Engineer): será tu compañero de andanzas, puesto que es el otro programador iOS de la compañía. Puro _hamor_ y puro humor… pero del ácido.
+[Javier Cabanas](https://www.linkedin.com/in/juan-javier-cabanas-abascal-a57b7ba/) (Mobile Lead): De esas personas con las que da gusto ir a trabajar. No hay nada que no sepa, la Wikipedia en persona.
 
 [Javier del Palacio “Xavi”](https://www.linkedin.com/in/javierdelpalacio/) (Android Engineer): un compañero de mobilidad con muchos tiros pegados en territorio startup. Es el pistolero más rápido en el salvaje Kotlin y suele frecuentar salones de rock'n’roll con su banda de forajidos.
 
-[Javier Cabanas](https://www.linkedin.com/in/juan-javier-cabanas-abascal-a57b7ba/) (Android Engineer): el otro compañero que cierra el equipo de desarrollo mobile. No hay nada que no sepa, la Wikipedia en persona.
 
-**El equipo está compuesto de 14 personas en total** -repartidos en perfiles de desarrollo web, QA y diseño- que te ayudarán a dar forma a productos brutales.
+**El equipo está compuesto de 18 personas en total** -repartidos en perfiles de desarrollo web, QA y diseño- que te ayudarán a dar forma a productos brutales.
 
 [![Video de las oficinas](https://github.com/getmanfred/offers/blob/master/images/video_nc43.png?raw=true)](https://www.youtube.com/watch?v=9cG4Fe9AUsg)
 
@@ -67,11 +62,13 @@ El micro-management lo dejan para ti 😄 En **nc43|tech** les gusta la auto-org
 En **nc43|tech** trabajan la flexibilidad de horarios, así que, si necesitas trabajar en remoto algún día, solo tienes que comunicarlo al equipo. El horario "oficial" suele ser de 9 a 18h, pero hay un par de cosas que comentar ;)
 
 * A las 10:00, justo después del desayuno, se celebran las _standup meetings_, así que toca soltar el móvil, tener preparado el “qué decir” y poner atención al resto del equipo. 
-* Los viernes a las 14:00 el equipo estará camino de sus hogares, excepto que se hayan puesto de acuerdo para tomar algo todos juntos.
+* Los viernes a las 15:00 el equipo estará camino de sus hogares, excepto que se hayan puesto de acuerdo para tomar algo todos juntos.
 
 ## Dónde lo harás
 
 Si a estas alturas ya te has preguntado de dónde viene el nombre de la compañía, que sepas que estás a punto de resolver el misterio...
+
+Son remote friendly, una vez hayas aterrizado y todo funcione como debe, podrás trabajar desde tu casa sin ningún problema.
 
 **La sede de la empresa está en Madrid, en la planta 43 de la Torre Espacio, a la altura de la Estación de Chamartín y en la zona de las Cuatro Torres**. Tienen gimnasio, una cocina particular donde realizan sus famosos desayunos grupales y unas vistas que son un espectáculo.
 
@@ -101,9 +98,9 @@ A nivel personal
 Partiendo de la base de un entorno participativo y de compañerismo, una oficina chula y el siempre deseado horario flexible, ofrecen esto :)
 
 * Salario máximo de €50K bruto anual
-* Presupuesto para formación
+* Trabajo remoto
 * Desayunar todos los días juntos (la fruta, las galletas y el café corren de su cuenta)
-* Un iPhone XS junto a tu _welcome pack_
+* Un iPhone nuevecito junto a tu _welcome pack_
 * No tienen futbolín ni PS4 en la cocina, pero nos consta que sí tienen es un gran nivel humano y son muy profesionales ;)
 
 ## ¿Cómo aplico?
