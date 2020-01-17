@@ -9,6 +9,7 @@
 * [Medior iOS Developer para Badi en Barcelona (Entre 45 y 50K)](https://github.com/getmanfred/offers/wiki/Medior-iOS-Developer-para-Badi-en-Barcelona-(Entre-45-y-50K))
 * [Medior iOS Developer para Corporalabs en Madrid ➖Remote friendly➖ (€40 ➖ 45K)](https://github.com/getmanfred/offers/wiki/Medior-iOS-Developer-para-Corporalabs-en-Madrid-➖Remote-friendly➖-(€40-➖-45K))
 * [Medior React Native Developer (hasta 45K) para Emjoy (Barcelona)](https://github.com/getmanfred/offers/wiki/Medior-React-Native-Developer-(hasta-45K)-para-Emjoy-(Barcelona))
+* [Senior iOS Developer (hasta €50K ➕ perks) para nc43|tech (Madrid ➕ Remote friendly)](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-(hasta-€50K-➕-perks)-para-nc43%7Ctech-(Madrid-➕-Remote-friendly))
 
 # Backend
 
