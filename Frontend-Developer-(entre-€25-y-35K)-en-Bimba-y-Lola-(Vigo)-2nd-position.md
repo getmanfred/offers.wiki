@@ -77,12 +77,11 @@ En Bimba y Lola han hecho la lista de deseos y no es NADA loca:
 
 Requisitos mínimos:
 
-*   Tener una ingeniería/grado/especialización/formación en informática
 *   Al menos dos años de experiencia en desarrollo
 *   Conocimientos sólidos de Javascript
 *   Conocimientos de HTML 5 y CSS
 *   Experiencia integrando APIs REST de terceros
-*    Actitud inconformista, curiosa, resolutiva y entusiasta
+*   Actitud inconformista, curiosa, resolutiva y entusiasta
 
 Puntos extra:
 
