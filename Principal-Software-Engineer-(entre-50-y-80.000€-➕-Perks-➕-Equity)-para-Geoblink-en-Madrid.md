@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Geoblink ya tiene su Principal Software Engineer :)
+
+***
+
 Estamos ayudando a nuestros amigos de [Geoblink](https://www.geoblink.com/es/) a encontrar un **Principal Software Engineer**, un compañero del metal que se conozca las trincheras de la programación como la palma de su mano y pueda liderar desde el ejemplo a un equipazo. 
 
 Geoblink es una startup de producto, y qué producto. Están especializados en el ecosistema Retail y han montado una plataforma que permite a sus clientes tomar y medir decisiones de negocio basadas en la ubicación y en tecnología GIS. Así, disponen de acceso instantáneo a todo tipo de grandes fuentes de datos exclusivas y pueden hacer análisis geoespaciales.
