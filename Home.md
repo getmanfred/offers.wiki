@@ -26,7 +26,7 @@
 * [Senior PHP Symfony Developer para Corporalabs Remote Friendly (Entre €35 y 40k)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Symfony-Developer-para-Corporalabs-Remote-Friendly-(Entre-€35-y-40k))
 * [Drupal Senior Developer (entre 30 y 45.000€) en Oneclick (Madrid Remote friendly)](https://github.com/getmanfred/offers/wiki/Drupal-Senior-Developer-(entre-30-y-45.000%E2%82%AC)-en-Oneclick-(Madrid-%F0%9F%8F%A1-Remote-friendly))
 * [Arquitecto de Software (entre 30 y 41.000€) para Ipglobal (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Arquitecto-de-Software-(entre-30-y-41.000%E2%82%AC)-para-Ipglobal-(A-Coru%C3%B1a-%F0%9F%8C%8A))
-* [Principal Software Engineer (entre 50 y 80.000€ ➕ Perks ➕ Equity) para Geoblink en Madrid](https://github.com/getmanfred/offers/wiki/Principal-Software-Engineer-(entre-50-y-80.000%E2%82%AC-%E2%9E%95-Perks-%E2%9E%95-Equity)-para-Geoblink-en-Madrid)
+
 
 # Frontend
 
@@ -36,8 +36,7 @@
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 * [Frontend Jr (hasta €28K) para EasyDevel (Mallorca) 🌊](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(hasta-%E2%82%AC28K)-para-EasyDevel-(Mallorca)-%F0%9F%8C%8A)
 * [Senior Frontend Developer Angular (entre €30 y 37K) para Corunet (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-Angular-(entre-%E2%82%AC30-y-37K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A))
-* [Frontend Developer (de €30 a 40K) para Blinkfire Analytics (Valencia)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(de-30-a-40.000%E2%82%AC)-para-Blinkfire-Analytics-(Valencia))
-* [https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
+* [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
 
 # Full-Stack
 * [JavaScript Developer (Node y React) para Badi en Barcelona ☀️ (entre €35 y 45K)](https://github.com/getmanfred/offers/wiki/JavaScript-Developer-(Node-y-React)-para-Badi-en-Barcelona-%E2%98%80%EF%B8%8F-(entre-%E2%82%AC35-y-45K))
@@ -109,6 +108,7 @@
 * FINALIZADO [PHP Backend Developer (de 35 a 45.000€) para CBI Consulting (San Sebastián de los Reyes, Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Backend-Developer-(de-35-a-45.000%E2%82%AC)-para-CBI-Consulting-(San-Sebasti%C3%A1n-de-los-Reyes,-Madrid))
 * FINALIZADO [Senior Backend Engineer (range from €40 to 45K) in Caravelo (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(range-%E2%82%AC40-and-45K)-in-Caravelo-(Barcelona))
 * FINALIZADO [Project Lead Java para AD Parts en Girona (Hasta 42K ➕ Variable)](https://github.com/getmanfred/offers/wiki/Project-Lead-Java-para-AD-Parts-en-Girona-(Hasta-42K-➕-Variable))
+* FINALIZADO [Principal Software Engineer (entre 50 y 80.000€ ➕ Perks ➕ Equity) para Geoblink en Madrid](https://github.com/getmanfred/offers/wiki/Principal-Software-Engineer-(entre-50-y-80.000%E2%82%AC-%E2%9E%95-Perks-%E2%9E%95-Equity)-para-Geoblink-en-Madrid)
 
 ## Frontend
 * FINALIZADO [Medior Front End Developer (entre 30 y 36.000€) en OpenExO (Granada)](https://github.com/getmanfred/offers/wiki/Medior-Front-End-Developer-(entre-30-y-36.000%E2%82%AC)-en-OpenExO-(Granada))
@@ -123,6 +123,8 @@
 * FINALIZADO [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo))
 * FINALIZADO [Senior Frontend Developer (range €45K and 60.000€) in Playtomic 🎾 (Bernabéu area, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(range-%E2%82%AC45K-and-60.000%E2%82%AC)-in-Playtomic-%F0%9F%8E%BE-(Bernab%C3%A9u-area,-Madrid))
 * FINALIZADO [Senior Frontend Developer (entre 45 y 60.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-45-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
+* FINALIZADO [Frontend Developer (de €30 a 40K) para Blinkfire Analytics (Valencia)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(de-30-a-40.000%E2%82%AC)-para-Blinkfire-Analytics-(Valencia))
+* FINALIZADO [Vue Developer (de 30 a 40.000€) para Blinkfire Analytics (Valencia)](https://github.com/getmanfred/offers/wiki/Vue-Developer-(de-30-a-40.000%E2%82%AC)-para-Blinkfire-Analytics-(Valencia))
 
 ## Fullstack
 * FINALIZADO [JavaScript Full Stack Developer (desde 40.000€) para Shapelets (Málaga)](https://github.com/getmanfred/offers/wiki/JavaScript-Full-Stack-Developer-(desde-40.000%E2%82%AC)-para-Shapelets-(M%C3%A1laga))
