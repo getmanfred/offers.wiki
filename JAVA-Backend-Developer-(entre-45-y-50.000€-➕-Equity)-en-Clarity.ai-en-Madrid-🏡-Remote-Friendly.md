@@ -65,8 +65,8 @@ Trabajarás mano a mano con todo el equipo de **Tech** y **Producto**. Hay una m
 
 **Además cuentan con varios manfreditas entre sus filas**, dos de ellos son:
 
-*  ⭐**[Joan Fisbein](https://www.linkedin.com/in/joan-fisbein/)**: un camarada del metal de cabo a rabo. Después de una gran experiencia como analista y de serlo todo en Fon, ha recalado en Clarity para hacer MAGIA de la buena. 
-*  ⭐**[Jerónimo López](https://www.linkedin.com/in/jerolba/)**: también conocido como Jerolba, un espartano del código como pocos. Es clave en la [TarugoConf](https://www.tarugoconf.com/) desde los tiempos de Otogami y una referencia en la comunidad de JAVA. Dice la leyenda que su mejor software es la "jerocleta". 
+*  ⭐ **[Joan Fisbein](https://www.linkedin.com/in/joan-fisbein/)** : un camarada del metal de cabo a rabo. Después de una gran experiencia como analista y de serlo todo en Fon, ha recalado en Clarity para hacer MAGIA de la buena. 
+*  ⭐ **[Jerónimo López](https://www.linkedin.com/in/jerolba/)** : también conocido como Jerolba, un espartano del código como pocos. Es clave en la [TarugoConf](https://www.tarugoconf.com/) desde los tiempos de Otogami y una referencia en la comunidad de JAVA. Dice la leyenda que su mejor software es la "jerocleta". 
 
 El equipo está compuesto por 70 personas en total, repartidos en perfiles de Frontend, Backend, Infraestructura, Producto, _Data Science_ y _Research_. Todos ellos con ganas de cambiar el mundo.
 
