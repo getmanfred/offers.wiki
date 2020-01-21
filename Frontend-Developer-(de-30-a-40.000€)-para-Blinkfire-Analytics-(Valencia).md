@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Blinkfire Analytics ya tiene su Frontend Developer :)
+
+***
+
 Uno de los cohetes del ecosistema de Valencia, [Blinkfire Analytics](https://www.blinkfire.com/landing), está buscando sumar a un/a desarrollador/a para reforzar su equipo técnico y seguir haciendo crecer un producto que está revolucionando el sector deportivo. Han contado con nosotros para echarles una mano en el proceso en exclusiva, por lo que os ayudaremos con todo lo necesario para conocer mejor su proyecto.
 
 **Blinkfire Analytics es una startup que ha creado un producto que mide el impacto en redes sociales que generan las entidades deportivas para sus patrocinadores**. Usando algoritmos de visión artificial detectan logos de las marcas en imágenes y vídeos analizando cientos de miles de posts. Esto es clave para que sus más de 150 clientes en todo el mundo calculen la exposición efectiva de una marca y generar métricas accesibles y de alto nivel. 
