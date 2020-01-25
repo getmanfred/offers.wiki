@@ -15,10 +15,9 @@ Gallegos/as del mundo, ya os robamos a [Yago](https://www.getmanfred.com/blog/pr
 
 ## Qué harás
 
-Tendrás que co-liderar un proyecto desde el principio -from _scratch_, desde cero 🙅🏻- en el que la parte de frontend tiene muchísimo peso. Serás parte del proceso de cambio de plataforma (Magento -> Salesforce) y el proyecto de lanzamiento de una nueva web, por lo que estarás integrado con el partner desde el principio. Tendrás que definir buenas prácticas y guías de frontend, colaborarás con otras áreas para definir las necesidades del proyecto, diseñar y desarrollar las nuevas funcionalidades y servicios para dar respuesta a los miles de clientes de Bimba y Lola. Además, con tu experiencia identificarás qué herramientas y procesos pueden ayudar a mejorar el trabajo del equipo.
+Co-liderarás desde el principio un proyecto en el que la parte de frontend tiene muchísimo peso: **el cambio de plataforma de e-commerce (de Magento a Salesforce) y el lanzamiento de una nueva web**. Tendrás que definir buenas prácticas y guías de frontend, colaborarás con otras áreas para definir, diseñar y desarrollar las nuevas funcionalidades y servicios a ofrecer a los miles de clientes de Bimba y Lola.
 
-También se espera de ti que utilices tu experiencia y buen criterio para formar al resto del equipo de desarrollo :)
-
+Además, se espera de ti que utilices tu experiencia y buen criterio para **hacer crecer al resto del equipo de desarrollo**, formándolo e identificando qué herramientas y procesos pueden ayudar a mejorar el trabajo del mismo.
 
 ### En 1 mes...
 
@@ -32,7 +31,6 @@ Saúl, el manfredita que abrió la veda en Bimba y Lola, te habrá estado ayudan
 Conocerás el proyecto, la arquitectura y todas las herramientas internas de la compañía. Habrás discutido sobre cuál es tu framework de Javascript favorito, y cuál es el más sobrevalorado ⚔️
 
 También habrás conocido a Mauricio, el segundo manfredita en el equipo y product owner de la app.
-
 
 ![Bimba y Lola Fashion Cat](/getmanfred/offers/blob/master/images/bimbaylola_fashion_cat.gif "Bimba y Lola Fashion Cat")
 
