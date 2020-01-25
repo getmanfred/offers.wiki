@@ -8,7 +8,7 @@ Estamos de vuelta con una empresa que nos encanta: **[Bimba y Lola](https://www.
 ![Bimba y Lola Fashion Girl](/getmanfred/offers/blob/master/images/bimba_y_lola_fashion_girl.jpg "Bimba y Lola Fashion Girl")
 
 
-En realidad no están en todo el mundo, pero tienen más de 300 tiendas en 14 países del mundo 🌎 Llevan 15 años marcando la diferencia con sus diseños irreverentes y con el canal online en pleno auge, tienes la oportunidad de unirte a un equipo que no deja de crecer y está empleando las últimas tecnologías de e-commerce ¿eres tú el próximo o la próxima frontend developer de Bimba y Lola?
+En realidad no están en todo el mundo, pero tienen más de 300 tiendas en 14 países 🌎 Llevan 15 años marcando la diferencia con sus diseños irreverentes y con el canal online en pleno auge, tienes la oportunidad de unirte a un equipo que no deja de crecer y está empleando las últimas tecnologías de e-commerce ¿eres tú el próximo o la próxima frontend developer de Bimba y Lola?
 
 Gallegos/as del mundo, ya os robamos a [Yago](https://www.getmanfred.com/blog/presentacion-manfred-yago-cousino/), ahora queremos compensaros con esta oportunidad en Vigo, os acompañaremos durante todo el proceso para que deis lo mejor de vosotros/as mismos.
 
