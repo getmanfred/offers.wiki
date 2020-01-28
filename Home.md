@@ -6,7 +6,6 @@
 * [Android Developer (entre 40 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-40-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [iOS Developer (Mallorca🌴 o FULL REMOTE) para Habitissimo entre €30 y 40K](https://github.com/getmanfred/offers/wiki/iOS-Developer-(Mallorca%F0%9F%8C%B4-o-FULL-REMOTE)-para-Habitissimo-entre-%E2%82%AC30-y-40K)
 * [Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Android-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
-* [Medior iOS Developer para Badi en Barcelona (Entre 45 y 50K)](https://github.com/getmanfred/offers/wiki/Medior-iOS-Developer-para-Badi-en-Barcelona-(Entre-45-y-50K))
 * [Medior iOS Developer para Corporalabs en Madrid ➖Remote friendly➖ (€40 ➖ 45K)](https://github.com/getmanfred/offers/wiki/Medior-iOS-Developer-para-Corporalabs-en-Madrid-➖Remote-friendly➖-(€40-➖-45K))
 * [Medior React Native Developer (hasta 45K) para Emjoy (Barcelona)](https://github.com/getmanfred/offers/wiki/Medior-React-Native-Developer-(hasta-45K)-para-Emjoy-(Barcelona))
 * [Senior iOS Developer (hasta €50K ➕ perks) para nc43|tech (Madrid ➕ Remote friendly)](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-(hasta-€50K-➕-perks)-para-nc43%7Ctech-(Madrid-➕-Remote-friendly))
@@ -78,6 +77,8 @@
 * FINALIZADO [Junior iOS Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-(entre-22-y-30.000%E2%82%AC-%E2%9E%95-entre-0,25-y-0,75%25-EQUITY)-en-beClocked-(Madrid))
 * FINALIZADO [Senior iOS Developer (hasta 50.000€ ➕ perks) para nc43|tech (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-(hasta-50.000%E2%82%AC-%E2%9E%95-perks)-para-nc43%7Ctech-(Madrid))
 * FINALIZADO [Mobile Development Manager (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/Mobile-Development-Manager-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
+* FINALIZADO [Medior iOS Developer para Badi en Barcelona (Entre 45 y 50K)](https://github.com/getmanfred/offers/wiki/Medior-iOS-Developer-para-Badi-en-Barcelona-(Entre-45-y-50K))
+
 
 ## Backend
 
