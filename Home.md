@@ -26,6 +26,7 @@
 * [Drupal Senior Developer (entre 30 y 45.000€) en Oneclick (Madrid Remote friendly)](https://github.com/getmanfred/offers/wiki/Drupal-Senior-Developer-(entre-30-y-45.000%E2%82%AC)-en-Oneclick-(Madrid-%F0%9F%8F%A1-Remote-friendly))
 * [Arquitecto de Software (entre 30 y 41.000€) para Ipglobal (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Arquitecto-de-Software-(entre-30-y-41.000%E2%82%AC)-para-Ipglobal-(A-Coru%C3%B1a-%F0%9F%8C%8A))
 * [Medior Java Developer para Salesland entre €35 y 40K (Madrid, remote friendly)](https://github.com/getmanfred/offers/wiki/Medior-Java-Developer-para-Salesland-entre-€35-y-40K-(Madrid,-remote-friendly))
+* [Node Backend Developer (€30K 10% bonus) en Homeria (Cáceres) 🌰](https://github.com/getmanfred/offers/wiki/Node-Backend-Developer-(%E2%82%AC30K---10%25-bonus)-en-Homeria-(C%C3%A1ceres)-%F0%9F%8C%B0)
 
 
 # Frontend
