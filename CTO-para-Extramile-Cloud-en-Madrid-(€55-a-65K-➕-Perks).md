@@ -116,7 +116,7 @@ Y eres una persona:
 
 ## Qué ofrecen
 
-*   Salario de entrada entre 45 y 55K fijo + variable/participación en beneficios. Plan de incremento salarial en función de evolución de la empresa. Stock options a partir del tercer año.
+*   Salario de entrada entre €55 y 65K fijo + variable/participación en beneficios. Plan de incremento salarial en función de evolución de la empresa. Stock options a partir del tercer año.
 *   Contrato indefinido
 *   Plan de formación intenso en tecnologías de Google Cloud (culminando en certificaciones profesionales).
 *   Oficina en Madrid (Zona Méndez Álvaro)
