@@ -69,7 +69,7 @@
 * [Scrum Master (entre $85 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(entre-$85-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [Scrum Master (hasta 35K) para PcComponentes (Granada)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(hasta-35K)-para-PcComponentes-(Granada))
 
-#Team Lead / Engineer Manager
+# Team Lead / Engineer Manager
 * [Engineer Manager (€65 − 75K) en Packlink 📦 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineer-Manager-(%E2%82%AC65-%E2%88%92-75K)-en-Packlink-%F0%9F%93%A6-(Madrid))
 
 # FINALIZADOS
