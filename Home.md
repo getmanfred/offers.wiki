@@ -30,7 +30,6 @@
 
 
 # Frontend
-
 * [Senior Frontend Developer (entre €45 y 50K ➕ Equity) en Clarity.ai en Madrid 🏡 Remote Friendly](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-%E2%82%AC45-y-50K-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * [Medior Frontend Angular Developer para QDQMedia (34k a 39k ➕ Variable ➕ Beneficios)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Angular-Developer-para-QDQMedia-(34k-a--39k--%E2%9E%95-Variable-%E2%9E%95--Beneficios))
 * [React Developer (hasta €55K) para Taxfix (Madrid)](https://github.com/getmanfred/offers/wiki/React-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid))
@@ -69,6 +68,9 @@
 # Scrum Master
 * [Scrum Master (entre $85 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(entre-$85-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [Scrum Master (hasta 35K) para PcComponentes (Granada)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(hasta-35K)-para-PcComponentes-(Granada))
+
+#Team Lead / Engineer Manager
+* [Engineer Manager (€65 − 75K) en Packlink 📦 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineer-Manager-(%E2%82%AC65-%E2%88%92-75K)-en-Packlink-%F0%9F%93%A6-(Madrid))
 
 # FINALIZADOS
 ## Mobile
