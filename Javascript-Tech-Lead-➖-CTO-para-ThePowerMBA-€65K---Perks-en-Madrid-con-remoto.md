@@ -116,7 +116,7 @@ Teniendo en cuenta la parte de interlocución con negocio / clientes, eres una p
 
 
 
-*   Banda salarial entre €50 y 60K, en función de tu experiencia, expectativas, etc.
+*   Banda salarial entre €65K, en función de tu experiencia, expectativas, etc. No están cerrados a negociar nada, por lo que si te interesa y crees que tienes mucho que aportar, van a estar encantados de conocerte ;)
 *   Ticket Restaurant
 *   Están introduciendo el seguro médico
 *   Una vez superada la primera fase de aterrizaje en la compañía y todo vaya rodado, podrás teletrabajar sin ningún problema.
