@@ -2,7 +2,7 @@ En Manfred creemos que **todo el mundo merece un trabajo que le guste** y nuestr
 
 Queremos construir una plataforma que nos permita lograrlo con la mayor eficiencia y transparencia posible, pero en vez de ponernos a construirla desde el primer día hemos decidido ir por “el camino más difícil": aprender qué es lo que necesitan personas y empresas, proporcionando servicios, sin financiación externa y buscando rentabilidad desde el primer día. Nuestro propio camino.
 
-Para seguir creciendo, necesitamos **un/a Explorador/a**, alguien que -en la “selva” qué es el mercado laboral- sea capaz de encontrar rutas que conecten talento y empresas allá donde nadie las ve.
+Para seguir creciendo, necesitamos **un/a Explorador/a**, alguien que -en la “selva” que es el mercado laboral- sea capaz de encontrar rutas que conecten talento y empresas allá donde nadie las ve.
 
 
 ## ¿Qué harás?
@@ -10,7 +10,7 @@ Para seguir creciendo, necesitamos **un/a Explorador/a**, alguien que -en la “
 Tu principal misión será **comprender las motivaciones y objetivos de las personas que nos han confiado la gestión de su carrera profesional** -qué son, qué han hecho, pero sobre todo, qué quieren ser y hacer- y **encontrar empresas cuyos valores, misión y visión sean complementarias con los primeros**. Si lo consigues, cambiarás para siempre la vida de unos y otros. Una gran responsabilidad, pero también una enorme satisfacción. Estas serán tus principales tareas:
 
 *   Identificar talento técnico "por tierra, mar y aire" -tanto online, como offline- y, si crees que podemos aportarle valor, ayudarle a llegar a Manfred. Para nosotros LinkedIn no es el primer sitio en donde buscar sino el último.
-*   Clasificar, complementar y enriquecer los diferentes perfiles personales y profesionales de los manfreditas para que sea cuando llegue una oferta de empleo sea evidente si encaja con ellos o no.
+*   Clasificar, complementar y enriquecer los diferentes perfiles personales y profesionales de los manfreditas para que cuando llegue una oferta de empleo sea evidente si encaja con ellos o no.
 *   Hablar con las empresas para entender qué es lo que están buscando y -sobre todo- qué es lo que necesitan. Muchas veces, no es lo mismo.
 *   Cerrar procesos de selección, poniendo el bienestar de las personas por encima de todo. Incluso por encima de la cuenta de resultados Manfred.
 *   Acudir a meetups y conferencias técnicas, para aprender y para conocer a la Comunidad con la que trabajarás día a día.
@@ -38,7 +38,7 @@ Trabajarás con libertad y autonomía, en un entorno seguro y donde los errores 
 
 Sinceramente, somos una empresa que aún no ha cumplido sus 18 primeros meses de vida, así que llegarás a un sitio donde los procesos y la cultura aún se están definiendo y que cada vez va más rápido. Tenemos un "Plan Maestro" y, al principio de cada mes, nos reunimos para planificar los hitos que queremos cumplir para avanzar con el mismo. Revisamos nuestro progreso semanalmente y hacemos una brevísima reunión diaria para comprobar que no hay ningún problema que nos impida cumplir nuestros objetivos.
 
-Usamos **Slack** para comunicarnos continuamente, **Trello** para organizarnos, **Confluence** para recoger toda el conocimiento de la empresa, **Airtable** para administrar nuestra base de datos de candidatos y **Pipedrive** para gestionar los procesos de selección.
+Usamos **Slack** para comunicarnos continuamente, **Trello** para organizarnos, **Confluence** para recoger todo el conocimiento de la empresa, **Airtable** para administrar nuestra base de datos de candidatos y **Pipedrive** para gestionar los procesos de selección.
 
 Por supuesto, esto puede cambiar por completo en un par de meses... ¿Te hemos dicho ya que en Manfred todo está por hacer?
 
