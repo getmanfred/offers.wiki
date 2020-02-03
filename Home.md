@@ -47,6 +47,7 @@
 
 # Data
 * [Marketing Data Specialist (entre 43 y 48.000€) para Eltiempo.es ➖ Grupo Pelmorex (Madrid)](https://github.com/getmanfred/offers/wiki/Marketing-Data-Specialist-(entre-43-y-48.000€)-para-Eltiempo.es-➖-Grupo-Pelmorex-(Madrid))
+* [Head of Data Engineering (hasta €65K + bonus para urbanData Analytics (Madrid / Remote-Friendly](https://github.com/getmanfred/offers/wiki/Head-of-Data-Engineering-(hasta-%E2%82%AC65K-%E2%9E%95-Bonus)-para-urbanData-Analytics-(Madrid-%E2%9E%96-Remote-Friendly))
 # Product
 * 
 # UX/UI
