@@ -66,6 +66,7 @@
 * [Senior DevOps ➖ SysAdmin (entre €45 y 55K + Equity) para Clarity.ai en Madrid / Remote-Friendly](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-(entre-%E2%82%AC45-y-55K-%E2%9E%95--Equity)-para-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-friendly)
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
 * [Linux SysAdmin (entre 25 y 35.000€) para Stackscale (Elda, Alicante)](https://github.com/getmanfred/offers/wiki/Linux-SysAdmin-(entre-25-y-35.000%E2%82%AC)-para-Stackscale-(Elda,-Alicante))
+* [Senior Linux SysAdmin (entre €45 y 55K) para Stackscale (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Linux-SysAdmin-(entre-%E2%82%AC45-y-55K)-para-Stackscale-(Madrid))
 
 # Scrum Master
 * [Scrum Master (entre $85 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(entre-$85-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
@@ -73,6 +74,9 @@
 
 # Team Lead / Engineer Manager
 * [Engineer Manager (€65 − 75K) en Packlink 📦 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineer-Manager-(%E2%82%AC65-%E2%88%92-75K)-en-Packlink-%F0%9F%93%A6-(Madrid))
+
+#Operations
+* [Explorador@ (entre €18 y 35K ➕ Bonus) para Manfred (Madrid ➖ Remote friendly)](https://github.com/getmanfred/offers/wiki/Explorador@-(entre-%E2%82%AC18-y-35K-%E2%9E%95-Bonus)-para-Manfred-(Madrid-%E2%9E%96-Remote-friendly))
 
 # FINALIZADOS
 ## Mobile
