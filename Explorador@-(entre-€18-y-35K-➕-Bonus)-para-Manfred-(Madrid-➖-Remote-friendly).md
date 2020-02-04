@@ -112,4 +112,4 @@ Además de un **salario en un rango entre 18 y 35.000€ brutos anuales + plan d
 
 ## ¿Cómo aplico?
 
-Tanto si **ya eres manfredita**, como si aún no lo eres, tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/BWIPLf). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Explorador/a en Manfred ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/BWIPLf). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Explorador/a en Manfred ¡Graciñas!
