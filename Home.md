@@ -43,6 +43,7 @@
 * [Senior Cloud Apps Developer ☁️ (range €40K and 50.000€) in Comalatech (Bilbao)](https://github.com/getmanfred/offers/wiki/Senior-Cloud-Apps-Developer-%E2%98%81%EF%B8%8F-(range-%E2%82%AC40K-and-50.000%E2%82%AC)-in-Comalatech-(Bilbao))
 * [Senior PHP Symfony Developer para Corporalabs Remote Friendly (Entre €35 y 40k)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Symfony-Developer-para-Corporalabs-Remote-Friendly-(Entre-€35-y-40k))
 * [CTO ➖ Cofounder técnico con PHP y JS para Beam en Barcelona (Hasta 50k ➕ Equity)](https://github.com/getmanfred/offers/wiki/CTO-➖-Cofounder-técnico-con-PHP-y-JS-para-Beam-en-Barcelona-(Hasta-50k-➕-Equity))
+* [Principal Full Stack Developer (€65K) en Factorial (Barcelona o FULL REMOTE 🏖️)](https://github.com/getmanfred/offers/wiki/Principal-Full-Stack-Developer-(%E2%82%AC65K)-en-Factorial-(Barcelona-o-FULL-REMOTE-%F0%9F%8F%96%EF%B8%8F))
 
 # Data
 * [Marketing Data Specialist (entre 43 y 48.000€) para Eltiempo.es ➖ Grupo Pelmorex (Madrid)](https://github.com/getmanfred/offers/wiki/Marketing-Data-Specialist-(entre-43-y-48.000€)-para-Eltiempo.es-➖-Grupo-Pelmorex-(Madrid))
