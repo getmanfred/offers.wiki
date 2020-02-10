@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Taxfix ya tiene su Backend Developer :)
+
+***
+
 Estamos ayudando a unos máquinas como el equipo de [Taxfix](https://taxfix.de/en/) a seguir construyendo un productazo y confirmarles como una de las luces más brillantes del panorama fintech europeo. Para ello, **están abriendo una oficina en Madrid y quieren talento del bueno.** Buscan desarrolladores tanto de Node como de [React](https://github.com/getmanfred/offers/wiki/React-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid)) para crear squads dispuestos a todo.
 
 **Taxfix**, fundado hace cerca de 2 años, ha encontrado un nicho muy especial, la gestión de los impuestos de manera personal. Han creado una app que permite completar el papeleo obteniendo las máximas ventajas fiscales en solo 25 minutos. Como si tuvieras a tu amigo/familiar técnico de Hacienda en la palma de la mano.
