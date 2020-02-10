@@ -1,4 +1,4 @@
-Estamos ayudando a nuestros amigos de **nc43|tech** a encontrar **un/a Desarrollador/a iOS Senior**. Alguien con tiros pegaos en el mundo _mobile_ y preparado para comenzar nuevos proyectos desde cero.
+Estamos ayudando a nuestros amigos de **nc43|tech** a encontrar **un/a Desarrollador/a iOS Senior**. Alguien con tiros pegaos en el mundo _mobile_ y preparado para **desarrollar nuevos productos desde cero**.
 
 **nc43|tech** es una empresa madrileña enfocada en el desarrollo tecnológico de startups, filial de la _venture builder_ **NextChance**. Ya han lanzado varios productos digitales como [TherapyChat](https://therapychat.com/es-es/), [Buyviu](https://buyviu.com/) o [Billionhands](https://billionhands.com/es?coordinates=40.4169019&coordinates=-3.7056721&radius=150000&address=Madrid&limit=16&offset=0&page=0)
 
