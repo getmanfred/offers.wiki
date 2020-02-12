@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Addentra ya tiene a su nuevo UX Engineer :)
 
+***
 Estamos gestionando en exclusiva para nuestros amigos de **Addentra** un proceso de selección para encontrar SU RATONCITO PÉREZ: un/a **diseñador UX** que quiera dar forma a su nuevo producto.
 
 **¿Eres developer?** No pasa nada, también están buscando a **[un/a desarrollador/a backend](https://github.com/getmanfred/offers/wiki/NodeJS-Senior-Developer-(entre-40-y-50K)-para-Addentra-(Guadalajara))** y  **[un/a desarrollador/a FrontEnd](https://github.com/getmanfred/offers/wiki/Senior-Angular-Frontend-(30-a-35K)-para-Addentra-(Guadalajara))**
