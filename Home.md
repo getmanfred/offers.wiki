@@ -52,7 +52,6 @@
 # Product
 * 
 # UX/UI
-* [UX Engineer (40 a 50K) para Addentra](https://github.com/getmanfred/offers/wiki/UX-Engineer-(%E2%82%AC40-a-50K)-para-Addentra-(Guadalajara))
 
 # Marketing
 # C Level
@@ -159,6 +158,7 @@
 
 # UX/UI
 * FINALIZADO [Senior UX UI Designer (entre €40K y 50.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-UX-UI-Designer-(entre-%E2%82%AC40K-y-50.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
+* FINALIZADO [UX Engineer (40 a 50K) para Addentra](https://github.com/getmanfred/offers/wiki/UX-Engineer-(%E2%82%AC40-a-50K)-para-Addentra-(Guadalajara))
 
 ## C Level
 * FINALIZADO [CTO (60.000€ ➕ acciones) para Boatjump (Valencia)](https://github.com/getmanfred/offers/wiki/CTO-(60.000%E2%82%AC-%E2%9E%95-acciones)-para-Boatjump-(Valencia))
