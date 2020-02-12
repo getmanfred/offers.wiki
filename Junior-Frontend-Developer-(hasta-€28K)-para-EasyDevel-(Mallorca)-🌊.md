@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO. EasyDevel ya tiene su nuevo Developer :)
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [EasyDevel](http://www.easydevel.com/) un proceso de selección para encontrar A SU MEDIA NARANJA: un **junior developer enamorado de JavaScript y sus frameworks**.
 
 Pero [si eres Backend... También te buscan](https://github.com/getmanfred/offers/wiki/Junior-Backend-Developer-(hasta-%E2%82%AC25K)-para-EasyDevel-(Mallorca)-%F0%9F%8C%8A) ¡Yupi! 
