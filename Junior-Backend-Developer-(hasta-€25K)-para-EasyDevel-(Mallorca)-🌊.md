@@ -65,7 +65,7 @@ Trabajarás en las [oficinas de EasyDevel](https://goo.gl/maps/fxyC3FUhguPGjoH39
 
 Tienen claro que lo importante es lo importante, por eso la lista es sencilla :)
 
-* Ellos trabajan con **JAVA**, pero si dominas otro lenguaje y quieren conocerte :)
+* Ellos trabajan con **JAVA**, pero si dominas otro lenguaje quieren conocerte :)
 
 ## Qué ofrecen
 
