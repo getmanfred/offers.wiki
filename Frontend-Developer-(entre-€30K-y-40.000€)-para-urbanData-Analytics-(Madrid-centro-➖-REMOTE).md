@@ -66,7 +66,7 @@ En cualquier caso tienen unas **oficinas geniales en la Torre Europa de Madrid**
 
 En su _**wishlist**_:
 
-* **Dominio de JavaScript**, buscan a alguien con mucho tiros pegados 
+* **Dominio de JavaScript**, a base de muchos tiros pegados 
 * Experiencia con frameworks o librerías: Angular, Vue.., ¡si es React mejor que mejor!
 * _Connoisseur_ de las metodologías ágiles.
 * Haberse pegado con almacenamientos en caché, concurrencia y administración del estado
