@@ -18,12 +18,13 @@ Quieren que tengas el **foco de tu trabajo centrado en la escalabilidad, la velo
 	 	
 ### En 1 mes ...
 
-Después del primer mes ya conocerás los principales repositorios Git del equipo. Habrás visto la arquitectura en general y su proceso de desarrollo. Además, habrás implementando tus primeras tareas :)
+¡Te van a recibir con los brazos abiertos!
+Después del primer mes ya conocerás los principales repositorios Git del equipo, habrás visto la arquitectura en general y su proceso de desarrollo. Además, habrás implementando tus primeras tareas :)
 En ese primer mes habrás participado ya en 4 ó 5 subidas a producción y estarás cogiendo confianza para enfrentarte a los próximos desafíos.
 
 ### En 3 meses ...
 
-Habrás visto qué partes del código necesitan ser refactorizadas o cuales mejoradas y estarás manos a la obra :)
+Ya sabrás qué partes del código necesitan ser refactorizadas o cuales mejoradas y estarás manos a la obra :)
 En este punto desplegarás a producción cada 2 ó 3 días ¡A TOPE!
 
 ### En 6 meses ...
@@ -79,10 +80,10 @@ Y sobretodo una persona proactiva, apasionada por el desarrollo de software, cap
 
 Una posición en uno de los equipos más importantes de la empresa
 
-* **Salario €30-40K**
-* **Trabajo remoto** según las necesidades y perfil
+* **Salario entre €30 y 40K** dependiendo, como es lógico, de tu experiencia, tus expectativas y las herramientas que traigas en la mochila.
+* **Trabajo remoto** según las necesidades y tu adaptación progresiva a esta modalidad de trabajo, si aun no has trabajado en remoto.
 * Ambiente de trabajo positivo, inclusivo y respetuoso.
-* Cómoda oficina en el centro de Madrid (Metro Alonso Martínez): fruta 	fresca, café... ya sabes.	
+* Oficina súper chula en el centro, perfectamente comunicada: fruta fresca, café... ya sabes.	
 * [PluralSight](https://www.pluralsight.com/) para aprender durante tus horas de trabajo.	
 * Un presupuesto para conferencias y eventos.
 * Lunch gratis diario en la oficina
