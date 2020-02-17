@@ -20,7 +20,7 @@ Acabarás de llegar a Estados Unidos y lo más importante es **que estés disfru
 
 ### En 3 meses…
 
-Si la tienes, ya habrás traído a tu familia contigo. Siempre contando con el apoyo constante de Sngular. Te sentirás productivo/a, ya habrás aprendido el stack de tecnología y los entresijos del proyecto, tu equipo, el cliente y tu ciudad.
+Con el apoyo constante de Sngular te sentirás productivo/a, ya habrás aprendido el stack de tecnología y los entresijos del proyecto, tu equipo, el cliente y tu ciudad.
 
 Seguro que ya tendrás la confianza suficiente para confesar a tus compañeros por qué siempre te gustó Bamboo, mientras os tomáis una hamburguesa juntos :)
 
