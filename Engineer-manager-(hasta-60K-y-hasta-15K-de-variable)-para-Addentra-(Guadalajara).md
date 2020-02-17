@@ -10,7 +10,7 @@ No podemos hacer nada para quitarte el miedo al dentista 🏥 pero sí que podem
 
 ## Qué harás
 
-Te integrarás en un equipo de 20 personas como referente técnico, pero no solo eso, deberás acompañar a tus compañeros en su crecimiento profesional, detectando necesidades y motivando para sacar a la luz todo el potencial del equipo.
+Te integrarás en un equipo de 21 personas como referente técnico, pero no solo eso, deberás acompañar a tus compañeros en su crecimiento profesional, detectando necesidades y motivando para sacar a la luz todo el potencial del equipo.
 
 Su Stack se reparte entre .NET, C#, SQLServer y AngularJS de Gestiona y NodeJS y Angular de la nueva plataforma. 
 Tienen la vista puesta en la internacionalización del producto y su escalabilidad. El desarrollo en la nueva plataforma **está orientado a test (TDD), escrito en NodeJS, con persistencia en MariaDB y desplegando en la nube de Amazon (AWS)** 💃
