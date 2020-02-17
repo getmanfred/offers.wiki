@@ -26,7 +26,8 @@
 * [Arquitecto de Software (entre 30 y 41.000€) para Ipglobal (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Arquitecto-de-Software-(entre-30-y-41.000%E2%82%AC)-para-Ipglobal-(A-Coru%C3%B1a-%F0%9F%8C%8A))
 * [Medior Java Developer para Salesland entre €35 y 40K (Madrid, remote friendly)](https://github.com/getmanfred/offers/wiki/Medior-Java-Developer-para-Salesland-entre-€35-y-40K-(Madrid,-remote-friendly))
 * [Node Backend Developer (€30K 10% bonus) en Homeria (Cáceres + Remote friendly) 🌰](https://github.com/getmanfred/offers/wiki/Node-Backend-Developer-(%E2%82%AC30K-y-10%25-bonus)-en-Homeria-(C%C3%A1ceres)-%F0%9F%8C%B0)
-* [Backend Developer (entre €35 y 45K) para Alea Soluciones en Madrid / Remote Friendly](https://github.com/getmanfred/offers/wiki/Backend-Developer-(entre-%E2%82%AC35-y-45K-%E2%9E%95-Perks)-para-Alea-Soluciones-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
+* [Backend Developer (entre €35 y 45K) para Alea Soluciones en Madrid / Remote Friendly)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(entre-%E2%82%AC35-y-45K-%E2%9E%95-Perks)-para-Alea-Soluciones-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
+* [Backend Developer (entre €45 y 50K) para Clarity (Madrid / Remote Friendly)](https://github.com/getmanfred/offers/wiki/JAVA-Backend-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 
 
 # Frontend
@@ -47,7 +48,8 @@
 
 # Data
 * [Marketing Data Specialist (entre 43 y 48.000€) para Eltiempo.es ➖ Grupo Pelmorex (Madrid)](https://github.com/getmanfred/offers/wiki/Marketing-Data-Specialist-(entre-43-y-48.000€)-para-Eltiempo.es-➖-Grupo-Pelmorex-(Madrid))
-* [Head of Data Engineering (hasta €65K + Bonus) para urbanData Analytics (Madrid / Remote-Friendly](https://github.com/getmanfred/offers/wiki/Head-of-Data-Engineering-(hasta-%E2%82%AC65K-%E2%9E%95-Bonus)-para-urbanData-Analytics-(Madrid-%E2%9E%96-Remote-Friendly)))
+* [Head of Data Engineering (hasta €65K + Bonus) para urbanData Analytics (Madrid / Remote-Friendly)](https://github.com/getmanfred/offers/wiki/Head-of-Data-Engineering-(hasta-%E2%82%AC65K-%E2%9E%95-Bonus)-para-urbanData-Analytics-(Madrid-%E2%9E%96-Remote-Friendly)))
+* [Data Engineer (hasta €55K+ Equity) para Clarity (Madrid / Remote-Friendly)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(hasta-55.000%E2%82%AC-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 
 # Product
 * 
