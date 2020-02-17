@@ -20,7 +20,7 @@ Y si eres como nosotros y te encanta probar la comida local, habrás ido a comer
 
 ### En 3 meses…
 
-Si la tienes, ya habrás traído a tu familia contigo. Siempre contando con el apoyo constante de Sngular. Te sentirás productivo/a, ya habrás aprendido el stack de tecnología y los entresijos del proyecto, tu equipo, el cliente y tu ciudad. ¿Te apetece celebrar este nuevo hito? Siempre puedes ir al **mítico [Cheers](https://cheersboston.com/), sí, donde la famosa serie de televisión**. Y ahí, reirte de tus primeras aventuras tomando algo con tus nuevos amigos.
+Con el apoyo constante de Sngular te sentirás productivo/a, ya habrás aprendido el stack de tecnología y los entresijos del proyecto, tu equipo, el cliente y tu ciudad. ¿Te apetece celebrar este nuevo hito? Siempre puedes ir al **mítico [Cheers](https://cheersboston.com/), sí, donde la famosa serie de televisión**. Y ahí, reirte de tus primeras aventuras tomando algo con tus nuevos amigos.
 
 ### En 6 meses…
 
