@@ -141,7 +141,6 @@ Conocimientos de redes, VPC (all services in network)
 
 ### Paquete Relocation
 * Billetes de avión (empleado/a y familia)
-* Alojamiento y transporte 100% cubierto (primeros tres meses)
 
 ### Paquete de vacaciones
 * **23 días de vacaciones PTO**
