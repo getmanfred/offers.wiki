@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de **Addentra** un proceso de selección para encontrar a UN NUEVO JEDI: **un/a nuevo/a engineer manager** que se quiera enfrentar junto a ellos a los retos que tienen en su _roadmap_.
+Estamos gestionando en exclusiva para nuestros amigos de **Addentra** un proceso de selección para encontrar a UN/A NUEVO/A JEDI: **un/a nuevo/a engineer manager** que se quiera enfrentar junto a ellos a los retos que tienen en su _roadmap_.
 
 ¿Por qué decimos esto? ADDENTRA nace para el desarrollo de proyectos en el sector sanitario. Fueron **los primeros en dar soluciones Cloud para la gestión de clínicas** dentales con [Gestiona by Klinikare](https://www.gestiondeclinica.es/) que da servicio a más de **600 clínicas** en toda españa ¡WOW! solucionando todas las necesidades como la firma digital, app, wiki, citas online...
 
@@ -10,9 +10,9 @@ No podemos hacer nada para quitarte el miedo al dentista 🏥 pero sí que podem
 
 ## Qué harás
 
-Te integrarás en un equipo de 21 personas como referente técnico, pero no solo eso, deberás acompañar a tus compañeros en su crecimiento profesional, detectando necesidades y motivando para sacar a la luz todo el potencial del equipo.
+Te integrarás en un equipo de 21 personas como *referente técnico*, pero no solo eso, deberás acompañar a tus compañeros en su crecimiento profesional, detectando necesidades y motivando para sacar a la luz todo el potencial del equipo.
 
-Su Stack se reparte entre .NET, C#, SQLServer y AngularJS de Gestiona y NodeJS y Angular de la nueva plataforma. 
+Su _stack_ se reparte entre .NET, C#, SQLServer y AngularJS de Gestiona y NodeJS y Angular de la nueva plataforma. 
 Tienen la vista puesta en la internacionalización del producto y su escalabilidad. El desarrollo en la nueva plataforma **está orientado a test (TDD), escrito en NodeJS, con persistencia en MariaDB y desplegando en la nube de Amazon (AWS)** 💃
 
 Cuando te unes a un equipo inquieto, siempre hay cosas que hacer, así que además, habrá que **integrar ambas plataformas** :)
@@ -41,9 +41,9 @@ Participarás en todas las partes del desarrollo aprendiendo de las partes con l
 
 Serás el **referente técnico** de un departamento CLAVE en la empresa, donde estarás junto a 21 compañeros, **más de la mitad de la plantilla** y creciendo :)
 
-Tu día girará en torno al análisis de requisitos, modelado de datos, diseño de arquitectura y code reviews de TU producto, siempre apoyándote en las últimas tecnologías y las buenas prácticas, donde el TDD es la base de su desarrollo ¡La calidad del código es lo más importante y deberás velar por ello!.
+Tu día girará en torno al análisis de requisitos, modelado de datos, diseño de arquitectura y _code reviews_ de TU producto, siempre apoyándote en las últimas tecnologías y las buenas prácticas, donde el TDD es la base de su desarrollo ¡La calidad del código es lo más importante y deberás velar por ello!
 
-Estarás integrado en un equipo en el que se valora el desarrollo profesional, la formación y hacer crecer a tus compañeros será parte de tu día a día. En cuanto a metodologías, utilizan Scrum, con sprints de dos semanas, daily standups, retrospectivas para mejorar el proceso, sprint reviews...
+Estarás integrado en un equipo en el que se valora el desarrollo profesional, la formación y hacer crecer a tus compañeros será parte de tu día a día. En cuanto a metodologías, utilizan Scrum, con _sprints_ de dos semanas, _daily standups_, retrospectivas para mejorar el proceso, _sprint reviews_...
 
 
 ## Con Quién lo harás
@@ -62,22 +62,21 @@ Estarás integrado en un equipo en el que se valora el desarrollo profesional, l
 
 En Addentra valoran la conciliación familiar y ¡eso se nota! tienen **horario flexible y posibilidad de teletrabajar** si surge la necesidad. Por tus responsabilidades y las necesidades de tu posición tendrás que tener cierta disponibilidad horaria para fijar reuniones o hacer ciertas tareas.
 
-Podrás autogestionar tu trabajo pero serás el referente y de todos es sabido que _**Un gran poder conlleva una gran responsabilidad**_.
+Podrás autogestionar tu trabajo pero serás el referente y de todos es sabido que **un gran poder conlleva una gran responsabilidad**.
 
 
 ## Dónde lo harás
 
 La empresa tiene su sede en Guadalajara, en pleno corazón de la ciudad.. Si vives en el corredor del Henares Win-Win, nada de atascos y fácil aparcamiento :)
 
-
 ## Qué piden
 
 Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero... ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?:
 
-* Bases sólidas de **desarrollo de Software ¡Muchos tiros pegados!**.
+* Bases sólidas de **desarrollo de software ¡Muchos tiros pegados!**
 * Conocimientos de Patrones de Diseño, principios SOLID.
 * Experiencia con automatizaciones con Jenkins.
-* **Testing como base del desarrollo** y TDD. Si has trabajado con Jasmine ¡+10!.
+* **Testing como base del desarrollo** y TDD. Si has trabajado con Jasmine ¡+10!
 * Haber trabajado en entornos con metodología Agile, ellos trabajan con Scrum :)
 * Habilidades sociales y gestión de equipos.
 
