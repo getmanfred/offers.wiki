@@ -112,4 +112,4 @@ Además de un **salario en un rango entre 18 y 35.000€ brutos anuales + plan d
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente pégale un toque a [Yago](mailto:yagocouses14@gmail.com). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/BWIPLf). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Explorador/a en Manfred ¡Graciñas!
+Si ya eres manfredita, simplemente pégale un toque a [Yago](mailto:yago@getmanfred.com). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/BWIPLf). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Explorador/a en Manfred ¡Graciñas!
