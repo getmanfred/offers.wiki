@@ -80,7 +80,7 @@ Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista e
 
 ## Qué ofrecen
 
-* **$90-100.000**  en función de tu experiencia 
+* **$90-95.000**  en función de tu experiencia 
 * Oportunidad de trabajar en proyectos tecnológicos punteros
 * Clientes multinacionales
 * Crecimiento profesional en un excelente clima laboral
