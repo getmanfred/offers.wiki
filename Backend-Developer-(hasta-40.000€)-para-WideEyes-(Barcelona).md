@@ -35,7 +35,7 @@ Ya nos conocerás a todos y empezarás a trabajar con algunos entornos e IA. Con
 Serás uno más más del equipo, totalmente integrado. Te dedicaras a amonestar al equipo de _research_ porque la IA no tiene una precisión del 100%, ¡y esto provoca bugs!. Serás plenamente productivo y estarás empezando algún proyecto en la compañía, como [Skynet](https://en.wikipedia.org/wiki/Skynet_(Terminator)).
 
 
-![WideEyes team logo](https://github.com/getmanfred/offers/blob/master/images/wideeyes-tech_squad.gif)
+![WideEyes team logo](https://github.com/getmanfred/offers/blob/master/images/wideeyes-tech_squad.jpg)
 
 
 
@@ -53,7 +53,7 @@ Trabajamos 100% integrado en el **equipo de producción**, mejorando o creando l
 *   ¡Y muchos otros compañeros!
 
 
-![WideEyes team image](https://github.com/getmanfred/offers/blob/master/images/wideeyes-team.gif)
+![WideEyes team image](https://github.com/getmanfred/offers/blob/master/images/wideeyes-team.jpg)
 
 
 ## Cuándo lo harás
@@ -74,7 +74,7 @@ En la oficina tenemos cocina propia, salas de reuniones y una impresionante terr
 Además, tenemos televisión, consola y unos _puffs_ para relajarse o echarse una cabezadita rápida.
 
 
-![WideEyes place image](https://github.com/getmanfred/offers/blob/master/images/wideeyes-relax.gif)
+![WideEyes place image](https://github.com/getmanfred/offers/blob/master/images/wideeyes-relax.jpg)
 
 
 ## Qué piden
@@ -115,7 +115,7 @@ Además, sumará puntos si tienes:
 *   Y EL PIZZA DAY EN LA TERRAZA POR DIOS!
 
 
-![WideEyes crazy GIF](https://github.com/getmanfred/offers/blob/master/images/wideeyes-pizzas.gif)
+![WideEyes crazy GIF](https://github.com/getmanfred/offers/blob/master/images/wideeyes-pizzas.jpg)
 
 
 ## ¿Cómo aplico?
