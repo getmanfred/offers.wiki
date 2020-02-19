@@ -27,6 +27,7 @@
 * [Node Backend Developer (€30K 10% bonus) en Homeria (Cáceres + Remote friendly) 🌰](https://github.com/getmanfred/offers/wiki/Node-Backend-Developer-(%E2%82%AC30K-y-10%25-bonus)-en-Homeria-(C%C3%A1ceres)-%F0%9F%8C%B0)
 * [Backend Developer (entre €35 y 45K) para Alea Soluciones en Madrid / Remote Friendly)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(entre-%E2%82%AC35-y-45K-%E2%9E%95-Perks)-para-Alea-Soluciones-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * [Backend Developer (entre €45 y 50K) para Clarity (Madrid / Remote Friendly)](https://github.com/getmanfred/offers/wiki/JAVA-Backend-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
+* [Backend Developer (hasta €40K) para WideEyes (Barcelona)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40.000€)-para-WideEyes-(Barcelona))
 
 
 # Frontend
