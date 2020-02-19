@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO. Holaluz ya tiene su nuevo Developer :)
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [Holaluz](https://www.holaluz.com/) un proceso de selección para encontrar a un/a **Senior Backend developer**. 
 
 Holaluz nace para hacer el mundo mejor, en [este video](https://www.youtube.com/watch?v=jUErcztBtYg) te lo cuenta la propia fundadora. Llevan casi una década en el sector eléctrico con una visión única: ligar la comodidad y el ahorro a la energía 100% verde, ya sea  solar, hidráulica, eólica, biomasa o biogás. **Toda la energía que comercializan es de origen renovable** 💡 💚
