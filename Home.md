@@ -4,7 +4,6 @@
 # Mobile
 
 * [Android Developer (entre 40 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-40-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
-* [iOS Developer (Mallorca🌴 o FULL REMOTE) para Habitissimo entre €30 y 40K](https://github.com/getmanfred/offers/wiki/iOS-Developer-(Mallorca%F0%9F%8C%B4-o-FULL-REMOTE)-para-Habitissimo-entre-%E2%82%AC30-y-40K)
 * [Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Android-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [Medior iOS Developer para Corporalabs en Madrid ➖Remote friendly➖ (€40 ➖ 45K)](https://github.com/getmanfred/offers/wiki/Medior-iOS-Developer-para-Corporalabs-en-Madrid-➖Remote-friendly➖-(€40-➖-45K))
 * [Medior React Native Developer (hasta 45K) para Emjoy (Barcelona)](https://github.com/getmanfred/offers/wiki/Medior-React-Native-Developer-(hasta-45K)-para-Emjoy-(Barcelona))
@@ -12,7 +11,6 @@
 
 # Backend
 
-* [Senior Backend Developer (hasta 50K) para Holaluz 💡💚 en Barcelona](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(hasta-50K)-para-Holaluz-%F0%9F%92%A1%F0%9F%92%9A-en-Barcelona)
 * [Junior Backend Developer (hasta €25K) para EasyDevel (Mallorca) 🌊](https://github.com/getmanfred/offers/wiki/Junior-Backend-Developer-(hasta-%E2%82%AC25K)-para-EasyDevel-(Mallorca)-%F0%9F%8C%8A)
 * [Ruby Developer (hasta 42.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(hasta-42.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
@@ -82,6 +80,7 @@
 
 # FINALIZADOS
 ## Mobile
+* FINALIZADO [iOS Developer (Mallorca🌴 o FULL REMOTE) para Habitissimo entre €30 y 40K](https://github.com/getmanfred/offers/wiki/iOS-Developer-(Mallorca%F0%9F%8C%B4-o-FULL-REMOTE)-para-Habitissimo-entre-%E2%82%AC30-y-40K)
 * FINALIZADO [Android Developer (entre 30 y 40K) para Habitissimo (Mallorca🌴 ó FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4-%C3%B3-FULL-REMOTE))
 * FINALIZADO [Android Jr Developer (entre 24 y 29K) para Habitissimo (Mallorca🌴)](https://github.com/getmanfred/offers/wiki/Android-Jr-Developer-(entre-24-y-29K)-para-Habitissimo-(Mallorca🌴))
 * FINALIZADO [Junior Android Developer (entre 22 y 30.000€ ➕ entre 0,25 y 0,75% EQUITY) en beClocked (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Android-Developer-(entre-22-y-30.000%E2%82%AC-%E2%9E%95-entre-0,25-y-0,75%25-EQUITY)-en-beClocked-(Madrid))
@@ -93,6 +92,7 @@
 
 ## Backend
 
+* FINALIZADO [Senior Backend Developer (hasta 50K) para Holaluz 💡💚 en Barcelona](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(hasta-50K)-para-Holaluz-%F0%9F%92%A1%F0%9F%92%9A-en-Barcelona)
 * FINALIZADO [NodeJS Senior Developer (entre 40 y 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/NodeJS-Senior-Developer-(entre-40-y-50K)-para-Addentra-(Guadalajara))
 * FINALIZADO [Node Developer (Hasta 50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Developer-(Hasta-50K)-para-Payvision-(Madrid))
 * FINALIZADO [.NET Developer (entre €30K y €50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer)
