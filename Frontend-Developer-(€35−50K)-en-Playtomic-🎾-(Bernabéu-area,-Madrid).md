@@ -110,4 +110,4 @@ Para el pleno al 15:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Este proceso lo lleva Gorka, así que si tienes cualquier duda escríbele a gorka at getmanfred dot com. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend Developer en Playtomic ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Este proceso lo lleva Gorka, así que si tienes cualquier duda escríbele a gorka at getmanfred dot com. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend Developer en Playtomic ¡Graciñas!
