@@ -6,7 +6,7 @@ Volvemos con nuestros amigos de [Playtomic](https://playtomic.io/) (rmmbr [Senio
 
 Son ya casi 50 personas, pero **siguen funcionando como una startup**: ambiente de trabajo dinámico, equipos ágiles y un enfoque muy pragmático en cuanto al uso de las tecnologías y una gran objetivo. Además, con la reciente adquisición de Playven ([noticia aquí](https://blog.playtomic.io/playtomic-acquires-playven-and-adds-per-roman-and-henrik-persson-to-board/)) han aumentado el equipo, y es en este nuevo equipo formado por los compañeros finlandeses donde entraréis a formar parte :)
 
-El objetivo actual de Playtomic es **socializar la práctica del deporte** a través de su app (la podéis ver y descargar tanto en Google Play como en la Apple Store), donde los jugadores no sólo reserven pistas, sino que puedan **encontrar otros jugadores para jugar con su mismo nivel, y unirse a la comunidad** :)
+El objetivo actual de Playtomic es **socializar la práctica del deporte** a través de su app (la podéis ver y descargar tanto en Google Play como en la Apple Store), donde los jugadores no sólo reservan pistas, sino que además pueden **encontrar otros jugadores de su mismo nivel para jugar, y unirse a la comunidad** :)
 
 Si además te gusta jugar al pádel, tenis, fútbol… ESTE ES EL TRABAJO DE TU VIDA porque animan y apoyan a todos los locos del deporte 🎾
 
@@ -15,9 +15,9 @@ Si te encanta construir productos que enamoran, usar la tecnología adecuada en 
 
 ## Qué harás
 
-Trabajarás en el frontend del equipo de Playtomic para su **nueva herramienta B2B**. Esta nueva herramienta B2B hace más sencillo para los gerentes de las instalaciones deportivas gestionarlas y entender todo lo que ocurre en sus negocios. No sólo eso, sino que **esta herramienta conecta las instalaciones y sus disponibilidades con los usuarios de la plataforma de Playtomic** (web y móvil).
+Trabajarás en el frontend del equipo de Playtomic para su **nueva herramienta B2B**. Esta nueva herramienta B2B hace más sencilla la gestión de las instalaciones a sus gerentes, ayudándoles a entender todo lo que ocurre en sus negocios. Por si no fuera suficiente, **esta herramienta conecta las instalaciones y sus disponibilidades con los usuarios de la plataforma de Playtomic** (web y móvil).
 
-Además de eso, también tendrás que mejorar otras herramientas internas que utilizan en Playtomic para seguir sirviendo las necesidades de sus clientes.
+Además de eso, también tendrás que mejorar otras herramientas internas que utilizan en Playtomic para seguir cubriendo las necesidades de sus clientes.
 
 Necesitarás todo tu conocimiento de **JavaScript, React/Redux y Typescript** para ello, y para ayudar a tus compañeros con menos experiencia.
 
@@ -26,16 +26,16 @@ Necesitarás todo tu conocimiento de **JavaScript, React/Redux y Typescript** pa
 
 Ya tendrás una visión más clara de la plataforma actual, las diferentes características y los retos técnicos para los siguientes meses.
 
-Conocerás a todos tus compañeros, también a los compañeros que vienen desde Finlandia :) Sabrás quién prefiere el pádel al tenis y a quién quieres retar en tu próximo partido.
+Conocerás a todos tus compañeros, incluyendo a los que vienen desde Finlandia :) Sabrás quién prefiere el pádel al tenis y a quién quieres retar en tu próximo partido.
 
 Tus _commits_ estarán en producción ayudando a miles de usuarios a gestionar sus partidos.
 
 
 ### En 3 meses...
 
-Ya eres un/a experto/a, conoces las características de la plataforma, sabes qué partes hay que refactorizar y qué partes es mejor empezar de cero.
+Ya serás un/a experto/a, conociendo las características de la plataforma, y qué partes hay que refactorizar o qué partes es mejor empezar de cero.
 
-Seguramente ya hayas jugado y GANADO algún partido contra tus compañeros, pero si te han ganado, no te enfades, que tienes tiempo de seguir mejorando.
+Seguramente ya habrás jugado (e incluso GANADO) algún partido contra tus compañeros, pero si te han ganado, no te enfades, que tienes tiempo de seguir mejorando.
 
 
 ### En 6 meses...
