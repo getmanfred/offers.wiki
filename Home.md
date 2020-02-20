@@ -35,8 +35,6 @@
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 * [Senior Frontend Developer Angular (entre €30 y 37K) para Corunet (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-Angular-(entre-%E2%82%AC30-y-37K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A))
 * [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
-* [Senior Frontend Developer (€50−60K) en Playtomic 🎾 (Bernabéu area, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC50%E2%88%9260K)-en-Playtomic-%F0%9F%8E%BE-(Bernab%C3%A9u-area,-Madrid))
-* [Frontend Developer (€35−50K) en Playtomic 🎾 (Bernabéu area, Madrid)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC35%E2%88%9250K)-en-Playtomic-%F0%9F%8E%BE-(Bernab%C3%A9u-area,-Madrid))
 
 # Full-Stack
 * [JavaScript Developer (Node y React) para Badi en Barcelona ☀️ (entre €35 y 45K)](https://github.com/getmanfred/offers/wiki/JavaScript-Developer-(Node-y-React)-para-Badi-en-Barcelona-%E2%98%80%EF%B8%8F-(entre-%E2%82%AC35-y-45K))
