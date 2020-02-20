@@ -72,7 +72,6 @@
 * [Scrum Master (hasta 35K) para PcComponentes (Granada)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(hasta-35K)-para-PcComponentes-(Granada))
 
 # Team Lead / Engineer Manager
-* [Engineer Manager (€65 − 75K) en Packlink 📦 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineer-Manager-(%E2%82%AC65-%E2%88%92-75K)-en-Packlink-%F0%9F%93%A6-(Madrid))
 * [Engineer Manager (hasta €60K + hasta €15K) en Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Engineer-manager-(hasta-60K-y-hasta-15K-de-variable)-para-Addentra-(Guadalajara))
 
 # Operations
@@ -186,3 +185,6 @@
 * FINALIZADO [Senior DevOps ➖ SysAdmin para Clarity.ai en Madrid (Entre 40 y 45K)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-para-Clarity.ai-en-Madrid-(Entre-40-y-45K))
 * FINALIZADO [Linux SysAdmin (entre 35 y 45.000€) para STR Sistemas (Madrid 🏠 Remote friendly)](https://github.com/getmanfred/offers/wiki/Linux-SysAdmin-(entre-35-y-45.000%E2%82%AC)-para-STR-Sistemas-(Madrid-%F0%9F%8F%A0--Remote-friendly))
 * FINALIZADO [SysAdmin (entre €30 y 35K) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/SysAdmin-(entre-%E2%82%AC30-y-35K)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
+
+## Team Lead / Engineer Manager
+* FINALIZADO [Engineer Manager (€65 − 75K) en Packlink 📦 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineer-Manager-(%E2%82%AC65-%E2%88%92-75K)-en-Packlink-%F0%9F%93%A6-(Madrid))
