@@ -72,7 +72,7 @@ El equipo está compuesto por 90 personas en total, repartidos en perfiles de Fr
 
 Para finales de este 2020 se prevé llegar a ser 150 personas, en un ambiente totalmente internacional
 
-![Equipo Clarity Oferta JAVA](https://github.com/getmanfred/offers/blob/master/images/clarity-team.jpg "image_tooltip")
+![Equipo Clarity Oferta JAVA](https://github.com/getmanfred/offers/blob/master/images/Clarity_Equipo_2020.jpg)
 
 ## Cuándo lo harás
 
