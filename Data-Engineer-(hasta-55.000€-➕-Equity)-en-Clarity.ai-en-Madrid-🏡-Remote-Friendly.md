@@ -63,7 +63,9 @@ Además cuentan con varios manfreditas entre sus filas, dos de ellos son:
 *   ⭐ [Joan Fisbein](https://www.linkedin.com/in/joan-fisbein/) : un camarada del metal de cabo a rabo. Después de una gran experiencia como analista y de serlo todo en Fon, ha recalado en Clarity para hacer MAGIA de la buena.
 *   ⭐ [Jerónimo López](https://www.linkedin.com/in/jerolba/) : también conocido como Jerolba, un espartano del código como pocos. Es clave en la [TarugoConf](https://www.tarugoconf.com/) desde los tiempos de Otogami y una referencia en la comunidad de JAVA. Dice la leyenda que su mejor software es la "jerocleta".
 
-El equipo está compuesto por 85 personas en total, repartidos en perfiles de front-end, back-end, infraestructura, producto, _data science_ y _research_, y todos ellos con ganas de cambiar el mundo.
+El equipo está compuesto por 90 personas en total, repartidos en perfiles de front-end, back-end, infraestructura, producto, _data science_ y _research_, y todos ellos con ganas de cambiar el mundo.
+
+Para finales de este 2020 se prevé llegar a ser 150 personas, en un ambiente totalmente internacional.
 
 
 ![Clarity Equipo 2020](https://github.com/getmanfred/offers/blob/master/images/Clarity_Equipo_2020.jpg)
@@ -74,6 +76,7 @@ El equipo está compuesto por 85 personas en total, repartidos en perfiles de fr
 En Clarity.ai trabajan con **horarios flexibles**, fomentan la confianza y la conciliación, por lo que si necesitas trabajar en **remoto** de manera puntual, solo tienes que comunicarlo. El horario base es de 9 a 18, pero hay dos cosas que comentar ;)
 
 *   A las 10:00, justo después del desayuno, es el _daily standup_, así que toca soltar el móvil, tener preparado qué vas a decir, y estar atento al resto del equipo.
+
 *   Los jueves, es el día de la comida _Tech_, por lo que suelen irse todos juntos a comer. Y después, por la tarde, hay barra libre de cerveza en el _coworking_ ¡la mejor excusa para relacionarse con los compañeros!
 
 ## Dónde lo harás
@@ -108,6 +111,7 @@ Partiendo de la base de un entorno participativo y de compañerismo, una oficina
 *   Retribución flexible
 *   Opción de teletrabajo, aunque después de ver el buen rollo de la oficina en pleno barrio de Chamberí, no querrás quedarte en casa
 *   Desayunar todos los días juntos, la fruta, las galletas y el café corren de su cuenta
+*   Seguro Medico privado (Sanitas)
 
 ## ¿Cómo aplico?
 
