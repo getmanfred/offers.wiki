@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Corunet ya tiene a su nuevo Senior Frontend Developer :)
+
+***
+
 ## Introducción
 
 Galicia se está convirtiendo en un foco de talento y de oportunidades para las empresas tecnológicas de este país, y es gracias a gente como Daniel y David, que en el año 2000 fundaron [Corunet](https://coru.net). NOSOTROS LES QUEREMOS MUCHO y no sólo porque el año que viene cumplen **20 años en las trincheras del software** 🎂 sino porque lo hacen como más nos gusta: dando la **prioridad número uno al equipo**, consolidando un _dream team_ en A Coruña.
