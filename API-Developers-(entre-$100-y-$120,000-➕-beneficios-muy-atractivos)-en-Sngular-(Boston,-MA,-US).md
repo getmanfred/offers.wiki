@@ -104,7 +104,7 @@ Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista e
 
 ## ¿Cómo aplico?
 
-Si ya eres Manfredita sólo tienes que pegarnos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/EGNkQj). Por favor, es importante que indiques en tu "Dream Job" que aplicas para el **puesto de API Developer en Sngular/EEUU.**
+Si ya eres Manfredita sólo tienes que pegarnos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/EGNkQj?source=rumbo). Por favor, es importante que indiques en tu "Dream Job" que aplicas para el **puesto de API Developer en Sngular/EEUU.**
 
 En cualquier caso, que sepas que hemos organizado todo un evento para explicar a los posibles interesados todo lo que hay que tener en cuenta antes de marcharse a trabajar a EEUU, en general, y cómo sería el día a día trabajando allí en Sngular en particular. Si te interesa ¡apúntate!
 
