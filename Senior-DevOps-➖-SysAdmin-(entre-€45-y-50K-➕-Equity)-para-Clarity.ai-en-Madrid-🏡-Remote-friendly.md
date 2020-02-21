@@ -63,9 +63,9 @@ Trabajarás en el equipo de SRE, mano a mano con todo el departamento de **tech*
 
 Ya hemos trabajado antes con ellos así que **hemos preguntado a un manfredita que será compañero en el día a día cómo es trabajar con ellos**. Este es el resultado:
 
-El equipo está compuesto por 60 personas en total, repartidos en perfiles de front-end, back-end, infraestructura, producto, _data science_ y _research_, y todos ellos con ganas de cambiar el mundo.
+El equipo está compuesto por 90 personas en total, repartidos en perfiles de front-end, back-end, infraestructura, producto, _data science_ y _research_, y todos ellos con ganas de cambiar el mundo.
 
-Para finales de este 2019 se prevé que en Clarity haya unas 80 personas, por lo que **la perspectiva de crecimiento y el plan de carrera de quien entre ahora son brutales.**
+Para finales de este 2020 se prevé llegar a ser 150 personas, en un ambiente totalmente internacional.
 
 ![Team](https://github.com/getmanfred/offers/blob/master/images/clarity-team.jpg)
 
@@ -81,7 +81,7 @@ En Clarity.ai trabajan con horarios flexibles, fomentan la confianza y la concil
 
 Se encuentran en la planta 6 de Eloy Gonzalo 27, en pleno Barrio de **Chamberí**, perfectamente comunicado y en una de las zonas con más **ambiente de la ciudad**. 
 
-Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la semana, **desayuno gratis, yoga los miércoles y barra libre de cerveza los jueves.** Además, hacen desayunos grupales, y si quieres, podrás comer en la cocina con tus compañeros. Y si no fuera suficiente, puedes ir a jugar al **ping-pong** a la tercera planta, o al **futbolín** en la segunda.
+Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la semana, **desayuno gratis, yoga los miércoles y barra libre de cerveza los jueves.** Además, hacen desayunos grupales, y si quieres, podrás comer en la cocina con tus compañeros. Y si no fuera suficiente, puedes ir a jugar al **ping-pong** a la tercera planta, o al **futbolín** en vuestra propia planta. Si te apetece, claro.
 
 ## Qué piden
 
@@ -105,6 +105,7 @@ Partiendo de la base de un entorno participativo y de compañerismo, una oficina
 
 *   **Rango salarial de 45-50K bruto anual** + Phantom stocks.
 *   Bolsa económica para formación de 600€ al año.
+*   Seguro Medico privado (Sanitas)
 *   Opción de teletrabajo, aunque después de ver el buen rollo de la ofi en pleno barrio de Chamberí, no querrás quedarte en casa.
 *   Desayunar todos los días juntos, la fruta, las galletas y el café corren de su cuenta.
 *   ¿A quién no le gusta despejarse jugando una partida de Ping Pong o un futbolín?
