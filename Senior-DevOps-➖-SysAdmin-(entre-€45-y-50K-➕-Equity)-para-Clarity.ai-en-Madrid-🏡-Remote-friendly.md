@@ -67,7 +67,7 @@ El equipo está compuesto por 90 personas en total, repartidos en perfiles de fr
 
 Para finales de este 2020 se prevé llegar a ser 150 personas, en un ambiente totalmente internacional.
 
-![Team](https://github.com/getmanfred/offers/blob/master/images/clarity-team.jpg)
+![Team](https://github.com/getmanfred/offers/blob/master/images/Clarity_Equipo_2020.jpg)
 
 ## Cuándo lo harás
 
