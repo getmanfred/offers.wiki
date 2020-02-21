@@ -8,7 +8,7 @@ Si os interesa el puesto, nosotros **os acompañaremos durante todo el proceso**
 
 ## Qué harás
 
-Formarás parte del equipo de **front-end** integrado en el area Tech. Éste está integrado por 21 profesionales que se dividen en **front-end**, **back-end**, **data-engineering**, **infraestructura**.
+Formarás parte del equipo de **front-end** integrado en el area Tech. Éste está integrado por 30 profesionales que se dividen en **front-end**, **back-end**, **data-engineering**, **infraestructura**.
 
 En el área de front-end se encargan de la **visualización de todos los datos y métricas que necesitan sus clientes para tomar sus decisiones**, haciendo que cada vez sea más sencilla la interacción con el producto :)
 
@@ -75,7 +75,7 @@ Estan intentando seguir la [metodología ágil de Spotify](https://www.youtube.c
 *   **[Joaquín Díez (VP of Engineering)](https://www.linkedin.com/in/joaquindiez/)**: es el VP de ingeniería. Últimamente no tira muchas líneas de código y está que se sube por las paredes. Le toca estar entre producto, research y tecnología, y se pasa el día de reuniones y entrevistas.
 *   **[Antonio Molins (Chief Data Science)](https://www.linkedin.com/in/amolins/)**: es la persona que más está empujando para tener una arquitectura de datos _como Dios manda_.
 
-El equipo está compuesto por 86 personas en total, repartidos en perfiles de _tech_, _product_, _data science_, _research_, ventas y negocio, todos ellos con ganas de cambiar el mundo.
+El equipo está compuesto por 90 personas en total, repartidos en perfiles de _tech_, _product_, _data science_, _research_, ventas y negocio, todos ellos con ganas de cambiar el mundo.
 
 Para finales de este 2020 se prevé que en Clarity AI doble el número de personas, por lo que **la perspectiva de crecimiento y el plan de carrera de quien entre ahora son brutales.**
 
@@ -94,7 +94,7 @@ En Clarity AI trabajan con horarios flexibles, fomentan la confianza y la concil
 
 Se encuentran en la planta 6 de Eloy Gonzalo 27, en pleno Barrio de **Chamberí**, perfectamente comunicado y en una de las zonas con más **ambiente de la ciudad**. 
 
-Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la semana, **desayuno gratis los lunes, yoga los miércoles y barra libre de cerveza los jueves.** Además, hacen desayunos grupales, y si quieres, podrás comer en la cocina con tus compañeros. Y si no fuera suficiente, puedes ir a jugar al **ping-pong** a la tercera planta, o al **futbolín** en la segunda.
+Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la semana, **desayuno gratis los lunes, yoga los miércoles y barra libre de cerveza los jueves.** Además, hacen desayunos grupales, y si quieres, podrás comer en la cocina con tus compañeros. Y si no fuera suficiente, puedes ir a jugar al **ping-pong** a la tercera planta, o al **futbolín** en vuestra propia planta. Si te apetece, claro.
 
 ## Qué piden
 
@@ -121,7 +121,7 @@ Partiendo de la base de un entorno participativo y de compañerismo, una oficina
 
 *   **Rango salarial de 45 - 50K bruto anual** + _Phantom stocks_.
 *   Bolsa económica para formación de 600€ al año.
-*   Seguro médico.
+*   Seguro médico (sanitas)
 *   Retribución flexible.
 *   Opción de teletrabajo, aunque después de ver el buen rollo de la ofi en pleno barrio de Chamberí, no querrás quedarte en casa.
 *   Desayunar todos los días juntos, la fruta, las galletas y el café corren de su cuenta.
