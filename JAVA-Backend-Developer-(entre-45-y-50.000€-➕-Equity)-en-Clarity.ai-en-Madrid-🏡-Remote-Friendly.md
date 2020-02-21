@@ -8,7 +8,7 @@ Si os interesa el puesto, **os acompañaremos durante todo el proceso**. No sól
 
 ## Qué harás
 
-Formarás parte del grupo de **Backend** dentro del equipo de tecnología, formado por 20 excelentes profesionales que se dividen en back, front e infraestructura. El grupo de Backend está compuesto ahora mismo por más de una decena de camaradas del metal que se encargan de desarrollar las APIs, los servicios, y todo lo que se mueve por detrás de su bonito interfaz para que "salgan los datos". No solo bien, sino muy rápido.
+Formarás parte del grupo de **Backend** dentro del equipo de tecnología, formado por **30 excelentes profesionales** que se dividen en back, front, ingeniería de datos e infraestructura. El grupo de Backend está compuesto ahora mismo por más de una decena de camaradas del metal que se encargan de desarrollar las APIs, los servicios, y todo lo que se mueve por detrás de su bonito interfaz para que "salgan los datos". No solo bien, sino muy rápido.
 
 Para ello buscan:
 
@@ -68,9 +68,9 @@ Trabajarás mano a mano con todo el equipo de **Tech** y **Producto**. Hay una m
 *  ⭐ **[Joan Fisbein](https://www.linkedin.com/in/joan-fisbein/)** : un camarada del metal de cabo a rabo. Después de una gran experiencia como analista y de serlo todo en Fon, ha recalado en Clarity para hacer MAGIA de la buena. 
 *  ⭐ **[Jerónimo López](https://www.linkedin.com/in/jerolba/)** : también conocido como Jerolba, un espartano del código como pocos. Es clave en la [TarugoConf](https://www.tarugoconf.com/) desde los tiempos de Otogami y una referencia en la comunidad de JAVA. Dice la leyenda que su mejor software es la "jerocleta". 
 
-El equipo está compuesto por 70 personas en total, repartidos en perfiles de Frontend, Backend, Infraestructura, Producto, _Data Science_ y _Research_. Todos ellos con ganas de cambiar el mundo.
+El equipo está compuesto por 90 personas en total, repartidos en perfiles de Frontend, Backend, Infraestructura, Producto, _Data Science_ y _Research_. Todos ellos con ganas de cambiar el mundo.
 
-Para finales de este 2019 se prevé que en Clarity haya unas 80 personas, y crecerá mucho más a lo largo de 2020, por lo que la perspectiva de crecimiento y el plan de carrera de quien entre ahora son brutales.
+Para finales de este 2020 se prevé llegar a ser 150 personas, en un ambiente totalmente internacional
 
 ![Equipo Clarity Oferta JAVA](https://github.com/getmanfred/offers/blob/master/images/clarity-team.jpg "image_tooltip")
 
@@ -88,7 +88,7 @@ Se encuentran en la planta 6 de Eloy Gonzalo 27, en pleno Barrio de **Chamberí*
 
 Encontrarás **café e infusiones gratis**, **fruta fresca** dos días a la semana, **desayuno gratis los lunes, yoga los miércoles y barra libre de cerveza los jueves**. Además, hacen **desayunos grupales** y, si quieres, podrás comer en la cocina con tus compañeros. 
 
-Y por si no fuera suficiente, puedes ir a jugar al **ping-pong** a la tercera planta, o al **futbolín** en la segunda. Si te apetece, claro.
+Y por si no fuera suficiente, puedes ir a jugar al **ping-pong** a la tercera planta, o al **futbolín** en vuestra propia planta. Si te apetece, claro.
 
 ## Qué piden
 
@@ -117,6 +117,7 @@ Partiendo de la base de un entorno participativo y de compañerismo, una oficina
 *   Retribución flexible
 *   Opción de teletrabajo, aunque después de ver el buen rollo de la oficina en pleno barrio de Chamberí, no querrás quedarte en casa
 *   Desayunar todos los días juntos, la fruta, las galletas y el café corren de su cuenta
+*   Seguro Medico privado (Sanitas)
 
 ## ¿Cómo aplico?
 
