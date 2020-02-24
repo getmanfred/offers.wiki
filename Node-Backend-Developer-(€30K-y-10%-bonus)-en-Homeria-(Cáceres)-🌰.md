@@ -83,7 +83,6 @@ Buscan gente apasionada, inspiradora y competente, compañeros que sean creativo
 *   Conocimiento sistemas de bases de datos relacionales y no relacionales.
 *   Git. Uso de pull request/merge request. Uso de Rebase.
 *   Entiendes la importancia del testing e2e, unitario, funcional, automatización de fases de testing…
-*   Has trabajado en proyectos con integración continua (Jenkins. Ansible. Nginx, Apache)
 
 Y ganarás muchos puntos si tienes:
 
@@ -93,7 +92,7 @@ Y ganarás muchos puntos si tienes:
 *   Has trabajado con Jira y/o Confluence
 *   Tienes experiencia trabajando con metodologías ágiles
 *   Eres un apasionado del testing e2e, unitario, funcional, automatización de fases de testing…
-*   Te desvives por la automatización y los retos de integración continua (Jenkins. Ansible. Nginx, Apache)
+*   Te desvives por la automatización y los retos de integración continua (Jenkins, Ansible, Nginx, Apache)
 *   Ingeniería técnica o superior en Informática o similar – Conocimientos de Python
 *   Conocimientos de Angular, Typescript, RXJS
 *   Conocimientos en Java Spring Boot
