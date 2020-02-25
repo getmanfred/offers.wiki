@@ -9,9 +9,9 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 Serás el **máximo responsable del diseño e implementación de los sistemas que contienen la lógica de negocio de una fintech**. Por un lado, integrando todos los _partners_ financieros, y por otro, exponiendo las APIs requeridas para ser consumidas por las _apps_. Todo de un modo seguro y escalable.
 
-Aunque pasarás la mayor parte del tiempo entre pizarras blancas e IntelliJ, también tendrás alguna reunión que otra con otros equipos fuera de tecnología, como _Producto_, _Negocio_ u _Operaciones_, para entender bien la problemática general a resolver por las diferentes áreas de la empresa.
+Aunque pasarás la mayor parte del tiempo entre pizarras blancas e _IntelliJ_, también tendrás alguna reunión que otra con otros equipos fuera de tecnología, como _Producto_, _Negocio_ u _Operaciones_, para entender bien la problemática general a resolver por las diferentes áreas de la empresa.
 
-También serás el **responsable de estructurar y organizar el equipo de backend** (4 personas contigo - por ahora), ayudando a mejorar los _best practices_, pensando en la mejor manera de resolver los retos de Ninety Nine de una manera eficiente, y ayudando activamente al resto del equipo a crecer tanto personal como profesionalmente.
+También serás el **responsable de estructurar y organizar el equipo de backend** (4 personas contigo - **por ahora**), ayudando a mejorar los _best practices_, pensando en la mejor manera de resolver los retos de Ninety Nine de una manera eficiente, y ayudando activamente al resto del equipo a crecer tanto personal como profesionalmente.
 
 Reportarás directamente a [Miguel (CTO)](https://www.linkedin.com/in/mifajardo/), además de coordinar los _sprint planning_ con el resto de equipos de ingeniería, facilitando aquellas necesidades que se planteen.
 
