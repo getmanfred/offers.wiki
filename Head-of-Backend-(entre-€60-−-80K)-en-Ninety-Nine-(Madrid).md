@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de [Ninety Nine](https://www.ninetynine.com/) un proceso de selección para encontrar a su head of backend, una persona que liderará el backend del producto que están desarrollando.
+Estamos gestionando en exclusiva para nuestros amigos de [Ninety Nine](https://www.ninetynine.com/) un proceso de selección para encontrar a una persona que liderará el backend del producto que están desarrollando.
 
 En 2018 crearon un simulador para que TODO el mundo pueda iniciarse en bolsa con riesgo 0, sin pérdidas ni ganancias económicas. Con esta app de inversión virtual encontraron una forma de acercar el funcionamiento de la bolsa a ese 99% de las personas que nunca ha invertido en bolsa. El interés que demostraron decenas de miles de usuarios les animó a dar el salto y comenzaron ese mismo año a trabajar en una aplicación de inversión real (cuya puesta en producción ahora está en fase final) que permite **operar en bolsa a cualquier persona con las comisiones más bajas del mercado**, con cualquier importe y de manera sencilla e intuitiva.
 
@@ -64,7 +64,7 @@ Su oficina en Madrid está situada al lado de Plaza Castilla, justo donde comien
 
 Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
-Buscan a alquien con experiencia liderando equipos o proyectos de bastante complejidad, que hayan requerido la implementación de arquitecturas _serverless_, y que luego hayan tenido una carga “interesante” (del rango de cientos de peticiones por segundo) de tráfico, datos y usuarios (dicho esto, esta posición es sobre todo “hands on”, **pasarás la mayoría de tu tiempo escribiendo código y otras tareas puramente técnicas**).
+Buscan a alquien con experiencia liderando equipos o proyectos de bastante complejidad, a ser posible que hayan requerido la implementación de arquitecturas _serverless_, y que luego hayan tenido una carga “interesante” (por ejemplo del rango de cientos de peticiones por segundo) de tráfico, datos y usuarios (dicho esto, esta posición es sobre todo “hands on”, **pasarás la mayoría de tu tiempo escribiendo código y otras tareas puramente técnicas**).
 
 Que también haya trabajando con AWS o GCP, definiendo infraestructura como código, y utilizando los servicios en la nube más comunes, como _S3_, _lambdas_, _RDS_, ...
 
