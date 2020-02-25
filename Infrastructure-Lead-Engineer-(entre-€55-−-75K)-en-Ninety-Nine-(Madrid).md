@@ -28,7 +28,7 @@ Conocerás a todos los trabajadores de la empresa, lo que hace cada departamento
 Habrás ayudado a completar el entorno de producción según lo que necesitan las _apps_, y habrás montado una capa de monitorización de sistemas que darán visibilidad, entre otras cosas, a cómo los sistemas de testeo y producción se están comportando. En definitiva, **habrás ayudado a lanzar una app fintech al mercado** ¡ahí es nada!
 
 
-![Ninety Nine team success GIF](https://github.com/getmanfred/offers/blob/master/images/99_team_victory_2.gif)
+![Ninety Nine team success GIF](https://github.com/getmanfred/offers/blob/master/images/99_team_victory-2.gif)
 
 
 
