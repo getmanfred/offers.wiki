@@ -85,7 +85,7 @@ Por último, están buscando a alguien con buenas dotes de comunicación y organ
 
 ## Qué ofrecen
 
-*   Salario bruto anual de €65-75K según habilidades y experiencia
+*   Salario bruto anual de €55-75K según habilidades y experiencia
 *   La idea es trabajar en la oficina, pero habrá flexibilidad de trabajar en remoto si se necesita
 *   Presupuesto para conferencias y libros
 *   Cosillas para picar en la oficina
