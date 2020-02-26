@@ -152,7 +152,7 @@ Y como _nice-to-have_:
 
 ## Qué ofrecen
 
-*   **$160-200.000** en función de la experiencia del candidato 
+*   **$140-160.000** en función de la experiencia del candidato 
 *   Oportunidad de trabajar en proyectos tecnológicos punteros
 *   Clientes multinacionales
 *   Crecimiento profesional en un excelente clima laboral
