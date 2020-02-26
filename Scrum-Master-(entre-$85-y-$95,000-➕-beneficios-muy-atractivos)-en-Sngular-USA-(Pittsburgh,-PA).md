@@ -41,8 +41,6 @@ Cuando empieces a trabajar, se definirán tus responsabilidades y objetivos y, t
  
 ## Con quién lo harás
 
-**En Pittsburgh**
-
 ![Sngular-Jacobo Navas](https://github.com/getmanfred/offers/blob/master/images/Sngular_Jacobo_Navas.png)
 
 
