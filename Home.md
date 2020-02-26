@@ -64,7 +64,7 @@
 * [Técnico de Soporte ➖ Sysadmin para Aracnosoft en Bergondo (Entre 18k y 22k)](https://github.com/getmanfred/offers/wiki/Técnico-de-Soporte-➖-Sysadmin-para-Aracnosoft-en-Bergondo-(Entre-18k-y-22k))
 # QA
 # DevOps, SRE, SysAd
-* [Senior DevOps Engineer (entre $160 y $200,000   beneficios muy atractivos) en Sngular USA (Santa Clara, California 🏄🏼‍♀️)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$160-y-$200,000---beneficios-muy-atractivos)-en-Sngular-USA-(Santa-Clara,-California-%F0%9F%8F%84%F0%9F%8F%BC%E2%80%8D%E2%99%80%EF%B8%8F))
+* [Senior DevOps Engineer (entre $140.000 y $160,000 + beneficios muy atractivos) en Sngular USA (Santa Clara, California 🏄🏼‍♀️)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$140-y-$160,000---beneficios-muy-atractivos)-en-Sngular-USA-(Santa-Clara,-California-%F0%9F%8F%84%F0%9F%8F%BC%E2%80%8D%E2%99%80%EF%B8%8F))
 * [Senior DevOps ➖ SysAdmin (entre €45 y 55K + Equity) para Clarity.ai en Madrid / Remote-Friendly](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-(entre-%E2%82%AC45-y-50K-%E2%9E%95-Equity)-para-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-friendly)
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
 * [Linux SysAdmin (entre 25 y 35.000€) para Stackscale (Elda, Alicante)](https://github.com/getmanfred/offers/wiki/Linux-SysAdmin-(entre-25-y-35.000%E2%82%AC)-para-Stackscale-(Elda,-Alicante))
