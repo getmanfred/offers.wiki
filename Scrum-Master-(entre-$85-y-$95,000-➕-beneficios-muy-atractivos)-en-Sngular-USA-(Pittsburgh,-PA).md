@@ -41,14 +41,16 @@ Cuando empieces a trabajar, se definirán tus responsabilidades y objetivos y, t
  
 ## Con quién lo harás
 
-![Daniel González](https://github.com/getmanfred/offers/blob/master/images/Sngular%20daniel_gonzalez.png)
+**En Pittsburgh**
 
-En Pittsburgh, trabajarás con [Daniel González](https://sngular.com/who-we-are/daniel-gonzalez/), Regional Manager. A Daniel le gusta la fotografía, el universo Marvel, desarrollar en Java y enfrentarse a nuevos retos. Es originario de Asturias y se graduó en ingeniería informática de la Universidad Pontificia de Salamanca.
+![Sngular-Jacobo Navas](https://github.com/getmanfred/offers/blob/master/images/Sngular_Jacobo_Navas.png)
 
-Es el responsable de las relaciones con los clientes clave y la creciente presencia en la región. Se unió a la compañía en 2007 como desarrollador Java, y después pasó a ser responsable de desarrollo móvil.
 
-Cuando Sngular abrió una oficina en la Ciudad de México, **lideró el primer proyecto de banca en línea para un banco global**. Luego se mudó a los EE.UU donde lideró importantes proyectos de transformación digital.
+En Pittsburgh, trabajarás con **[Jacobo Navas](https://www.sngular.com/es/quienes-somos/jacobo-navas/)**. Es originario de Sevilla. Se graduó allí en Ingeniería Informática para luego embarcarse en un MBA en la EOI de Madrid.
 
+Es el responsable de las relaciones con los clientes clave y de la creciente presencia en la región. Jacobo  a lo largo de sus más de 15 años en la industria tecnológica ha trabajado en diferentes roles, y con empresas de diferentes países como Dinamarca, China, Perú y Brasil.
+
+Es una persona inquieta que detecta las posibilidades desde lejos y ha sido fundamental en el salto de Sngular hacia Asia y el Pacífico.
 
 ## Dónde lo harás
 
