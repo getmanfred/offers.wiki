@@ -95,7 +95,7 @@ Para el pleno al 15:
 
 ## Qué ofrecen
 
-*   **Salario bruto de entre €35-50K** anuales según experiencia
+*   **Salario bruto a partir de €35K** anuales según experiencia
 *   Oportunidad de trabajar en un **equipo top a nivel internacional, además de divertido** ¿quién juega al pádel en el trabajo?
 *   **Tickets restaurante o su equivalente en un seguro médico**
 *   22 días de vacaciones + los días libres que necesites sin problema
