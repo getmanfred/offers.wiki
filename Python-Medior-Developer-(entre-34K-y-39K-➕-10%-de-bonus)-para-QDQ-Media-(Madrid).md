@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO. QDQ Media ya tiene su nuevo Developer :)
+
+***
 
 Estamos echando una mano a nuestros amigos de [QDQ media](https://www.qdqmedia.com/) agencia de producto digital súper potente a nivel técnico, al nuevo miembro de su equipo de desarrollo back. Un Medior Python Developer que idealmente haya tocado Django y que quiera seguir aprendiendo a un ritmo brutal.
 
