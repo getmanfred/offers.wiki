@@ -154,6 +154,7 @@
 * FINALIZADO [Medior JavaScript Full Stack Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)](https://github.com/getmanfred/offers/wiki/Medior-JavaScript-Full-Stack-Developer-(entre-34-y-39.000%E2%82%AC)-para-QDQ-Media-(Carabanchel,-Madrid))
 * FINALIZADO [PHP y JS Developer (35,000€ ➕ variable negociable) en Menéame (Santiago o Madrid o Remoto)](https://github.com/getmanfred/offers/wiki/PHP-y-JS-Developer-(35,000%E2%82%AC-%E2%9E%95-variable-negociable)-en-Men%C3%A9ame-(Santiago-o-Madrid-o-Remoto))
 * FINALIZADO [Software Engineer (range €30K and 40.000€) in Comalatech (Bilbao)](https://github.com/getmanfred/offers/wiki/Software-Engineer-(range-%E2%82%AC30K-and-40.000%E2%82%AC)-in-Comalatech-(Bilbao))
+* FINALIZADO [Javascript Tech Lead ➖ CTO para ThePowerMBA €65K ➕ Perks en Madrid con remoto EditNew Page](https://github.com/getmanfred/offers/wiki/Javascript-Tech-Lead-➖-CTO-para-ThePowerMBA-€65K-➕-Perks-en-Madrid-con-remoto)
 
 ## Data
 * FINALIZADO [Lead Data Engineer (entre 60 y 65.000€) en Clarity.ai (Madrid)](https://github.com/getmanfred/offers/wiki/Lead-Data-Engineer-(entre-60-y-65.000%E2%82%AC)-en-Clarity.ai-(Madrid))
