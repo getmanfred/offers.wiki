@@ -1,3 +1,5 @@
+> PROCESO CERRADO
+
 En Manfred creemos que **todo el mundo merece un trabajo que le guste** y nuestra misión es ayudarles a conseguirlo.
 
 Queremos construir una plataforma que nos permita lograrlo con la mayor eficiencia y transparencia posible, pero en vez de ponernos a construirla desde el primer día hemos decidido ir por “el camino más difícil": aprender qué es lo que necesitan personas y empresas, proporcionando servicios, sin financiación externa y buscando rentabilidad desde el primer día. Nuestro propio camino.
