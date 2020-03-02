@@ -1,3 +1,6 @@
+> PROCESO CERRADO
+
+
 En Manfred estamos especializados en proyectos molones en A Coruña y nos faltaba trabajar con uno lleno de conocidos y amigos. Estamos ayudando a [Ipglobal](https://www.ipglobal.es/) a sumar a un/a Arquitecto/a de Software para reforzar el equipo técnico de uno de sus mayores productos tecnológicos. 
 
 Productos propios, servicios e impulso de empresas tecnológicas. Esas son las tres grandes patas de un grupo tecnológico “con sentidiño”. Con un equipo de 52 personas, ya son una referencia en el ecosistema coruñés y gallego y siguen creciendo año a año. 
