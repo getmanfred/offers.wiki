@@ -78,7 +78,7 @@ Trabajarás también con el resto del equipo: Carlos, Elena, Mari Carmen, Alba y
 
 ## Cuándo lo harás
 
-En ExtraMile la confianza en las personas es lo primero. Compartir el espacio es importante, sobre todo al principio hasta que te integres, **pero son muy flexibles para ajustar horarios o lugar de trabajo según las necesidades. **
+En ExtraMile la confianza en las personas es lo primero. Compartir el espacio es importante, sobre todo al principio hasta que te integres, **pero son muy flexibles para ajustar horarios o lugar de trabajo según las necesidades**.
 
 Trabajan bajo una filosofía de compromiso en la que la premisa es que todo el mundo está dando el 100% en todo momento.
 
