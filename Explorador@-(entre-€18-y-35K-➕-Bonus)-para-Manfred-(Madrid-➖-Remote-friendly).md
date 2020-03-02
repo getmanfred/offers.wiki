@@ -1,4 +1,4 @@
-> PROCESO CERRADO
+> PROCESO CERRADO PARA NUEVAS CANDIDATURAS
 
 En Manfred creemos que **todo el mundo merece un trabajo que le guste** y nuestra misión es ayudarles a conseguirlo.
 
