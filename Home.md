@@ -53,7 +53,7 @@
 
 # Marketing
 # C Level
-* [CTO para Extramile Cloud en Madrid (55 a 65K ➕ Perks)](https://github.com/getmanfred/offers/wiki/CTO-para-Extramile-Cloud-en-Madrid-(45-a-55K-➕-Perks))
+* [CTO para Extramile Cloud en Madrid (€55 a 65K ➕ Perks)](https://github.com/getmanfred/offers/wiki/CTO-para-Extramile-Cloud-en-Madrid-(€55-a-65K-➕-Perks))
 * [VP de Tecnología para Galp España y Portugal (Entre €70 y 85K) Igeneris](https://github.com/getmanfred/offers/wiki/VP-de-Tecnolog%C3%ADa-para-Galp-España-y-Portugal-(Entre-€70-y-85K)-Igeneris)
 # Advocate
 # Support
