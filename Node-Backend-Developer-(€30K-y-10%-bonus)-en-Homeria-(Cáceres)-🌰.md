@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Homeria ya tiene a su nuevo Node Backend Developer :)
+
+***
+
 ## Introducción
 
 Casualidades de la vida, ya conocía a Homeria de antes, y no soy de Cáceres :) Porque esta empresa surgió como **una spin-off del grupo de investigación [Quercus](https://quercusseg.unex.es/)**, con los que colaborábamos cuando estaba en el grupo de investigación [Onekin](http://onekin.org/).
