@@ -41,21 +41,21 @@ Además de haber conocido a todos, tanto los que trabajan allí diariamente, com
 
 Te habrán torturado con varias presentaciones e innumerables anécdotas para que te sientas uno más. Ya te habrán presentado a sus referentes en Google Cloud, colegas de otros partners y habrás participado en más de una reunión con clientes para captar el enfoque y entender las necesidades. 
 
-Habrás asistido a algún que otro Meetup, que nunca faltan. Te habrán liado con alguna cosa pequeñita para que vayas experimentando BigQuery. En tu cabeza estarás concibiendo el área técnica y esbozando un portfolio de servicios. Mientras estudias, estudias, estudias, Google Cloud no acaba nunca
+Habrás asistido a algún que otro Meetup, que nunca faltan. Te habrán liado con alguna cosa pequeñita para que vayas experimentando BigQuery. En tu cabeza estarás concibiendo el área técnica y esbozando un portfolio de servicios. Mientras estudias, estudias, estudias... Google Cloud no acaba nunca.
 
 
 ### En 3 meses...
 
-Después de tanto estudio e**starás cerca de obtener una Professional Certification** y de que te regalen una de esas chaquetas molonas. Dependiendo del calendario, o habrás ido o estará cerca alguno de los eventos clave: Google Next, Cloud Summit. Si hubo coincidencia, a lo mejor habrás asistido a algún curso de Cloud. Ya habrás aterrizado más de una idea para su presupuestación. Habrás logrado alguna demo para mostrarle a los clientes la potencia de nuestros productos y servicios y Marketing te habrá liado para que escribas algo en la newsletter. 
+Después de tanto estudio **estarás cerca de obtener una Professional Certification** y de que te regalen una de esas chaquetas molonas. Dependiendo del calendario, o habrás ido o estará cerca alguno de los eventos clave: Google Next, Cloud Summit. Si hubo coincidencia, a lo mejor habrás asistido a algún curso de Cloud. Ya habrás aterrizado más de una idea para su presupuestación. Habrás logrado alguna demo para mostrarle a los clientes la potencia de sus productos y servicios y marketing te habrá liado para que escribas algo en la newsletter. 
 
 Probablemente ya habrás trabajado en algún proyecto, incluso con otro partner de Google Cloud. 
 
-Y ya habrás lanzado el portfolio inicial de servicios y habrás realizado tu primera contratación. Estarás planificando el roadmap del área técnica.Y con muchas ideas que concretar.
+Y ya habrás lanzado el portfolio inicial de servicios y habrás realizado tu primera contratación. Estarás planificando el roadmap del área técnica y con muchas ideas que concretar.
 
 
 ### En 6 meses...
 
-Estarás orgulloso de tu **Certificación profesional de Google Cloud** y estarás impulsando que tu primera incorporación se certifique también. Estarás preparando alguna presentación para algún Meetup o evento donde mostrar lo que somos capaces de hacer. Te habrás sentado a planificar los siguientes seis meses, que serán aún más vertiginosos.
+Estarás orgulloso de tu **Certificación profesional de Google Cloud** y estarás impulsando que tu primera incorporación se certifique también. Estarás preparando alguna presentación para algún Meetup o evento donde mostrar lo que sois capaces de hacer. Te habrás sentado a planificar los siguientes seis meses, que serán aún más vertiginosos.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Hache2i_run.gif)
 
@@ -92,11 +92,9 @@ La oficina está en un coworking en Méndez Álvaro, pegado a la M30 y al parque
 
 Pues...un todo terreno. Para sus clientes son “Google” y llegan las peticiones más insólitas (e interesantes). Si bien no es necesario dominar todo, sí necesitan tener una “cultura general” técnica que les permita conversar con los clientes de lo humano y lo divino, entender qué necesitan y ser capaces de ofrecerles una solución, bien porque la tienen, o bien porque se apoyan en la red de partners de Google Cloud. En la búsqueda de valor se crean alianzas con compañías que proveen imágenes satelitales, desarrollos GIS complejos, datos geolocalizables de los tipos más variados y la curiosidad es el motor.
 
-Pensamos en que tienes unos cinco años de experiencia en **desarrollo de aplicaciones en la nube**, te gusta trabajar con Google Cloud, tienes una visión integral del desarrollo de una aplicación, **has trabajado con lenguajes como Python, PHP, Javascript, Java, frameworks como Angular**, las bases de datos ya no tienen misterios para ti ...y hablas inglés, por supuesto. ¿Tienes experiencia en aplicaciones y tratamiento de datos geoespaciales? Sería genial.
+Piensan en que tienes unos cinco años de experiencia en **desarrollo de aplicaciones en la nube**, te gusta trabajar con Google Cloud, tienes una visión integral del desarrollo de una aplicación, **has trabajado con lenguajes como Python, PHP, Javascript, Java, frameworks como Angular**, las bases de datos ya no tienen misterios para ti ...y hablas inglés, por supuesto. ¿Tienes experiencia en aplicaciones y tratamiento de datos geoespaciales? Sería genial.
 
 Y si además tienes alguna/s de estas experiencias, no eres humano:
-
-
 
 *   Conocimiento de metodologías ágiles de desarrollo
 *   Has implementado metodologías de testing en tus desarrollos
@@ -104,8 +102,6 @@ Y si además tienes alguna/s de estas experiencias, no eres humano:
 *   Conocimiento y experiencia en Big Data/ML
 
 Y eres una persona:
-
-
 
 *   Autónoma, con iniciativa y tolerancia a la incertidumbre
 *   Experta en resolver problemas
@@ -116,9 +112,9 @@ Y eres una persona:
 
 ## Qué ofrecen
 
-*   Salario de entrada entre €55 y 65K fijo + variable/participación en beneficios. Plan de incremento salarial en función de evolución de la empresa. Stock options a partir del tercer año.
+*   Salario de entrada entre €55 y 65K fijo + variable/participación en beneficios. Plan de incremento salarial en función de evolución de la empresa. Stock options a partir del tercer año
 *   Contrato indefinido
-*   Plan de formación intenso en tecnologías de Google Cloud (culminando en certificaciones profesionales).
+*   Plan de formación intenso en tecnologías de Google Cloud (culminando en certificaciones profesionales)
 *   Oficina en Madrid (Zona Méndez Álvaro)
 *   Flexibilidad horaria
 *   Trabajo remoto previsto
@@ -127,4 +123,4 @@ Y eres una persona:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de ExtraMile ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de ExtraMile ¡Graciñas!
