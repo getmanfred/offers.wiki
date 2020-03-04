@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. urbanData Analytics ya tiene a su Head of Data Engineering :)
+
+***
+
 Estamos buscando a un game-changer para nuestros amigos de [urbanData Analytics](http://www.urbandataanalytics.com/): un **Head of Data Engineering**
 
 UrbanData Analytics es una empresa establecida en Madrid que **vive por y para los datos**. Para ellos _Big Data_ & _Machine Learning_ no son palabras de moda, sino su día a día: **visualizaciones de datos, _sets & insights_, análisis e interpretación de gráficos**, desarrollos de productos a partir de datos… pero mejor que te lo cuenten ellos en [esta charla](https://www.youtube.com/watch?v=jEub0bKgjlk) ;)
