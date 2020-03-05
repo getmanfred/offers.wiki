@@ -1,3 +1,5 @@
+> PROCESO FINALIZADO CON ÉXITO. Clarity ya tiene su DevOps - SysAdmin :)
+
 Estamos gestionando en exclusiva para nuestros amigos de [Clarity.ai](https://clarity.ai/) un proceso de selección para encontrar un/a SENIOR SYSTEMS ENGINEER: alguien con experiencia con la filosofía de trabajo DevOps y las metodologías SRE.
 
 Clarity.ai es una empresa constituida en USA, pero con el 90% del equipo radicado en España. Su objetivo es hacer que el impacto social se tenga en cuenta en los mercados financieros. Defienden que **el capitalismo** **está roto** y ¿se os ocurre una mejor forma de arreglarlo que con datos y tecnología? Pues los valientes camaradas de Clarity quieren corregir sus deficiencias a través de la tecnología (y no, no son de Bilbao).
