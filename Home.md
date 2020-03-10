@@ -115,7 +115,6 @@
 * FINALIZADO [JAVA Senior Developer (entre 35 y 45.000€) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/JAVA-Senior-Developer-(entre-35-y-45.000%E2%82%AC)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
 * FINALIZADO [PHP Developer en Gijón (30.000€)](https://github.com/getmanfred/offers/wiki/PHP-Developer-en-Gij%C3%B3n-(30.000%E2%82%AC))
 * FINALIZADO [PHP Developer (desde 30.000€) para Techpump (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(desde-30.000%E2%82%AC)-para-Techpump-(REMOTE-FULL-TIME))
-* FINALIZADO [PHP Backend Developer (de 35 a 45.000€) para CBI Consulting (San Sebastián de los Reyes, Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Backend-Developer-(de-35-a-45.000%E2%82%AC)-para-CBI-Consulting-(San-Sebasti%C3%A1n-de-los-Reyes,-Madrid))
 * FINALIZADO [Senior Backend Engineer (range from €40 to 45K) in Caravelo (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(range-%E2%82%AC40-and-45K)-in-Caravelo-(Barcelona))
 * FINALIZADO [Project Lead Java para AD Parts en Girona (Hasta 42K ➕ Variable)](https://github.com/getmanfred/offers/wiki/Project-Lead-Java-para-AD-Parts-en-Girona-(Hasta-42K-➕-Variable))
 * FINALIZADO [Principal Software Engineer (entre 50 y 80.000€ ➕ Perks ➕ Equity) para Geoblink en Madrid](https://github.com/getmanfred/offers/wiki/Principal-Software-Engineer-(entre-50-y-80.000%E2%82%AC-%E2%9E%95-Perks-%E2%9E%95-Equity)-para-Geoblink-en-Madrid)
@@ -188,7 +187,6 @@
 
 ## DevOps, SRE, SysAd
 * FINALIZADO [Responsable de Cloud con superpoderes DevOps (entre 70 y 80.000€ ➕ perks) en Fonetic (Madrid)](https://github.com/getmanfred/offers/wiki/Responsable-de-Cloud-con-superpoderes-DevOps-(entre-70-y-80.000%E2%82%AC-%E2%9E%95-perks)-en-Fonetic-(Madrid))
-* FINALIZADO [Responsable de Sistemas (entre 60 y 70.000€ brutos anuales ➕ bonus) para CBI (San Sebastian de los Reyes, Madrid)](https://github.com/getmanfred/offers/wiki/Responsable-de-Sistemas-(entre-60-y-70.000%E2%82%AC-brutos-anuales-%E2%9E%95-bonus)-para-CBI-(San-Sebastian-de-los-Reyes,-Madrid))
 * FINALIZADO [Senior DevOps ➖ SysAdmin para Clarity.ai en Madrid (Entre 40 y 45K)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-para-Clarity.ai-en-Madrid-(Entre-40-y-45K))
 * FINALIZADO [Linux SysAdmin (entre 35 y 45.000€) para STR Sistemas (Madrid 🏠 Remote friendly)](https://github.com/getmanfred/offers/wiki/Linux-SysAdmin-(entre-35-y-45.000%E2%82%AC)-para-STR-Sistemas-(Madrid-%F0%9F%8F%A0--Remote-friendly))
 * FINALIZADO [SysAdmin (entre €30 y 35K) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/SysAdmin-(entre-%E2%82%AC30-y-35K)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
