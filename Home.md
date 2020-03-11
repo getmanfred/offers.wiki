@@ -184,6 +184,7 @@
 
 ## QA
 * FINALIZADO [Quality Assurance Engineer (entre 30 y 40.000€) en Oneclick (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-Engineer-(entre-30-y-40.000%E2%82%AC)-en-Oneclick-(REMOTE-FULL-TIME))
+* FINALIZADO [Quality Assurance Engineer (entre 25 y 32.000€) en Oneclick (REMOTE FULL TIME 🗺️)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-Engineer-(entre-25-y-32.000%E2%82%AC)-en-Oneclick-(REMOTE-FULL-TIME-%F0%9F%97%BA%EF%B8%8F))
 
 ## DevOps, SRE, SysAd
 * FINALIZADO [Responsable de Cloud con superpoderes DevOps (entre 70 y 80.000€ ➕ perks) en Fonetic (Madrid)](https://github.com/getmanfred/offers/wiki/Responsable-de-Cloud-con-superpoderes-DevOps-(entre-70-y-80.000%E2%82%AC-%E2%9E%95-perks)-en-Fonetic-(Madrid))
