@@ -72,6 +72,7 @@ En Playtomic disfrutan de horario flexible y además están abiertos a trabajar 
 ## Dónde lo harás
 
 Las oficinas de Playtomic están cerca del Santiago Bernabéu (Paseo de la Castellana 93), aunque para jugar con tus compañeros recorrerás diferentes clubs por la ciudad :)
+Y si vives fuera de Madrid, y eres el/la candidata ideal, podrás **trabajar en remoto**.
 
 ![Playtomic office](/getmanfred/offers/blob/master/images/Playtomic_office.jpeg "Playtomic office")
 
@@ -99,7 +100,7 @@ Para el pleno al 15:
 *   **Tickets restaurante o su equivalente en un seguro médico**
 *   22 días de vacaciones + los días libres que necesites sin problema
 *   **Jornada intensiva los meses de verano** 🌠
-*   Flexibilidad horaria con un día a la semana en remoto si lo deseas
+*   Flexibilidad horaria
 *   El mejor hardware para llevar a cabo tu trabajo (pídeles lo que necesites)
 *   Todos los años organizamos varios all-hands donde nos pasamos un día entero jugando al pádel, tenis, en la piscina o tomando cañas
 *   Café, fruta a tu disposición en la oficina
