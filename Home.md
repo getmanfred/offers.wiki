@@ -50,7 +50,7 @@
 # Marketing
 # C Level
 * [CTO para Extramile Cloud en Madrid (€55 a 65K ➕ Perks)](https://github.com/getmanfred/offers/wiki/CTO-para-Extramile-Cloud-en-Madrid-(€55-a-65K-➕-Perks))
-* [VP de Tecnología para Galp España y Portugal (Entre €70 y 85K) Igeneris](https://github.com/getmanfred/offers/wiki/VP-de-Tecnolog%C3%ADa-para-Galp-España-y-Portugal-(Entre-€70-y-85K)-Igeneris)
+
 # Advocate
 # Support
 * [Técnico de Soporte ➖ Sysadmin para Aracnosoft en Bergondo (Entre 18k y 22k)](https://github.com/getmanfred/offers/wiki/Técnico-de-Soporte-➖-Sysadmin-para-Aracnosoft-en-Bergondo-(Entre-18k-y-22k))
@@ -175,6 +175,7 @@
 * FINALIZADO [CTO (entre 40 y 60.000€) con trabajo en remoto para Palco4 (Las Rozas, Madrid)](https://github.com/getmanfred/offers/wiki/CTO-(entre-40-y-60.000%E2%82%AC)-con-trabajo-en-remoto-para-Palco4-(Las-Rozas,-Madrid))
 * FINALIZADO [COO (entre 65 y 80.000€) para Erasmusu (Murcia)](https://github.com/getmanfred/offers/wiki/COO-(entre-65-y-85.000%E2%82%AC)-para-Erasmusu-(Murcia))
 * FINALIZADO [CTO ➖ Cofounder técnico con PHP y JS para Beam en Barcelona (Hasta 50k ➕ Equity)](https://github.com/getmanfred/offers/wiki/CTO-➖-Cofounder-técnico-con-PHP-y-JS-para-Beam-en-Barcelona-(Hasta-50k-➕-Equity))
+* FINALIZADO [VP de Tecnología para Galp España y Portugal (Entre €70 y 85K) Igeneris](https://github.com/getmanfred/offers/wiki/VP-de-Tecnolog%C3%ADa-para-Galp-España-y-Portugal-(Entre-€70-y-85K)-Igeneris)
 
 ## Advocate
 * FINALIZADO [Developer Advocate (entre 45 y 60.000€ ➕ mogollón de beneficios sociales) en Fluendo (Remoto o Barcelona)](https://github.com/getmanfred/offers/wiki/Developer-Advocate-(entre-45-y-60.000%E2%82%AC-%E2%9E%95-mogoll%C3%B3n-de-beneficios-sociales)-en-Fluendo-(Remoto-o-Barcelona))
