@@ -1,3 +1,6 @@
+PROCESO CERRADO :)
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de **Addentra** un proceso de selección para encontrar a UN/A NUEVO/A JEDI: **un/a nuevo/a engineer manager** que se quiera enfrentar junto a ellos a los retos que tienen en su _roadmap_.
 
 ¿Por qué decimos esto? ADDENTRA nace para el desarrollo de proyectos en el sector sanitario. Fueron **los primeros en dar soluciones Cloud para la gestión de clínicas** dentales con [Gestiona by Klinikare](https://www.gestiondeclinica.es/) que da servicio a más de **600 clínicas** en toda españa ¡WOW! solucionando todas las necesidades como la firma digital, app, wiki, citas online...
