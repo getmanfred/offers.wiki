@@ -1,4 +1,5 @@
-PROCESO CERRADO :)
+> PROCESO FINALIZADO :)
+
 ***
 
 Estamos gestionando en exclusiva para nuestros amigos de **Addentra** un proceso de selección para encontrar a UN/A NUEVO/A JEDI: **un/a nuevo/a engineer manager** que se quiera enfrentar junto a ellos a los retos que tienen en su _roadmap_.
