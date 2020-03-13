@@ -1,3 +1,5 @@
+PROCESO FINALIZADO - ¡¡GALP YA TIENE SU VP DE TECNOLOGÍA!!
+
 Estamos gestionando en exclusiva para nuestros amigos de [Igeneris](https://www.igeneris.com/businessDesign) un proceso de selección para encontrar UN UNICORNIO: un VP de Tecnología para seguir haciendo crecer el proyecto que están llevando a cabo para Galp.
 
 **La cuestión es como sigue:**
