@@ -1,4 +1,4 @@
-
+**[PROCESO FINALIZADO] - Corporalabs ya tiene a su iOS Developer.**
 
 Estamos gestionando en exclusiva para nuestros amigos de [Corporalabs](http://www.corporalabs.com) un proceso de selección para encontrar una pieza clave en el crecimiento de la compañía: un/a iOS Developer que quiera crecer junto a la compañía.
 
