@@ -1,3 +1,5 @@
+**[PROCESO FINALIZADO] - Corporalabs ya tiene a su backender PHP.**
+
 Estamos gestionando en exclusiva para nuestros amigos de [Corporalabs](http://www.corporalabs.com) un proceso de selección para encontrar una pieza clave en el crecimiento de la compañía: un/a PHP / JS Senior Developer con experiencia con Symfony  que quiera crecer y hacer crecer nuevos proyectos desde el inicio.
 
 Corpora está especializada en la creación de soluciones para el sector retail y deben de hacerlo muy bien porque tienen clientes de primer nivel como PEPE JEANS, BIMBA Y LOLA, HACKETT LONDON y un largo etcétera.
