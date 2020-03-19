@@ -2,7 +2,7 @@ Estamos gestionando en exclusiva para nuestros amigos de [ThePowerMBA](https://t
 
 **Ellos trabajan con NodeJs**, si tú también lo haces, mejor que mejor. **¿Y si no? Si has trabajado con otro lenguaje y quieres aprender Node**, no te preocupes, te van a enseñar todo lo que saben, no tardarás en ponerte al día.
 
-Además, también buscamos a alguien para el Front. (Enlace)
+[Además, ¡¡también buscan un React o Angular para el Front!!](https://github.com/getmanfred/offers/wiki/Mid-Frontender-React-entre-€30-y-33K-para-ThepowerMBA-en-Madrid-con-Remoto)
 
 ThePowerMBA ha empezado el 2020 con un ambicioso plan de expansión internacional con el que pretende terminar el año teniendo presencia en 20 países y tú eres la pieza que les falta.
 
