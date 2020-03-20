@@ -91,9 +91,10 @@ Buscan un enamorado de JavaScript y de las buenas prácticas 🥰
 * Salario **hasta 30K** bruto anual
 * 2 días de Teletrabajo al mes
 * Jornada hasta las 14 jueves y viernes. ¡El fin de semana empieza temprano!
+* Acceso a Formación. ¡No podia ser de otra manera! 🤓
 
 
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Este proceso lo lleva Gorka, así que si tienes cualquier duda escríbele a gorka at getmanfred dot com. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend en LaRazon-Product Hackers ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend en La Razón-Product Hackers ¡Graciñas!
