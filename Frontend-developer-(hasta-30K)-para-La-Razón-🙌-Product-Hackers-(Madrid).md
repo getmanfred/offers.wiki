@@ -6,7 +6,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-Trabajaras en las Oficinas de la Razón pero siempre arropado por tus compañeros de Product Hackers, ¡todos remais en el mismo proyecto y la comunicación fluirá en todo momento!
+Trabajarás en las Oficinas de la Razón pero siempre arropado por tus compañeros de Product Hackers, ¡todos remáis en el mismo proyecto y la comunicación fluirá en todo momento!
 
 Hace años que los medios de comunicación digitales implantaron el **CMS del Washington post**, Arc y trabajarás sobre él para adaptarlo a las necesidades de La Razón. Estarás en el origen de la noticia con tus lineas de código 📰
 
@@ -91,7 +91,7 @@ Buscan un enamorado de JavaScript y de las buenas prácticas 🥰
 * Salario **hasta 30K** bruto anual
 * 2 días de Teletrabajo al mes
 * Jornada hasta las 14 jueves y viernes. ¡El fin de semana empieza temprano!
-* Acceso a Formación. ¡No podia ser de otra manera! 🤓
+* Acceso a Formación. ¡No podía ser de otra manera! 🤓
 
 
 ## ¿Cómo aplico?
