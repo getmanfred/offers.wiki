@@ -1,8 +1,6 @@
-
-
 ¿Cuántas veces has visto una empresa a la que le está yendo muy bien has pensado: **¡cómo me gustaría haber estado desde el principio!** Pues esta es tu oportunidad: participar en el despegue de una empresa con diez años de trayectoria y espíritu de startup.  
 
-![](https://github.com/getmanfred/offers/blob/master/images/hache2i%20rocket.gif)
+![Rocket Extramile](https://github.com/getmanfred/offers/blob/master/images/hache2i%20rocket.gif)
 
 En [Extramile](https://extramilecloud.com) quieren ser uno de los referentes en la aplicación de las tecnologías geoespaciales de Google Cloud para mejorar las experiencias de usuario y las capacidades analíticas para una mejor comprensión del entorno.
 
@@ -10,7 +8,7 @@ En [Extramile](https://extramilecloud.com) quieren ser uno de los referentes en 
 
 Son un equipo pequeño con mucha energía, construyendo un proyecto innovador alejado de la cultura y las jerarquías propias de las organizaciones tradicionales. quieren ser una “plataforma de crecimiento”  que permita que todos - miembros del equipo, clientes y colaboradores- crezcan profesional y económicamente gracias a la constante innovación y formación. Se identifican con el concepto ‘’Extra mile’: una forma de hacer las cosas que significa superar las expectativas de quienes les rodean: clientes, colaboradores, compañeros, en un ambiente de respeto, confianza, innovación y “fair play” para contribuir a una sociedad mejor.
 
-Además de Google Maps y Cloud Platform trabajan con G Suite. La compañía genera sus propios recursos y van a cerrar este año **por encima de € 1,5M de facturación.**
+Además de Google Maps y Cloud Platform trabajan con G Suite. La compañía genera sus propios recursos y van a cerrar este año **por encima de €2,5M de facturación.**
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Hache2i_Mapas.gif)
 
@@ -41,7 +39,7 @@ Además de haber conocido a todos, tanto los que trabajan allí diariamente, com
 
 Te habrán torturado con varias presentaciones e innumerables anécdotas para que te sientas uno más. Ya te habrán presentado a sus referentes en Google Cloud, colegas de otros partners y habrás participado en más de una reunión con clientes para captar el enfoque y entender las necesidades. 
 
-Habrás asistido a algún que otro Meetup, que nunca faltan. Te habrán liado con alguna cosa pequeñita para que vayas experimentando BigQuery. En tu cabeza estarás concibiendo el área técnica y esbozando un portfolio de servicios. Mientras estudias, estudias, estudias... Google Cloud no acaba nunca.
+Habrás asistido a algún que otro Meetup, que nunca faltan. Te habrán liado con alguna cosa pequeñita para que vayas experimentando **BigQuery**. En tu cabeza estarás concibiendo el área técnica y esbozando un portfolio de servicios. Mientras estudias, estudias, estudias... Google Cloud no acaba nunca.
 
 
 ### En 3 meses...
@@ -92,11 +90,12 @@ La oficina está en un coworking en Méndez Álvaro, pegado a la M30 y al parque
 
 Pues...un todo terreno. Para sus clientes son “Google” y llegan las peticiones más insólitas (e interesantes). Si bien no es necesario dominar todo, sí necesitan tener una “cultura general” técnica que les permita conversar con los clientes de lo humano y lo divino, entender qué necesitan y ser capaces de ofrecerles una solución, bien porque la tienen, o bien porque se apoyan en la red de partners de Google Cloud. En la búsqueda de valor se crean alianzas con compañías que proveen imágenes satelitales, desarrollos GIS complejos, datos geolocalizables de los tipos más variados y la curiosidad es el motor.
 
-Piensan en que tienes unos cinco años de experiencia en **desarrollo de aplicaciones en la nube**, te gusta trabajar con Google Cloud, tienes una visión integral del desarrollo de una aplicación, **has trabajado con lenguajes como Python, PHP, Javascript, Java, frameworks como Angular**, las bases de datos ya no tienen misterios para ti ...y hablas inglés, por supuesto. ¿Tienes experiencia en aplicaciones y tratamiento de datos geoespaciales? Sería genial.
+Piensan en que tienes unos cinco años de experiencia en **desarrollo de aplicaciones en la nube**, te gusta trabajar con Google Cloud, tienes una visión integral del desarrollo de una aplicación, **has trabajado con lenguajes como Python, R, PHP, Javascript, Java, frameworks como Angular**, las bases de datos ya no tienen misterios para ti ...y hablas inglés, por supuesto. ¿Tienes experiencia en aplicaciones y tratamiento de datos geoespaciales? Sería genial.
 
 Y si además tienes alguna/s de estas experiencias, no eres humano:
 
 *   Conocimiento de metodologías ágiles de desarrollo
+*   BigQuery
 *   Has implementado metodologías de testing en tus desarrollos
 *   Has desarrollado aplicaciones móviles, usando APIs
 *   Conocimiento y experiencia en Big Data/ML
