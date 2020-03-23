@@ -90,6 +90,8 @@ La oficina está en un coworking en Méndez Álvaro, pegado a la M30 y al parque
 
 Pues...un todo terreno. Para sus clientes son “Google” y llegan las peticiones más insólitas (e interesantes). Si bien no es necesario dominar todo, sí necesitan tener una “cultura general” técnica que les permita conversar con los clientes de lo humano y lo divino, entender qué necesitan y ser capaces de ofrecerles una solución, bien porque la tienen, o bien porque se apoyan en la red de partners de Google Cloud. En la búsqueda de valor se crean alianzas con compañías que proveen imágenes satelitales, desarrollos GIS complejos, datos geolocalizables de los tipos más variados y la curiosidad es el motor.
 
+Si tienes experiencia con productos **Big Data de Google (BigQuery)** irás por el _fast track_ a hablar con Alfonso :)
+
 Piensan en que tienes unos cinco años de experiencia en **desarrollo de aplicaciones en la nube**, te gusta trabajar con Google Cloud, tienes una visión integral del desarrollo de una aplicación, **has trabajado con lenguajes como Python, R, PHP, Javascript, Java, frameworks como Angular**, las bases de datos ya no tienen misterios para ti ...y hablas inglés, por supuesto. ¿Tienes experiencia en aplicaciones y tratamiento de datos geoespaciales? Sería genial.
 
 Y si además tienes alguna/s de estas experiencias, no eres humano:
