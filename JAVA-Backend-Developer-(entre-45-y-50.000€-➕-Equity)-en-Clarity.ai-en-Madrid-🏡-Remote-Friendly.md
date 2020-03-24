@@ -117,7 +117,7 @@ Partiendo de la base de un entorno participativo y de compañerismo, una oficina
 *   Retribución flexible
 *   Opción de teletrabajo, aunque después de ver el buen rollo de la oficina en pleno barrio de Chamberí, no querrás quedarte en casa
 *   Desayunar todos los días juntos, la fruta, las galletas y el café corren de su cuenta
-*   Seguro Medico privado (Sanitas)
+*   Seguro Médico privado (Sanitas)
 
 ## ¿Cómo aplico?
 
