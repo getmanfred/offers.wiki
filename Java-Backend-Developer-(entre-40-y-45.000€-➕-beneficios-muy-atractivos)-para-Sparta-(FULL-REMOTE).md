@@ -18,7 +18,8 @@ En resumen, Sparta pretende ser uno de los líderes de la transformación digita
 
 Nosotros os acompañaremos durante todo el proceso. Os mantendremos informados sobre las diferentes entrevistas y os ayudaremos a TRIUNFAR en todas ellas.
 
-![Sparta Logo PNG](https://github.com/getmanfred/offers/blob/master/images/sparta_logo.png)
+<div style="text-align:center"><img src="https://github.com/getmanfred/offers/blob/master/images/sparta_logo_2.png" /></div>
+
 
 
 ## Qué harás
@@ -82,7 +83,7 @@ No obstante, tendrás un presupuesto para que puedas trabajar desde un co-workin
 
 Y por si fuera poco, tienen intención de reunirse físicamente cada 3 meses en algún lugar, para que no sea todo virtual.
 
-![Sparta Remote Work GIF](https://github.com/getmanfred/offers/blob/master/images/sparta_remote_work.gif)
+<div style="text-align:center"><img src="https://github.com/getmanfred/offers/blob/master/images/sparta_remote_work.gif" /></div>
 
 
 ## Qué piden
