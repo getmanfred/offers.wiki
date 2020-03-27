@@ -100,9 +100,11 @@ No te creas que van a ser oficinas al uso, vienen de una casa adaptada para ser 
 
 Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿Cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
-Para esta posición, principalmente necesitan que **te desenvuelvas muy bien en la parte backend del desarrollo.** Que lo hayas hecho con Node.js es lo ideal, pero no imprescindible. **En ThePowerMBA quieren continuar en la linea de los desarrollos limpios, escalables y mantenibles. **
+Para esta posición, principalmente necesitan que **tengas tiros pegados trabajando en el Back.** Que lo hayas hecho con Node.js es lo ideal, pero no imprescindible. **En ThePowerMBA quieren continuar en la linea de los desarrollos limpios, escalables y mantenibles.**
 
-Dan mucha importancia a que hayas trabajado en la parte del back empleando buenas prácticas, TDD y código limpio, **si lo has hecho en Java, Python o .NET, estarán encantados de añadir Node a tu mochila.**
+Dan mucha importancia a que hayas trabajado en la parte del back empleando buenas prácticas, TDD y código limpio, **si lo has hecho en cualquier otra tecnología como Java, PHP, .NEt... estarán encantados de añadir Node a tu mochila.**
+
+En torno a un **año de experiencia como Backend** developer sería una buena referencia pero a lo que más importancia dan es al hecho de que **te hayas movido por tu cuenta**, tengas un **repositorio activo en Github** y seas un culo inquieto.
 
 El Stack completo que utilizan es el siguiente:
 
