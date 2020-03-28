@@ -1,4 +1,6 @@
+PROCESO FINALIZADO 
 
+***
 
 Estamos gestionando en exclusiva para nuestros amigos de **[PcComponentes](https://www.pccomponentes.com/quienes-somos)** la búsqueda de un **Scrum Master con vistas a la Alhambra**.
 
