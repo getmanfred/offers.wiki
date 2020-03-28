@@ -66,7 +66,7 @@
 
 # Scrum Master
 * [Scrum Master (entre $85 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(entre-$85-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
-* [Scrum Master (hasta 35K) para PcComponentes (Granada)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(hasta-35K)-para-PcComponentes-(Granada))
+
 
 # Team Lead / Engineer Manager
 * [Engineer Manager (hasta €60K + hasta €15K) en Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Engineer-manager-(hasta-60K-y-hasta-15K-de-variable)-para-Addentra-(Guadalajara))
@@ -197,6 +197,10 @@
 * FINALIZADO [SysAdmin (entre €30 y 35K) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/SysAdmin-(entre-%E2%82%AC30-y-35K)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
 * FINALIZADO [Senior DevOps ➖ SysAdmin (entre €45 y 55K + Equity) para Clarity.ai en Madrid / Remote-Friendly](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-(entre-%E2%82%AC45-y-50K-%E2%9E%95-Equity)-para-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-friendly)
 * FINALIZADO [Lead of Infrastructure (entre €55 y 75K) para Ninety Nine (Madrid)](https://github.com/getmanfred/offers/wiki/Lead-of-Infrastructure-(entre-€55-%E2%88%92-75K)-en-Ninety-Nine-(Madrid))
+
+## Scrum Master
+
+* FINALIZADO [Scrum Master (hasta 35K) para PcComponentes (Granada)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(hasta-35K)-para-PcComponentes-(Granada))
 
 ## Team Lead / Engineer Manager
 * FINALIZADO [Engineer Manager (€65 − 75K) en Packlink 📦 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineer-Manager-(%E2%82%AC65-%E2%88%92-75K)-en-Packlink-%F0%9F%93%A6-(Madrid))
