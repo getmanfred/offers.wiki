@@ -2,19 +2,17 @@ Nuestros amigos de [Sparta](https://spartacommodities.com) nos han pedido que le
 
 Su empeño está en automatizar, optimizar y aumentar la productividad de los traders de materias primas. Su aventura comienza en 2019 cuando **Felipe** (CEO) y **Miles** (COO) deciden dejar el mundo del trading, con más de 35 años de trading de petróleo a sus espaldas, se dieron cuenta de que la ola de digitalización y nuevas tecnologías aún no había llegado al mercado del trading de materias primas. Con la colaboración de **Luis** (CTO) se lanzaron a la piscina y decidieron montar **Sparta**.
 
-Como ha pasado con muchas otras industrias lo primero es resolver un problema, y con el tiempo se pasa a automatizar y digitalizar tareas. Cuando uno se imagina el mundo del trading, uno piensa en múltiples pantallas con todo tipo de gráficos y tecnología punta… pero la realidad es muy distinta. La gestión de datos se hace con hojas de cálculo tradicionales (excel), la información es intercambiada mediante correos electrónicos, con pdf o texto sin formato, no existiendo ningún tipo de automatización de procesos, … 
+Como ha pasado con muchas otras industrias lo primero es resolver un problema, y con el tiempo se pasa a automatizar y digitalizar tareas. Cuando uno se imagina el mundo del trading, uno piensa en múltiples pantallas con todo tipo de gráficos y tecnología punta… pero la realidad es muy distinta. La gestión de datos se hace con hojas de cálculo tradicionales (excel), la información es intercambiada mediante correos electrónicos, con pdf o texto sin formato, no existiendo ningún tipo de automatización de procesos…
+
+ <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/office_boss.gif?raw=true" /></p>
 
 Para ser un buen trader hay que saber tomar decisiones y para ello los traders tienen que tener toda la información relevante en sus manos para poder capturar oportunidades de mercado y  ser más rápido que la competencia.
 
 Y ahí es donde **Sparta** aporta el valor diferencial, agregando sólo la información más relevante, procesando esa información y permitiendo en el cloud que los traders se comuniquen con sus equipos de forma rápida y eficaz. De paso, permiten a las empresas de trading crear sus propias bases de datos con la información más relevante para poder aprender de experiencias pasadas. Sin olvidarse de permitirles trabajar en remoto, algo impensable hoy en dia.
 
-Y esto es solo el principio. En el pipeline tienen varios productos que quieren desarrollar, y aunque todo está por explorar en este mercado, mantienen bien el foco: **primero un producto y luego los demás** (_Commoditytech_ es un poco como la _fintech_ hace 10 años).
+Y esto es solo el principio. En el pipeline tienen varios productos que quieren desarrollar, y aunque todo está por explorar en este mercado, mantienen bien el foco: **primero un producto y luego los demás** (_commoditytech_ es un poco como la _fintech_ hace 10 años).
 
-A estas alturas, ya han contrastado un prototipo de lo que quieren construir con veinte potenciales clientes (para resolver sus _painpoints_ y necesidades), **recibiendo un feedback inmejorable** , por lo que tienen garantías de éxito.
-
-No contentos con esto, **ya han garantizado el capital inicial para la fase Seed**.
-
-En resumen, Sparta pretende ser uno de los líderes de la transformación digital de un mercado de 70 mil millones de USD ([según la consultora BCG](https://www.bcg.com/en-ch/publications/2017/commodity-trading-risk-management-energy-environment-capturing-commodity-trading-billion-prize.aspx)).
+A estas alturas, ya han contrastado un prototipo de lo que quieren construir con veinte potenciales clientes (para resolver sus _painpoints_ y necesidades), **recibiendo un feedback inmejorable**, por lo que tienen garantías de éxito. No contentos con esto, **ya han garantizado el capital inicial para la fase Seed** para intentar convertirse en uno de los líderes de la transformación digital de un mercado de 70 mil millones de dólares ([según la consultora BCG](https://www.bcg.com/en-ch/publications/2017/commodity-trading-risk-management-energy-environment-capturing-commodity-trading-billion-prize.aspx)).
 
 Nosotros os acompañaremos durante todo el proceso. Os mantendremos informados sobre las diferentes entrevistas y os ayudaremos a TRIUNFAR en todas ellas.
 
