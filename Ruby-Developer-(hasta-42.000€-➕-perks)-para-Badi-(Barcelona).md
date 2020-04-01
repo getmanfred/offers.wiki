@@ -1,4 +1,6 @@
-[PROCESO FINALIZADO] ¡Badi ya tiene a su Ruby Developer!
+> [PROCESO FINALIZADO] ¡Badi ya tiene a su Ruby Developer!
+
+***
 
 Estamos ayudando a nuestros amigos de [Badi](https://badi.com/es/) a hacer crecer su equipo técnico para seguir escalando un producto con todo para ser un estándar a nivel internacional. Buscan a un **Ruby Developer** que entre a trabajar con lo mejor de lo mejor a nivel técnico para seguir mejorando una idea cada vez más pulida. 
 
