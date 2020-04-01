@@ -1,5 +1,6 @@
-**[PROCESO FINALIZADO] Los chicos de ThePowerMBA ya tienen su Tech Lead - CTO.**
+> PROCESO FINALIZADO Los chicos de ThePowerMBA ya tienen su Tech Lead - CTO.**
 
+---
 
 Estamos gestionando en exclusiva para nuestros amigos de [ThePowerMBA](https://thepowermba.com) un proceso de selección para encontrar UN UNICORNIO: un CTO para seguir haciendo crecer un proyecto que está actualizando tecnológicamente la formación online en España y próximamente en el resto del mundo.
 
