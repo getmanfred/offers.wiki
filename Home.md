@@ -91,6 +91,7 @@
 
 ## Backend
 
+* FINALIZADO [Ruby Developer (hasta 42.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(hasta-42.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * FINALIZADO [Junior Backend Developer (hasta €25K) para EasyDevel (Mallorca) 🌊](https://github.com/getmanfred/offers/wiki/Junior-Backend-Developer-(hasta-%E2%82%AC25K)-para-EasyDevel-(Mallorca)-%F0%9F%8C%8A)
 * FINALIZADO [Senior Backend Developer (hasta 50K) para Holaluz 💡💚 en Barcelona](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(hasta-50K)-para-Holaluz-%F0%9F%92%A1%F0%9F%92%9A-en-Barcelona)
 * FINALIZADO [NodeJS Senior Developer (entre 40 y 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/NodeJS-Senior-Developer-(entre-40-y-50K)-para-Addentra-(Guadalajara))
