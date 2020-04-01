@@ -1,4 +1,4 @@
-> PROCESO FINALIZADO Los chicos de ThePowerMBA ya tienen su Tech Lead - CTO.**
+> PROCESO FINALIZADO Los chicos de ThePowerMBA ya tienen su Tech Lead - CTO.
 
 ---
 
