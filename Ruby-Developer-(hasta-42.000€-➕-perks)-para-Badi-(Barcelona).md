@@ -1,4 +1,4 @@
-> [PROCESO FINALIZADO] ¡Badi ya tiene a su Ruby Developer!
+> PROCESO FINALIZADO ¡Badi ya tiene a su Ruby Developer!
 
 ***
 
