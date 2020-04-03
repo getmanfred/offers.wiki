@@ -1,3 +1,7 @@
+PROCESO FINALIZADO
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [Product Hackers](https://producthackers.com/es/) un proceso de selección para encontrar a SU **Clark Kent**: un **Frontend developer para trabajar en La Razón**
 
 En Product Hackers son como ellos mismos dicen **__Exploradores y científicos__ para hacer crecer los proyectos digitales con su magia** y conseguir que obtengan resultados positivos de una forma rápida pero a la vez estructurada.
