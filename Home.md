@@ -28,7 +28,6 @@
 
 * [Mid Frontender React entre €30 y 33K para ThepowerMBA en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Mid-Frontender-React-entre-€30-y-33K-para-ThepowerMBA-en-Madrid-con-Remoto)
 * [Medior Frontend Developer para Product Hackers 🚀 (hasta 30K) en Madrid (Remote friendly)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-para-Product-Hackers-%F0%9F%9A%80-(hasta-30K)-en-Madrid-(Remote-friendly))
-* [Frontend developer (hasta 30K) para La Razón 🙌 Product Hackers (Madrid)](https://github.com/getmanfred/offers/wiki/Frontend-developer-(hasta-30K)-para-La-Raz%C3%B3n-%F0%9F%99%8C-Product-Hackers-(Madrid))
 * [Senior Frontend Developer (entre €45 y 50K ➕ Equity) en Clarity.ai en Madrid 🏡 Remote Friendly](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-%E2%82%AC45-y-50K-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 * [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
@@ -135,12 +134,13 @@
 
 * FINALIZADO [Medior Frontend Developer (entre €30K y 40K) para UrbanData Analytics (Madrid centro ➖ REMOTE)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-(entre-%E2%82%AC30K-y-40K)-para-UrbanData-Analytics-(Madrid-centro-%E2%9E%96-REMOTE))
 * FINALIZADO [Medior Front End Developer (entre 30 y 36.000€) en OpenExO (Granada)](https://github.com/getmanfred/offers/wiki/Medior-Front-End-Developer-(entre-30-y-36.000%E2%82%AC)-en-OpenExO-(Granada))
+* FINALIZADO [Frontend developer (hasta 30K) para La Razón 🙌 Product Hackers (Madrid)](https://github.com/getmanfred/offers/wiki/Frontend-developer-(hasta-30K)-para-La-Raz%C3%B3n-%F0%9F%99%8C-Product-Hackers-(Madrid))
 * FINALIZADO [Medior Vue Developer (hasta €40.000K ➕ perks) para nc43|tech (Madrid)](https://github.com/getmanfred/offers/wiki/Medior-Vue-Developer-(hasta-40.000%E2%82%AC-%E2%9E%95-perks)-para-nc43%7Ctech-(Madrid))
 * FINALIZADO [Senior Angular Frontend (30 a 35K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Senior-Angular-Frontend-(30-a-35K)-para-Addentra-(Guadalajara))
 * FINALIZADO [Senior Frontend Developer (entre €35K y 45.000€) para urbanData Analytics (Madrid centro ➖ REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-%E2%82%AC35K-y-45.000%E2%82%AC)-para-urbanData-Analytics-(Madrid-centro-%E2%9E%96-REMOTE))
 * FINALIZADO [Senior Frontend Developer ❤️ Pixel perfect (entre €35K y 45.000€) para urbanData Analytics (Madrid centro ➖ REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-%E2%9D%A4%EF%B8%8F-Pixel-perfect-(entre-%E2%82%AC35K-y-45.000%E2%82%AC)-para-urbanData-Analytics-(Madrid-centro-%E2%9E%96-REMOTE))
 * FINALIZADO [Senior Vue Developer (hasta €50.000K ➕ perks) para nc43|tech (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Vue-Developer-(hasta-50.000%E2%82%AC-%E2%9E%95-perks)-para-nc43%7Ctech-(Madrid))
-* [Medior Frontend Angular Developer para QDQMedia (34k a 39k ➕ Variable ➕ Beneficios)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Angular-Developer-para-QDQMedia-(34k-a--39k--%E2%9E%95-Variable-%E2%9E%95--Beneficios))
+* FINALIZADO [Medior Frontend Angular Developer para QDQMedia (34k a 39k ➕ Variable ➕ Beneficios)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Angular-Developer-para-QDQMedia-(34k-a--39k--%E2%9E%95-Variable-%E2%9E%95--Beneficios))
 * FINALIZADO [Frontend Developer con JavaScript (35.000€) para Racetick (Barcelona o Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-con-JavaScript-(35.000%E2%82%AC)-para-Racetick-(Barcelona-o-Full-Remote))
 * FINALIZADO [Frontend Developer (entre €38K y 50.000€) en SeQura (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC38K-y-50.000%E2%82%AC)-en-SeQura-(REMOTE-FULL-TIME))
 * FINALIZADO [Senior Frontend (entre 45.000€ y 50.000€) en Clarity.ai (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-(entre-45.000%E2%82%AC-y-50.000%E2%82%AC)-en-Clarity.ai-(Madrid))
