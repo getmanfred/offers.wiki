@@ -10,7 +10,7 @@ En un año, **Passporter se ha colocado varias veces en el top 1 de descargas en
 
 **Más de 600.000 experiencias replicables registradas, 2500 destinos y 2000 embajadores en Europa, América y Australia.**
 
-Están en un momento muy dulce, **tienen un proyectazo, un producto que funciona y además tienen dinero**. Creemos que es el momento perfecto para entrar en Passporter.
+Están en un momento muy dulce, **tienen un proyectazo, un producto que funciona y además tienen dinero**. Creemos que es el momento perfecto para entrar en Passporter y además podrás hacerlo **DESDE CUALQUIER LUGAR DEL GLOBO.**
 
 Como siempre, si te interesa desde Manfred te ayudamos a atravesar las distintas fases del proceso de selección con éxito y te mantendremos siempre actualizado sobre la situación del mismo y el estado de tu candidatura.
 
@@ -63,7 +63,9 @@ Hablando de herramientas, en Passporter creen que lo mínimo que hay que proporc
 
 ## Dónde lo harás
 
-Estarás en Valencia. Playa y Mar desde la ventana de la ofi.
+Apoyan el trabajo remoto y podrás hacerlo 100% desde cualquier parte.
+
+Si decides trabajar en la ofi, estarás en Valencia. Playa y Mar desde la ventana de la ofi.
 Las oficinas se encuentran en el Edificio Innsomnia en la Marina Real de Valencia.
 Puedes venir en moto, bici, coche o patinete. El parking es gratis y garantizado en la puerta del edificio.
 
@@ -87,14 +89,13 @@ Además podrás teletrabajar puntualmente si es necesario por algún motivo.
 Alguien resolutivo tanto en desarrollo como en la parte de infraestructura de desarrollo
 
 
-*   Experiencia mínimo de 3 - 4 años en el desarrollo de aplicaciones para iOS.
-*   Amplios conocimientos en el desarrollo en Swift
-*   Aplicar buenas prácticas de programación
-*   Clean Code, SOLID...).
+*   Experiencia en torno a 3 años en el **desarrollo de aplicaciones para iOS.**
+*   Amplios conocimientos en el desarrollo en **Swift**
+*   Aplicar **buenas prácticas de programación** (Clean Code, SOLID...).
 *   Experiencia en creación de interfaces de usuario para iPhone.
-*   Experiencia en el integración y uso de APIs REST.
-*   Experiencia en gestión de subida de apps a Apple Store.
-*   Conocimientos de trabajo en Scrum / Agile
+*   Has utilizado e integrado **APIs REST**.
+*   Por supuesto, ya has gestionado **subidas de apps a Apple Store.**
+*   Estás acostumbrado a trabajar con **metodologías ágiles**, ellos usan SCRUM
 
 Nice to have:
 
@@ -107,13 +108,14 @@ Nice to have:
 
 
 ## Qué ofrece Passporter App
+Porque suponemos que tú también tienes una lista de los Reyes Magos :)
 
 
-*   Una banda salarial muy competitiva, **entre €35 - 37K en función de la experiencia** y las herramientas que ya traigas en la mochila.
-*   Contrato indefinido desde el primer momento.
-*   Descuentos en seguros médicos, aunque esperamos que nunca tengas que usar este beneficio :|
-*   22 días de vacaciones y Trabajo en remoto los días 24 y 31 de diciembre.
-*   Jornada de 9.00h a 18.00h con entrada flexible. Y salida, por supuesto.
+*   Salario **entre €35 - 37K en función de la experiencia** y las herramientas que ya traigas en la mochila.
+*   Por supuesto, contrato indefinido desde el primer momento.
+*   **Trabajo 100% Remoto.**
+*   Descuentos en **seguros médicos**, aunque esperamos que nunca tengas que usar este beneficio :|
+*   Horario flexible y autogestión de tu tiempo de trabajo.
 *   Equipo personal de alta gama con ordenador, monitor y teclado. 
 *   Salas de reunión y relax, terraza con vistas al mar a un paso de la playa.
 *   Café, leche, galletas… tontunadas, pero siempre hace ilusión que te sorprendan con golosinas nuevas :)
