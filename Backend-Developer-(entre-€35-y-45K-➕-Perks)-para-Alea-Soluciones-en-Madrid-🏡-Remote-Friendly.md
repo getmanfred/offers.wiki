@@ -9,7 +9,7 @@ Si te interesa el puesto, [Yago](mailto:yago@getmanfred.com) se encargará de ac
 
 ## Qué harás
 
-Sumarte a un equipo que va como un tiro y al que le faltan manos. **Trabajarás con principalmente con Python** y junto a la empresa elegirás el mejor lugar para ti, tanto si es producto puro como una variante mixta. En Alea Soluciones tienen dos líneas de negocio principales:
+Sumarte a un equipo que va como un tiro y al que le faltan manos. **Trabajarás con principalmente con Python** y junto a la empresa elegirás el mejor lugar para ti, tanto si es producto puro como una variante mixta. Pero sobre todo lo harás con buenas prácticas, algo innegociable en el día a día del equipo. En cualquier caso, en Alea Soluciones tienen dos líneas de negocio principales:
 
 
 ### Productos
@@ -30,6 +30,8 @@ En ambas líneas de negocio necesitan manos y buscan que nadie esté anclado en 
 ### En 1 mes…
 
 Ya conocerás a todos los miembros del equipo y seguramente habrás tomado algo con ellos. Te habrán hecho entrega del _Welcome Pack_, que te servirá de guía para las primeras semanas, tanto desde un punto de vista técnico (configuración del entorno de desarrollo, repositorios...) como más de gestión (cómo funcionan la solicitud de permisos, horarios...).
+
+Poco a poco te irás acostumbrando a su ritmo de trabajo, dando mucho peso al TDD y al _Extreme Programming_.
 
 
 ### En 3 meses...
@@ -95,14 +97,14 @@ En Alea Soluciones están buscando a un Backend Developer que entienda las neces
 
 Con todo, hemos reunido los requisitos que creemos que son más importantes para el puesto. En cualquier caso, si crees que tienes todo lo necesario para encajar con este puesto peor no cumples algún punto, estaremos encantados de conocerte :D
 
-*   **Sólida experiencia como desarrollador/a de aplicaciones**. No creen en medir la calidad de tu código en años pero sí que buscan a una persona que desarrolle código limpio de manera autónoma.
-*   **Sólida experiencia con Python o un lenguaje interpretado.**
-*   Si además has cacharreado con Go, genial.
+*   Conocimientos teóricos y prácticos de **buenas prácticas** y deseos de adoptarlas.
 *   **Experiencia profesional con Testing Automatizado** (mejor TDD).
+*   **Sólida experiencia como desarrollador/a de aplicaciones**. No creen en medir la calidad de tu código en años pero sí que buscan a una persona que desarrolle código limpio de manera autónoma.
+*   **Sólida experiencia con Python o con cualquier lenguaje interpretado.**
+*   Si además has cacharreado con Go, genial.
 *   Capacidad para adaptarte a distintas áreas del producto
     *   Habrá momento para meter mano a sistemas, redes o ciertos temas de negocio. Te enseñarán siempre que no sepas, pero no quieren que te quedes encajonado en un rol.
 *   Ganas de mejorar en tu día a día y, sobre todo, de hacer las cosas bien.
-*   Conocimientos de **buenas prácticas** y deseos de adoptarlas.
 
 Para que sepas a lo que te vas a enfrentar jornada tras jornada, este es su stack. Recuerda que en Alea no son talibanes de ninguna tecnología, son solo herramientas para resolver problemas:
 
