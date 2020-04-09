@@ -56,7 +56,7 @@ Puedes echar un ojo al equipo en [su web](https://tangelogames.com/team/), pero 
 *   **Isidro Gilabert (CPO)**: Isidro ha trabajando en la industria de los videojuegos durante los últimos 35 años, especializado en gestión de equipos y dirección técnica. Fundó Bit Managers en 1993, un estudio independiente que desarrolló más de 80 juegos para Infogrames, Acclaim, Sunsoft o Ubisoft, entre otros. En 2012, se trasladó a roles de gestión en Social Point, Ubisoft y King, donde participó en éxitos como Dragon City (Social Point), Rabbids y la franquicia Candy Crush (King).
 *   **Oriol Cort (Head of Analytics)**: Oriol está a cargo del equipo de _analytics_ que da soporte a las oficinas de Barcelona y Tel Aviv. Cuando no está trabajando, le gusta disfrutar del baloncesto, los videojuegos, y sobre todo, sus dos hijas 🤟🏻
 
-[![Tangelo Games YouTube](github.com/getmanfred/offers/blob/master/images/tangelo_youtube.png)](https://www.youtube.com/watch?v=4o3E0IXX5nk)
+[![Tangelo Games YouTube](https://github.com/getmanfred/offers/blob/master/images/tangelo_youtube.png)](https://www.youtube.com/watch?v=4o3E0IXX5nk)
 
 ## Cuándo lo harás
 
