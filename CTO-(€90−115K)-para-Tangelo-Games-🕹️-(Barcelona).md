@@ -103,7 +103,7 @@ Para ir a por el 10:
 
 ## Qué ofrecen
 
-*   **Salario bruto anual de €90-115K y posibilidad de stock options**
+*   **Salario bruto anual de €90-115K**
 *   Unas oficinas equipadas con café, grifo de cerveza, ping pong, equipo de boxeo y muchas más cosas 🥊
 *   Horario flexible, podrás diseñarte tu horario
 *   Equipo **multicultural**, gente muy maja, y **talento top**  en todas las áreas de la empresa
