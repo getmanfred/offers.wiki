@@ -44,7 +44,7 @@ En resumen, serás el máximo responsable técnico de la empresa 🦸‍♀️
 
 En Tangelo se organizan en _squads_ y con metodologías ágiles. Los equipos que utilizan _Scrum_ hacen _sprints_ semanales, lo que les permite sacar contenido nuevo TODAS LAS SEMANAS.
 
-Y todo lo que hacen se basa en el roadmap que previamente se han encargado de discutir y definir entre producto, negocio y tecnología,
+Y todo lo que hacen se basa en el roadmap que previamente se han encargado de discutir y definir entre producto, negocio y tecnología.
 
 
 ## Con quién lo harás
