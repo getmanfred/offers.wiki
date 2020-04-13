@@ -1,3 +1,8 @@
+
+> PROCESO FINALIZADO
+
+***
+
 Nuestros amigos de [Reclamador](https://www.reclamador.es) nos han pedido ayuda para encontrar la pieza que falta en su equipo de desarrollo, nada más y nada menos que **¡¡UN CTO!!**, y nosotros creemos que tiene todo el sentido del mundo ayudarles.
 
 Y es que una puntuación de 4’6/5 en [Trustpilot](https://es.trustpilot.com/review/reclamador.es?utm_medium=trustbox&utm_source=Mini) con MÁS DE 3.600 opiniones de usuarios, no se consigue solo.
