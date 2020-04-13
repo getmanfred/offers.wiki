@@ -13,8 +13,6 @@ Todo este crecimiento no habría sido posible si no fuera por su incesante búsq
 
 Si os apetece uniros a su equipo, nosotros os acompañaremos durante todo el proceso para ayudaros a poner en valor vuestras habilidades y experiencia.
 
-![Tangelo Games Art Buraco](https://github.com/getmanfred/offers/blob/master/images/Art%20Buraco_Tangelo%20Games_reduced.jpg)
-
 
 ## Qué harás	
 
