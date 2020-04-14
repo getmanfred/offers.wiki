@@ -115,4 +115,4 @@ Para ir a por el 10:
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Este proceso lo lleva [Gorka](https://www.getmanfred.com/blog/uno-mas-en-el-equipo-gorka), le puedes escribir directamente a gorka arroba getmanfred punto com. Por favor, indica en tu "Dream Job" que aplicas para el puesto de CTO en Tangelo Games ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Este proceso lo lleva [Gorka](https://www.getmanfred.com/blog/uno-mas-en-el-equipo-gorka), le puedes escribir directamente a gorka arroba getmanfred punto com. Por favor, **indica en tu "Dream Job" que aplicas para el puesto de CTO en Tangelo Games** ¡Graciñas!
