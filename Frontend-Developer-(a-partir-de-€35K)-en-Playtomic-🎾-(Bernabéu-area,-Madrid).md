@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO
+
+***
+
 ## Introducción
 
 Volvemos con nuestros amigos de [Playtomic](https://playtomic.io/) (rmmbr [Senior Frontend Developer](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-45-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)), [Senior Product Manager](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)) y [Senior UX Designer](https://github.com/getmanfred/offers/wiki/Senior-UX-UI-Designer-(entre-%E2%82%AC40K-y-50.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))) con dos nuevas ofertas, esta para buscar a **un/a nuevo/a Frontend Developer** y esta otra para buscar a un/a nuevo/a [Senior Frontend Developer](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(a-partir-de-%E2%82%AC45K)-en-Playtomic-%F0%9F%8E%BE-(Bernabe%CC%81u-area,-Madrid)). La única diferencia entre las dos ofertas es la experiencia que tengas.
