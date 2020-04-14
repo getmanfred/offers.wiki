@@ -29,8 +29,6 @@
 * [Senior Frontend Developer (entre €45 y 50K ➕ Equity) en Clarity.ai en Madrid 🏡 Remote Friendly](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-%E2%82%AC45-y-50K-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 * [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
-* [Frontend Developer (a partir de €35) en Playtomic 🎾 (Bernabéu area, Madrid)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(a-partir-de-%E2%82%AC35K)-en-Playtomic-%F0%9F%8E%BE-(Bernabe%CC%81u-area,-Madrid))
-* [Senior Frontend Developer (a partir de €45K) en Playtomic 🎾 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(a-partir-de-%E2%82%AC45K)-en-Playtomic-%F0%9F%8E%BE-(Madrid-o-FULL-REMOTE))
 
 # Full-Stack
 * [JavaScript Developer (Node y React) para Badi en Barcelona ☀️ (entre €35 y 45K)](https://github.com/getmanfred/offers/wiki/JavaScript-Developer-(Node-y-React)-para-Badi-en-Barcelona-%E2%98%80%EF%B8%8F-(entre-%E2%82%AC35-y-45K))
@@ -151,6 +149,9 @@
 * FINALIZADO [React Developer (hasta €55K) para Taxfix (Madrid)](https://github.com/getmanfred/offers/wiki/React-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid))
 * FINALIZADO [Frontend Jr (hasta €28K) para EasyDevel (Mallorca) 🌊](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(hasta-%E2%82%AC28K)-para-EasyDevel-(Mallorca)-%F0%9F%8C%8A)
 * FINALIZADO [Senior Frontend Developer Angular (entre €30 y 37K) para Corunet (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-Angular-(entre-%E2%82%AC30-y-37K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A))
+* FINALIZADO [Frontend Developer (a partir de €35) en Playtomic 🎾 (Bernabéu area, Madrid)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(a-partir-de-%E2%82%AC35K)-en-Playtomic-%F0%9F%8E%BE-(Bernabe%CC%81u-area,-Madrid))
+* FINALIZADO [Senior Frontend Developer (a partir de €45K) en Playtomic 🎾 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(a-partir-de-%E2%82%AC45K)-en-Playtomic-%F0%9F%8E%BE-(Madrid-o-FULL-REMOTE))
+
 
 ## Fullstack
 * FINALIZADO [JavaScript Full Stack Developer (desde 40.000€) para Shapelets (Málaga)](https://github.com/getmanfred/offers/wiki/JavaScript-Full-Stack-Developer-(desde-40.000%E2%82%AC)-para-Shapelets-(M%C3%A1laga))
