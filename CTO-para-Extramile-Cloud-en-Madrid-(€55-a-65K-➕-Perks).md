@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Extramile Cloud ya tiene a su nuevo CTO :)
+
+***
+
 ¿Cuántas veces has visto una empresa a la que le está yendo muy bien has pensado: **¡cómo me gustaría haber estado desde el principio!** Pues esta es tu oportunidad: participar en el despegue de una empresa con diez años de trayectoria y espíritu de startup.  
 
 ![Rocket Extramile](https://github.com/getmanfred/offers/blob/master/images/hache2i%20rocket.gif)
