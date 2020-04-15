@@ -1,4 +1,4 @@
-> PROCESO FINALIZADO CON ÉXITO. Sparta ya tiene su Jaba Backend Developer :)
+> PROCESO FINALIZADO CON ÉXITO. Sparta ya tiene su Java Backend Developer :)
 
 ***
 
