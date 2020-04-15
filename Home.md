@@ -48,7 +48,7 @@
 
 # Marketing
 # C Level
-* [CTO para Extramile Cloud en Madrid (€55 a 65K ➕ Perks)](https://github.com/getmanfred/offers/wiki/CTO-para-Extramile-Cloud-en-Madrid-(€55-a-65K-➕-Perks))
+
 
 # Advocate
 # Support
@@ -184,6 +184,7 @@
 * FINALIZADO [CTO ➖ Cofounder técnico con PHP y JS para Beam en Barcelona (Hasta 50k ➕ Equity)](https://github.com/getmanfred/offers/wiki/CTO-➖-Cofounder-técnico-con-PHP-y-JS-para-Beam-en-Barcelona-(Hasta-50k-➕-Equity))
 * FINALIZADO [VP de Tecnología para Galp España y Portugal (Entre €70 y 85K) Igeneris](https://github.com/getmanfred/offers/wiki/VP-de-Tecnolog%C3%ADa-para-Galp-España-y-Portugal-(Entre-€70-y-85K)-Igeneris)
 * FINALIZADO [CTO (hands on) de Python para Reclamador.es entre €55 y 60K en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/CTO-(hands-on)-de-Python-para-Reclamador.es-entre-€55-y-60K-en-Madrid-con-Remoto)
+* FINALIZADO [CTO para Extramile Cloud en Madrid (€55 a 65K ➕ Perks)](https://github.com/getmanfred/offers/wiki/CTO-para-Extramile-Cloud-en-Madrid-(€55-a-65K-➕-Perks))
 
 ## Advocate
 * FINALIZADO [Developer Advocate (entre 45 y 60.000€ ➕ mogollón de beneficios sociales) en Fluendo (Remoto o Barcelona)](https://github.com/getmanfred/offers/wiki/Developer-Advocate-(entre-45-y-60.000%E2%82%AC-%E2%9E%95-mogoll%C3%B3n-de-beneficios-sociales)-en-Fluendo-(Remoto-o-Barcelona))
