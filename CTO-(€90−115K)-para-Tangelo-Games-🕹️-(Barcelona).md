@@ -9,7 +9,7 @@ La [historia de Tangelo Games](https://tangelolegend.com/) nos hace mirar el pas
 
 Tangelo Games tiene **más de 90 juegos (online, Facebook, iOS, Android)**, la mayoría de tipo _social casino gaming_, pero también están inmersos en el desarrollo de _casual games_ tipo _match-3_, que pronto verán el mercado. Su equipazo está compuesto por alrededor de **70 personas distribuidas en sus oficinas de Barcelona y de Tel Aviv** y, aunque están presentes en todo el mercado internacional, tienen especial presencia en el sur de Europa, Norteamérica y América Latina.
 
-Todo este crecimiento no habría sido posible si no fuera por su incesante búsqueda de talento en tecnología, pero también en marketing, producto o en análisis de datos. Y no sólo lo decimos nosotros, han **recibido premios**  como ‘Best Startup’ en el evento GamesBeat,‘The Most Attractive Startup’ por la revista Wired, y han llegado hasta el 7º puesto en el listado de empresas consideradas como “mejor sitio para trabajar”.
+Todo este crecimiento no habría sido posible si no fuera por su incesante búsqueda de talento en tecnología, pero también en marketing, producto o en análisis de datos. Y no sólo lo decimos nosotros, han **recibido premios**  como ‘Best Startup’ en el evento GamesBeat, ‘The Most Attractive Startup’ por la revista Wired, y han llegado hasta el 7º puesto en el listado de empresas consideradas como “mejor sitio para trabajar”.
 
 Si os apetece uniros a su equipo, nosotros os acompañaremos durante todo el proceso para ayudaros a poner en valor vuestras habilidades y experiencia.
 
@@ -69,22 +69,21 @@ Además, si no quieres desplazarte en coche o transporte público, el edificio c
 
 Desde allí se desarrolla el **principal producto de la compañía, Mundijuegos, y el próximo lanzamiento de su primer juego 100% casual**, que estará listo antes de que finalice el año.
 
-Además del equipo técnico y de producto, también se encuentran allí las áreas de negocio, como adquisición, analítica, soporte y retención; así como el equipo de recursos humanos y de finanzas. 
+Además del equipo técnico y de producto, también se encuentran allí las áreas de negocio, adquisición, analítica, soporte y retención; así como el equipo de recursos humanos y de finanzas. 
 
 ![Tangelo Games Headquarters](https://github.com/getmanfred/offers/blob/master/images/Headquarters_Tangelo%20Games_reduced.jpg)
 
 
 ## Qué piden
 
-
 Tenemos que decir que la lista de deseos no es ningún disparate:
 
 *   **Tiene que gestionar a alto nivel**: que pueda llevar equipos tanto internos como externos y esté al día del "estado del arte" de la tecnología aplicable al área de Tangelo Games. Que pueda marcar el camino por donde ir a nivel tecnológico.
 *   **Debe conservar superpoderes de programación**: no va a programar todos los días y cuando lo haga probablemente sea para programar PoC, pero debe SABER programar.
 *   **Experiencia en la industria de gaming**, aunque no se descartarán candidaturas si no la tienes, pero encajas perfectamente en el resto ;)
-*   **+3 años de experiencia en posiciones de liderazgo** en empresas con servicios/productos con mucho tráfico y retos de escalabilidad
-*   **+3 años de experiencia trabajando con infraestructuras cloud**(AWS, Google Cloud Platform, etc.)
-*   Conocimientos sólidos de la base de **ingeniería de sistemas**(redes, sistemas operativos Linux, BDs, seguridad, etc.).
+*   **+3 años de experiencia en posiciones de liderazgo** en empresas con servicios/productos con mucho tráfico y retos de escalabilidad.
+*   **+3 años de experiencia trabajando con infraestructuras cloud** (AWS, Google Cloud Platform, etc.)
+*   Conocimientos sólidos de la base de **ingeniería de sistemas** (redes, sistemas operativos Linux, BDs, seguridad, etc.).
 *   Experiencia en IaC (Terraform, CloudFormation, etc.).
 *   Buena base de alguna de las tecnologías del stack: Unity, Java, Golang y/o PHP.
 *   Experiencia con motores de juegos.
