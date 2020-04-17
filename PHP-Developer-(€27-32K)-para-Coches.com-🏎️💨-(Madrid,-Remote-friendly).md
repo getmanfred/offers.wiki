@@ -1,6 +1,6 @@
-[Coches.com](https://www.coches.com/) quiere expandir nuevos horizontes, plantear nuevos retos y por ello nos han pedido que les echemos una mano en este proyecto tan molón y desafiante que les espera. Están buscando un desarrollador PHP 🏎️💨 que quiera sumarse a este gran equipo que han formado.
+[Coches.com](https://www.coches.com/) quiere expandir nuevos horizontes, plantear nuevos retos y por ello nos han pedido que les echemos una mano en este proyecto tan molón y desafiante que les espera. Están buscando un **desarrollador PHP** 🏎️💨 que quiera sumarse a este gran equipo que han formado.
 
-Llevan más de 10 años trabajando en este "pequeño" proyecto de coches.com. Realmente su ecosistema tecnológico está formado por más de 20 webapps donde hay de todo. Diversidad a tope :) Hay zonas que no quieren tocar ni con un palo, y hay nuevos proyectos que son tope de gama: utilizando microservicios, CQRS, paso de mensajes asíncronos, proyecciones, ... Vamos, una alegría que da abrir phpstorm y ver lo bonico que les está quedando todo ;)
+**Llevan más de 10 años trabajando en este "pequeño" proyecto** de coches.com. Realmente su ecosistema tecnológico está formado por más de 20 webapps donde hay de todo. Diversidad a tope :) Hay zonas que no quieren tocar ni con un palo, y hay nuevos proyectos que son tope de gama: utilizando microservicios, CQRS, paso de mensajes asíncronos, proyecciones, ... Vamos, una alegría que da abrir phpstorm y ver lo bonico que les está quedando todo ;)
 
 Lo bueno que tienen y que les diferencia de otras empresas es que en coches.com **trabajan en un producto propio y lo hacen evolucionar a medida que quieren y necesitan.**
 
@@ -63,6 +63,9 @@ En algunos de los casos, serás el que “lidere” esa story, y pases una revis
 
 ## Con quién lo harás
 
+Actualmente el equipo técnico está formado por unas **12 personas, y ellos mismos se van a presentar** :)
+
+
 *   [Sanchez](https://www.linkedin.com/in/rsanchezcamara/) (CTO) – Llevo la organización y la planificación en mis venas. Soy un apasionado de las métricas y de tener todo bajo control. Me encanta levantarme muy temprano (5am) salir a correr y luego tomarme el primer café en relax revisando el calendar del día. Y digo café porque me da apuro empezar con el redbull a esas horas … pero no será porque no haga falta. También aprovecho para trastear con Jira, inventarme nuevas priorities, y de vez en cuando romperlo :)
 Me siento privilegiado por llegar a la office y ver el gran equipo que hemos formado en coches.com.
 
@@ -98,46 +101,69 @@ Estoy muy comprometida con la perfección y el detalle, por algo estoy en el lad
 *   [Alex](https://www.linkedin.com/in/alejandro-ortiz-bautista-650ab5114/) (Frontend developer) - Nací pegado a un balón de baloncesto, y más de dos décadas después no me he despegado de ella. Me declaro fan de los festivales en verano, de hacer km por carretera, y de perderme en ciudades que no conozco. Mi pasión por el deporte me hizo convertirme en fisioterapeuta, hasta que descubrí mi verdadera vocación: programar. Desde entonces, la terapia manual se la hago al DOM. Seguir aprendiendo como forma de vida, aunque con este equipo eso es fácil.
 
 
-![Product Hackers team](https://github.com/getmanfred/offers/blob/master/images/Product%20Hckers%20team.jpg)
+![Coches.com team](https://github.com/getmanfred/offers/blob/master/images/Cochescomteam.jpg)
 
 
 ## Cuándo lo harás
 
-Trabajan con horario flexible entrando entre las 8 y las 9 y remoto ¡hasta 4 días! 
+La teoría es que tienen un horario y jornada laboral de 9:00 a 18:00 y viernes de 8:00 a 15:00. Luego cada uno adapta esas horas a sus circunstancias. Están muy concienciados de la necesidad de una **flexibilidad horaria**. Apuestan por la conciliación y para ellos no sólo es una frase bonita, sino una realidad.
 
-¿Por que 4 dias? porque los lunes van todos a la oficina para estar juntos, actualizarse y contarse el finde 😝
-
-Además, si eres como nosotros, que te gusta estar en la oficina, allí siempre hay gente el resto de la semana.
+Y respecto al teletrabajo: Gracias a que todo el equipo lo practica de forma habitual, que hoy estén todos recluidos en sus casas, es una mera anécdota para ellos.
 
 
 ## Dónde lo harás
 
-Trabajarás en [sus oficinas de Augusto Figueroa](https://goo.gl/maps/Sp73MCKczhiC42oF6) asi que al salir de la ofi podrás tomarte algo con tus compañeros sin dar mas de 20 pasos 
-
-
-![Product Hackers team](https://github.com/getmanfred/offers/blob/master/images/ProductHackers.jpeg)
-
+Las oficinas están en todo el centro de Madrid, literal. Al lado del Apple Store de Sol ([Calle Alcalá 4](https://www.google.es/maps/place/Calle+de+Alcal%C3%A1,+4,+28014+Madrid/@40.4170383,-3.7039591,17z/data=!3m1!4b1!4m5!3m4!1s0xd422880bf2962bd:0xb181cd09820def93!8m2!3d40.4170383!4d-3.7017704?hl=es)). Va a ser muy difícil que no te venga bien :D
 
 
 ## Qué piden
 
-Buscan un enamorado de JavaScript y de las buenas prácticas 🥰
+Buscan proactividad a tope, predisposición a ver y aprender cualquier cosa 🤓. Superimportante.. ¡que te guste trabajar en equipo!
 
-* Conocimientos de **React u otros frameworks**
-* **Bases sólidas de JavaScript**
-* CSS-lovers con preprocesadores como SASS
-* Experiencia trabajando con Git y buenas prácticas.
-* Valorar el código limpio
+
+Requisitos:
+
+* **3 años de experiencia con PHP**. ¿Por qué 3? Pues porque creen que es tiempo suficiente como para que te hayas pegado con el lenguaje, y no te explote la cabeza nada más entrar :)
+* Experiencia con **algún framework de PHP**. Utilizan Yii 1.0/2.0 y Slim, pero quieren abrir el melón de Symfony. 
+* Saber desenvolverte sin problemas con el **testing** y sobre todo, que te guste!
+* Tener soltura haciendo queries complejas a MySQL y estar familiarizado con redis.
+* Que estés acostumbrado a moverte entre _branches_ porque GIT es un básico en el día a día.
+* Que tengas SOLID como base de tus buenas prácticas. ¡¡¡Cuantos más patrones de diseño conozcas, mejor!!!
+* Conocimientos de arquitecturas hexagonales.
+* Si controlas **algo de Javascript**, mejor que mejor. Tienen un javascript orientado a componentes (de momento, bastante freestyle aunque siempre están modernizándose. Para empezar quieren introducir React en el Front :D).
+
+
+Valorarán mucho si sumamos:
+
+* Haber trabajado con **metodología Agile**. Ellos utilizan Scrum, y siempre están dispuestos a aprender de alguien que les ayude a mejorar procesos.
+* Son newbies usando CQRS, y si tienes experiencia en ello les encantaría 
+* Haber trabajado con ElasticSearch.
+* Están dockerizando toda su infraestructura, por lo que valorarán que tengas conocimientos sobre cómo manejarte con ello.
+
+
+🚫🤣 Y ahora viene el lado malo de esta oferta. ¿Qué es lo que NO están buscando? 🚫🤣
+* Que seas una persona siesa, ceniza, desaboría ... Son un equipo super friendly, y quieren que estés en esa onda de buen rollo y positividad.
+* Que los chistes malos te den dolor de cabeza. Hay muchos durante todo el dia, mejor que estés acostumbrado.
+* Que no cierres las puertas a tu paso. Tenemos un jefe que tiene TOC con las puertas abiertas (sobre todo la de la cocina), así que mejor que vengas con eso aprendido de casa XDDD.
+* Consideran que “You’re a Superhero” si programas en Windows, pero lo sienten mucho porque tienen incompatibilidades con ciertas partes de los procesos, así que debes adaptarte al mundo linuxero o mac’ero.
+* Hacer horas extra de manera sistemática.
+* Decir que la tortilla de patatas está mejor sin cebolla. Lo de la piña en la pizza, por desgracia, se nos pasó realizar el filtro en anteriores selecciones y ya tenemos en el equipo a compis a los que les gusta ;P
+* No apuntarse a las cañas o refrescos de vez en cuando. Nuestro centro de culto es el bar, si pudiéramos, haríamos las retros dentro de uno. Si te gusta socializar, seguro que encajas.
+* Y por supuesto: no estar constantemente aprendiendo nuevas tecnologías o metodologías.
+
 
 ## Qué ofrecen
 
-* Salario hasta 30K bruto anual
-* Días para eventos independientes de las vacaciones
-* Hasta 4 días de remoto a la semana 
-* Acceso a Formación. ¡No podía ser de otra manera! 🤓
+* Contrato indefinido.
+* Salario entre **27 y 32K** + incentivos.
+* **Horario flexible**
+* **Teletrabajo:** of course!
+* Oficinas en todo el centro de Madrid, literal. En plena puerta del Sol 😍
+* **Formación**: Siempre! 🤓 Intentan apuntarse a cursos y saraos tecnológicos (we love commitConf) que alimenten las ganas de superarse.
+* Clases de inglés gratuitas, se dan por las tardes y el día depende de tu level :D
+* 22 días de vacaciones. Para que nada falle, hacen guardias los fines de semanas. Pero tranqui! Sólo trabajarías unas 2 horas ese fin de semana, porque sólo hay que revisar que no haya fallos en la app. ¿Por qué te cuento esto aquí? Porque por cada fin de semana, tendrás 1 día más de vacaciones para disfrutar cuando tu quieras 🤗
 
 
 ## ¿Cómo aplico?
 
-
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend en Product Hackers ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de PHP en Coches.com ¡Graciñas!
