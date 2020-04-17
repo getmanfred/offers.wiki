@@ -53,16 +53,15 @@ Todos los días durante la _daily_ tendrás ocasión de saber lo que han hecho t
 
 ## Cuándo lo harás
 
-La Revolución Industrial pasó hace tiempo. 
+La Revolución Industrial pasó hace tiempo, así que en Devengo, eres dueño de tu tiempo y tu trabajo.
 
-Eres dueño de tu tiempo y tu trabajo, en Devengo creen en la autogestión del tiempo, por lo que son **totalmente flexibles en cuanto a horarios**, quieren que te sientas bien trabajando y seas productivo así que no te van a hacer madrugar o estirar las tardes sin necesidad.
-
+Creen en la autogestión del tiempo, por lo que son **totalmente flexibles en cuanto a horarios**, quieren que te sientas bien trabajando y seas productivo así que no te van a hacer madrugar o estirar las tardes sin necesidad.
 
 ## Dónde lo harás
 
 Desde donde tú quieras.
 
-Tienen la oficina en Madrid, en el Cink de Nuñez de Balboa pero probablemente lo veas poco (o no.. ¡los hay que preferimos la oficina! ;) ¡porque es una posicion **100% Remoto**! 
+Tienen la oficina en Madrid, en el Cink de Nuñez de Balboa pero probablemente los veas poco ¡porque es una posicion **100% Remoto**! o quizas no... ¡los hay que prefieren la oficina! ;) 
 
 Eso si, no hay que perder el gusto por verse, asi que **cada 3 meses hacen reuniones** para poder hablar de los siguientes pasos, planificar el trabajo todos juntos y por qué no.. tomarse unas cervezas en vivo y en directo 🍻
 
@@ -82,8 +81,6 @@ Eso si, no hay que perder el gusto por verse, asi que **cada 3 meses hacen reuni
 * 24 días laborables de vacaciones
 * Posibilidad de **acceso al PEP** (Phantom Equity Plan)
 
-
 ## ¿Cómo aplico?
-
 
 Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Android en Devengo ¡Graciñas!
