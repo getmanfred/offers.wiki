@@ -1,6 +1,6 @@
 ## Introducción
 
-En medio del **apocalipsis zombi** 🦠 en el que estamos, hay empresas que siguen remando en medio de la tormenta, decididos en completar su plan de dominación mundial. Os presentamos a una de esas compañías -nuestros amigos de [Tangelo Games](https://tangelogames.com/)- que están inmersos en la búsqueda de su **nuevo/a CTO**.
+En medio del **apocalipsis zombi** 🦠 en el que estamos, hay empresas que siguen remando en medio de la tormenta, decididos a completar su plan de dominación mundial. Os presentamos a una de esas compañías -nuestros amigos de [Tangelo Games](https://tangelogames.com/)- que están inmersos en la búsqueda de su **nuevo/a CTO**.
 
 La [historia de Tangelo Games](https://tangelolegend.com/) nos hace mirar el pasado con nostalgia, porque se remonta a los años 90, cuando surgió [Mundijuegos](https://www.mundijuegos.com/), un estudio _indie_ de videojuegos que nos ofrecía **horas de diversión a través del mus, el dominó o el parchís**. Su comunidad online fue creciendo a lo largo de los años junto a su oferta de juegos y, después de varios [sucesos de éxito empresarial](https://tangelogames.com/imperus-completes-akamon-acquisition/), surgió **Tangelo Games**. 
 
