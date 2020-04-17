@@ -50,6 +50,8 @@ Todos los días durante la _daily_ tendrás ocasión de saber lo que han hecho t
 *   [Aitor García](https://www.linkedin.com/in/aitorgarciarey/) (CTO) -Siempre haciendo lo posible para que el equipo de desarrollo avance con los menores problemas posibles, Aitor va a estar contigo para encontrar soluciones conjuntas a los desafios tecnicos que os vais a encontrar en este proyecto, que no son pocos. 
 *   [Julián Alonso](https://www.linkedin.com/in/julianalonsocarballo/) (iOS) - Desarrollador _mobile_ de tomo y lomo. Siempre atento a crear productos _mobile_ de calidad tanto en lo macro -arquitectura, infraestructura- como en lo micro -interacciones, rendimiento-. Te va a tender la mano desde el primero momento para integrarte en el proyecto, mientras creces y aportas. 
 
+![Image-Devengo](https://github.com/getmanfred/offers/blob/master/images/Devengo-imagen.png)
+
 
 ## Cuándo lo harás
 
