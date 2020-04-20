@@ -24,7 +24,7 @@ Conocerás a todo el equipazo de desarrolladores, product manager, diseñador y 
 
 ### En 3 meses...
 
-Habrás visto el código y empezado a meterte en harina. Estaréis dando forma a la nueva imagen de Devento en todas las plataformas y viéndolo crecer poco a poco.
+Habrás visto el código y empezado a meterte en harina. Estaréis dando forma a la nueva imagen de Devengo en todas las plataformas y viéndolo crecer poco a poco.
 
 ### En 6 meses...
 
