@@ -1,3 +1,7 @@
+> PROCESO PAUSADO, Passporter ha decidido poner en pausa su proceso durante la crisis Covid-19. Lo retomarán **cuando la situación vuelva a la normalidad (Calculan que en mayo - junio)** así que, si no tienes prisa, puedes preguntarnos por el proceso :)
+
+***
+
 ¿Quién no ha abierto alguna vez Instagram, Facebook o twitter y ha visto una foto de ese lugar fantástico al que le gustaría teletransportarse?
 
 Desde Manfred estamos gestionando en exclusiva una posición de iOS Lead Developer para **una compañía que hace esto posible.**
