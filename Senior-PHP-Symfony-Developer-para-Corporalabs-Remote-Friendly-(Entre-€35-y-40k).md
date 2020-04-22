@@ -1,4 +1,6 @@
-**[PROCESO FINALIZADO] - Corporalabs ya tiene a su backender PHP.**
+> PROCESO FINALIZADO ¡Corporalabs ya tiene a su Developer!
+
+***
 
 Estamos gestionando en exclusiva para nuestros amigos de [Corporalabs](http://www.corporalabs.com) un proceso de selección para encontrar una pieza clave en el crecimiento de la compañía: un/a PHP / JS Senior Developer con experiencia con Symfony  que quiera crecer y hacer crecer nuevos proyectos desde el inicio.
 
