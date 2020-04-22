@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO. Salesland ya tiene su developer :)
+
+***
 Estamos gestionando en exclusiva para nuestros amigos de [Salesland](https://www.salesland.net) un proceso de selección para encontrar una pieza clave en el crecimiento de la compañía: un/a Backend developer con tiros pegados en Node y que quiera crecer al ritmo de un proyecto de transformación digital AWESÓMICAMENTE ambicioso.
 
 Salesland es un grupo más que consolidado a nivel internacional, tienen presencia en España, Portugal, Perú, Colombia, Chile, México y Guatemala. Además, los números les avalan, **están facturando del orden de €175M anuales.**
