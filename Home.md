@@ -26,6 +26,7 @@
 
 # Frontend
 
+* [Junior Frontend Developer (€24−28K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(%E2%82%AC24%E2%88%9228K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
 * [Medior Frontend Developer para Product Hackers 🚀 (hasta 30K) en Madrid (Remote friendly)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-para-Product-Hackers-%F0%9F%9A%80-(hasta-30K)-en-Madrid-(Remote-friendly))
 * [Senior Frontend Developer (entre €45 y 50K ➕ Equity) en Clarity.ai en Madrid 🏡 Remote Friendly](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-%E2%82%AC45-y-50K-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
