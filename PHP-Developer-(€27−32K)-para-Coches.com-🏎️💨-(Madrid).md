@@ -1,5 +1,7 @@
 [Coches.com](https://www.coches.com/) quiere expandir nuevos horizontes, plantear nuevos retos y por ello nos han pedido que les echemos una mano en este proyecto tan molón y desafiante que les espera. Están buscando un **desarrollador PHP** 🏎️💨 que quiera sumarse a este gran equipo que han formado.
 
+Pero oye, si eres FRONTEND, [¡También te buscan!](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(%E2%82%AC24%E2%88%9228K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid)) 😊
+
 **Llevan más de 10 años trabajando en este "pequeño" proyecto** de coches.com. Realmente su ecosistema tecnológico está formado por más de 20 webapps donde hay de todo. Diversidad a tope :) Hay zonas que no quieren tocar ni con un palo, y hay nuevos proyectos que son tope de gama: utilizando microservicios, CQRS, paso de mensajes asíncronos, proyecciones, ... Vamos, una alegría que da abrir phpstorm y ver lo bonico que les está quedando todo ;)
 
 Lo bueno que tienen y que les diferencia de otras empresas es que en coches.com **trabajan en un producto propio y lo hacen evolucionar a medida que quieren y necesitan.**
