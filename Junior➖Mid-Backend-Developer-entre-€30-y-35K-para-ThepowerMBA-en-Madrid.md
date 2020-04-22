@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO ¡ThePowerMBA ya tiene a su Backend Developer!
+
+***
 Estamos gestionando en exclusiva para nuestros amigos de [ThePowerMBA](https://thepowermba.com) un proceso de selección para encontrar una pieza clave para seguir revolucionando tecnológicamente la formación online en España y próximamente en el resto del mundo: Un Backender acostumbrado a trabajar con buenas prácticas y código limpio.
 
 **Ellos trabajan con NodeJs**, si tú también lo haces, mejor que mejor. **¿Y si no? Si has trabajado con otro lenguaje y quieres aprender Node**, no te preocupes, te van a enseñar todo lo que saben, no tardarás en ponerte al día.
