@@ -38,7 +38,7 @@
 * [Cloud Apps Developer ☁️ (range €30K and 40.000€) in Comalatech (Bilbao)](https://github.com/getmanfred/offers/wiki/Cloud-Apps-Developer-%E2%98%81%EF%B8%8F-(range-%E2%82%AC30K-and-40.000%E2%82%AC)-in-Comalatech-(Bilbao))
 * [Senior Cloud Apps Developer ☁️ (range €40K and 50.000€) in Comalatech (Bilbao)](https://github.com/getmanfred/offers/wiki/Senior-Cloud-Apps-Developer-%E2%98%81%EF%B8%8F-(range-%E2%82%AC40K-and-50.000%E2%82%AC)-in-Comalatech-(Bilbao))
 * [Principal Full Stack Developer (€65K) en Factorial (Barcelona o FULL REMOTE 🏖️)](https://github.com/getmanfred/offers/wiki/Principal-Full-Stack-Developer-(%E2%82%AC65K)-en-Factorial-(Barcelona-o-FULL-REMOTE-%F0%9F%8F%96%EF%B8%8F))
-* [Javascript Fullstack Engineer (Remoto 100%) para Aragon One CHF 60K](https://github.com/getmanfred/offers/wiki/Javascript-Fullstack-Engineer-(Remoto-100%25)-para-Aragon-One-CHF-60K)
+* [Javascript Fullstack Engineer (CHF 60K) para Aragon One FULL REMOTE](https://github.com/getmanfred/offers/wiki/Javascript-Fullstack-Engineer-(CHF-60K)-para-Aragon-One-FULL-REMOTE)
 
 
 
