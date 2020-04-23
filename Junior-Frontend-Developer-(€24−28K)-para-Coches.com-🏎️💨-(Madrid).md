@@ -20,7 +20,7 @@ Formarás parte del equipo técnico para participar desde el primer momento en l
 
 Pertenecerás a un pequeño equipo transversal a todo el producto,  el cual estará **focalizado en una serie de stories para mejorar la experiencia de usuario** en alguna línea de negocio.
 
-A medida que esas stories lleguen a su fin, **irás rotando a otros equipos**. Os repartiréis las tareas de backlog para que el trabajo salga como equipo aportando todos y aprendiendo unos de otros
+A medida que esas stories lleguen a su fin, **irás rotando a otros equipos**. Os repartiréis las tareas de backlog para que el trabajo salga como equipo, aportando todos y aprendiendo unos de otros.
 
 
 ### En 1 mes...
@@ -118,7 +118,7 @@ Buscan proactividad a tope, predisposición a ver y aprender cualquier cosa 🤓
 
 Requisitos:
 
-* **1 o 2 dos años desarrollando Front**.
+* **1 ó 2 dos años desarrollando Front**.
 * Bases sólidas de **JavaScript**. Actualmente no tienen implementado ningún framework, trabajan con JS orientado a componentes _made in coches.com_
 * Experiencia en maquetación responsive y estar acostumbrado a trabajar con _Layouts y Media Queries_.
 * Conocimientos practicos de **preprocesadores de CSS**: SCSS,SASS o LESS
@@ -150,14 +150,14 @@ Valorarán mucho si sumamos:
 
 ## Qué ofrecen
 
-* Contrato indefinido.
+* Contrato indefinido(formando parte del Banco Santander. Como sabes, ahora Coches.com forma parte de su holding de empresas, ¡con todas las ventanjas que eso suma!)
 * Salario entre **24 y 28K** + incentivos.
 * **Horario flexible**
 * **Teletrabajo:** of course!
 * Oficinas en todo el centro de Madrid, literal. En plena puerta del Sol 😍
 * **Formación**: Siempre! 🤓 No solo se apuntan a cursos y saraos tecnológicos (_we love commitConf_) si no que ya tienen el ojo puesto en **formar al equipo en React**
 * Clases de inglés gratuitas, se dan por las tardes y el día depende de tu level :D
-* 22 días de vacaciones. Para que nada falle, hacen guardias los fines de semanas. Pero tranqui! Sólo trabajarías unas 2 horas ese fin de semana, porque sólo hay que revisar que no haya fallos en la app. ¿Por qué te cuento esto aquí? Porque por cada fin de semana, tendrás 1 día más de vacaciones para disfrutar cuando tu quieras 🤗
+* 26 días de vacaciones 🤗
 
 
 ## ¿Cómo aplico?
