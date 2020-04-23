@@ -78,14 +78,17 @@ Además del equipo técnico y de producto, también se encuentran allí las áre
 
 Tenemos que decir que la lista de deseos no es ningún disparate:
 
+***
+> *   **+3 años de experiencia trabajando con infraestructuras cloud** Principalmente AWS (Se podría valorar Google Cloud Platform)
+> *   Buena base de alguna de las tecnologías **back del stack: Java, Golang y/o PHP**.
+***
+
 *   **Tiene que gestionar a alto nivel**: que pueda llevar equipos tanto internos como externos y esté al día del "estado del arte" de la tecnología aplicable al área de Tangelo Games. Que pueda marcar el camino por donde ir a nivel tecnológico.
 *   **Debe conservar superpoderes de programación**: no va a programar todos los días y cuando lo haga probablemente sea para programar PoC, pero debe SABER programar.
 *   **Experiencia en la industria de gaming**, aunque no se descartarán candidaturas si no la tienes, pero encajas perfectamente en el resto ;)
 *   **+3 años de experiencia en posiciones de liderazgo** en empresas con servicios/productos con mucho tráfico y retos de escalabilidad.
-*   **+3 años de experiencia trabajando con infraestructuras cloud** (AWS, Google Cloud Platform, etc.)
 *   Conocimientos sólidos de la base de **ingeniería de sistemas** (redes, sistemas operativos Linux, BDs, seguridad, etc.).
 *   Experiencia en IaC (Terraform, CloudFormation, etc.).
-*   Buena base de alguna de las tecnologías del stack: Unity, Java, Golang y/o PHP.
 *   Experiencia con motores de juegos.
 *   Habilidad y experiencia en gestión de proyectos.
 *   Excelentes habilidades de **comunicación en español e inglés**.
