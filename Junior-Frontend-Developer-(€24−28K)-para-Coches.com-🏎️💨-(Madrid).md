@@ -150,7 +150,7 @@ Valorarán mucho si sumamos:
 
 ## Qué ofrecen
 
-* Contrato indefinido(formando parte del Banco Santander. Como sabes, ahora Coches.com forma parte de su holding de empresas, ¡con todas las ventanjas que eso suma!)
+* Contrato indefinido
 * Salario entre **24 y 28K** + incentivos.
 * **Horario flexible**
 * **Teletrabajo:** of course!
