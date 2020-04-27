@@ -63,7 +63,6 @@
 # DevOps, SRE, SysAd
 
 * [☁️ Cloud Engineer ☁️ (€30K fijo ➕ 6K variable) para Sales Layer en Valencia ](https://github.com/getmanfred/offers/wiki/%E2%98%81%EF%B8%8F-Cloud-Engineer-%E2%98%81%EF%B8%8F-(%E2%82%AC30K-fijo-%E2%9E%95-6K-variable)-para-Sales-Layer-en-Valencia)
-* [Senior DevOps Engineer (entre $140.000 y $160,000 + beneficios muy atractivos) en Sngular USA (Santa Clara, California 🏄🏼‍♀️)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$140-y-$160,000---beneficios-muy-atractivos)-en-Sngular-USA-(Santa-Clara,-California-%F0%9F%8F%84%F0%9F%8F%BC%E2%80%8D%E2%99%80%EF%B8%8F))
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
 * [Linux SysAdmin (entre 25 y 35.000€) para Stackscale (Elda, Alicante)](https://github.com/getmanfred/offers/wiki/Linux-SysAdmin-(entre-25-y-35.000%E2%82%AC)-para-Stackscale-(Elda,-Alicante))
 * [Senior Linux SysAdmin (entre €45 y 55K) para Stackscale (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Linux-SysAdmin-(entre-%E2%82%AC45-y-55K)-para-Stackscale-(Madrid))
@@ -209,6 +208,7 @@
 
 ## DevOps, SRE, SysAd
 * FINALIZADO [Responsable de Cloud con superpoderes DevOps (entre 70 y 80.000€ ➕ perks) en Fonetic (Madrid)](https://github.com/getmanfred/offers/wiki/Responsable-de-Cloud-con-superpoderes-DevOps-(entre-70-y-80.000%E2%82%AC-%E2%9E%95-perks)-en-Fonetic-(Madrid))
+* FINALIZADO [Senior DevOps Engineer (entre $140.000 y $160,000 + beneficios muy atractivos) en Sngular USA (Santa Clara, California 🏄🏼‍♀️)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$140-y-$160,000---beneficios-muy-atractivos)-en-Sngular-USA-(Santa-Clara,-California-%F0%9F%8F%84%F0%9F%8F%BC%E2%80%8D%E2%99%80%EF%B8%8F))
 * FINALIZADO [Senior DevOps ➖ SysAdmin para Clarity.ai en Madrid (Entre 40 y 45K)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-para-Clarity.ai-en-Madrid-(Entre-40-y-45K))
 * FINALIZADO [Linux SysAdmin (entre 35 y 45.000€) para STR Sistemas (Madrid 🏠 Remote friendly)](https://github.com/getmanfred/offers/wiki/Linux-SysAdmin-(entre-35-y-45.000%E2%82%AC)-para-STR-Sistemas-(Madrid-%F0%9F%8F%A0--Remote-friendly))
 * FINALIZADO [SysAdmin (entre €30 y 35K) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/SysAdmin-(entre-%E2%82%AC30-y-35K)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
