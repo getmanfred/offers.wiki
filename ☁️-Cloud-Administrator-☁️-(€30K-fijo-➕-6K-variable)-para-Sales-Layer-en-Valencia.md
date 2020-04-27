@@ -6,7 +6,7 @@ Sales Layer ayuda a mejorar los procesos de product management a través de 3 fa
 *   Sincronización de la información
 *   Análisis del uso de los datos por parte del usuario final para mejorar los procesos de desarrollo
 
-Ahora mismo son un equipo de casi 30 personas con un plan de crecimiento en el área tech muy ambicioso para este 2020.
+Ahora mismo son un equipo de unas 30 personas con un plan de crecimiento en el área tech muy ambicioso para este 2020.
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
@@ -14,7 +14,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-Estarás integrado en un equipo técnico pequeño, de unas 10 personas. Lo bueno de esto es que desde el minuto 1 aportarás muchísimo y verás todo de cerca, la mejor manera de aprender de ellos 🤓
+Estarás integrado en un equipo técnico de unas 10 personas. Lo bueno de esto es que desde el minuto 1 aportarás muchísimo y verás todo de cerca, la mejor manera de aprender de ellos 🤓
 
 Trabajarás codo con codo con el equipo de desarrollo,  y te encargarás de **administrar la infraestructura** de Sales Layer. Lo harás en un **entorno cloud**, trabajando con los principales servicios de AWS. 
 
@@ -47,7 +47,7 @@ Además, entenderás las tripas de Sales Layer, y por tanto, podrás participar 
 
 ## Cómo lo harás
 
-Serás una pieza fundamental dentro del equipo técnico, que actualmente está compuesto por 6 personas y trabajarás de la mano de Alexis, que lleva desde el principio en el equipo, por lo que será un referente perfecto para ayudarte en tu día a día.
+Serás una pieza fundamental dentro del equipo técnico, que actualmente está compuesto por unas 10 personas y trabajarás de la mano de Alexis, que lleva desde el principio en el equipo, por lo que será un referente perfecto para ayudarte en tu día a día.
 En Sales Layer apuestan por la diversidad y la curiosidad y están fomentando crear un ambiente de intercambio y aprendizaje constante con un equipo totalmente internacional con gente de todas partes (Lituania, Sudáfrica, Irlanda, Eslovaquia, Italia, Reino Unido, Valencia…y Castellón) 
 
 ![Sales Layer team](https://github.com/getmanfred/offers/blob/master/images/saleslayer-team-2019.jpg)
@@ -95,7 +95,7 @@ Requisitos:
 
 * Varios años administrando **sistemas Linux**
 * Tienes experiencia en el **desarrollo de scripts** para automatizar tareas.
-* Conoces y has trabajado con herramientas de monitorización, como Nagios o Icinga
+* Conoces y has trabajado con herramientas de monitorización (Nagios, Icinga...)
 * Tienes **experiencia en la nube**, y conoces algunos de los **servicios de AWS**: EC2 rds, s3, cloudfront.
 * Has trabajado con bases de datos MySQL.
 
