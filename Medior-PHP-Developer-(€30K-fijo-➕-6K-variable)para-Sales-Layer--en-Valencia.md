@@ -33,10 +33,11 @@ Habrás dado soporte técnico a los clientes de Sales Layer, para así poder ent
 
 ### En 6 meses…
 
-Empezarás a ser productivo. Te habrás hecho con el equipo y serás capaz de…. de una manera más autónoma. 
+Empezarás a ser productivo. Te habrás hecho con el equipo y serás capaz de trabajar de una manera más autónoma. 
 
 Además, entenderás las tripas de Sales Layer, y por tanto, podrás participar en el diseño de las nuevas funcionalidades que quieren aplicar en la nube.
 
+![](https://github.com/getmanfred/offers/blob/master/images/saleslayer_paseando.jpg)
 
 ## Cómo lo harás
 
@@ -55,6 +56,10 @@ En Sales Layer apuestan por la diversidad y la curiosidad y están fomentando cr
 *   [Luís Ruiz](https://www.linkedin.com/in/lruizpalau/) tiene más de 15 años de experiencia como programador y gestor de equipos técnicos. tiene mucha experiencia en análisis de datos geoestacionarios y, si le dejas, te corre una maratón entera casi sin fumar.
 
 ![Sales Layer team](https://github.com/getmanfred/offers/blob/master/images/saleslayer-team-2019.jpg)
+
+También han sido (y esto sí que es importante) los ganadores del Gran Concurso Mundial de Paellas Startuperas de Valencia del 2020!
+
+![](https://github.com/getmanfred/offers/blob/master/images/Saleslayer_paellas_.jpg)
 
 ## Cuándo lo harás
 
@@ -75,7 +80,8 @@ Como verás, en Sales Layer apuestan mucho por el intercambio constante de ideas
 
 Si en alguna ocasión puntual tienes que teletrabajar por motivos médicos u otros que lo requieran, no hay ningún problema.
 
-![Valencia Playa](https://github.com/getmanfred/offers/blob/master/images/Sales%20Layer%20-%20Playa.jpg)
+![](https://github.com/getmanfred/offers/blob/master/Saleslayer%20oficinas.jpg)
+
 
 
 ## Qué piden
