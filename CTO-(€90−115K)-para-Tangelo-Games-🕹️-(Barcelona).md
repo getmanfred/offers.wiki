@@ -97,7 +97,7 @@ Tenemos que decir que la lista de deseos no es ningún disparate:
 Para ir a por el 10:
 
 *   Ingeniería, grado en informática, o estudios equivalentes
-*   La persona tiene que estar acostumbrada/o a resolver problemas **web-scale i.e., grandes arquitecturas cloud, infraestructuras escalables**.
+*   La persona tiene que estar acostumbrada/o a resolver problemas de **escalabilidad i.e., grandes arquitecturas cloud, infraestructuras escalables**.
 *   Idealmente debe dominar todo el stack, pero si no es posible **debe estar mucho más orientado a la parte de back**.
 *   Persona orientada a resultados, y con capacidad de pensar estratégicamente.
 
