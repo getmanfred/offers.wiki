@@ -59,10 +59,10 @@ También han sido (y esto sí que es importante) los ganadores del Gran Concurso
 
 ## Con quién lo harás
 
-*   [Iban Borrás](https://www.linkedin.com/in/ibanborras/) (CTO) –  con más de 20 años de experiencia como diseñador y programador web, ha desarrollado tanto que en otra vida quiere dedicarse al macramé.
-*   [Alexis Parrón](https://www.linkedin.com/in/alexisparron/) (Head of Quality) – emprendedor nato y programador con más de 15 años de experiencia ha trabajado en múltiples proyectos tecnológicos y ha sido mentos en eventos relacionados con la robótica y la tecnología. En sus tiempos libres imprime cosas raras en 3D.
-*   [Julio Laguna](https://www.linkedin.com/in/julio-laguna-5615b914b/), con más de 20 años de experiéncia, ha trabajado como programador en la indústria y el mundo de las nuevas tecnologías ocupando carlos relevantes. Es un comunicador nato y Gran Maestro del Chiste.
-*   [Luís Ruiz](https://www.linkedin.com/in/lruizpalau/) tiene más de 15 años de experiencia como programador y gestor de equipos técnicos. tiene mucha experiencia en análisis de datos geoestacionarios y, si le dejas, te corre una maratón entera casi sin fumar.
+*   [Iban Borrás](https://www.linkedin.com/in/ibanborras/) (CTO) –  con más de 20 años de experiencia como diseñador y programador web, ha desarrollado tanto que en otra vida quiere dedicarse al _macramé_.
+*   [Alexis Parrón](https://www.linkedin.com/in/alexisparron/) (Head of Quality) – emprendedor nato y programador con más de 15 años de experiencia ha trabajado en múltiples proyectos tecnológicos y ha sido mentor en eventos relacionados con la robótica y la tecnología. En sus tiempos libres imprime cosas raras en 3D.
+*   [Julio Laguna](https://www.linkedin.com/in/julio-laguna-5615b914b/), con más de 20 años de experiencia, ha trabajado como programador en la industria y el mundo de las nuevas tecnologías ocupando carlos relevantes. Es un comunicador nato y _Gran Maestro del Chiste_.
+*   [Luís Ruiz](https://www.linkedin.com/in/lruizpalau/) tiene más de 15 años de experiencia como programador y gestor de equipos técnicos, mucha experiencia en análisis de datos geoestacionarios y, si le dejas, te corre una maratón entera casi sin fumar.
 
 
 ## Cuándo lo harás
