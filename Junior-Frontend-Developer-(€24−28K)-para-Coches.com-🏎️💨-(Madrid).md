@@ -157,7 +157,6 @@ Valorarán mucho si sumamos:
 * Oficinas en todo el centro de Madrid, literal. En plena puerta del Sol 😍
 * **Formación**: Siempre! 🤓 No solo se apuntan a cursos y saraos tecnológicos (_we love commitConf_) si no que ya tienen el ojo puesto en **formar al equipo en React**
 * Clases de inglés gratuitas, se dan por las tardes y el día depende de tu level :D
-* 22 días de vacaciones 🤗
 
 
 ## ¿Cómo aplico?
