@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Factorial ya tiene a su nuevo Principal Full Stack Developer :)
+
+***
+
 ## Introducción
 
 Factorial es un _SaaS_ de recursos humanos, y su equipo está empeñado en automatizar y **simplificar al máximo** las tareas administrativas, gestión de vacaciones/asistencia, personal, nóminas, contratos… La historia de [Factorial](https://factorialhr.com/) empezó en el 2016, cuando Jordi (CEO), Pau (CTO) y Bernat (CRO) decidieron tirarse a la piscina, y apoyados por varios _angel investors_ comenzaron su aventura. Ellos ya habían trabajado juntos anteriormente, y contaban con un equipo de compañeros que les seguirían a su próxima aventura. En el 2018 levantaron una _ronda seed_ de €2,8M, que Jordi ya explicó con todo lujo de detalles en [este post](https://medium.com/an-honest-startup-story/everything-you-wanted-to-know-about-factorials-2-8m-seed-round-but-were-afraid-to-ask-74e6e9eeba5d). En seguida se plantaron en un equipo de 10 ingenieros/as y encontraron su sitio en el mercado 😺
