@@ -193,7 +193,7 @@ Están buscando a alguien que asuma el reto de dar vida a los diseños de manera
 
 ## **Qué ofrecen**
 
-*   Salario entre 28.000 - 30.000€ brutos + variable en función de resultados.
+*   Salario entre 30.000 - 35.000€ brutos + variable en función de resultados.
 *   Contratación indefinida desde el primer momento.
 *   Trabajo 100% remoto.
 *   Amplia flexibilidad horaria.
