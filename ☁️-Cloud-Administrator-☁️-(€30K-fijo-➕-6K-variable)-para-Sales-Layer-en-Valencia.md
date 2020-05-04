@@ -8,6 +8,8 @@ Sales Layer ayuda a mejorar los procesos de product management a través de 3 fa
 
 Ahora mismo son un equipo de unas 30 personas con un plan de crecimiento en el área tech muy ambicioso para este 2020.
 
+Por cierto, ¡también buscan un [backender de PHP](https://github.com/getmanfred/offers/wiki/Medior-PHP-Developer-(€30K-fijo-➕-6K-variable)para-Sales-Layer--en-Valencia)!
+
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
 ![Lets go](https://github.com/getmanfred/offers/blob/master/images/Sales%20Layer%20lets%20go.gif)
