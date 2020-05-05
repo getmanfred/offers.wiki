@@ -3,7 +3,6 @@
 
 # Mobile
 
-* [Junior Android Developer (hasta €30K) para Devengo 👛 (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Android-Developer-(hasta-%E2%82%AC30K)-para-Devengo-%F0%9F%91%9B-(Madrid))
 * [Android Developer (entre 40 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-40-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Android-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [Medior React Native Developer (hasta 45K) para Emjoy (Barcelona)](https://github.com/getmanfred/offers/wiki/Medior-React-Native-Developer-(hasta-45K)-para-Emjoy-(Barcelona))
@@ -79,6 +78,7 @@
 
 # FINALIZADOS
 ## Mobile
+* FINALIZADO [Junior Android Developer (hasta €30K) para Devengo 👛 (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Android-Developer-(hasta-%E2%82%AC30K)-para-Devengo-%F0%9F%91%9B-(Madrid))
 * FINALIZADO [iOS Developer (Mallorca🌴 o FULL REMOTE) para Habitissimo entre €30 y 40K](https://github.com/getmanfred/offers/wiki/iOS-Developer-(Mallorca%F0%9F%8C%B4-o-FULL-REMOTE)-para-Habitissimo-entre-%E2%82%AC30-y-40K)
 * FINALIZADO [Android Developer (entre 30 y 40K) para Habitissimo (Mallorca🌴 ó FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-30-y-40K)-para-Habitissimo-(Mallorca%F0%9F%8C%B4-%C3%B3-FULL-REMOTE))
 * FINALIZADO [Android Jr Developer (entre 24 y 29K) para Habitissimo (Mallorca🌴)](https://github.com/getmanfred/offers/wiki/Android-Jr-Developer-(entre-24-y-29K)-para-Habitissimo-(Mallorca🌴))
