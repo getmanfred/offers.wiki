@@ -67,7 +67,7 @@ Tienen **horario flexible**, además, si trabajas de 8h a 14h podrás trabajar d
 
 Tienen oficinas en Ávila y Madrid aunque esta posición es para la [oficina en Ávila](https://goo.gl/maps/2xuiKgW9wRX6gTg18),en pleno centro, que es donde está el equipo técnico.
 
-Además, se escapamos **al menos una vez al mes a la oficina de Madrid** (Google Campus) para asistir a los eventos que allí se organizan.
+Además, nos escapamos **al menos una vez al mes a la oficina de Madrid** (Google Campus) para asistir a los eventos que allí se organizan.
 
 
 ## Qué piden
