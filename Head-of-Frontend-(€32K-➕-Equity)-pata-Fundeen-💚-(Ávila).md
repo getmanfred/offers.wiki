@@ -8,18 +8,18 @@ Actualmente son un equipo de **9 personas dedicadas full-time** (en Ávila y en 
 
 Serás el responsable del área Front y trabajarás codo con codo con Producto y Backend. Contarás con apoyo para esta transición pero con **total poder de decisión**.
 
-Actualmente son un equipo pequeño, Víctor nuestro Head of Frontend que saltará a ser el Head of Product y será la persona a la que sustituyas. Además contarás con la ayuda de un perfil junior que lleva más de 6 meses con nosotros, ¡Te encantará trabajar con él y ver como haceis equipo para crecer!. 
+Actualmente son un equipo pequeño, Víctor el actual Head of Frontend que saltará a ser el Head of Product, será la persona a la que sustituyas. Además contarás con la ayuda de un perfil junior que lleva más de 6 meses con ellos, ¡Te encantará trabajar con él y ver como hacéis equipo para crecer!. 
 
 La parte Back está formada por el Head of Backend y un perfil Senior, no hay 'fregao' que no solucionen juntos. 
 Tendrás apoyo constante de todo el equipo pero en especial de Víctor, que intentará ayudarte con tu transición.
 
-Como pieza diferencial, no solo **desarrollarás nuevas funcionalidades, con su diseño de test unitarios y funcionales, si no que decidirás con libertad el Stack de front manteniendolo y actualizandolo** :)
+Como pieza diferencial, no solo **desarrollarás nuevas funcionalidades, con su diseño de test unitarios y funcionales, sino que decidirás con libertad el Stack de front manteniéndolo y actualizándolo** :)
 
 ### En 1 mes...
 
 Conocerás qué es Fundeen, así como todas las funcionalidades que tienen en su roadmap.
 
-No tienen prisa, en este tiempo quieren que c**onozcas bien la infraestructura y tengas una buena base para la toma de decisiones** futuras.
+No tienen prisa, en este tiempo quieren que **conozcas bien la infraestructura y tengas una buena base para la toma de decisiones** futuras.
 
 Estarás tirando tus primeras líneas de código y continuando con las funcionalidades en desarrollo.
 
@@ -29,7 +29,7 @@ Ya estarás empezando a rodar, aportando tu granito de arena y compartiendo tu v
 
 Es posible que tomes decisiones importantes en el stack o se realicen cambios importantes para adaptarlo a tu forma de trabajar. Víctor tendrá cada vez menos peso en el equipo y tomarás las riendas de todo el departamento ;)
 
-**Habrás encarado tu primer reto**, un sistema básico de testing que nos ayude a ser más fiables. También habrás visto qué partes del código necesitan ser refactorizadas o cuales mejoradas y estarás manos a la obra.
+**Habrás encarado tu primer reto**, un sistema básico de testing que les ayude a ser más fiables. También habrás visto qué partes del código necesitan ser refactorizadas o mejoradas y estarás manos a la obra.
 
 ### En 6 meses...
 
@@ -47,7 +47,7 @@ Nacho y Víctor estarán ahí para definir las nuevas funcionalidades y siguient
 
 ## Con quién lo harías
 
-Todo nuestro equipo merece una presentación especial, pero colaborarás más a menudo con:
+Todo el equipo merece una presentación especial, pero colaborarás más a menudo con:
 
 * [Nacho Bautista](https://www.linkedin.com/in/nachobs/) (CEO) - Co-Fundador de Fundeen. Es una pieza fundamental en nuestro día a día (aunque cada vez tiene menos tiempo). Conoce como nadie Fundeen y marca la estrategia de la empresa.
 
@@ -65,14 +65,14 @@ Tienen **horario flexible**, además, si trabajas de 8h a 14h podrás trabajar d
 
 ## Dónde lo harás
 
-Tenemos oficinas en Ávila y Madrid aunque esta posición es para nuestra [oficina en Ávila](https://goo.gl/maps/2xuiKgW9wRX6gTg18),en pleno centro, que es donde está el equipo técnico.
+Tienen oficinas en Ávila y Madrid aunque esta posición es para la [oficina en Ávila](https://goo.gl/maps/2xuiKgW9wRX6gTg18),en pleno centro, que es donde está el equipo técnico.
 
-Además, nos escapamos **al menos una vez al mes a la oficina de Madrid** (Google Campus) para asistir a los eventos que allí se organizan.
+Además, se escapamos **al menos una vez al mes a la oficina de Madrid** (Google Campus) para asistir a los eventos que allí se organizan.
 
 
 ## Qué piden
 
-En Fundeen buscan personas que tengan más actitud que aptitud y que todos los días se levanten con el **propósito de querer cambiar el mundo**. Pero somos conscientes que solo con actitud no levantamos nuestro Frontend en AWS, por eso, esta es nuestra carta a los reyes magos:
+En Fundeen buscan personas que tengan más actitud que aptitud y que todos los días se levanten con el **propósito de querer cambiar el mundo**. Pero son conscientes que sólo con actitud no levantan su Frontend en AWS, por eso, esta es su carta a los Reyes Magos:
 
 * Al menos **4 años de experiencia en desarrollo Frontend**
 * **Soltura con frameworks o librerías**: Angular, Vue.., _¡si es Angular e Ionic mejor que mejor!_
@@ -88,7 +88,7 @@ En Fundeen buscan personas que tengan más actitud que aptitud y que todos los d
 
 ## Qué ofrecen
 
-Fundeen se está consolidando como la referencia del sector con un producto digital que cada vez es más potente, por ello es el mejor momento para unirse ya que podrás ser uno de los responsables de una solución tecnológica que revolucionará el mundo del crownfunding en renovables.
+Fundeen se está consolidando como la referencia del sector con un producto digital que cada vez es más potente, por ello es el mejor momento para unirse a ellos, ya que podrás ser uno de los responsables de una solución tecnológica que revolucionará el mundo del crownfunding en renovables.
 
 Pero como de eso no se come, además ofrecen:
 
@@ -96,7 +96,7 @@ Pero como de eso no se come, además ofrecen:
 * **Horario flexible**
 * Formar parte de una startup con un equipo joven, con experiencia, ambicioso y divertido
 * Actividades de team building
-* Fruta en la oficina cada semana, de vez en cuando también se cuela algún dulce en nuestra cocina, no todo puede ser sano :p 
+* Fruta en la oficina cada semana, de vez en cuando también se cuela algún dulce en la cocina, no todo puede ser sano :p 
 * Trabajar en la mejor oficina del centro de Ávila
 
 ## ¿Cómo aplico?
