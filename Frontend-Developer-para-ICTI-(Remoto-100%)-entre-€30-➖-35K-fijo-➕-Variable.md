@@ -4,23 +4,6 @@ Con más de 12 años de historia, **‘’Pasión por internet’’** no es una
 
 ICTI  está en un momento clave de crecimiento y buscan a la persona que lleve este proyecto al siguiente nivel, participando de los éxitos de la compañía Ciudadrealeña con sede en todas partes.
 
-Utilizan diferentes CMS's pero les gusta especialmente [TYPO3](https://typo3.org/), por ser un producto robusto y tener una **vibrante comunidad internacional en la que participan activamente asistiendo a eventos, certificandose** o [trabajando en sus diferentes grupos de trabajo](https://typo3.org/community/contribute/). Además son [Partners en España de TYPO3 GmbH](https://typo3.com/services/find-a-typo3-partner/official-typo3-partner-finder/detail/icti-internet-passion/#/).
-
-Las siguientes actividades son el **núcleo principal** de negocio de la agencia:
-
-
-
-*   **Diseño y desarrollo de sitios web.** Principalmente usan TYPO3 y Wordpress como CMS's, aunque también llevan algún proyecto pequeño con Prestashop.
-*   **Soporte web**. Soporte preventivo, correctivo, adaptativo y evolutivo de sitios web con TYPO3 o Wordpress.
-*   **Sistemas.** Hosting, dominios, email…
-
-Adicionalmente prestan los siguientes servicios:
-
-
-
-*   **Marketing Digital.** 
-*   **Digitalización.** Mejora de procesos de clientes usando herramientas digitales: CRM, automatización, helpdesk…
-
 En total dan servicio a unos 200 clientes, incluyendo ONG’s, Universidades, entidades públicas y empresas de diferentes sectores.
 
 **Si os interesa el puesto**, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles.
@@ -37,12 +20,12 @@ Desde ese lugar maravilloso que escojas como centro de trabajo remoto, serás el
 
 De tí se espera
 
+Trabajarás con HTML/CSS 
 
 *   Mantener el sistema de diseño interno y de los proyectos de clientes.
 *   Maquetar los diseños de proyectos para clientes.
 *   Mantener y evolucionar proyectos activos.
 *   Contribuir al equipo, aportando soluciones para mejorar procesos, tecnologías, documentación.
-*   Contribuir a la comunidad internacional de TYPO3 en cualquiera de sus iniciativas.
 
 La empresa es ferviente defensora de TYPO3, que lo conozcas es un punto a tu favor, pero les vale con que tengas un manejo básico con algún CMS. Esperan que te formes y obtengas certificaciones con ellos de forma constante, esta puede ser una muy buena opción para empezar tu aprendizaje. 
 
@@ -177,17 +160,12 @@ Están buscando a alguien que asuma el reto de dar vida a los diseños de manera
 
 
 
-*   Capaz de hacerse dueño y liderar el desarrollo de procesos y recursos de maquetación y desarrollo front end de la agencia. 
+*   Capaz de hacerse dueño y liderar el desarrollo de procesos y recursos de maquetación y desarrollo front end de la agencia. Trabajando con Html/Css Javascript y React
 *   Capaz de coordinarte con el equipo de backend para la integración de los recursos de maquetación en diversos CMS. 
 *   Que seas exigente con la accesibilidad y los estándares web.
 *   Que haya trabajado con sistemas de diseño. 
 *   Nivel de inglés medio alto. Lo usarás para comunicarte con parte del equipo y con cliente final, redactar documentación y poder participar en la comunidad de TYPO3.
-*   Al menos 4 años de experiencia demostrable en puesto similar, o trabajando en proyectos con el mismo stack tecnológico. Idealmente, conoces TYPO3 y has trabajado con ello. Si vienes de trabajar con Drupal o similar, también estarán encantados de conocerte.
-*   Experiencia en metodología devops
-    *   Capacidad para manejarse en entornos unix
-    *   Capacidad para desarrollar tareas básicas de sysadmin y/o comunicarse con sysadmin
-*   Que esté habituado a tratar con cliente final.
-*   Competente en diferentes tecnologías, aportando el enfoque técnico adecuado a la resolución de problemas.
+*   Unos 3 años de experiencia demostrable en puesto similar, o trabajando en proyectos con el mismo stack tecnológico.
 *   Ser capaz de autogestionar tu trabajo bajo la metodología remota.
 *   Positiva y sobre todo buena gente :)
 
