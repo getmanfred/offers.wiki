@@ -20,7 +20,7 @@ Desde ese lugar maravilloso que escojas como centro de trabajo remoto, serás el
 
 De tí se espera
 
-Trabajarás con HTML/CSS 
+Trabajarás con HTML/CSS JS y React
 
 *   Mantener el sistema de diseño interno y de los proyectos de clientes.
 *   Maquetar los diseños de proyectos para clientes.
