@@ -3,6 +3,7 @@ Estamos gestionando en exclusiva para nuestros amigos de [ICTI](https://www.icti
 Con más de 12 años de historia, **‘’Pasión por internet’’** no es una muletilla que les hayamos colgado nosotros, realmente forma parte del nombre de la compañía y lo ponen en práctica a diario desde hace mucho tiempo.
 
 ICTI  está en un momento clave de crecimiento y buscan a la persona que lleve este proyecto al siguiente nivel, participando de los éxitos de la compañía Ciudadrealeña con sede en todas partes.
+Buscan un maquetador / frontender para poder aprender con ellos y trabajar con sistemas de diseño y Atomic Design.
 
 En total dan servicio a unos 200 clientes, incluyendo ONG’s, Universidades, entidades públicas y empresas de diferentes sectores.
 
@@ -22,12 +23,12 @@ De tí se espera
 
 Trabajarás con HTML/CSS JS y React
 
+*   Por supuesto, te encargarás de maquetar los diseños de proyectos para clientes y del desarrollo del frontend.
 *   Mantener el sistema de diseño interno y de los proyectos de clientes.
-*   Maquetar los diseños de proyectos para clientes.
 *   Mantener y evolucionar proyectos activos.
 *   Contribuir al equipo, aportando soluciones para mejorar procesos, tecnologías, documentación.
 
-La empresa es ferviente defensora de TYPO3, que lo conozcas es un punto a tu favor, pero les vale con que tengas un manejo básico con algún CMS. Esperan que te formes y obtengas certificaciones con ellos de forma constante, esta puede ser una muy buena opción para empezar tu aprendizaje. 
+La empresa es ferviente defensora de TYPO3, que lo conozcas es un punto a tu favor, pero si no es así estarán encantados de enseñarte todo lo que saben. **Esperan que te formes y obtengas certificaciones con ellos de forma constante**, esta puede ser una muy buena opción para empezar tu aprendizaje. 
 
 ![](https://github.com/getmanfred/offers/blob/master/images/ICTI%20study%20hard.gif)
 
@@ -42,7 +43,7 @@ Además conocerás el estado actual del sistema de diseño y procesos frontend, 
 
 ### **En 3 meses…**
 
-Ya te habrás puesto manos a la obra.
+Ya te habrás puesto manos a la obra, uno de tus primeros proyectos será en colaboración, nada más y nada menos que con Amnistía Internacional.
 
 A nivel técnico, habrás construido un sistema de diseño y definido los procesos de trabajo acorde a estándares y buenas prácticas, y alineado con las necesidades del equipo backend. 
 
@@ -64,18 +65,15 @@ Trabajarás mano a mano con el equipo actual de diseño, desarrollo y producto, 
 
 ### Stack tecnológico:
 
-
-
 *   HTML5 y su semántica.
 *   CSS3.
+*   Javascript mediante alguno de sus frameworks en función del proyecto (jQuery, React, Vue.js, etc)
 *   Motores de renderizado de plantilla tipo Twig (en TYPO3 utilizan Fluid).
 *   Pre-procesadores CSS como Sass o Less (ellos emplean Sass).
-*   Manejo de algún framework Javascript (jQuery, React, Vue.js, etc)
 *   Conocimiento de procesos de compilación de código CSS y JavaScript (Gulp, Grunt, Yarn, Bower, etc.)
 *   Estándares de programación PSR-x (código limpio y organizado)
 *   Compatibilidad de código con diversos navegadores.
 *   Versionado de código a través de Git y comandos básicos (usamos Bitbucket y GitLab).
-*   Manejo básico de algún CMS (TYPO3, Drupal, Joomla o similar).
 
 ## **Con quién lo harás**
 
@@ -139,7 +137,6 @@ Con que reserves 38 horas de tu semana para dedicarlas a ICTI, es suficiente.
 Aquí una guía de su horario de atención a clientes, para que tomes una referencia:
 
 
-
 *   Lunes a Jueves de 09:00 a 14:00 y de 15:30 a 18:00.
 *   Viernes de 09:00 a 14:00
 *   Durante Julio y Agosto:
@@ -167,7 +164,7 @@ Están buscando a alguien que asuma el reto de dar vida a los diseños de manera
 *   Nivel de inglés medio alto. Lo usarás para comunicarte con parte del equipo y con cliente final, redactar documentación y poder participar en la comunidad de TYPO3.
 *   Unos 3 años de experiencia demostrable en puesto similar, o trabajando en proyectos con el mismo stack tecnológico.
 *   Ser capaz de autogestionar tu trabajo bajo la metodología remota.
-*   Positiva y sobre todo buena gente :)
+*   Alguien positivo y sobre todo buena gente :)
 
 ## **Qué ofrecen**
 
