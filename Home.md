@@ -46,7 +46,7 @@
 * [Data Engineer (hasta €55K + Equity) para Clarity (Madrid / Remote-Friendly)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(hasta-55.000%E2%82%AC-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 
 # Product
-* [Senior Product Designer (€40 50K) en Factorial (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Product-Designer-(%E2%82%AC40-50K)-en-Factorial-(Barcelona))
+* [Senior Product Designer (€40 50K) en Factorial (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Product-Designer-(%E2%82%AC40%E2%88%9250K)-en-Factorial-(Barcelona))
 
 # UX/UI
 
