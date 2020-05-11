@@ -41,14 +41,13 @@
 * [Senior Cloud Apps Developer ☁️ (range €40K and 50.000€) in Comalatech (Bilbao)](https://github.com/getmanfred/offers/wiki/Senior-Cloud-Apps-Developer-%E2%98%81%EF%B8%8F-(range-%E2%82%AC40K-and-50.000%E2%82%AC)-in-Comalatech-(Bilbao))
 * [Javascript Fullstack Engineer (CHF 60K) para Aragon One FULL REMOTE](https://github.com/getmanfred/offers/wiki/Javascript-Fullstack-Engineer-(CHF-60K)-para-Aragon-One-FULL-REMOTE)
 
-
-
 # Data
 * [Marketing Data Specialist (entre 43 y 48.000€) para Eltiempo.es ➖ Grupo Pelmorex (Madrid)](https://github.com/getmanfred/offers/wiki/Marketing-Data-Specialist-(entre-43-y-48.000€)-para-Eltiempo.es-➖-Grupo-Pelmorex-(Madrid))
 * [Data Engineer (hasta €55K + Equity) para Clarity (Madrid / Remote-Friendly)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(hasta-55.000%E2%82%AC-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 
 # Product
-* 
+* [Senior Product Designer (€40 50K) en Factorial (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Product-Designer-(%E2%82%AC40-50K)-en-Factorial-(Barcelona))
+
 # UX/UI
 
 # Marketing
