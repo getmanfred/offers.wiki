@@ -3,7 +3,7 @@ Estamos gestionando en exclusiva para nuestros amigos de [ICTI](https://www.icti
 Con más de 12 años de historia, **‘’Pasión por internet’’** no es una muletilla que les hayamos colgado nosotros, realmente forma parte del nombre de la compañía y lo ponen en práctica a diario desde hace mucho tiempo.
 
 ICTI  está en un momento clave de crecimiento y buscan a la persona que lleve este proyecto al siguiente nivel, participando de los éxitos de la compañía Ciudadrealeña con sede en todas partes.
-Buscan un maquetador / frontender para poder aprender con ellos y trabajar con sistemas de diseño y Atomic Design.
+**Buscan un maquetador** para poder aprender con ellos y trabajar con **sistemas de diseño y Atomic Design**, además esperan que hayas tenido contacto con el **entorno JS y alguno de sus frameworks para meterte más en la parte front ya que también trabajarás con ello.**
 
 En total dan servicio a unos 200 clientes, incluyendo ONG’s, Universidades, entidades públicas y empresas de diferentes sectores.
 
@@ -13,7 +13,7 @@ En total dan servicio a unos 200 clientes, incluyendo ONG’s, Universidades, en
 
 ## **Qué harás**
 
-**Serás el principal frontender de la compañía** y, además de encargarte de la parte técnica del desarrollo y la maquetación de proyectos existentes y nuevos, tendrás que ponerte estratégico y pensar en el futuro del área de front ya que se espera que seas su máximo responsable.
+**Serás el principal maquetador / frontender de la compañía** y, además de encargarte de la parte técnica del desarrollo y la maquetación de proyectos existentes y nuevos, tendrás que ponerte estratégico y pensar en el futuro del área de front ya que se espera que seas su máximo responsable.
 
 Trabajando día a día con el equipo directivo. **Tendrás voz y voto para decidir en qué, cómo y con quién se trabaja, además de disponer de recursos para formación y herramientas**. Actualmente ICTI lo forman un equipo de 8 personas con diferentes grados de implicación, pero que llevan trabajando juntos mucho tiempo y han llevado la agencia hasta su estado actual. 
 
@@ -155,14 +155,12 @@ Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿Cuá
 
 Están buscando a alguien que asuma el reto de dar vida a los diseños de manera eficiente y accesible, y sin que la integración en el CMS les haga perder calidad. 
 
-
-
-*   Capaz de hacerse dueño y liderar el desarrollo de procesos y recursos de maquetación y desarrollo front end de la agencia. Trabajando con Html/Css Javascript y React
+*   Tu experiencia en maquetación es más que sobrada y puedes ser productivo en esta parte desde el primer momento. Además, has tocado el front con JS y alguno de sus frameworks, ya que profundizarás los conocimientos en esta parte para encargarte también de ella.
 *   Capaz de coordinarte con el equipo de backend para la integración de los recursos de maquetación en diversos CMS. 
 *   Que seas exigente con la accesibilidad y los estándares web.
 *   Que haya trabajado con sistemas de diseño. 
 *   Nivel de inglés medio alto. Lo usarás para comunicarte con parte del equipo y con cliente final, redactar documentación y poder participar en la comunidad de TYPO3.
-*   Unos 3 años de experiencia demostrable en puesto similar, o trabajando en proyectos con el mismo stack tecnológico.
+*   Unos 3 años de experiencia demostrable en puesto similar, o trabajando en proyectos con el mismo stack tecnológico. Has colaborado en proyectos en los que se trabajaba con algún CMS.
 *   Ser capaz de autogestionar tu trabajo bajo la metodología remota.
 *   Alguien positivo y sobre todo buena gente :)
 
