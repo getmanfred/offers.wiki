@@ -27,7 +27,7 @@
 
 # Frontend
 
-* [Mid Frontender React entre €30 y 33K para ThepowerMBA en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Mid-Frontender-React-entre-€30-y-33K-para-ThepowerMBA-en-Madrid-con-Remoto)
+* [Mid Frontender React (€30 ➖ 33K Fijos ➕ Perks) para ThepowerMBA en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Mid-Frontender-React-(€30-➖-33K-Fijos-➕-Perks)-para-ThepowerMBA-en-Madrid-con-Remoto)
 * [Senior Frontend Developer (€32K ➕ Equity) pata Fundeen 💚 (Ávila)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC32K-%E2%9E%95-Equity)-para-Fundeen-%F0%9F%92%9A-(%C3%81vila))
 * [Junior Frontend Developer (€24−28K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(%E2%82%AC24%E2%88%9228K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
 * [Medior Frontend Developer para Product Hackers 🚀 (hasta 30K) en Madrid (Remote friendly)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-para-Product-Hackers-%F0%9F%9A%80-(hasta-30K)-en-Madrid-(Remote-friendly))
