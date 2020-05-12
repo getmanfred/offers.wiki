@@ -1,11 +1,8 @@
-Estamos gestionando en exclusiva para nuestros amigos de [ThePowerMBA](https://thepowermba.com) un proceso de selección para encontrar UN UNICORNIO: **un Frontender para seguir haciendo crecer un proyecto que está actualizando tecnológicamente la formación online en España y próximamente en el resto del mundo.**
-
-[Además, ¡¡también buscan a alguien para el Back!!](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-entre-€30-y-35K-para-ThepowerMBA-en-Madrid-con-Remoto)
+Estamos gestionando en exclusiva para nuestros amigos de [ThePowerMBA](https://thepowermba.com) un proceso de selección para encontrar al nuevo miembro del equipazo de desarrollo que han montado: **un Frontender para seguir haciendo crecer un proyecto que está actualizando tecnológicamente la formación online en España y próximamente en el resto del mundo.**
 
 Así es, ThePowerMBA ha empezado el 2020 con un ambicioso **plan de expansión internacional** con el que pretende terminar el año teniendo presencia en 20 países y tú eres la pieza que les falta.
 
 Para que te hagas una idea del ritmo de crecimiento que tienen, aquí tienes algunas cifras:
-
 
 
 *   €2M de facturación en 2018
@@ -13,26 +10,30 @@ Para que te hagas una idea del ritmo de crecimiento que tienen, aquí tienes alg
 *   **€20M de previsión** en facturación para 2020
 *   **Ya son 80 personas** las que forman parte del proyecto, impresionante teniendo en cuenta que hace año y medio eran unos 10.
 
+El medio a través del cual buscan conseguir este crecimiento y expansión no podría ser otro que la tecnología. Desde Manfred creemos que es una oportunidad ideal para entrar en un proyecto muy dinámico con **un campo de crecimiento brutal.**
+
+Además, ya hemos colaborado con ellos en varias ocasiones y el feedback de los manfreditas que están trabajando con ThePowerMBA ¡¡no podría ser mejor!!
+
 Como siempre, desde Manfred no sólo ayudaremos a que tu candidatura sea un éxito y salgas airoso de las distintas fases del proceso, sino que también te informaremos del estado del mismo en todo momento.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/thepower%20evento2.png)
 
 ## Qué harás
 
-Trabajarás en el equipo de front, **reportando directamente al CTO de la compañía**, de quien podrás aprender y recibirás apoyo cuando lo necesites.
+Trabajarás en el equipo de front, **reportando directamente a Cristian, el CTO de la compañía**, de quien podrás aprender y recibirás apoyo cuando lo necesites ya que además de ser muy bueno en lo suyo, es un tío majísimo.
 
 A nivel técnico trabajan con JS, Node en el back y **React en el front**, aquí es donde se espera que pongas todos tus conocimientos y tu empeño.
 
-Trabajo no te va faltar, existe margen de mejora en lo que está en uso actualmente y muchísimas funcionalidades nuevas que implementar. Algunas de las primeras Epic a las que te tendrás que enfrentar junto con el resto del equipo son: hacer la plataforma LMS multidioma, añadir nuevas pasarelas de pago de cara a la expansión internacional, mejorar la integración con las pasarelas de pago actuales y mejorar la experiencia de las clases, ¿Te ves con fuerzas?
+Trabajo no te va faltar, te ocuparás tanto de proyectos que ya están en marcha como de **nuevos desarrollos que verás crecer desde si inicio.** Existe margen de mejora en lo que está en uso actualmente y muchísimas funcionalidades nuevas que implementar. Algunas de las primeras Epic a las que te tendrás que enfrentar junto con el resto del equipo son: hacer la plataforma LMS multidioma, añadir nuevas pasarelas de pago de cara a la expansión internacional, mejorar la integración con las pasarelas de pago actuales y mejorar la experiencia de las clases, ¿Te ves con fuerzas?
 
 
 ### En 1 mes...
 
-**Te van a recibir con los brazos abiertos.**
+**Te van a recibir con los brazos abiertos (en remoto, claro).**
 
-Estás totalmente integrado con tu equipo y trabajando de forma fluida con todos ellos (aunque no todos están en la oficina).
-
+Estás totalmente integrado con tu equipo y trabajando de forma fluida con todos ellos.
 Conoces todas las áreas de la empresa y cómo se relaciona la parte de tecnología con cada una de ellas.
+Esta primera etapa va a ser muy instructiva, tienes que estar dispuesto a absorber como una esponja.
 
 Habrás completado varias tareas simples y hecho pair programming en alguna tarea más compleja.
 
@@ -46,7 +47,7 @@ Habrás participado en 2 releases como mínimo del LMS y colaborado en algún pr
 
 ### En 6 meses...
 
-**Serás el amo y señor del proyecto de frontend principal y habrás liderado el front de algún otro proyecto nuevo.** Habrás ayudado en la contratación de más miembros para el equipo de Ingeniería, y se habrá incorporado o al menos se estará buscando un frontend más para que te eche una mano.
+**Serás el lider de toda la parte frontend de alguno de los proyectos en los que estarás trabajando.** Habrás ayudado en la contratación de más miembros para el equipo de Ingeniería.
 
 Habrás participado en más de uno de los numerosos eventos con la más que activa comunidad que ha creado ThePowerMBA y que cuida al máximo.
 
@@ -87,13 +88,13 @@ El horario común de entrada es 8-10am y de salida es 17-19pm, y se hacen 1-2 d�
 
 ## Dónde lo harás
 
+De momento en remoto al 100%, **cuando todo esto pase, podrás seguir disfrutando del trabajo remoto libremente**, pero también les gusta juntarse y ponerse al día a menudo.
 Están buscando nuevas oficinas, al ritmo que han crecido en los últimos meses las anteriores se les han quedado muy pequeñas.
 
 Todavía no tienen nada cerrado pero sí que sabemos que seguro va a ser por la **zona norte de Madrid,** dentro de la M30 y, si tiene que ser fuera, será muy cerca para que puedas llegar sin problema en coche o en transporte público.
 
 No te creas que van a ser oficinas al uso, vienen de una casa adaptada para ser oficina a las afueras de Madrid y pretenden encontrar algo similar pero mucho más cerca de Madrid centro para que sea mucho más fácil llegar y donde quepa cómodamente todo el equipo actual y el que está por llegar en los próximos meses.
 
-**Además, podrás hacerlo en remoto** siempre que lo necesites, así que, además de estrenar la nueva ofi, podrás trabajar desde donde más te apetezca.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Salesland_remote.gif)
 
@@ -105,8 +106,6 @@ Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿Cuá
 Para esta posición, principalmente necesitan **que hayas trabajado dentro del entorno de JS en la parte front**, un par de años como referencia. **Si lo has hecho con React**, te van a recibir con los brazos abiertos, **si vienes de Angular** y quieres aprender React, no te llevará mucho tiempo y vas a contar con todo el apoyo del mundo.
 
 El stack completo que manejan es el siguiente:
-
-
 
 *   Node.js
 *   React
@@ -121,11 +120,11 @@ Eres una persona con **grandes capacidades comunicativas**, además, puedes hace
 ## Qué ofrecen
 
 
-*   Banda salarial entre €30 - 33K, en función de tu experiencia, expectativas, etc.
+*   Banda salarial entre €30 - 33K fijos, en función de tu experiencia, expectativas, etc.
 *   Café, redbull, fruta, y más snacks estarán siempre a tu disposición.
 *   Ticket Restaurant y Transporte (Cobee)
 *   Están introduciendo el seguro médico
-*   Una vez superada la primera fase de aterrizaje en la compañía y todo vaya rodado, podrás teletrabajar sin ningún problema.
+*   Teletrabajo
 *   Durante los meses de Julio y Agosto tendrás horario de verano para poder disfrutar del buen tiempo.
 *   Jornada intensiva todos los viernes del año
 
