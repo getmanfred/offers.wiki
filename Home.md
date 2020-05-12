@@ -10,6 +10,7 @@
 
 # Backend
 
+* [Odoo Senior Developer (entre €35 y 45K) para Factor Libre (Madrid Norte)](https://github.com/getmanfred/offers/wiki/Odoo-Senior-Developer-(entre-%E2%82%AC35-y-45K)-para-Factor-Libre-(Madrid-Norte))
 * [PHP Developer (€27-32K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27%E2%88%9232K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid,-Remote-friendly))
 * [Ruby Developer (hasta 42.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(hasta-42.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
