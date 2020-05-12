@@ -1,6 +1,3 @@
-> PROCESO FINALIZADO CON ÉXITO. ThepowerMBA ya tiene a su nuevo Developer :)
-
-***
 Estamos gestionando en exclusiva para nuestros amigos de [ThePowerMBA](https://thepowermba.com) un proceso de selección para encontrar UN UNICORNIO: **un Frontender para seguir haciendo crecer un proyecto que está actualizando tecnológicamente la formación online en España y próximamente en el resto del mundo.**
 
 [Además, ¡¡también buscan a alguien para el Back!!](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-entre-€30-y-35K-para-ThepowerMBA-en-Madrid-con-Remoto)
