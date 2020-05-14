@@ -63,6 +63,8 @@
 [QA Automation Engineer (hasta 40K ➕ Perks) para LIFULL Connect (Barcelona)](https://github.com/getmanfred/offers/wiki/QA-Automation-Engineer-(hasta-40K-%E2%9E%95-Perks)-para-LIFULL-Connect-(Barcelona))
 # DevOps, SRE, SysAd
 
+* [SysAdmin (entre €30 y 40K) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/SysAdmin-(entre-%E2%82%AC30-y-40K)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
+* [Cloud Administrator (entre €45 y 50K ➕ perks) para Clarity en Madrid 🏡 Remote Friendly](https://github.com/getmanfred/offers/wiki/Cloud-Administrator-(entre-%E2%82%AC45-y-50K-%E2%9E%95-perks)-para-Clarity-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * [☁️ Cloud Administrator ☁️ (€30K fijo ➕ 6K variable) para Sales Layer en Valencia ](https://github.com/getmanfred/offers/wiki/%E2%98%81%EF%B8%8F-Cloud-Administrator-%E2%98%81%EF%B8%8F-(%E2%82%AC30K-fijo-%E2%9E%95-6K-variable)-para-Sales-Layer-en-Valencia)
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
 * [Linux SysAdmin (entre 25 y 35.000€) para Stackscale (Elda, Alicante)](https://github.com/getmanfred/offers/wiki/Linux-SysAdmin-(entre-25-y-35.000%E2%82%AC)-para-Stackscale-(Elda,-Alicante))
