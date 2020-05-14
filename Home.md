@@ -74,9 +74,7 @@
 
 # Team Lead / Engineer Manager
 
-
 # Operations
-* [Explorador@ (entre €18 y 35K ➕ Bonus) para Manfred (Madrid ➖ Remote friendly)](https://github.com/getmanfred/offers/wiki/Explorador@-(entre-%E2%82%AC18-y-35K-%E2%9E%95-Bonus)-para-Manfred-(Madrid-%E2%9E%96-Remote-friendly))
 
 # FINALIZADOS
 ## Mobile
@@ -222,3 +220,6 @@
 ## Team Lead / Engineer Manager
 * FINALIZADO [Engineer Manager (€65 − 75K) en Packlink 📦 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineer-Manager-(%E2%82%AC65-%E2%88%92-75K)-en-Packlink-%F0%9F%93%A6-(Madrid))
 * FINALIZADO [Engineer Manager (hasta €60K + hasta €15K) en Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Engineer-manager-(hasta-60K-y-hasta-15K-de-variable)-para-Addentra-(Guadalajara))
+
+# Operations
+* FINALIZADO [Explorador@ (entre €18 y 35K ➕ Bonus) para Manfred (Madrid ➖ Remote friendly)](https://github.com/getmanfred/offers/wiki/Explorador@-(entre-%E2%82%AC18-y-35K-%E2%9E%95-Bonus)-para-Manfred-(Madrid-%E2%9E%96-Remote-friendly))
