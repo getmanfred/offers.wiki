@@ -60,7 +60,10 @@
 # Support
 * [Técnico de Soporte ➖ Sysadmin para Aracnosoft en Bergondo (Entre 18k y 22k)](https://github.com/getmanfred/offers/wiki/Técnico-de-Soporte-➖-Sysadmin-para-Aracnosoft-en-Bergondo-(Entre-18k-y-22k))
 # QA
-[QA Automation Engineer (hasta 40K ➕ Perks) para LIFULL Connect (Barcelona)](https://github.com/getmanfred/offers/wiki/QA-Automation-Engineer-(hasta-40K-%E2%9E%95-Perks)-para-LIFULL-Connect-(Barcelona))
+* [QA Automation Engineer (hasta 40K ➕ Perks) para LIFULL Connect (Barcelona)](https://github.com/getmanfred/offers/wiki/QA-Automation-Engineer-(hasta-40K-%E2%9E%95-Perks)-para-LIFULL-Connect-(Barcelona))
+* [QA Automation Manager (entre €40K y 50K ➕ PERKS) para Abiquo (Barcelona) 🏡 Remote Friendly](https://github.com/getmanfred/offers/wiki/QA-Automation-Manager-(entre-%E2%82%AC40K-y-50K-%E2%9E%95-PERKS)-para-Abiquo-(Barcelona)-%F0%9F%8F%A1-Remote-Friendly))
+
+
 # DevOps, SRE, SysAd
 
 * [SysAdmin (entre €30 y 40K) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/SysAdmin-(entre-%E2%82%AC30-y-40K)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
