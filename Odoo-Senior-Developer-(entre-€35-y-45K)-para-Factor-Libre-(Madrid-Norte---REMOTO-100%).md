@@ -45,6 +45,8 @@ El horario es flexible, huyen del modelo “calienta sillas” tradicional en co
 
 ## Dónde lo harás
 
+Podrás estar en Málaga o en Oviedo porque aunque quieren conocerte y veros de vez en cuando, podrás **trabajar en Remoto** desde donde quieras :)
+ 
 La empresa cuenta con su sede en Madrid, en la zona norte de la ciudad ([Avda. Manoteras](https://goo.gl/maps/E9TDCFNsJYK2)) en una zona de oficinas con buenas comunicaciones. **Si vienes en coche, la empresa corre con los gastos del parking.**
 
 En algún momento hay que visitar a algún cliente, pero la mayor parte del trabajo se realiza aquí de manera directa. Para que te hagas una idea [¡dentro vídeo!](https://www.youtube.com/watch?v=DzAt8NsCmtM)
@@ -78,6 +80,7 @@ Estar alineado/a con sus **valores**:
 ## Qué ofrecen
 
 * **La banda salarial inicial es de 35-45K**, en función de la experiencia, aunque habrá revisiones periódicas según desempeño.
+* Posibilidad de **Remoto**
 * Acceso a la formación que pidas y necesites.
 * Permisos y ayudas para asistir a eventos técnicos en toda España.
 * Jornada intensiva los viernes.
