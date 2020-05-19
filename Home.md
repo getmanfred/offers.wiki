@@ -52,6 +52,11 @@
 # UX/UI
 
 # Marketing
+
+# Sales
+
+* [Sales Representative (€35K ➕ Bonus Ilimitado) para DeciData (Bilbao ➖ Madrid ➖ Barcelona)](https://github.com/getmanfred/offers/wiki/Sales-Representative-(%E2%82%AC35K-%E2%9E%95--Bonus-Ilimitado)-para-DeciData-(Bilbao-%E2%9E%96-Madrid-%E2%9E%96-Barcelona))
+
 # C Level
 
 
