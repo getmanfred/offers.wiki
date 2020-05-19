@@ -131,7 +131,7 @@ Hemos reunido las cualidades importantes para este puesto junto al equipo, de to
 ## Qué ofrecen
 
 *   **Salario fijo de €35K + Variable ilimitado con una comisión de ventas del 5% + Bonus anual por objetivos**
-    *   Con un ticket medio de €40-50K, el año pasado vendieron 320K. Esperan que en tu primer año vendas sobre €40K pero te pondrán todo para que batas récords de ventas y aproveches ese variable ilimitado.
+    *   Con un ticket medio de €40-50K, el año pasado vendieron 320K. Esperan que en tu primer año vendas sobre €100K pero te pondrán todo para que batas récords de ventas y aproveches ese variable ilimitado.
     *   Tendrás una revisión anual de rendimiento con posibilidad de negociación de salario.
 *   Gastos de **transporte y dietas**.
 *   Gastos de formación a demanda acordado con el equipo.
