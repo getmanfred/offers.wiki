@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Alea Soluciones ya tiene su Backend Developer :)
+
+***
+
 [Alea Soluciones](https://www.alea-soluciones.com/) quiere seguir creando grandes productos, y para eso están buscando personas con talento técnico para sumarse a un equipo donde las buenas prácticas son el pan de cada día. 
 
 En **Alea** desarrollan sistemas de telecomunicaciones “Triple play” (Internet, Telefonía, Televisión) para operadores pequeños y medianos (500/50000 usuarios finales). Estos sistemas son tanto productos asentados (y otros en creación) como una línea creciente de desarrollos a medida
