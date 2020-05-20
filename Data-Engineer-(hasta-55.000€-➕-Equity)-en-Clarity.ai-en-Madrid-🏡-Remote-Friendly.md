@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO
+
+***
+
 Estamos gestionando con _egalité_, _fraternité_ y _exclusivité_ un proceso de selección para encontrar un/a Data Engineer para nuestros amigos de [Clarity.ai](https://clarity.ai/).
 
 Clarity.ai es una empresa constituida en USA, pero con el 90% de su equipo en España, cuyo objetivo es hacer que los mercados financieros tengan en cuenta el impacto social de sus actividades. Ellos creen que **el capitalismo no es malo, pero está roto**, y quieren corregir sus deficiencias a través de la tecnología.
