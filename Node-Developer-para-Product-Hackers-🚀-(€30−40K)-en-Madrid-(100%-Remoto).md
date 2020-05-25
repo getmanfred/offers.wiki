@@ -1,6 +1,8 @@
-Estamos gestionando en exclusiva para nuestros amigos de [Product Hackers](https://producthackers.com/es/) un proceso de selección para encontrar a SU **nuevo astronauta** cuando pase la tormenta: un **Frontend developer**
+Estamos gestionando en exclusiva para nuestros amigos de [Product Hackers](https://producthackers.com/es/) un proceso de selección para encontrar a SU **nuevo astronauta**: un **NodeJS Developer**
 
 En Product Hackers son, como ellos mismos dicen, **__Exploradores y científicos__ para hacer crecer los proyectos digitales con su magia** y conseguir que obtengan resultados positivos de una forma rápida pero a la vez estructurada.
+
+Si eres Front, ¡STOP! También te buscan :)
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
