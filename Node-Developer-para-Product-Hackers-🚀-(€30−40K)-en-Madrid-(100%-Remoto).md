@@ -100,4 +100,4 @@ Buscan un enamorado de JavaScript y de las buenas prácticas 🥰
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de FBackend en Product Hackers ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Backend en Product Hackers ¡Graciñas!
