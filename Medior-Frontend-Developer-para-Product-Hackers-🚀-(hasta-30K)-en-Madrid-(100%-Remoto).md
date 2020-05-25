@@ -1,6 +1,6 @@
 Estamos gestionando en exclusiva para nuestros amigos de [Product Hackers](https://producthackers.com/es/) un proceso de selección para encontrar a SU **nuevo astronauta** cuando pase la tormenta: un **Frontend developer**.
 
-Pero si lo que te gusta es el [Backend con Node](https://github.com/getmanfred/offers/wiki/Node-Developer-para-Product-Hackers-%F0%9F%9A%80-(%E2%82%AC30%E2%88%9240K)-en-Madrid-(100%25-Remoto)), también te buscan :)
+Pero si lo que te gusta es el Backend con Node, [también te buscan](https://github.com/getmanfred/offers/wiki/Node-Developer-para-Product-Hackers-%F0%9F%9A%80-(%E2%82%AC30%E2%88%9240K)-en-Madrid-(100%25-Remoto)):)
 
 En Product Hackers son, como ellos mismos dicen, **__Exploradores y científicos__ para hacer crecer los proyectos digitales con su magia** y conseguir que obtengan resultados positivos de una forma rápida pero a la vez estructurada.
 
