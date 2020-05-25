@@ -1,6 +1,6 @@
 Estamos gestionando en exclusiva para nuestros amigos de [Product Hackers](https://producthackers.com/es/) un proceso de selección para encontrar a SU **nuevo astronauta** cuando pase la tormenta: un **Frontend developer**
 
-En Product Hackers son como ellos mismos dicen **__Exploradores y científicos__ para hacer crecer los proyectos digitales con su magia** y conseguir que obtengan resultados positivos de una forma rápida pero a la vez estructurada.
+En Product Hackers son, como ellos mismos dicen, **__Exploradores y científicos__ para hacer crecer los proyectos digitales con su magia** y conseguir que obtengan resultados positivos de una forma rápida pero a la vez estructurada.
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
@@ -10,7 +10,7 @@ Tienen un montón de proyectos que desarrollan en sus propias oficinas del centr
 
 En Product Hackers están desarrollando una **herramienta interna que les ayudará a automatizar la prestación del servicio de Growth** que llevan a cabo para sus clientes. Y, quién sabe si en el futuro venderlo como un SaaS 😄
 
-Formarás parte fundamental del equipo que se encarga del desarrollo de la herramienta. El back está **escrito en NodeJS, apoyado por serverless y todo ello desplegado en AWS**.
+Formarás parte fundamental del equipo que se encarga del desarrollo de la herramienta. El back está **escrito en NodeJS, apoyado por _serverless_ y todo ello desplegado en AWS**.
 
 Esto entre otras cosas, échale un ojo a algunas de [sus misiones espaciales 🚀](https://producthackers.com/es/misiones/)
 
@@ -35,8 +35,7 @@ Serás una parte importante del equipo, en Product Hackers todos aprenden de tod
 
 Verás cómo avanza el producto y parte de él sabrás que es tu codigo ;)
 
-
-![ProductHackers](https://github.com/getmanfred/offers/blob/master/images/ProductHackersBack.gif)
+<p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/ProductHackersBack.gif?raw=true" /></p>
 
 
 ## Cómo lo harás
@@ -63,7 +62,7 @@ Además serás parte del [Product Hackers Day](https://www.iberianpress.es/notic
 
 ## Cuándo lo harás
 
-Trabajan con horario flexible entrando entre las 8 y las 9 y remoto ¡hasta 4 días! 
+Trabajan con horario flexible entrando entre las 8:00 - 9:00, y remoto ¡hasta 4 días!.
 
 ¿Por que 4 dias? porque los lunes van todos a la oficina para estar juntos, actualizarse y contarse el finde 😝
 
