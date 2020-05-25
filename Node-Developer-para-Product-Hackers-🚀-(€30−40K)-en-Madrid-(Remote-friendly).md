@@ -6,13 +6,11 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-Tienen un montón de proyectos que desarrollan en sus propias oficinas del centro de Madrid, en el barrio de Chueca, en la Calle Augusto Figeroa 😍
+Tienen un montón de proyectos que desarrollan en sus propias oficinas del centro de Madrid, en el barrio de Chueca, en la Calle Augusto Figueroa 😍
 
-Hace años que los medios de comunicación digitales implantaron el **CMS del Washington post**, Arc y trabajarás sobre él para adaptarlo a las necesidades de La Razón. Estarás en el origen de la noticia con tus lineas de código 📰
+En Product Hackers están desarrollando una **herramienta interna que les ayudará a automatizar la prestación del servicio de Growth** que llevan a cabo para sus clientes. Y, quién sabe si en el futuro venderlo como un SaaS 😄
 
-**Usarás Cypress y Jest porque el testing es muy importante**, ¡cuidan mucho el producto y se nota!
-
-Está escrito en React asi que **tu día a día estará lleno de _this.props_** 😊
+Formarás parte fundamental del equipo que se encarga del desarrollo de la herramienta. El back está **escrito en NodeJS, apoyado por serverless y todo ello desplegado en AWS**.
 
 Esto entre otras cosas, échale un ojo a algunas de [sus misiones espaciales 🚀](https://producthackers.com/es/misiones/)
 
@@ -24,11 +22,10 @@ Conocerás a todos los trabajadores de la empresa, los proyectos, los retos téc
 
 ### En 3 meses...
 
-Habrás montado **tus primeros componentes y estarán ya en producción**. 
+Habrás mejorado el back existente y tendrás ya tus primeras líneas en producción, funcionando para clientes punteros.
 
-Conocerás el día a día de la empresa, sus dinámicas y empezarás a conocer detalles de sus eventos e igual te animas a participar en el _Product Hackers Day_!
+Conocerás el día a día de la empresa, sus dinámicas y empezarás a conocer detalles de sus eventos y igual te animas a participar en el Product Hackers Day!
 
-Además sabrás cómo es un periódico por dentro, al más puro estilo Clark Kent.
 
 
 
@@ -39,7 +36,7 @@ Serás una parte importante del equipo, en Product Hackers todos aprenden de tod
 Verás cómo avanza el producto y parte de él sabrás que es tu codigo ;)
 
 
-![ProductHackers](https://github.com/getmanfred/offers/blob/master/images/ProductHackers.gif)
+![ProductHackers](https://github.com/getmanfred/offers/blob/master/images/ProductHackersBack.gif)
 
 
 ## Cómo lo harás
@@ -61,7 +58,7 @@ Además serás parte del [Product Hackers Day](https://www.iberianpress.es/notic
 *   [Carlos Espada](https://www.linkedin.com/in/carlosespada/) (Senior Frontend Developer) - Más de 20 años de experiencia (que se dice rápido) trabajando siempre fiel en el Frontend, y con un ojo puesto en el UX. Desde hace dos años se ha pasado al mundo de los frameworks de JavaScript (Vue y React) pero, eso sí, sin dejar de lado HTML y CSS.
 
 
-![Product Hackers team](https://github.com/getmanfred/offers/blob/master/images/Product%20Hckers%20team.jpg)
+![Product Hackers team](https://github.com/getmanfred/offers/blob/master/images/ProductHackers-Team.png)
 
 
 ## Cuándo lo harás
@@ -75,7 +72,11 @@ Además, si eres como nosotros, que te gusta estar en la oficina, allí siempre 
 
 ## Dónde lo harás
 
-Trabajarás en [sus oficinas de Augusto Figueroa](https://goo.gl/maps/Sp73MCKczhiC42oF6) asi que al salir de la ofi podrás tomarte algo con tus compañeros sin dar mas de 20 pasos 
+¿Junto al mar? ¿en una casita en la ladera de la montaña? Básicamente, dónde quieras, porque tan remote-friendly que solo quieren que de vez en cuando os veais todos 😝. 
+
+Lo que lees, 100% remoto, aunque si eres como nosotros, que te gusta estar en la oficina
+tienen una chulísima en Augusto Figueroa, en pleno centro de Madrid, así que al salir de la ofi podrás tomarte algo con tus compañeros sin dar más de 20 pasos 
+
 
 
 ![Product Hackers team](https://github.com/getmanfred/offers/blob/master/images/ProductHackers.jpeg)
@@ -86,21 +87,20 @@ Trabajarás en [sus oficinas de Augusto Figueroa](https://goo.gl/maps/Sp73MCKczh
 
 Buscan un enamorado de JavaScript y de las buenas prácticas 🥰
 
-* Conocimientos de **React u otros frameworks**
-* **Bases sólidas de JavaScript**
-* CSS-lovers con preprocesadores como SASS
+* **Experiencia con NodeJS**
+* Bases sólidas de JavaScript que te permitan ayudar a cualquiera en el equipo
 * Experiencia trabajando con Git y buenas prácticas.
 * Valorar el código limpio
 
 ## Qué ofrecen
 
-* Salario hasta 30K bruto anual
+* Salario entre **30 y 40K** bruto anual
 * Días para eventos independientes de las vacaciones
-* Hasta 4 días de remoto a la semana 
+* 100% Remoto
 * Acceso a Formación. ¡No podía ser de otra manera! 🤓
 
 
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend en Product Hackers ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de FBackend en Product Hackers ¡Graciñas!
