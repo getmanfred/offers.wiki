@@ -2,7 +2,7 @@ Estamos gestionando en exclusiva para nuestros amigos de [Product Hackers](https
 
 En Product Hackers son, como ellos mismos dicen, **__Exploradores y científicos__ para hacer crecer los proyectos digitales con su magia** y conseguir que obtengan resultados positivos de una forma rápida pero a la vez estructurada.
 
-Si eres Front, ¡STOP! También te buscan :)
+Si eres Front, ¡STOP! [También te buscan](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-para-Product-Hackers-%F0%9F%9A%80-(hasta-30K)-en-Madrid-(100%25-Remoto)) :)
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
