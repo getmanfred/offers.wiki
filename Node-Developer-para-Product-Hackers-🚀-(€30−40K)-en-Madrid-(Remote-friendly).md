@@ -62,9 +62,7 @@ Además serás parte del [Product Hackers Day](https://www.iberianpress.es/notic
 
 ## Cuándo lo harás
 
-Trabajan con horario flexible entrando entre las 8:00 - 9:00, y remoto ¡hasta 4 días!.
-
-¿Por que 4 dias? porque los lunes van todos a la oficina para estar juntos, actualizarse y contarse el finde 😝
+Trabajan con **horario flexible entrando entre las 8:00 - 9:00**, y posibilidad de 100% Remoto
 
 Además, si eres como nosotros, que te gusta estar en la oficina, allí siempre hay gente el resto de la semana.
 
@@ -73,7 +71,7 @@ Además, si eres como nosotros, que te gusta estar en la oficina, allí siempre 
 
 ¿Junto al mar? ¿en una casita en la ladera de la montaña? Básicamente, dónde quieras, porque tan remote-friendly que solo quieren que de vez en cuando os veais todos 😝. 
 
-Lo que lees, 100% remoto, aunque si eres como nosotros, que te gusta estar en la oficina
+Lo que lees, **100% remoto**, aunque si eres como nosotros, que te gusta estar en la oficina
 tienen una chulísima en Augusto Figueroa, en pleno centro de Madrid, así que al salir de la ofi podrás tomarte algo con tus compañeros sin dar más de 20 pasos 
 
 
@@ -88,7 +86,7 @@ Buscan un enamorado de JavaScript y de las buenas prácticas 🥰
 
 * **Experiencia con NodeJS**
 * Bases sólidas de JavaScript que te permitan ayudar a cualquiera en el equipo
-* Experiencia trabajando con Git y buenas prácticas.
+* Experiencia trabajando con **Git y buenas prácticas**.
 * Valorar el código limpio
 
 ## Qué ofrecen
