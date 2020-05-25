@@ -10,6 +10,7 @@
 
 # Backend
 
+* [Node Developer para Product Hackers 🚀 (€30−40K) en Madrid (100% Remoto)](https://github.com/getmanfred/offers/wiki/Node-Developer-para-Product-Hackers-%F0%9F%9A%80-(%E2%82%AC30%E2%88%9240K)-en-Madrid-(100%25-Remoto))
 * [Senior PHP Developer (hasta 45K) en Fútbol Factory ⚽🤸‍♀️ (Madrid, Getafe)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Developer-(hasta-45K)-en-F%C3%BAtbol-Factory--%E2%9A%BD%F0%9F%A4%B8%E2%80%8D%E2%99%80%EF%B8%8F-(Madrid,-Getafe))
 * [Odoo Senior Developer (entre €35 y 45K) para Factor Libre (Madrid Norte - REMOTO)](https://github.com/getmanfred/offers/wiki/Odoo-Senior-Developer-(entre-%E2%82%AC35-y-45K)-para-Factor-Libre-(Madrid-Norte-%E2%88%92-REMOTO-100%25))
 * [PHP Developer (€27-32K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27%E2%88%9232K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
