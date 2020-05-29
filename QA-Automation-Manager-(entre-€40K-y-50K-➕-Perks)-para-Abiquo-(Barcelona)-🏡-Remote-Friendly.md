@@ -49,7 +49,7 @@ Empezarás con 3 personas trabajando contigo. Pudiendo influenciar en la ejecuci
 
 Son un equipo de ingeniería de unas 25 personas, así que como no vamos a poder presentarlos a todos, aquí tienes a 3 personas con las que trabajarás mano a mano:
 
-* [Xavi Fernández](https://www.linkedin.com/in/xfernandez/) **(CTO y Founder)**: Un _pelacables_ metido al software… que novedad. Cuando no lo ven… aún programa alguna que otra cosa. Apasionado de la tecnología y de la música. El que programa _releases_ para los viernes… cosa que seguro querrás desterrar.
+* [Xavi Fernández](https://www.linkedin.com/in/xfernandez/) **(CTO y Founder)**: Un _pelacables_ metido al software… que novedad. Cuando no lo ven… aún programa alguna que otra cosa. Apasionado de la tecnología y de la música. 
 * [Enric Ruiz](https://www.linkedin.com/in/enricruiz/) **(Senior Software Engineer)**: La primera persona organizada y centrada que trabajó en Abiquo. Diseños detallistas que lleva a la realidad sin problema. Metódico, currante y brillante en sus soluciones. Y si te pones “chulito”… te machaca al Ping Pong.
 * [Albert Puig](https://www.linkedin.com/in/albert-puig-mercad%C3%A9-4711169/) **(Senior Software Engineer)**: Primer becario y primera incorporación en Abiquo. En su cabeza tienes un compilador de java, un detallista en su incansable trabajo. Diseño de APIs, sistemas distribuidos… a cualquier cosa le encuentra solución. Una persona que no se corta a poner a una de sus mejores obras de ingeniería...  TARANTINO. Seguro que puedes aprender muchas cosas a su lado… aunque sea a escuchar buena música.
 
