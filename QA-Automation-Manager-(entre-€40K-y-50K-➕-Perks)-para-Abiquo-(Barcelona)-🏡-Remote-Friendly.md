@@ -55,8 +55,6 @@ Son un equipo de ingeniería de unas 25 personas, así que como no vamos a poder
 
 & un largo etcétera!
 
-Albert y Enric deciden las mejores soluciones andando juntos cada mañana. Por lo que podrás unirte a esos paseos matutinos y convertirte en el nuevo Piccolo del equipo. 
-
 ![Abiquo2](https://github.com/getmanfred/offers/blob/master/images/Abiquo2.jpg)
 
 ## Cuándo lo harás
@@ -81,7 +79,7 @@ En la oficina tienen una zona para comer, además de un proyector para la consol
 
 ## Qué piden
 
-Para completar el equipo que tienen, buscan a alguien que aparte de **haber crecido con Bola de Dragón** 🐉 (su producto está lleno de referencias), tenga los siguientes conocimientos: 
+Para completar el equipo que tienen, buscan a alguien tenga los siguientes conocimientos: 
 
 * Unos 3/4 años de experiencia en **gestión de equipos de QA** (_hands on_)
 * Amor por la **Automatización**. Tienen su CI system basado en Jenkins
@@ -98,6 +96,7 @@ No es crucial, pero sería fantástico si tuvieras:
 * Conocimiento en contenedores: **Docker**
 * Experiencia en /.*/ cloud públicas: AWS, Rackspace, Digital Ocean, Azure
 * Conocimientos de Networking
+* Haber visto (aunque sea algún capítulo de) Bola de Dragón 🐉 (Es broma! Pero su producto está lleno de referencias, por eso lo mencionamos!)
 
 
 ## Qué ofrecen
