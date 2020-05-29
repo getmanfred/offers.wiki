@@ -1,3 +1,7 @@
+PROCESO FINALIZADO. ICTI ya tiene su Maquetador :)
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [ICTI](https://www.icti.es) el proceso de selección para encontrar, **en cualquier parte del globo, a su próximo Frontend Developer.**
 
 Con más de 12 años de historia, **‘’Pasión por internet’’** no es una muletilla que les hayamos colgado nosotros, realmente forma parte del nombre de la compañía y lo ponen en práctica a diario desde hace mucho tiempo.
