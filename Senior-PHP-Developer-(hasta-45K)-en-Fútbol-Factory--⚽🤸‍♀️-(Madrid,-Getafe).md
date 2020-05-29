@@ -62,7 +62,7 @@ Podrás trabajar en **remoto de manera puntual** y aunque el horario habitual es
 
 ## Dónde lo harás
 
-La empresa tiene su sede en **Getafe**, en la [4https://goo.gl/maps/PqdwmdPHmCfmroLC8](https://goo.gl/maps/PqdwmdPHmCfmroLC8). Es una zona industrial con **fácil aparcamiento y diferentes formas de llegar también en transporte público**. Además la empresa, abona 60€/mes para estos gastos.
+La empresa tiene su sede en **Getafe**, en la [https://goo.gl/maps/PqdwmdPHmCfmroLC8](https://goo.gl/maps/PqdwmdPHmCfmroLC8). Es una zona industrial con **fácil aparcamiento y diferentes formas de llegar también en transporte público**. Además la empresa, abona 60€/mes para estos gastos.
 Desde allí gestionan todas las operaciones de la compañía. Con el objetivo puesto en mejorar el ecommerce e internacionalizarlo puede que cuando las ventas aumenten, que lo esperan así, estrenéis oficina
 
 ¡Son una gran familia! El equipo está compuesto de gente activa que hacen piña para empujar el proyecto y apoyarse unos a otros. 
