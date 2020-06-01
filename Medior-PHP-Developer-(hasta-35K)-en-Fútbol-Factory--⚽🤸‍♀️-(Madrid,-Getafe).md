@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de [Fútbol Factory](https://www.futbolfactory.es/) un proceso de selección para encontrar a su versión de Oliver Atom ⚽🤸‍♀️: **Un@ PHP Developer** para enfrentarse a la internacionalización sin miedo.
+Estamos gestionando en exclusiva para nuestros amigos de [Fútbol Factory](https://www.futbolfactory.es/) un proceso de selección para encontrar a su versión de Oliver Atom ⚽🤸‍♀️: **Un@ Medior PHP Developer** para enfrentarse a la internacionalización sin miedo.
 
 ¡Te damos la bienvenida a Fútbol Factory! Son una empresa con una amplia experiencia en el mundo del deporte y sobre todo en el mundo del fútbol con sede en Madrid, España. 
 
@@ -14,7 +14,9 @@ Serás parte del equipo de desarrollo de la compañía, trabajando codo con codo
 
 Les encanta la gente proactiva y fomentan en todo momento las nuevas ideas, proyectos y mejoras desde cualquier parte del equipo hacia cualquier otro departamento para mejorar de forma transversal . **Libertad para crear y proponer.**
 
-El core de tu trabajo será **desarrollar la parte de técnica de la internacionalización del proyecto digital** de Fútbol Factory a Alemania, EE.UU y Portugal junto al resto de miembros. Pero ahí no acaba el mundo, en paralelo también trabajarás en otros muchos proyectos de diferente ámbito dentro del producto.
+El core de tu trabajo será **desarrollar junto con Edu la parte de técnica de la internacionalización del proyecto digital** de Fútbol Factory a Alemania, EE.UU y Portugal junto al resto de miembros. 
+
+Pero ahí no acaba el mundo, **crecerás como profesional y aprenderás cada día** porque en Fútbol Factory quieren que conozcas todas los proyectos que tienen dentro del producto y puedas aportar a ellos.
 
 ### En 1 mes...
 
