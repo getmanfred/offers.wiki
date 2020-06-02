@@ -16,7 +16,7 @@ Les encanta la gente proactiva y fomentan en todo momento las nuevas ideas, proy
 
 El core de tu trabajo será **desarrollar junto con Edu la parte de técnica de la internacionalización del proyecto digital** de Fútbol Factory a Alemania, EE.UU y Portugal junto al resto de miembros. 
 
-Pero ahí no acaba el mundo, **crecerás como profesional y aprenderás cada día** porque en Fútbol Factory quieren que conozcas todas los proyectos que tienen dentro del producto y puedas aportar a ellos.
+Pero ahí no acaba el mundo, **crecerás como profesional y aprenderás cada día** porque en Fútbol Factory quieren que conozcas todas los proyectos que tienen dentro del producto y puedas aportar a ellos. 
 
 ### En 1 mes...
 
@@ -27,7 +27,7 @@ Te empaparás de lo que ya se ha hecho en el departamento y tendrás una primera
 
 ### En 3 meses...
 
-Habréis empezado la fase de internacionalización del ecommerce y entorno a ello girará la mayor parte del trabajo del equipo y por supuesto el tuyo. **¡Un día a día lleno de retos!**
+Habréis empezado la fase de internacionalización del ecommerce y entorno a ello girará la mayor parte del trabajo del equipo y por supuesto el tuyo. **¡Un día a día lleno de retos y de aprendizaje!**
 
 
 ### En 6 meses...
