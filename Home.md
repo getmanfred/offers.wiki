@@ -23,7 +23,6 @@
 * [Backend Developer (entre €45 y 50K) para Clarity (Madrid / Remote Friendly)](https://github.com/getmanfred/offers/wiki/JAVA-Backend-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * [Backend Developer (hasta €40K) para WideEyes (Barcelona)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40.000€)-para-WideEyes-(Barcelona))
 * [Senior Java Backend Developer (€30−40K) para Corunet (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9240K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A))
-* [Java Backend Developer (entre 40 y 45.000€ ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Java-Backend-Developer-(entre-40-y-45.000€-➕-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * [Backend Node.js Developer (💰 A partir de €40K) para Goxo FULL REMOTE 🌎](https://github.com/getmanfred/offers/wiki/Backend-Node.js-Developer-(💰-A-partir-de-€40K)-para-Goxo-FULL-REMOTE-🌎)
 
 
@@ -144,6 +143,7 @@
 * FINALIZADO [Head of Backend (entre €60 y 80K) para Ninety Nine (Madrid)](https://github.com/getmanfred/offers/wiki/Head-of-Backend-(entre-€60-%E2%88%92-80K)-en-Ninety-Nine-(Madrid))
 * FINALIZADO [Medior Java Developer para Salesland entre €35 y 40K (Madrid, remote friendly)](https://github.com/getmanfred/offers/wiki/Medior-Java-Developer-para-Salesland-entre-€35-y-40K-(Madrid,-remote-friendly))
 * FINALIZADO [Medior PHP Developer (€30K fijo ➕ 6K variable)para Sales Layer en Valencia](https://github.com/getmanfred/offers/wiki/Medior-PHP-Developer-(€30K-fijo-➕-6K-variable)para-Sales-Layer--en-Valencia)
+* FINALIZADO [Java Backend Developer (entre 40 y 45.000€ ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Java-Backend-Developer-(entre-40-y-45.000€-➕-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 
 ## Frontend
 
