@@ -55,7 +55,7 @@
 
 # Sales
 
-* [Sales Representative (€35K ➕ Bonus Ilimitado) para DeciData (Bilbao ➖ Madrid ➖ Barcelona)](https://github.com/getmanfred/offers/wiki/Sales-Representative-(%E2%82%AC35K-%E2%9E%95--Bonus-Ilimitado)-para-DeciData-(Bilbao-%E2%9E%96-Madrid-%E2%9E%96-Barcelona))
+* [Account Executive (€35K ➕ 5K Gastos ➕ Bonus Ilimitado) para DeciData (Bilbao ➖ Madrid ➖ Barcelona)](https://github.com/getmanfred/offers/wiki/Account-Executive-(%E2%82%AC35K-%E2%9E%95-5K-Gastos-%E2%9E%95-Bonus-Ilimitado)-para-DeciData-(Bilbao-%E2%9E%96-Madrid-%E2%9E%96-Barcelona))
 
 # C Level
 * [CTO (€90−115K) para Tangelo Games 🕹️ (Barcelona)](https://github.com/getmanfred/offers/wiki/CTO-(%E2%82%AC90%E2%88%92115K)-para-Tangelo-Games-%F0%9F%95%B9%EF%B8%8F-(Barcelona))
