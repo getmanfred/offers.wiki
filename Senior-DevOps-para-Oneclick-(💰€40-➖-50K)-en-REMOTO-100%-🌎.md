@@ -102,7 +102,7 @@ Como persona:
 *   **Salario de €40 - 50K bruto anual**, dependiendo de tus habilidades y experiencia
 *   Contrato indefinido
 *   **Trabajo remoto**
-*   **Trabajar con las tecnologías más actuales en el mundo del testing**
+*   **Trabajar en un entorno abierto con todas las distintas tecnologías Cloud**
 *   Acceso a formación interna y externa a cargo de la empresa
 *   Horario flexible (de verdad)
 
