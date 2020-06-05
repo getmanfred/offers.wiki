@@ -151,7 +151,7 @@ Valorarán mucho si sumamos:
 ## Qué ofrecen
 
 * Contrato indefinido
-* Salario entre **24 y 28K** + incentivos.
+* Salario entre **24 y 28K**
 * **Horario flexible**
 * **Teletrabajo:** of course!
 * Oficinas en todo el centro de Madrid, literal. En plena puerta del Sol 😍
