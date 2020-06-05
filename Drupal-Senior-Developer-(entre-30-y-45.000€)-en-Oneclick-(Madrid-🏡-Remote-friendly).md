@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Oneclick ya tiene a su Drupal Senior Developer :)
+
+***
 Estamos buscando un/a **Drupal Senior Developer** para nuestros amigos de [Oneclick](http://oneclick.es/).
 
 Oneclick es una agencia que está mejorando la educación de los más pequeños trabajando con las más importantes editoriales nacionales e internacionales para **digitalizar los proyectos educativos K-12** (desde etapas infantiles hasta educación secundaria).
