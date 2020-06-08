@@ -10,7 +10,7 @@ La solución que ideó Appsulate fue crear un escudo entre la web y el usuario: 
 
 Te unirás al equipo de ingeniería que Zscaler han montado en Valencia para seguir desarrollando Remote Browser Isolation. Junto a un equipo de 12 personas de 5 nacionalidades trabajando con tecnologías punteras, y bajo el paraguas de una empresa de 1500 personas que no deja de crecer: 150 data centers, **con más de 3500 clientes y que detecta más de 100 millones de amenazas CADA DÍA**
 
-[Video Presentación de Zscaler](https://youtu.be/2LOe7glGj8U)
+[![Video Presentación de Zscaler](https://github.com/getmanfred/offers/blob/master/images/Zscaler_ceo.jpg)](https://youtu.be/2LOe7glGj8U)
 
 ## Qué harás
 
@@ -22,7 +22,7 @@ En Zscaler, como en toda compañía tecnológica actual que se precie, confían 
 
 Son una compañía proporciona servicios en base a su cuidadosamente construida plataforma cloud global, por lo que, identificar los potenciales problemas que un cliente podría experimentar antes de que esto suceda es especialmente importante. Los clientes (incluyendo algunas de las compañías más grandes a nivel mundial) mandan todo el trafico a través de la plataforma de Zscaler y es por eso que es tan importante que el área de QA se asegure de sus servicios funcionan correctamente en su nube y que la propia nube funciona de acuerdo a los SLAs y provee la calidad y confianza de que dependen estos clientes.
 
-![](https://github.com/getmanfred/offers/blob/master/images/zscaler_office2.jpg)
+![Zscaler office](https://github.com/getmanfred/offers/blob/master/images/zscaler_office2.jpg)
 
 ### En 1 mes...
 
@@ -52,18 +52,16 @@ En Zscaler trabajan con AWS, Kubernetes, GoLang, Java, Javascript, con muchísim
 
 ## Con quién lo harás
 
+*   [Alex Negrea ](https://www.linkedin.com/in/alexnegrea/) **(Sr. Director Engineering)** - Emprendedor en serie, ha co-fundado y construido dos startups de seguridad cloud DESDE 0, y las dos han sido adquiridas por empresas americanas. Habla 3 idiomas y está aprendiendo español :) Técnico de formación, le gusta ayudar siempre que puede, y destaca cuando se trata de mezclar la parte de negocio, producto e ingeniería. Está a cargo de construir el equipazo de _Remote Browser Isolation_
+*   Constantin Miroslav **(Sr. Principal Software Engineer)** – Con más de 15 años de experiencia en desarrollo, arquitectura y sistemas cloud distribuidos, tanto en startups como en grandes empresas. Costin era el ingeniero más senior de Appsulate, y es el tipo de persona con la que puedes hablar de cualquier cosa que tenga algo que ver con la tecnología. SRE a tiempo parcial en el equipo 💾
+*   [Gerard Dragoi](https://www.linkedin.com/in/gerarddragoi/) **(Senior Software Architect)** – Gerard lleva más de 20 años en las trincheras, y ha pasado por puestos desde lider técnico a VP de ingeniería. Si vas a hablar de rendimiento y software eficiente, es tu hombre. Se encarga de mantener las buenas prácticas de ingeniería y habla 5 idiomas, casi nada.
+*   [Aagat Adhikari ](https://www.linkedin.com/in/aagat-adhikari/) **(Sr. Staff Software Engineer)** – Aagat fue uno de los primeros que se unió a Appsulate, y se encargó de crear un equipo en Nepal. Es el tipo de ingeniero que cuestiona las cosas para hacerlas mejor, y automatiza todo lo que se pueda. A pesar de su edad, es un excelente desarrollador en Golang, y tiene excelentes habilidades en arquitectura e infraestructura, lo que le hacen un miembro ideal para construir productos SaaS desde 0.
 
-
-*   Alex Negrea (Sr. Director Engineering) - Emprendedor en serie, ha co-fundado y construido dos startups de seguridad cloud DESDE 0, y las dos han sido adquiridas por empresas americanas. Habla 3 idiomas y está aprendiendo español :) Técnico de formación, le gusta ayudar siempre que puede, y destaca cuando se trata de mezclar la parte de negocio, producto e ingeniería. Está a cargo de construir el equipazo de _Remote Browser Isolation_
-*   Constantin Miroslav (Sr. Principal Software Engineer) – Con más de 15 años de experiencia en desarrollo, arquitectura y sistemas cloud distribuidos, tanto en startups como en grandes empresas. Costin era el ingeniero más senior de Appsulate, y es el tipo de persona con la que puedes hablar de cualquier cosa que tenga algo que ver con la tecnología. SRE a tiempo parcial en el equipo 💾
-*   Gerard Dragoi (Senior Software Architect) – Gerard lleva más de 20 años en las trincheras, y ha pasado por puestos desde lider técnico a VP de ingeniería. Si vas a hablar de rendimiento y software eficiente, es tu hombre. Se encarga de mantener las buenas prácticas de ingeniería y habla 5 idiomas, casi nada.
-*   Aagat Adhikari (Sr. Staff Software Engineer) – Aagat fue uno de los primeros que se unió a Appsulate, y se encargó de crear un equipo en Nepal. Es el tipo de ingeniero que cuestiona las cosas para hacerlas mejor, y automatiza todo lo que se pueda. A pesar de su edad, es un excelente desarrollador en Golang, y tiene excelentes habilidades en arquitectura e infraestructura, lo que le hacen un miembro ideal para construir productos SaaS desde 0.
-
- ![](https://github.com/getmanfred/offers/blob/master/images/Zscaler_team1.jpg)   
+ ![Zscaler Team](https://github.com/getmanfred/offers/blob/master/images/Zscaler_team1.jpg)   
 
     El equipo en las nuevas oficinas de Valencia 
 
-![](https://github.com/getmanfred/offers/blob/master/images/Zscaler_team2.jpg)
+![Zscaler Team](https://github.com/getmanfred/offers/blob/master/images/Zscaler_team2.jpg)
 
     El equipo en la última reunión de _Team Building_
 
@@ -114,14 +112,10 @@ Además, todas las ventajas de pertenecer a la familia Zscaler, un Unicornio de 
 
 Ventajas financieras y jubilación (además del salario y RSU):
 
-
-
-*   **Plan de pensión **con Allianz. Zscaler contribuye con un 5%
+*   **Plan de pensión** con Allianz. Zscaler contribuye con un 5%
 *   **Plan de reemplazo de compra de acciones** para empleados
 
 Además:
-
-
 
 *   **25 días de vacaciones** 🏖️
 *   **Equipo de trabajo top** 💻
