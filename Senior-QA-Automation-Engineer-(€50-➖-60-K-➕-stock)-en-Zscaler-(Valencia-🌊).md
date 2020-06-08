@@ -1,0 +1,137 @@
+
+Volvemos a Valencia, que vemos como cada día crece como _hub_ nacional de _startups_ y empresas tecnológicas, y lo hacemos con cuatro posiciones para nuestros amigos de [Zscaler](https://www.zscaler.com/). En esta nos vamos centrar en la posición de **Senior QA Automation Engineer**, pero podéis ver también la de Senior Principal Infrastructure DevOps Engineer, Principal Software Engineer - Infrastructure & Reliability (falta enlace XXX),  (falta enlace XXX) y la posición de Senior Staff Software Engineer (Backend & Performance) (falta enlace XXX).
+
+Zscaler es una empresa nacida en el corazón de Silicon Valley, especializada en la **seguridad del nuevo centro de gravedad de Internet: la nube**. Y quién mejor que su CEO para explicar la visión a largo plazo para Zscaler:
+
+
+Con más de 20 productos en su portfolio, nos faltaría espacio para hablar de todos, así que nos vamos a centrar en [Remote Browser Isolation](https://www.zscaler.com/products/browser-isolation). La historia de este producto empieza con Appsulate, una empresa que [Zscaler adquirió ](https://siliconangle.com/2019/05/30/zscaler-shares-drop-cybersecurity-firm-reports-mixed-financials/)hace un año. La idea para _Remote Browser Isolation_ surgió como solución al problema de que cada vez más usuarios remotos tenían que acceder a aplicaciones SaaS seguras, pero desde dispositivos no tan seguros ¿cómo te puedes asegurar de que datos confidenciales o regulados no se queden en esos dispositivos? El caso inverso también puede ocurrir, cuando el acceso se realiza desde dispositivos internos y seguros ¿cómo te aseguras de que no se acceda a sitios dañinos? En los dos casos, el problema es que **los datos pueden, y salen fuera del navegador**. 
+
+La solución que ideó Appsulate fue crear un escudo entre la web y el usuario: **todo el contenido se renderiza en un contenedor aislado, y al usuario sólo se le envían los píxeles**. La información confidencial, o el código dañino se queda en el contenedor sin poder salir :)
+
+Te unirás al equipo de ingeniería que Zscaler han montado en Valencia para seguir desarrollando Remote Browser Isolation. Junto a un equipo de 12 personas de 5 nacionalidades trabajando con tecnologías punteras, y bajo el paraguas de una empresa de 1500 personas que no deja de crecer: 150 data centers, **con más de 3500 clientes y que detecta más de 100 millones de amenazas CADA DÍA**
+
+[Video Presentación de Zscaler](https://youtu.be/2LOe7glGj8U)
+
+## Qué harás
+
+Te unirás al equipo de _**Remote Browser Isolation**_ y junto a ellos, evolucionarás sus productos más emblemáticos: [ZIA](https://www.zscaler.com/products/zscaler-internet-access) y [ZPA](https://www.zscaler.com/products/zscaler-private-access). Están buscando a una persona que va a jugar un papel clave en todas las fases del ciclo de desarrollo y que se va a responsabilizar de la mejora general de la calidad en el área de QA aplicando habilidades de _problem-solving,_ mejores prácticas QA y varias herramientas.
+
+Es un equipo pequeño y distribuido, que **trabaja de forma rápida y vive a la vanguardia de la ingeniería del software**. Apasionados del _open source_, pero sin miedo a construir y optimizar cuando sea necesario. Y su filosofía es _done is better than perfect_, en un entorno donde el ritmo es frenético, se necesita gente que tome la iniciativa. Además, en este rol tratarás con clientes, expertos en cada área, desarrolladores e ingenieros de QA de todo el mundo.
+
+En Zscaler, como en toda compañía tecnológica actual que se precie, confían en el área de QA para asegurarse de que sus productos actúan exactamente como se espera pero este área juega un papel especialmente importante dentro de la compañía.
+
+Son una compañía proporciona servicios en base a su cuidadosamente construida plataforma cloud global, por lo que, identificar los potenciales problemas que un cliente podría experimentar antes de que esto suceda es especialmente importante. Los clientes (incluyendo algunas de las compañías más grandes a nivel mundial) mandan todo el trafico a través de la plataforma de Zscaler y es por eso que es tan importante que el área de QA se asegure de sus servicios funcionan correctamente en su nube y que la propia nube funciona de acuerdo a los SLAs y provee la calidad y confianza de que dependen estos clientes.
+
+![](https://github.com/getmanfred/offers/blob/master/images/zscaler_office2.jpg)
+
+### En 1 mes...
+
+Te van a recibir con los brazos abiertos.
+
+Conocerás a todos los trabajadores de la empresa, lo que hace cada departamento, los retos técnicos y de negocio.
+
+
+### En 3 meses...
+
+Tus tareas ya están definidas y claras.
+
+Estás totalmente involucrado en la mejora continua de la calidad del software y lo haces integrado con el resto de áreas de desarrollo.
+
+
+### En 6 meses...
+
+La rueda no para de girar.
+
+Eres la cabeza visible del área de QA, ya te has enfrentado con los principales retos de la compañía y estás buscando nuevos.
+
+
+## Cómo lo harás
+
+En Zscaler trabajan con AWS, Kubernetes, GoLang, Java, Javascript, con muchísimo peso en la parte de backend, infraestructura y operaciones, y sí, también tienen algo de frontend :) Tienen una cultura DevOps muy desarrollada, automatizan tanto como se puede, y trabajan con metodologías ágiles con PSK (Professional Scrum with Kanban). Son _data driven_ y si toman muy en serio los datos que extraen, incluyendo su propia velocidad, y lo utilizan para mejorar su trabajo diario y cómo colaboran entre ellos.
+
+
+## Con quién lo harás
+
+
+
+*   Alex Negrea (Sr. Director Engineering) - Emprendedor en serie, ha co-fundado y construido dos startups de seguridad cloud DESDE 0, y las dos han sido adquiridas por empresas americanas. Habla 3 idiomas y está aprendiendo español :) Técnico de formación, le gusta ayudar siempre que puede, y destaca cuando se trata de mezclar la parte de negocio, producto e ingeniería. Está a cargo de construir el equipazo de _Remote Browser Isolation_
+*   Constantin Miroslav (Sr. Principal Software Engineer) – Con más de 15 años de experiencia en desarrollo, arquitectura y sistemas cloud distribuidos, tanto en startups como en grandes empresas. Costin era el ingeniero más senior de Appsulate, y es el tipo de persona con la que puedes hablar de cualquier cosa que tenga algo que ver con la tecnología. SRE a tiempo parcial en el equipo 💾
+*   Gerard Dragoi (Senior Software Architect) – Gerard lleva más de 20 años en las trincheras, y ha pasado por puestos desde lider técnico a VP de ingeniería. Si vas a hablar de rendimiento y software eficiente, es tu hombre. Se encarga de mantener las buenas prácticas de ingeniería y habla 5 idiomas, casi nada.
+*   Aagat Adhikari (Sr. Staff Software Engineer) – Aagat fue uno de los primeros que se unió a Appsulate, y se encargó de crear un equipo en Nepal. Es el tipo de ingeniero que cuestiona las cosas para hacerlas mejor, y automatiza todo lo que se pueda. A pesar de su edad, es un excelente desarrollador en Golang, y tiene excelentes habilidades en arquitectura e infraestructura, lo que le hacen un miembro ideal para construir productos SaaS desde 0.
+
+ ![](https://github.com/getmanfred/offers/blob/master/images/Zscaler_team1.jpg)   
+
+    El equipo en las nuevas oficinas de Valencia 
+
+![](https://github.com/getmanfred/offers/blob/master/images/Zscaler_team2.jpg)
+
+    El equipo en la última reunión de _Team Building_
+
+
+## Cuándo lo harás
+
+
+No tienen un horario fijo de trabajo. Su filosofía es que los **miembros del equipo sean autónomos, manteniendo una buena comunicación** siempre. Hay que estar disponible cuando se te necesite, y esperan que mantengas tus compromisos con el equipo. Si bien **no es un trabajo remoto**, si lo necesitas, **podrás trabajar desde tu casa**. También valoran mucho poder juntarse y poder tomarse una cerveza de vez en cuando (no les gustan las cervezas virtuales). 
+
+
+## Dónde lo harás
+
+Están situados en el coworking [Wayco Ruzafa](https://coworkingruzafa.wayco.es/), un espacio que primero fueron los Cines Goya, después de 50 años pasó a ser la Librería Crisol, y hoy, totalmente reformado, es uno de los mejores coworkings de todo Valencia.
+
+
+![](https://github.com/getmanfred/offers/blob/master/images/zscaler_office.jpg)
+
+![](https://github.com/getmanfred/offers/blob/master/images/zscaler_coworkingruzafa.jpg)
+
+
+## Qué piden
+
+En la lista de los Reyes Magos de Zscaler tienes:
+
+
+
+*   Amplia experiencia en testing dentro de tecnologías web y/o integración de APIs.
+*   Perfil hands on, a quien le guste meterse al barro en la calidad del software y colaborar con múltiples equipos para el testeo de sistemas.
+*   Amplia experiencia desarrollo de marcos de automatización y en automatización de testing.
+*   Haber trabajado con testing de prueba de carga/estrés.
+*   Conocer entornos Unix/Linux, además si has trabajado en entornos contenedorizados vas a por el 10.
+*   Automatización de uso de usuario utilizando algún framework como Selenium.
+*   Debugging y troubleshooting skills.
+*   Experiencia en plataformas cloud de gran escala es un recomendable que te dará muchos puntos.
+*   Te desenvuelves sin problema en un entorno de habla inglesa.
+ 
+
+## Qué ofrecen		
+
+*   Un salario bruto de **€50 - 60K más $50,000 en stock** (RSU, Restricted Stock Units, en concreto) según tu experiencia
+
+Además, todas las ventajas de pertenecer a la familia Zscaler, un Unicornio de Silicon Valley, trabajarás en la plataforma SaaS de seguridad líder en el mundo. Sus ventajas se engloban en varios puntos, **Salud y Bienestar**:
+
+
+
+*   **Seguro de vida** con Allianz, esperemos que no haga falta, pero te proporcionará tranquilidad para tus seres queridos.
+*   **Plan médico** con Sanitas, para tí y tu pareja.
+
+Ventajas financieras y jubilación (además del salario y RSU):
+
+
+
+*   **Plan de pensión **con Allianz. Zscaler contribuye con un 5%
+*   **Plan de reemplazo de compra de acciones** para empleados
+
+Además:
+
+
+
+*   **25 días de vacaciones** 🏖️
+*   **Equipo de trabajo top** 💻
+*   Una vez al año se junta TODO el equipo, no sólo la gente de Valencia, es alguna parte del mundo, las últimas han sido en **Munich, Grecia y Valencia**.
+*   Un entorno donde trabajarás DE VERDAD con tecnologías y arquitecturas de vanguardia, de forma ágil, colaborativa y con pasión
+*   Trabajar en un entorno de servicios de seguridad en una e**scala que en pocos sitios a nivel mundial se puede ver** (para más de 15 millones de usuarios)
+*   Un lugar excepcional para trabajar… según Glassdoor
+
+![](https://github.com/getmanfred/offers/blob/master/images/Zscaler_glassdoor.png)
+
+## ¿Cómo aplico?
+
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior QA Engineer ¡Graciñas!
