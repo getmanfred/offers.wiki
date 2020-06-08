@@ -71,6 +71,10 @@
 
 # DevOps, SRE, SysAd
 
+* [Principal Software Engineer Infrastructure & Reliability (€90 − 100 K ➕ stock) en Zscaler (Valencia 🌊)](https://github.com/getmanfred/offers/wiki/Principal-Software-Engineer---Infrastructure-&-Reliability-(%E2%82%AC90---100K-%E2%9E%95--stock)-en-Zscaler-(Valencia-%F0%9F%8C%8A))
+
+* [Principal Infrastructure DevOps Engineer (€70 − 90 K ➕ stock) en Zscaler (Valencia 🌊)](https://github.com/getmanfred/offers/wiki/Principal-Infrastructure-DevOps-Engineer-(%E2%82%AC70-%E2%88%92-90K-%E2%9E%95--stock)-en-Zscaler-(Valencia-%F0%9F%8C%8A))
+
 * [SysAdmin (entre €30 y 40K) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/SysAdmin-(entre-%E2%82%AC30-y-40K)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
 * [Cloud Administrator (entre €45 y 50K ➕ perks) para Clarity en Madrid 🏡 Remote Friendly](https://github.com/getmanfred/offers/wiki/Cloud-Administrator-(entre-%E2%82%AC45-y-50K-%E2%9E%95-perks)-para-Clarity-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * [☁️ Cloud Administrator ☁️ (€30K fijo ➕ 6K variable) para Sales Layer en Valencia ](https://github.com/getmanfred/offers/wiki/%E2%98%81%EF%B8%8F-Cloud-Administrator-%E2%98%81%EF%B8%8F-(%E2%82%AC30K-fijo-%E2%9E%95-6K-variable)-para-Sales-Layer-en-Valencia)
