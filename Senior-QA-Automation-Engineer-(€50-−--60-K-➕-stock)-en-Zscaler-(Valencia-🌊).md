@@ -44,6 +44,7 @@ La rueda no para de girar.
 
 Eres la cabeza visible del área de QA, ya te has enfrentado con los principales retos de la compañía y estás buscando nuevos.
 
+![Zscaler Gat is safe](https://github.com/getmanfred/offers/blob/master/images/zscaler_safe_cat.gif )
 
 ## Cómo lo harás
 
