@@ -1,5 +1,5 @@
 
-Volvemos a Valencia, que vemos como cada día crece como _hub_ nacional de _startups_ y empresas tecnológicas, y lo hacemos con cuatro posiciones para nuestros amigos de [Zscaler](https://www.zscaler.com/). En esta nos vamos centrar en la posición de **Senior QA Automation Engineer**, pero podéis ver también la de Senior Principal Infrastructure DevOps Engineer, Principal Software Engineer - Infrastructure & Reliability (falta enlace XXX),  (falta enlace XXX) y la posición de Senior Staff Software Engineer (Backend & Performance) (falta enlace XXX).
+Volvemos a Valencia, que vemos como cada día crece como _hub_ nacional de _startups_ y empresas tecnológicas, y lo hacemos con cuatro posiciones para nuestros amigos de [Zscaler](https://www.zscaler.com/). En esta nos vamos centrar en la posición de **Senior QA Automation Engineer**, pero podéis ver también la de Senior Principal Infrastructure DevOps Engineer, Principal Software Engineer - Infrastructure & Reliability y la posición de Senior Staff Software Engineer (Backend & Performance).
 
 Zscaler es una empresa nacida en el corazón de Silicon Valley, especializada en la **seguridad del nuevo centro de gravedad de Internet: la nube**. Y quién mejor que su CEO para explicar la visión a largo plazo para Zscaler:
 
