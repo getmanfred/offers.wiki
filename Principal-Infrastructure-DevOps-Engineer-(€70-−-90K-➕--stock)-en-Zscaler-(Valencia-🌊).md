@@ -32,9 +32,7 @@ Conocerás a (casi) todos los trabajadores de la empresa, no sólo a nivel Espa�
 
 ### En 3 meses...
 
-Ya habrás entendido cómo se trabaja en el equipo de _Remote Browser Isolation_ y habrás analizado todas las fases del ciclo de desarrollo de producto.
-
-Tras entender los múltiples componentes que conforman la arquitectura de los dos productos principales en los que estáis trabajando,_ ZIA_ y _ZPA_, habrás traducido esos requisitos a soluciones viables, y habrás dado tu opinión al resto del equipo en cuanto a cómo llevar a cabo esos nuevos diseños  
+Ya habrás entendido cómo se trabaja en el equipo de  _Remote Browser Isolation_, habrás visto todas las fases del ciclo de desarrollo de producto y habrás dado tu opinión al resto del equipo en cuanto a los nuevos diseños y nuevas implementaciones que quieres llevar a cabo en los dos productos principales en los que estáis trabajando, _ZIA y ZPA_.
 
 
 ### En 6 meses...
