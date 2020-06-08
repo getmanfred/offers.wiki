@@ -92,7 +92,7 @@ En ORQUEST (y en Manfred) no son puristas de ninguna tecnología o framework y t
 Dicho esto saben que su producto y equipo necesita de una persona que pueda sumar y aportar en un corto espacio de tiempo. Por ello creen que la base central de la posición será la siguiente:
 
 *  **Conocimiento muy profundo de JAVA**, superior a cinco años (aunque sabemos que algunos años cuentan más que otros).
-*   Base teórica (y al menos práctica) en Angular JS y/o Kotlin, que te permita trabajar de manera autónoma. 
+*   Base al menos teórica (e idealmente práctica) en Angular JS y/o Kotlin, que te permita trabajar de manera autónoma. 
 *   Experiencia trabajando en remoto.
 *   **Cuidado y dedicación a la calidad del código.** No buscan la perfección pero que las cosas se hagan bien. 
 
