@@ -3,6 +3,7 @@ Volvemos a Valencia, que vemos como cada día crece como _hub_ nacional de _star
 
 Zscaler es una empresa nacida en el corazón de Silicon Valley, especializada en la **seguridad del nuevo centro de gravedad de Internet: la nube**. Y quién mejor que su CEO para explicar la visión a largo plazo para Zscaler:
 
+[![Video Presentación de Zscaler](https://github.com/getmanfred/offers/blob/master/images/Zscaler_ceo.jpg)](https://youtu.be/2LOe7glGj8U)
 
 Con más de 20 productos en su portfolio, nos faltaría espacio para hablar de todos, así que nos vamos a centrar en [Remote Browser Isolation](https://www.zscaler.com/products/browser-isolation). La historia de este producto empieza con Appsulate, una empresa que [Zscaler adquirió ](https://siliconangle.com/2019/05/30/zscaler-shares-drop-cybersecurity-firm-reports-mixed-financials/)hace un año. La idea para _Remote Browser Isolation_ surgió como solución al problema de que cada vez más usuarios remotos tenían que acceder a aplicaciones SaaS seguras, pero desde dispositivos no tan seguros ¿cómo te puedes asegurar de que datos confidenciales o regulados no se queden en esos dispositivos? El caso inverso también puede ocurrir, cuando el acceso se realiza desde dispositivos internos y seguros ¿cómo te aseguras de que no se acceda a sitios dañinos? En los dos casos, el problema es que **los datos pueden, y salen fuera del navegador**. 
 
@@ -10,7 +11,7 @@ La solución que ideó Appsulate fue crear un escudo entre la web y el usuario: 
 
 Te unirás al equipo de ingeniería que Zscaler han montado en Valencia para seguir desarrollando Remote Browser Isolation. Junto a un equipo de 12 personas de 5 nacionalidades trabajando con tecnologías punteras, y bajo el paraguas de una empresa de 1500 personas que no deja de crecer: 150 data centers, **con más de 3500 clientes y que detecta más de 100 millones de amenazas CADA DÍA**
 
-[![Video Presentación de Zscaler](https://github.com/getmanfred/offers/blob/master/images/Zscaler_ceo.jpg)](https://youtu.be/2LOe7glGj8U)
+
 
 ## Qué harás
 
