@@ -104,7 +104,7 @@ Es un puesto que requiere de años de experiencia, pero además de las canas, te
 
 ## Qué ofrecen		
 
-*   Un salario bruto de **€80K más $80,000 en stock** (RSU, Restricted Stock Units, en concreto) según tu experiencia
+*   Un salario bruto de **€70K − 90K más $80,000 en stock** (RSU, Restricted Stock Units, en concreto) según tu experiencia
 
 Además, todas las ventajas de pertenecer a la familia Zscaler, un Unicornio de Silicon Valley, trabajarás en la plataforma SaaS de seguridad líder en el mundo. Sus ventajas se engloban en varios puntos, **Salud y Bienestar**:
 
