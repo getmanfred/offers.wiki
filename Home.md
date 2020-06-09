@@ -11,6 +11,7 @@
 
 # Backend
 
+* [Sr. Staff Software Engineer − Backend & Performance (€80K ➕ $80K stock) en Zscaler en Valencia 🌊](https://github.com/getmanfred/offers/wiki/Sr.-Staff-Software-Engineer-%E2%88%92-Backend-&-Performance-(€80K-➕-$80K-stock)-en-Zscaler-en-Valencia-🌊)
 * [Medior PHP Developer (hasta 35K) en Fútbol Factory ⚽🤸‍♀️ (Madrid, Getafe)](https://github.com/getmanfred/offers/wiki/Medior-PHP-Developer-(hasta-35K)-en-F%C3%BAtbol-Factory--%E2%9A%BD%F0%9F%A4%B8%E2%80%8D%E2%99%80%EF%B8%8F-(Madrid,-Getafe))
 * [Senior PHP Developer (hasta 45K) en Fútbol Factory ⚽🤸‍♀️ (Madrid, Getafe)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Developer-(hasta-45K)-en-F%C3%BAtbol-Factory--%E2%9A%BD%F0%9F%A4%B8%E2%80%8D%E2%99%80%EF%B8%8F-(Madrid,-Getafe))
 * [Odoo Senior Developer (entre €35 y 45K) para Factor Libre (Madrid Norte - REMOTO)](https://github.com/getmanfred/offers/wiki/Odoo-Senior-Developer-(entre-%E2%82%AC35-y-45K)-para-Factor-Libre-(Madrid-Norte-%E2%88%92-REMOTO-100%25))
