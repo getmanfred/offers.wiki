@@ -9,7 +9,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-Te integrarás en un **equipo sólido, distribuido y con muchos tiros pegados**. Gente de la que aprender en todos los sentidos, empezando por los fundadores, referentes dentro del sector, con los que estarás en contacto y constante intercambio de ideas.
+Te integrarás en un **equipo sólido, distribuido y con muchos tiros pegados**. Gente de la que aprender en todos los sentidos, empezando por los fundadores, referentes dentro del sector, con los que estarás en contacto y en constante intercambio de ideas.
 
 Están **desarrollando en diferentes plataformas**, web, iOS y Android con un equipo de producto detrás con el que la colaboración será totalmente fluida para que Devengo sea cada vez más un producto cercano y transparente para el usuario.
 
