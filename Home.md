@@ -66,7 +66,7 @@
 # QA
 * [QA Automation Engineer (hasta 40K ➕ Perks) para LIFULL Connect (Barcelona)](https://github.com/getmanfred/offers/wiki/QA-Automation-Engineer-(hasta-40K-%E2%9E%95-Perks)-para-LIFULL-Connect-(Barcelona))
 * [QA Automation Manager (entre €40K y 50K ➕ PERKS) para Abiquo (Barcelona) 🏡 Remote Friendly](https://github.com/getmanfred/offers/wiki/QA-Automation-Manager-(entre-%E2%82%AC40K-y-50K-%E2%9E%95-PERKS)-para-Abiquo-(Barcelona)-%F0%9F%8F%A1-Remote-Friendly))
-* [Senior QA Automation Engineer (€50 − 60 K ➕ stock) en Zscaler (Valencia 🌊)](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(€50-%E2%88%92--60-K-➕-stock)-en-Zscaler-(Valencia-🌊))
+* [Senior QA Automation Engineer (€50 − 60 K ➕ stock) en Zscaler (Valencia 🌊)](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(€50%E2%88%92-60K-➕-stock)-en-Zscaler-(Valencia-🌊))
 
 
 # DevOps, SRE, SysAd
