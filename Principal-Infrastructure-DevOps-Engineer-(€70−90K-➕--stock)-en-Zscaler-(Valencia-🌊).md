@@ -27,19 +27,28 @@ Te unirás al equipo de _**Remote Browser Isolation**_ y junto a ellos, evolucio
 
 ### En 1 mes...
 
-Conocerás a (casi) todos los trabajadores de la empresa, no sólo a nivel España, sino a nivel internacional, ya que tanto Alex como el resto del equipo, habrán hecho todo lo que posible para que te sientas a gusto, y te sumerjas rápidamente en la cultura de Zscaler. Por tanto, conocerás lo que hace cada departamento, los retos técnicos que tienen por delante y te harás una primera idea de cómo sacar provecho de todos todos tus conocimientos y cómo vas a aplicarlo en este nuevo reto.
+Conocerás a todo el equipo de _Browser Isolation_  y cuáles son sus responsabilidades. Habrás entendido como funciona la arquitectura general del producto, además de sus  capacidades, desde la perspectiva del usuario y del administrador. 
+
+Habrás entendido qué significa para ellos trabajar con _AGILE_. Además, habrás configurado de principio a fin un sistema local de desarrollo y por si eso fuera poco,  habrás comenzado  a “trastear” con su infraestructura y a sumergirte en la estructura de CI / CD, de monitorización y las métricas  que tienen montada.
 
 
 ### En 3 meses...
 
-Ya habrás entendido cómo se trabaja en el equipo de  _Remote Browser Isolation_, habrás visto todas las fases del ciclo de desarrollo de producto y habrás dado tu opinión al resto del equipo en cuanto a los nuevos diseños y nuevas implementaciones que quieres llevar a cabo en los dos productos principales en los que estáis trabajando, _ZIA y ZPA_.
+Habrás comenzado a identificar áreas de mejoras en el pipeline de CI / CD, ya sea en infraestructura, monitorización o métricas y habrás apoyado y desplegado en entornos en pre y producción su producto de principio a fin. 
+
+Habrás empezado a ayudar al equipo en todas las funciones que tienen impacto en la infraestructura y habrás comenzado a adoptar y mejorar la cultura DevOps que tienen implantada. 
+
+Para entonces, ya tendrás conocimientos sobre los problemas que tienen actualmente en la producción (relacionados con la infraestructura), estarás al tanto del roadmap a llevar a cabo y por tanto tendrás perspectiva para saber qué priorizar.
 
 
 ### En 6 meses...
 
-Ya serás uno más del equipo, además de haberte convertido en un referente técnico para todos. Tu opinión será fundamental y por ello, trabajarás junto con el equipo Global de SRE para seguir manteniendo la buena escalabilidad de vuestro producto estrella. 
+Serás la figura principal del equipo de infraestructura y devOps y te habrás convertido en el referente técnico en estos campos. Te encargarás de trabajar y mentorizar al resto del equipo y establecerás cómo hacer las cosas.
 
-Tendrás (casi) todo bajo control y probablemente ya hayas empezado a definir (o incluso implementar) el roadmap a llevar a cabo para seguir evolucionando la infraestructura del producto. 
+Tu opinión será fundamental y por ello, trabajarás junto con el equipo Global de SRE para seguir manteniendo la buena escalabilidad y monitorización de vuestro producto estrella.
+
+Llegados a este punto, entenderás bien la arquitectura y por tanto, podrás proponer y dirigir el roadmap de infra y devops, trabajando en conjunto con el resto de los equipos implicados. Habrás participado en eventos de escalada en producción junto con el equipo Global SRE, proporcionando tus conocimientos para resolver los problemas de manera efectiva y haciendo un seguimiento interno con un RCA y elementos de acción para remediar problemas en el futuro.
+
 
 
 ![Zscaler Gat is safe](https://github.com/getmanfred/offers/blob/master/images/zscaler_safe_cat.gif )
