@@ -27,22 +27,24 @@ Te unirás al equipo de _**Remote Browser Isolation**_ y junto a ellos, evolucio
 
 ### En 1 mes...
 
-Conocerás a (casi) todos los trabajadores de la empresa, no sólo a nivel España, sino a nivel internacional, ya que tanto Alex como el resto del equipo, habrán hecho todo lo que posible para que te sientas a gusto, y te sumerjas rápidamente en la cultura de Zscaler. Por tanto, conocerás lo que hace cada departamento, los retos técnicos que tienen por delante y te harás una primera idea de cómo sacar provecho de todos todos tus conocimientos y cómo vas a aplicarlo en este nuevo reto.
+Conocerás a todo el equipo de _Browser Isolation_  y cuáles son sus responsabilidades. Habrás entendido como funciona la arquitectura general del producto, además de sus  capacidades, desde la perspectiva del usuario y del administrador. 
+
+Habrás entendido qué significa para ellos trabajar con _AGILE_. Además, habrás configurado de principio a fin un sistema local de desarrollo y por si eso fuera poco,  habrás comenzado  a “trastear” con su infraestructura y a sumergirte en la estructura de CI / CD, de monitorización y las métricas  que tienen montada.
 
 
 ### En 3 meses...
 
-Ya habrás entendido cómo se trabaja en el equipo de _Remote Browser Isolation_ y habrás analizado todas las fases del ciclo de desarrollo de producto.
+Ya habrás contribuído en la implementación, diseño, fiabilidad y escalabilidad de uno o más componentes de la arquitectura. Habrás entendido los múltiples componentes que conforman la arquitectura y como trabajan e interactúan entre ellos, así como con la infraestructura que tienen montada. 
 
-Tras entender los múltiples componentes que conforman la arquitectura de los dos productos principales en los que estáis trabajando,_ZIA_ y _ZPA_, habrás traducido esos requisitos a soluciones viables, y habrás dado tu opinión al resto del equipo en cuanto a cómo llevar a cabo esos nuevos diseños  
-
+Habrás participado en alguna que otra sesión de roadmap de producto habrás dado tu opinión al resto del equipo en cuanto a cómo llevar a cabo esos nuevos diseños. Para entonces, ya habrás entendido cómo se trabaja en el equipo de _Remote Browser Isolation_ y empezarás a evaluar las métricas y cómo mejorarlas.
 
 ### En 6 meses...
 
-Te habrás convertido en uno más del equipo, además, te habrás posicionado como un referente técnico en las oficinas de Valencia. 
+Serás dueño y señor de toda la arquitectura de principio a fin, desde el diseño, desarrollo, performace, hasta el testeo, fiabilidad y escabilidad de los componentes. Tendrás un conocimiento bastante amplio sobre la arquitectura, la infraestructura y por ello, llegados a este punto serás capaz de crear diagramas y diseños técnicos. 
 
-Tendrás (casi) todo bajo control, habrás trabajado y probado la infraestructura de CI/CD que tienen montada y probablemente ya hayas comentado nuevos diseños que quieres llevar a cabo.  Tu opinión será fundamental y por ello, ya llevaras el timón de los más juniors del equipo, actuando como guía y mentor.
-
+También habrás contribuido en la fiabilidad y escabilidad de los microservicios, implementando métricas específicas y monitorizando los componentes. Tu opinión será fundamental y por ello, ya llevaras el timón de los más juniors del equipo, actuando como guía y mentor, además de ser capaz de tomar decisiones y la iniciativa cuando lo veas necesario.
+   
+De aquí en adelante, empezarás a ser responsable de aquellas áreas que más te gusten, desde la arquitectura del producto hasta la fiabilidad o escabilidad. En Zscaler siguen creciendo y cada vez se encuentran más desafíos en el camino, por lo que te darán total libertad para que contribuyas en aquello que más te apasione.
 
 ![Zscaler Gat is safe](https://github.com/getmanfred/offers/blob/master/images/zscaler_safe_cat.gif )
 
