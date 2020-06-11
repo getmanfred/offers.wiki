@@ -10,6 +10,7 @@
 
 # Backend
 
+* [Odoo Developer (€30K➕Variable) para Really Nice Things (Valencia o 100% Remote)](https://github.com/getmanfred/offers/wiki/Odoo-Developer-(%E2%82%AC30K%E2%9E%95Variable)-para-Really-Nice-Things-(Valencia-o-100%25-Remote))
 * [PHP Developer (€27-35K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27%E2%88%9235K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
 * [Sr. Staff Software Engineer − Backend & Performance (€70K − 90K ➕ $80K stock) en Zscaler en Valencia 🌊](https://github.com/getmanfred/offers/wiki/Sr.-Staff-Software-Engineer-%E2%88%92-Backend-&-Performance-(%E2%82%AC70K-%E2%88%92-90K-%E2%9E%95-$80K-stock)-en-Zscaler-en-Valencia-%F0%9F%8C%8A)
 * [Medior PHP Developer (hasta 35K) en Fútbol Factory ⚽🤸‍♀️ (Madrid, Getafe)](https://github.com/getmanfred/offers/wiki/Medior-PHP-Developer-(hasta-35K)-en-F%C3%BAtbol-Factory--%E2%9A%BD%F0%9F%A4%B8%E2%80%8D%E2%99%80%EF%B8%8F-(Madrid,-Getafe))
