@@ -1,4 +1,4 @@
-> PROCESO PAUSADO, Passporter ha decidido poner en pausa su proceso durante la crisis Covid-19. Lo retomarán **cuando la situación vuelva a la normalidad (Calculan que en mayo - junio)** así que, si no tienes prisa, puedes preguntarnos por el proceso :)
+> PROCESO FINALIZADO, Passporter ha encontrado a su iOS Developer :)
 
 ***
 
