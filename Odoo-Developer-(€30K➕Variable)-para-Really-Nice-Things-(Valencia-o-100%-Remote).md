@@ -13,7 +13,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 Identificarás las partes que hay que mejorar y junto con el equipo priorizaréis lo urgente y lo importante. Desarrollarás **nuevas funcionalidades y mejorando las que están en producción**. 
 
-Tu día a día será de la mano de **Odoo, creen en el Sofware libre y entorno a él tienen todo su stack** 😻
+Tu día a día será de la mano de **Odoo, creen en el Sofware libre y entorno a él tienen todo su stack** 😻.
 
 ### En 1 mes...
 
