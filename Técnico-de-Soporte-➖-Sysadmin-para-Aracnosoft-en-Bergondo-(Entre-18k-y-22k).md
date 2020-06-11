@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Aracnosoft ya tiene a su nuevo Sysadmin :)
 
+***
 Estamos gestionando en exclusiva para nuestros amigos de [Aracnosoft](https://www.aracnosoft.es/) un proceso de selección para encontrar la pieza que les falta: un SysAdmin Junior - Mid  con ganas de aprender trabajando en un entorno inmejorable.
 
 Con 21 años de trayectoria, Aracnosoft aporta un valor añadido real y muy tangible, sobre todo a PYMES. 
