@@ -103,7 +103,7 @@
 * FINALIZADO [Mobile Development Manager (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/Mobile-Development-Manager-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * FINALIZADO [Medior iOS Developer para Badi en Barcelona (Entre 45 y 50K)](https://github.com/getmanfred/offers/wiki/Medior-iOS-Developer-para-Badi-en-Barcelona-(Entre-45-y-50K))
 * FINALIZADO [Medior iOS Developer para Corporalabs en Madrid ➖Remote friendly➖ (€40 ➖ 45K)](https://github.com/getmanfred/offers/wiki/Medior-iOS-Developer-para-Corporalabs-en-Madrid-➖Remote-friendly➖-(€40-➖-45K))
-* [FULL REMOTE iOS Developer (entre €35 y 37K) para Passporter App](https://github.com/getmanfred/offers/wiki/FULL-REMOTE-iOS-Developer-(entre-€35-y-37K)-para-Passporter-App)
+* FINALIZADO [FULL REMOTE iOS Developer (entre €35 y 37K) para Passporter App](https://github.com/getmanfred/offers/wiki/FULL-REMOTE-iOS-Developer-(entre-€35-y-37K)-para-Passporter-App)
 
 ## Backend
 
