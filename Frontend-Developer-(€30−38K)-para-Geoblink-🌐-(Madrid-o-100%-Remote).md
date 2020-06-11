@@ -1,5 +1,5 @@
 
-Estamos ayudando a nuestros amigos de [Geoblink](https://www.geoblink.com/es/) a encontrar un **Frontend Developer**, un compañero del metal que se conozca las trincheras de la programación como la palma de su mano en un equipazo.
+Estamos ayudando a nuestros amigos de [Geoblink](https://www.geoblink.com/es/) a encontrar un **Frontend Developer**, un compañero del metal con experiencia en las trincheras de la programación y con ganas de crecer de la mano en un equipazo.
 
 Geoblink es una **startup de producto**, y qué producto. Están especializados en el ecosistema Retail y han montado una plataforma que permite a sus clientes tomar y medir **decisiones de negocio basadas en la ubicación y en tecnología GIS**. Así, disponen de acceso instantáneo a todo tipo de grandes fuentes de datos exclusivas y pueden hacer análisis geoespaciales.
 
@@ -10,19 +10,19 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-El equipo al que te unirás es responsable de nuestra user-facing app, desde los componentes más visuales hasta la estructura de la base de datos y los canales para la ingesta de datos de los clientes. El equipo está compuesto por varios ingenieros de Backend, Frontend y Data Engineers, que trabajan muy cerca de los científicos de datos.
+El equipo al que te unirás es responsable de su user-facing app, desde los componentes más visuales hasta la estructura de la base de datos y los canales para la ingesta de datos de los clientes. El equipo está compuesto por varios ingenieros de Backend, Frontend y Data Engineers, que trabajan muy cerca de los científicos de datos.
 
-Este es un puesto técnico y no de gestión, por lo que **estarás cerca del código desde el día uno**. Aunque la posición es para Frontend y todo el stack está en JS podrás hacer tareas de back y Devops si deseas ampliar tus conocimientos.  Estas serán tus tareas principales:
+Este es un puesto técnico y no de gestión, por lo que **estarás cerca del código desde el día uno**. Aunque la posición es para Frontend y todo el stack está en JS, podrás hacer tareas de back y DevOps si deseas ampliar tus conocimientos.  Estas serán tus tareas principales:
 
-* Crear componentes reutilizables para nuestro Design System, desde un simple botón hasta un gráfico reactivo complejo escrito con D3.js.
+* Crear componentes reutilizables para su Design System, desde un simple botón hasta un gráfico reactivo complejo escrito con D3.js.
 
 * Profundizar y aplicar el conocimiento adquirido para mejorar el rendimiento de las **visualizaciones de datos a gran escala**, a veces de una manera que nadie ha hecho.
 
-* Investigar los nuevos problemas para saber si aplicar diferentes enfoques y patrones de arquitectura frontend (comprender sus ventajas, sus defectos y poder elegir los mejores ajustes)
+* Investigar los nuevos problemas para saber si aplicar diferentes enfoques y patrones de arquitectura frontend (comprender sus ventajas, sus defectos y poder elegir los mejores ajustes).
 
 * Implementar **animaciones de diseño de movimiento** limpias y sin fallos.
 
-* Definir e implementar  las mejores prácticas de desarrollo de software.
+* Definir e implementar las mejores prácticas de desarrollo de software.
 
 En Geoblink realizan extensos **test de integración** y les encanta ir más allá buscando mejoras continuamente. Te enfrentarás a problemas desafiantes e interesantes, _pull requests_ y desafíos técnicos, todo mientras trabajas con compañeros que están deseando crecer y aprender.
 
@@ -33,7 +33,7 @@ Los primeros días serán clave, así que tendrás un onboarding integral donde 
 
 Pero lo más importante viene a partir de ahí, tus compañeros. Te reunirás con todos ellos para conocerles e involucrarte en las dinámicas de equipo.
 
-Pero no todo será estrechar manos y compartir cafés. En la primera semana seguro que habrás desplegado código en producción varias veces y al final del mes estarás creando componentes 100% resusables y añadiéndolos a nuestro Design System :)
+Pero no todo será estrechar manos y compartir cafés. En la primera semana seguro que habrás desplegado código en producción varias veces y al final del mes estarás creando componentes 100% reutilizables y añadiéndolos a su Design System :)
 
 
 ### En 3 meses...
@@ -69,14 +69,14 @@ Dicho esto, vamos al detalle:
 *   **El feedback y el desarrollo personal de todos los miembros del equipo es muy importante**, por lo que verás de cerca varias iniciativas: _hackathons_ dos veces al año, charlas técnicas quincenales, presupuesto de desarrollo personal, capacitación, conferencias y tiempo para proyectos paralelos cada dos viernes
 *   No vivirás en un rol estanco, por lo que tendrás mucho contacto con otras áreas de la empresa y podrás dar un paso adelante siempre que lo creas necesario
 
-También es importante que te guste el entorno internacional pues Geoblink lo es. El 30% de los Geoblinkers no hablan español (o muy poquito) y **las reuniones y la vida en la oficina transcurre en gran parte en inglés**. 
+También es importante que te guste el entorno internacional, pues Geoblink lo es. El 30% de los Geoblinkers no hablan español (o muy poquito) y **las reuniones y la vida en la oficina transcurre en gran parte en inglés**. 
 
 
 ## Con quién lo harás
 
 Ya son 55 personas en Geoblink y su crecimiento ha sido rápido pero organizado. Estarás integrado en el área Tech, que está dividida en 2 equipos: el equipo de ingeniería con las áreas de core (backend y frontend), Data Engineers e Infra y el equipo de Data Scientist.
 
-En tu caso, serás parte de equipo de Ingeniería y trabajarás con el resto de Data engineers en uno de nuestros proyectos. Algunos miembros claves en tu día a día en Geoblink serán:
+En tu caso, serás parte de equipo de Ingeniería y trabajarás con el resto de Data Engineers en uno de nuestros proyectos. Algunos miembros claves en tu día a día en Geoblink serán:
 
 *   **Jaime Laulhé (Founder y CEO)**: artífice de Geoblink. Jaime es Ingeniero Informático (Universidad Politécnica de Madrid), Ingeniero de Telecomunicaciones (ENSIMAG), Master en Matemáticas (Institut Fourier), y MBA por Chicago Booth (Universidad de Chicago). Antes de Geoblink, trabajó en McKinsey&Co y en Société Générale en París, Nueva York y Hong Kong. 
 *   **Jose Luis Pillado (Head of Engineering):** Jose Luis es Ingeniero Informático por la UPM (Universidad Politécnica de Madrid). También ha estudiado en KTH Royal Institute of Technology en Suecia. Antes de Geoblink trabajó como Frontend Developer Intern en una startup tecnológica.
@@ -116,19 +116,19 @@ Tendrás todas las comodidades en un espacio pensado para que todo el equipo est
 
 Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos** pero, ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
-* **Profundo concomientos de Javascript** (al menos 3 años), escriben todo su código en JS.
+* **Profundo conocimientos de Javascript** (al menos 3 años), escriben todo su código en JS.
 
 * Idealmente deberías poder escribir código asíncrono sólido y saber como probarlo. 
 
-* Tu base diaria será escribir el código en **Vuejs**.
+* Tu base diaria será escribir el código en **Vue.js**.
 
 ### Para ir a por el 10 (Opcional)
 
-* Mentalidad analítica, que puedas dividir los `problemas en componentes extensibles y adaptables a futuras complicaciones o modificaciones de los requisitos. 
+* Mentalidad analítica, que puedas dividir los problemas en componentes extensibles y adaptables a futuras complicaciones o modificaciones de los requisitos. 
 
 * Experiencia resolviendo problemas nuevos, diseñar soluciones técnicas y liderar la implementación del proyecto..
 
-* Buena comprensión de CSS, que puedas explicar Flexbox a un niño y que conozcas cinco formas de centrar el texto en un _div_. 
+* Buena comprensión de CSS, que puedas explicar Flexbox de manera sencilla y que conozcas cinco formas de centrar el texto en un _div_. 
 
 ## Qué ofrecen
 
@@ -151,5 +151,5 @@ Pssss y un grifo de Estrella Galicia ;)
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend Software Engineer de Geoblink ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend Developer de Geoblink ¡Graciñas!
 
