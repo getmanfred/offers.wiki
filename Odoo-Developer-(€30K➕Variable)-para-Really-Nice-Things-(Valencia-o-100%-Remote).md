@@ -40,7 +40,7 @@ En Really Nice Things son un EQUIPO con mayúsculas, enfrentan los retos juntos 
 ## Con quién lo harás
 
 *   **[Andrés Grageam](https://www.linkedin.com/in/andr%C3%A9s-gramage-piqueras-89b99527/)** - CEO y Fundador. 20 años de experiencia en el sector de Home & Living. Amante de los negocios, lector incansable y con la visión de liderar un proyecto disruptivo.
-*   **Alfredo Rondón** - COO. Ingeniero de formación y con una visión 360º del negocio, le permite conectar la estrategia desde todos los ámbito. Iron Man y fotógrafo, os invitamos a visitar sus increibles fotos en su [https://www.instagram.com/alfredorondon/](perfil de Instagram).
+*   **Alfredo Rondón** - COO. Ingeniero de formación y con una visión 360º del negocio, le permite conectar la estrategia desde todos los ámbito. Iron Man y fotógrafo, os invitamos a visitar sus increibles fotos en su [perfil de Instagram](https://www.instagram.com/alfredorondon/).
 * **María Martínez** - CIO. 8 años de experiencia en la compañía. Analítica per se, lidera la implementación de los procesos con disciplina.
 
 ## Cuándo lo harás
