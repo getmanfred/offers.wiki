@@ -1,3 +1,6 @@
+> Proceso FINALIZADO
+***
+
 [Eltiempo.es](https://www.eltiempo.es/), además de ser quien nos ‘’chiva’’ qué ponernos mañana, si sacar el paraguas o la sombrilla y si merece la pena hacer una escapada a la playa más cercana en verano, es un _empresón_ y busca a su Marketing Data specialist.
 
 Estamos gestionando el proceso en exclusiva para ellos y para ponerte un poco en situación:
