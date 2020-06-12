@@ -79,12 +79,12 @@ De momento, ya forman parte del equipo:
 
 ## Cuándo lo harás
 
-En Sparta disfrutan de flexibilidad horaria DE VERDAD, y es que lo único que piden es que todos los miembros del equipo estén disponibles en una determinada franja horaria para que podáis coordinaros (ya sabes, la daily, reuniones para discutir decisiones, …).
+En Sparta disfrutan de **flexibilidad horaria DE VERDAD**, y es que lo único que piden es que todos los miembros del equipo estén disponibles en una determinada franja horaria para que podáis coordinaros (ya sabes, la daily, reuniones para discutir decisiones, …).
 
 
 ## Dónde lo harás
 
-La empresa es 100% remota. Felipe está basado en Ginebra, Miles en Londres y Luis en Basilea. Quieren que su equipo de desarrollo esté en España. Creen firmemente en las ventajas de trabajar en remoto y en el equilibrio entre la vida laboral y familiar. 
+La empresa es **100% remota**. Felipe está basado en Ginebra, Miles en Londres y Luis en Basilea. Quieren que su equipo de desarrollo esté en España. Creen firmemente en las ventajas de trabajar en remoto y en el equilibrio entre la vida laboral y familiar. 
 
 No obstante, tendrás un presupuesto para que puedas trabajar desde un co-working si así lo consideras.
 
