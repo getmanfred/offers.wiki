@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [Clarity.ai](https://clarity.ai/) un proceso de selección para encontrar un/a **Cloud Administrator**. Una persona cloud-native y con background de sistemas que quiera evolucionar a medio plazo, en un desarrollador de plataforma o SRE, y convertirse en embajador/a de la cultura DevOps dentro de Clarity.
 
 Clarity.ai es una empresa constituida en USA, pero con el 90% del equipo radicado en España. Su objetivo es hacer que el impacto social se tenga en cuenta en los mercados financieros. Defienden que **el capitalismo** **está roto** y ¿se os ocurre una mejor forma de arreglarlo que con datos y tecnología? Pues los valientes camaradas de Clarity quieren corregir sus deficiencias a través de la tecnología (y no, no son de Bilbao).
