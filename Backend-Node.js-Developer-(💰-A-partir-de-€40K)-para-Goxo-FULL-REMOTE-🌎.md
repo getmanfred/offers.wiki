@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO. Goxo ya tiene a su backender :)
 
+***
 Estamos gestionando para nuestros food lovers de [Goxo](https://www.goxo.es/) un proceso de selección para encontrar un CLOUD NINJA: un full-stack developer que permita seguir desarrollando los productos, así como la implementación de nuevas líneas de negocio, que están ayudando al sector de la restauración a lanzarse a la digitalización de sus negocios en un mundo post-COVID. Inicialmente con ámbito en el territorio nacional pero con visión de internacionalización.
 
 Constituida en 2017, Goxo nació con el propósito convertirse en la **primera red social en unir a foodies con los restaurantes**, pero tras haber pivotado hace unos 9 meses hacia un modelo B2B, ha experimentado un crecimiento exponencial y necesita extender su equipo técnico para conseguir mejorar y estabilizar el código base actual para la escala necesaria que soporte el crecimiento del volumen de negocio tan brutal que se está consiguiendo.
