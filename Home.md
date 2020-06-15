@@ -20,7 +20,6 @@
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [Senior Tech Lead (🍌🍌🍌🍌🍌) para Zara.com (A Coruña)](https://github.com/getmanfred/offers/wiki/Senior-Tech-Lead-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C)-para-Zara.com-(A-Coru%C3%B1a))
 * [Backend Developer (entre €35 y 45K) para Alea Soluciones en Madrid / Remote Friendly)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(entre-%E2%82%AC35-y-45K-%E2%9E%95-Perks)-para-Alea-Soluciones-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
-* [Backend Developer (entre €45 y 50K) para Clarity (Madrid / Remote Friendly)](https://github.com/getmanfred/offers/wiki/JAVA-Backend-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * [Backend Developer (hasta €40K) para WideEyes (Barcelona)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40.000€)-para-WideEyes-(Barcelona))
 * [Senior Java Backend Developer (€30−40K) para Corunet (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9240K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A))
 
@@ -45,7 +44,6 @@
 * [Javascript Fullstack Engineer (CHF 60K) para Aragon One FULL REMOTE](https://github.com/getmanfred/offers/wiki/Javascript-Fullstack-Engineer-(CHF-60K)-para-Aragon-One-FULL-REMOTE)
 
 # Data
-* [Data Engineer (hasta €55K + Equity) para Clarity (Madrid / Remote-Friendly)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(hasta-55.000%E2%82%AC-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 
 # Product
 * [Senior Product Designer (€40−50K) en Factorial (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Product-Designer-(%E2%82%AC40%E2%88%9250K)-en-Factorial-(Barcelona))
@@ -108,6 +106,7 @@
 
 ## Backend
 
+* FINALIZADO [Backend Developer (entre €45 y 50K) para Clarity (Madrid / Remote Friendly)](https://github.com/getmanfred/offers/wiki/JAVA-Backend-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * FINALIZADO [Node Developer para Product Hackers 🚀 (€30−40K) en Madrid (100% Remoto)](https://github.com/getmanfred/offers/wiki/Node-Developer-para-Product-Hackers-%F0%9F%9A%80-(%E2%82%AC30%E2%88%9240K)-en-Madrid-(100%25-Remoto))
 * FINALIZADO [Ruby Developer (hasta 42.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(hasta-42.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * FINALIZADO [Junior Backend Developer (hasta €25K) para EasyDevel (Mallorca) 🌊](https://github.com/getmanfred/offers/wiki/Junior-Backend-Developer-(hasta-%E2%82%AC25K)-para-EasyDevel-(Mallorca)-%F0%9F%8C%8A)
@@ -193,6 +192,7 @@
 * FINALIZADO [Principal Full Stack Developer (€65K) en Factorial (Barcelona o FULL REMOTE 🏖️)](https://github.com/getmanfred/offers/wiki/Principal-Full-Stack-Developer-(%E2%82%AC65K)-en-Factorial-(Barcelona-o-FULL-REMOTE-%F0%9F%8F%96%EF%B8%8F))
 
 ## Data
+* FINALIZADO [Data Engineer (hasta €55K + Equity) para Clarity (Madrid / Remote-Friendly)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(hasta-55.000%E2%82%AC-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * FINALIZADO [Lead Data Engineer (entre 60 y 65.000€) en Clarity.ai (Madrid)](https://github.com/getmanfred/offers/wiki/Lead-Data-Engineer-(entre-60-y-65.000%E2%82%AC)-en-Clarity.ai-(Madrid))
 * FINALIZADO [Head of Data Engineering (hasta €65K + Bonus) para urbanData Analytics (Madrid / Remote-Friendly)](https://github.com/getmanfred/offers/wiki/Head-of-Data-Engineering-(hasta-%E2%82%AC65K-%E2%9E%95-Bonus)-para-urbanData-Analytics-(Madrid-%E2%9E%96-Remote-Friendly)))
 * FINALIZADO [Marketing Data Specialist (entre 43 y 48.000€) para Eltiempo.es ➖ Grupo Pelmorex (Madrid)](https://github.com/getmanfred/offers/wiki/Marketing-Data-Specialist-(entre-43-y-48.000€)-para-Eltiempo.es-➖-Grupo-Pelmorex-(Madrid))
@@ -229,6 +229,7 @@
 * FINALIZADO [Quality Assurance Engineer (entre 25 y 32.000€) en Oneclick (REMOTE FULL TIME 🗺️)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-Engineer-(entre-25-y-32.000%E2%82%AC)-en-Oneclick-(REMOTE-FULL-TIME-%F0%9F%97%BA%EF%B8%8F))
 
 ## DevOps, SRE, SysAd
+* FINALIZADO [Cloud Administrator (entre €45 y 50K ➕ perks) para Clarity en Madrid 🏡 Remote Friendly](https://github.com/getmanfred/offers/wiki/Cloud-Administrator-(entre-%E2%82%AC45-y-50K-%E2%9E%95-perks)-para-Clarity-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * FINALIZADO [Responsable de Cloud con superpoderes DevOps (entre 70 y 80.000€ ➕ perks) en Fonetic (Madrid)](https://github.com/getmanfred/offers/wiki/Responsable-de-Cloud-con-superpoderes-DevOps-(entre-70-y-80.000%E2%82%AC-%E2%9E%95-perks)-en-Fonetic-(Madrid))
 * FINALIZADO [Senior DevOps Engineer (entre $140.000 y $160,000 + beneficios muy atractivos) en Sngular USA (Santa Clara, California 🏄🏼‍♀️)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$140-y-$160,000---beneficios-muy-atractivos)-en-Sngular-USA-(Santa-Clara,-California-%F0%9F%8F%84%F0%9F%8F%BC%E2%80%8D%E2%99%80%EF%B8%8F))
 * FINALIZADO [Senior DevOps ➖ SysAdmin para Clarity.ai en Madrid (Entre 40 y 45K)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-para-Clarity.ai-en-Madrid-(Entre-40-y-45K))
