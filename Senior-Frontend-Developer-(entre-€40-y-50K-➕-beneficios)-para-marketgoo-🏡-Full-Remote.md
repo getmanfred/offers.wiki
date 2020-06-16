@@ -71,7 +71,7 @@ Puedes buscar más información sobre marketgoo, sus valores y principios en el 
 ![Marketgoo Team Pic](https://github.com/getmanfred/offers/blob/master/images/Marketgoo_Team_Pick.jpg)
 
 
-## Con quién lo harás
+## Con quién lo harás
 
 **La empresa está formada por 13 personas y unos cuantos freelance que trabajan 100% en remoto**, todos lucen tan bien el pantalón corto como aparece en la foto, no hemos usado PhotoShop. El equipo de ingeniería está formado por cinco desarrolladores, seis contigo, y quieren seguir haciéndolo crecer hasta llegar a ser siete u ocho personas en unos meses. 
 
