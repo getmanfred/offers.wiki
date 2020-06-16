@@ -1,7 +1,7 @@
 
 Estamos gestionando para nuestros amigos de [Really Nice Things](http://www.reallynicethings.es/es/) un proceso de selección para encontrar al genio de Aladdin 🧞‍♀️: un/a **desarrollador/a de Odoo** que haga maravillas con su ERP.
 
-Really Nice Thing nace en 2011 para comercializar mobiliario especial, hecho con cariño en España por gente que disfruta de su trabajo y lo hace con mucho mimo. Ese cuidado en el detalle es lo que ha hecho que desde entonces ¡no hayan parado de crecer!
+Really Nice Things nace en 2011 para comercializar mobiliario especial, hecho con cariño en España por gente que disfruta de su trabajo y lo hace con mucho mimo. Ese cuidado en el detalle es lo que ha hecho que desde entonces ¡no hayan parado de crecer!
 
 Su éxito reside en el **cuidado del producto y del servicio** y en ver la decoración como algo que mejora la vida de la gente. Por eso tienen un **compromiso de felicidad** para que la experiencia sea fantástica, desde la web, a la logística o la atención al cliente 😻
 
