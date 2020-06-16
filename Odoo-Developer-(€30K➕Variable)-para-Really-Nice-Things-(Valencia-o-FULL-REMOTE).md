@@ -77,7 +77,7 @@ Si quieres sumar PUNTOS-EXTRA:
 
 ## Qué ofrecen
 
-* Salario **30K + Variable**
+* Salario bruto de **€30K + Variable** dependiendo de tus conocimientos
 * Posibilidad de teletrabajo. Si no vives en Valencia pero te gusta lo que lees, conocerlos puede merecer la pena si puedes ir periódicamente a la oficina porque puede ser **100% Remoto**
 * Lunes de delicias culinarias para empezar la semana con buen sabor de boca y las pilas cargadas 🥧
 * Oficina chulísima ¡llena de plantas! 
