@@ -62,7 +62,7 @@ El éxito de marketgoo se basa en el pequeño equipo que tienen montado cuyos pi
 
 Trabajan utilizando la metodología _["Shape Up](https://basecamp.com/shapeup)_" de _Basecamp_ y los equipos se organizan por proyectos en cada ciclo. Normalmente, 1 back, 1 diseñador y 1 o 2 fronts. 
 
-El lenguaje natural en muchas reuniones y documentación será el inglés ya que parte del equipo habla poco o nada de castellano. No se te pedirá que disecciones la lengua como Shakespeare pero sí que comprendas y te hagas comprender. 
+**El lenguaje natural en muchas reuniones y documentación será el inglés ya que parte del equipo habla poco o nada de castellano.** No se te pedirá que disecciones la lengua como Shakespeare pero sí que comprendas y te hagas comprender. 
 
 Utilizan _Basecamp _para organizar proyectos, Slack y Meet para comunicarse y Calendar para organizar _timeboxing_ y las reuniones. Los equipos de producto e ingeniería trabajan juntos como una entidad única que llaman "Desarrollo de Producto".
 
