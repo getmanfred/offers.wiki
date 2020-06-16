@@ -135,7 +135,7 @@ Cuatro veces al año, una por trimestre se unen para hacer equipo y mejorar junt
 *   Cuidado por el código limpio, mantenible y escalable. 
 *   **Nivel conversacional de inglés**. Parte del equipo habla poco en castellano y será clave en el día a día. 
 
-Para ir a por el 10, valorarían mucho si supieras algo de:
+### Para ir a por el 10 (Opcional)
 
 *   Experiencia con **Redux y/o Sagas.**
 *   Conocimientos con LESS o PostCSS.
