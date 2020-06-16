@@ -60,7 +60,7 @@ El éxito de marketgoo se basa en el pequeño equipo que tienen montado cuyos pi
 
 **Nunca te sentirás solo/a**, ya que hacen una esfuerzo muy consciente para reforzar esa cultura. En definitiva, quieren asegurarse de que marketgoo ayuda a cada miembro de su equipo a conseguir sus objetivos personales y profesionales, mientras viven la vida que han elegido. Ese es uno de los motivos por los que su tasa de rotación es (casi) cero. 
 
-Trabajan utilizando la metodología _["Shape Up](https://basecamp.com/shapeup)_" de_ Basecamp_ y los equipos se organizan por proyectos en cada ciclo. Normalmente, 1 back, 1 diseñador y 1 o 2 fronts. 
+Trabajan utilizando la metodología _["Shape Up](https://basecamp.com/shapeup)_" de _Basecamp_ y los equipos se organizan por proyectos en cada ciclo. Normalmente, 1 back, 1 diseñador y 1 o 2 fronts. 
 
 El lenguaje natural en muchas reuniones y documentación será el inglés ya que parte del equipo habla poco o nada de castellano. No se te pedirá que disecciones la lengua como Shakespeare pero sí que comprendas y te hagas comprender. 
 
