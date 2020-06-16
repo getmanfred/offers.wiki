@@ -47,6 +47,7 @@
 # Data
 
 # Product
+* [Project Manager (Entre €33 y 38K) para Comunitelia en Tomelloso con Remoto Parcial](https://github.com/getmanfred/offers/wiki/Project-Manager-(Entre-€33-y-38K)-para-Comunitelia-en-Tomelloso-con-Remoto-Parcial)
 * [Senior Product Designer (€40−50K) en Factorial (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Product-Designer-(%E2%82%AC40%E2%88%9250K)-en-Factorial-(Barcelona))
 
 # UX/UI
