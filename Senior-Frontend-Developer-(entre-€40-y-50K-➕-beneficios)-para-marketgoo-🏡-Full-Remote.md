@@ -170,4 +170,4 @@ Están ahora mismo en el indicador 3 de 5 y sigue mejorando. Dicho esto, este es
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente pégame un toque o [escríbeme](yago@getmanfred). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Senior Frontend Developer de marketgoo** ¡Graciñas!
+Si ya eres manfredita, simplemente pégame un toque o [escríbeme](mailto:yago@getmanfred). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Senior Frontend Developer de marketgoo** ¡Graciñas!
