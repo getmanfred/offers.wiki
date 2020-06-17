@@ -97,7 +97,7 @@ El espacio es de 300 m2 e incluye la oficina, el taller, la cocina y terraza. Va
 
 ## Qué piden
 
-En Tot-em están buscando a una persona con una buena base técnica pero con ganas de formarse y aprender junto a ellos. Creen que una persona con experiencia profesional y cierta autonomía con el código sería perfecta para el puesto y hemos hecho su lista de los Reyes Magos, pero si no encajas con alguno de los criterios y crees que eres válido/a para el puesto, nuestro compañero [Yago](mailto: yago@getmanfred.com) estará encantado de conoceros:
+En Tot-em están buscando a una persona con una buena base técnica pero con ganas de formarse y aprender junto a ellos. Creen que una persona con experiencia profesional y cierta autonomía con el código sería perfecta para el puesto y hemos hecho su lista de los Reyes Magos, pero si no encajas con alguno de los criterios y crees que eres válido/a para el puesto, nuestro compañero [Yago](mailto:yago@getmanfred.com) estará encantado de conoceros:
 
 *   Experiencia equivalente a **dos años de experiencia en el desarrollo de aplicaciones web responsive con base en PHP**
     *   Conocimientos de **frameworks** como **Laravel** o **Symfony** y/o haber desarrollado para Prestashop.
