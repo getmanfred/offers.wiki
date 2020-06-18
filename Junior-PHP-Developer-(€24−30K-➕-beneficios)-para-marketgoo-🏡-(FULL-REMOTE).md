@@ -130,7 +130,7 @@ Cuatro veces al año, una por trimestre se unen para hacer equipo y mejorar junt
 
 Nos han comentado su lista de los Reyes Magos, como siempre si crees que eres una persona adecuada para el puesto pero no cumples alguno de los requisitos, nuestro compañero Yago estará encantado de conoceros. 
 
-*   Buenos base de conocimientos de **Programación Orientada a Objetivo con PHP.**
+*   Buena base de conocimientos de **Programación Orientada a Objetivo con PHP.**
 *   Experiencia con algún framework de PHP Slim, Laravel, Symfony, CodeIgniter...).
 *   Algo de experiencia/conocimiento con **SQL**.
 *   Conocimiento de testing básico con PHPUnit.
