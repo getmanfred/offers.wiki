@@ -3,7 +3,7 @@ Estamos gestionando una vacante para buscar un **desarrollador _Node-lover_** pa
 
 Los conocemos mucho y si pudiéramos, nos iríamos también a trabajar allí, ¡Son una maravilla de equipo! Os van a encantar ❤️
 
-Si eres un amante del .NET [también te buscan](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25)) :)
+**Si eres un amante del .NET [también te buscan](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25)) :)**
 
 ## Qué harás
 
