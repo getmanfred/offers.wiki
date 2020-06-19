@@ -50,6 +50,8 @@
 # Data
 
 # Product
+
+* [Portuguese Product Manager (€45 − 50K) para Coches.com 🏎️💨 (Madrid | Portugal)](https://github.com/getmanfred/offers/wiki/Portuguese-Product-Manager-(%E2%82%AC45-%E2%88%92-50K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid-Portugal))
 * [Project Manager (Entre €33 y 38K) para Comunitelia en Tomelloso con Remoto Parcial](https://github.com/getmanfred/offers/wiki/Project-Manager-(Entre-€33-y-38K)-para-Comunitelia-en-Tomelloso-con-Remoto-Parcial)
 * [Senior Product Designer (€40−50K) en Factorial (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Product-Designer-(%E2%82%AC40%E2%88%9250K)-en-Factorial-(Barcelona))
 
