@@ -24,7 +24,7 @@
 * [Senior Java Backend Developer (€30−40K) para Corunet (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9240K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A))
 * [Junior PHP Developer (€24−30K ➕ beneficios) para marketgoo 🏡 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Junior-PHP-Developer-(%E2%82%AC24%E2%88%9230K-%E2%9E%95-beneficios)-para-marketgoo-%F0%9F%8F%A1-(FULL-REMOTE))
 * [Backend Node.js Developer (💰 Entre €40 y 45K) para Goxo FULL REMOTE 🌎](https://github.com/getmanfred/offers/wiki/Backend-Node.js-Developer-(💰-Entre-€40-y-45K)-para-Goxo-FULL-REMOTE-🌎)
-
+* [Point Cloud Data Processing Software Engineer (€35−45K) para SigmaRail 🚊 (Leganés o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Point-Cloud-Data-Processing-Software-Engineer-(%E2%82%AC35%E2%88%9245K)-para-SigmaRail-%F0%9F%9A%8A-(Legan%C3%A9s-o-FULL-REMOTE))
 
 
 # Frontend
