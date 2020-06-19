@@ -27,13 +27,13 @@ Para entonces ya conocerás al dedillo nuestros procesos y estándares y cómo n
 
 Estarás más que capacitado para realizar todo lo anterior por tí mismo, siempre en colaboración y con total apoyo del equipo. A estas alturas tu visión global y al detalle del producto, te permitirá encontrar nichos de mejora, tanto de arquitectura como tecnológico, no seas tímido, somos todo oídos. 
 
-¿Propones el uso de una nueva tecnología? ¿Estúdiala, aprende y haz una prueba de concepto? Planificamos, ejecutamos, ... ¿estamos todos satisfechos con ello? Compartamos este conocimiento con otros equipos, una charla, un taller... ¿ha gustado/ sido útil para otros equipos? Quizá queramos compartirlo también con otras compañías...🥰
+¿Propones el uso de una nueva tecnología? Estúdiala, aprende y haz una prueba de concepto. Planificamos, ejecutamos, ... ¿estamos todos satisfechos con ello? Compartamos este conocimiento con otros equipos, una charla, un taller... ¿ha gustado/sido útil para otros equipos? Quizá queramos compartirlo también con otras compañías...🥰
 
 ## Cómo lo harás
 
 Payvision es una multinacional con oficinas por todo el mundo y el equipo de desarrollo dividido entre Amsterdam y Madrid, así que, aunque con tus compañeros más cercanos hablarás en castellano, también usarás el inglés en tu día a día. Nadie espera que seas Shakespeare, carallo, pero sí que tengas un mínimo nivel para comprender y hacerte comprender y ganas para mejorar poco a poco.
 
-El desarrollo se gestiona con **metodologías ágiles**, así que, tendrás _daily stand-ups_ y retrospectivas, pero más allá de los ritos, lo importante es el objetivo: calidad en el código ¿Por qué? Porque es una compañía de producto y los _marrones_ no se los come cliente alguno sino el propio equipo de desarrollo. Te vas a encontrar Integración Continua y Testing como si no hubiera mañana.
+El desarrollo se gestiona con **metodologías ágiles**, así que, tendrás _daily stand-ups_ y retrospectivas, pero más allá de los ritos, lo importante es el objetivo: calidad en el código. ¿Por qué? Porque es una compañía de producto y los _marrones_ no se los come cliente alguno sino el propio equipo de desarrollo. Para evitar esos _marrones_, te vas a encontrar Integración Continua y Testing como si no hubiera mañana.
 
 Por cierto, el _core_ de negocio está desarrollado en .NET y JavaScript porque también hay NodeJS y Angular 😍
 
@@ -41,7 +41,7 @@ Por cierto, el _core_ de negocio está desarrollado en .NET y JavaScript porque 
 
 **[Sergio Amador](https://www.linkedin.com/in/sergio-amador-rodr%C3%ADguez-2b15356b/) Team Lead Software Engineer** -  Ingeniero Técnico de Sistemas converso del Software con más de 15 años programando. A medio camino entre la TERCERA y la CUARTA [era del software](https://jhonjairocely.blogspot.com/2011/11/eras-de-la-historia-del-software.html). Incansable a la hora de aprender y dispuesto a todo por mejorar. Empezó en OOP con Delphi y C++, siguiendo con JAVA, .Net...Pasó casi 2 años dedicados al mundo de DevOps para intentar facilitar el trabajo a otros developers con Perl como principal compañero de fatigas. Llegó a Payvision de vuelta con .Net y se encariñó con JS y todo lo que le rodea. Aquí Docker se hizo un compañero indispensable del día a día. Está a cargo de La Resistencia, que da soporte al equipo de Technical Integration y su principal herramienta, OpsFlow.
 
-**[Javier Garmón](https://www.linkedin.com/in/javiergarmon/) Software Engineer** - Desde niño Javier sabía que quería ser desarrollador. Es un auténtico entusiasta de las nuevas tecnologías y en especial del mundo JavaScript. Tras 9 años como CTO de su propia compañía, se unió a Payvision en búsquedas de nuevas aventuras y retos. Está cargado de ideas, siempre se le ocurre como mejorar cualquier proceso de la empresa y nosotros encantados! Si necesitas un voluntario para cualquier locura, él es tu hombre.
+**[Javier Garmón](https://www.linkedin.com/in/javiergarmon/) Software Engineer** - Desde niño Javier sabía que quería ser desarrollador. Es un auténtico entusiasta de las nuevas tecnologías y en especial del mundo JavaScript. Tras 9 años como CTO de su propia compañía, se unió a Payvision en búsquedas de nuevas aventuras y retos. Está cargado de ideas, siempre se le ocurre como mejorar cualquier proceso de la empresa, ¡y nosotros encantados!. Si necesitas un voluntario para cualquier locura, él es tu hombre.
 
 [![Video-payvision](https://github.com/getmanfred/offers/blob/master/images/payvision-video-v.jpg)](https://www.youtube.com/watch?v=JXLDA54xq1c)
 
@@ -70,7 +70,7 @@ Si tienes interés o experiencia con arquitecturas distribuidas y escalables, pu
 
 ## Qué ofrecen
 
-* Salario: entre €30 y 40K a los mediors y €40-50K a los más seniors.
+* Salario: entre €30 y 40K a los _mediors_, y €40-50K a los más _seniors_.
 * Clases de inglés gratuitas
 * Plaza de parking o abono transporte desde el primer día
 * Ayuda económica para obtener certificaciones
