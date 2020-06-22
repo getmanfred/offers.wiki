@@ -56,9 +56,11 @@ Por cierto, el _core_ de negocio está desarrollado en .NET y JavaScript porque 
 
 En [el Polígono de las Mercedes](https://www.google.es/maps/place/Payvision+Spain+S+L/@40.4491928,-3.5825677,17z/data=!3m1!4b1!4m5!3m4!1s0xd4230290c20a08d:0x1135068e5b723520!8m2!3d40.4491887!4d-3.580379), al este de Madrid.
 
-Si te pilla bien, BIEN, y si no te pilla tan bien... _non ti preocupare_: el killer combo de **horario flexible + plaza de garaje o abono transporte pagados por la empresa** te facilitará enormemente llegar y salir del trabajo. Ah, y recuerda que podrás trabajar hasta dos días a la semana desde casa.
+Si te pilla bien, BIEN, y si no te pilla tan bien... _non ti preocupare_: el killer combo de **horario flexible + plaza de garaje o abono transporte pagados por la empresa** te facilitará enormemente llegar y salir del trabajo. Ah, y recuerda que podrás trabajar hasta dos días a la semana desde casa. 
 
-Eso si, cuando llegues a la oficina, no querrás salir de allí. Tienen **café del bueno esperándote y juegos en las zonas de descanso** para poder desconectar cuando haga falta con tus compañeros :) 
+Además, si vives por Avenida de America, Hortaleza o Nuevos ministerios tienen autobuses lanzadera y estaras ahi en un Pis-Pas.
+
+También te digo, cuando llegues a la oficina, no querrás salir de allí. Tienen **café del bueno esperándote y juegos en las zonas de descanso** para poder desconectar cuando haga falta con tus compañeros :) 
 
 ![payvision-office](https://github.com/getmanfred/offers/blob/master/images/payvision-office4.jpg)
 
@@ -78,8 +80,10 @@ Si tienes interés o experiencia con arquitecturas distribuidas y escalables, pu
 * Presupuesto para comprar libros técnicos o registrarte en sitios de formación online
 * Tarjeta de comida
 * Seguro Médico
+* Retribución flexible con cheque guardería 👶
 * Oficina chula (lo hemos comprobado, porque la hemos visitado) con café/te/fruta a cascoporro.
 * 2 Eventos de Team Building 😍
+* 25 días de Vacaciones
 
 ## ¿Cómo aplico?
 
