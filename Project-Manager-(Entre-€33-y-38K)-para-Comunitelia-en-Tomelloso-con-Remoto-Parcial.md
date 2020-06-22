@@ -4,7 +4,6 @@ Estamos gestionando en exclusiva para nuestros amigos de Comunitelia un proceso 
 
 Comunitelia una empresa de telecomunicaciones regional con aspiraciones globales y una actitud innovadora, mirando siempre al futuro. Llevan desde 2013 acercando el internet de alta velocidad donde antes se consideraba imposible. Como les encanta la tecnología, también trabajan con empresas y administraciones, para ayudar con todo lo relacionado con telecomunicaciones, sistemas de videovigilancia, cloud computing, ciberseguridad, Internet de las Cosas (IoT) y otras muchas cosas. 
 
-[Con éste video podrás conocer Comunitelia un poco más de cerca.](https://youtu.be/a6nhj5ugIK4)
 
 Ahora mismo están embarcandose en un proyecto de Smart Cities que pretende cambiar (a mejor) la vida del 60% de la población de toda España y probablemente expandirlo internacionalmente cuando esté funcionando.
 
