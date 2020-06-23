@@ -73,7 +73,7 @@ Apart from this, **you will**:
 
 In Coches.com they always do things as well as possible and surrounded by the best. For this reason, they have formed a team of heroes that today, **more than co-workers, consider themselves friends**. Honestly, they like going to work because they are surrounded by the best team, with a degree of brutal cohesion and affinity.
 
-Here you have part of the team you will work in a daily basis, but also you can also [see a sneak peek of their own presentation](https://docs.google.com/document/d/1tK4tntvvNgz5kSXMBjORfKgjjXTnnBcDI9f5C58uMa4/edit):
+Here you have part of the team you will work with in a daily basis, but the team keeps growing, so you will probably find 3/4 more people once you start working with them 👯 
 
 * [Sara Gómez](https://www.linkedin.com/in/sara-g%C3%B3mez-0b4351a2/), UX Designer
 * [Jesús Ramos](https://www.linkedin.com/in/jesusramoslopez/), Marketing Digital Specialist - CRO
@@ -83,9 +83,6 @@ Here you have part of the team you will work in a daily basis, but also you can 
 * [Ignacio González](https://www.linkedin.com/in/ignacio-gonzalez-heredia-3b7988133/), Marketing & Product
 * [Tania Ruiz](https://www.linkedin.com/in/tania-ruiz-carbajo-074a4366/), Head of Advertising
 * & [Nuño López](https://www.linkedin.com/in/nunolopezcoronado/), CMO & CPO, Marketing and Product Director
-
-![Coches.com team](https://github.com/getmanfred/offers/blob/master/images/Cochescomteam.jpg)
-
 
 ## When you’ll do it
 
