@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Coches.com ya tiene su developer :)
+
+***
+
 Nuestros amigos de [Coches.com](https://www.coches.com/) quieren expandir nuevos horizontes, plantear nuevos retos y por ello nos han pedido que les echemos una mano buscando a su HERBIE: un **Frontend Developer** 🏎️💨 que quiera sumarse a este gran equipo que han formado y crecer con ellos.
 
 **Pero si eres backend** y te peleas en tu día a día con PHP.. [¡También te buscan!](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27%E2%88%9232K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
