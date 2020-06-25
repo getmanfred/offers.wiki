@@ -17,7 +17,6 @@
 * [Sr. Staff Software Engineer − Backend & Performance (€70K − 90K ➕ $80K stock) en Zscaler en Valencia 🌊](https://github.com/getmanfred/offers/wiki/Sr.-Staff-Software-Engineer-%E2%88%92-Backend-&-Performance-(%E2%82%AC70K-%E2%88%92-90K-%E2%9E%95-$80K-stock)-en-Zscaler-en-Valencia-%F0%9F%8C%8A)
 * [Medior PHP Developer (hasta 35K) en Fútbol Factory ⚽🤸‍♀️ (Madrid, Getafe)](https://github.com/getmanfred/offers/wiki/Medior-PHP-Developer-(hasta-35K)-en-F%C3%BAtbol-Factory--%E2%9A%BD%F0%9F%A4%B8%E2%80%8D%E2%99%80%EF%B8%8F-(Madrid,-Getafe))
 * [Senior PHP Developer (hasta 45K) en Fútbol Factory ⚽🤸‍♀️ (Madrid, Getafe)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Developer-(hasta-45K)-en-F%C3%BAtbol-Factory--%E2%9A%BD%F0%9F%A4%B8%E2%80%8D%E2%99%80%EF%B8%8F-(Madrid,-Getafe))
-* [Odoo Senior Developer (entre €35 y 45K) para Factor Libre (Madrid Norte - REMOTO)](https://github.com/getmanfred/offers/wiki/Odoo-Senior-Developer-(entre-%E2%82%AC35-y-45K)-para-Factor-Libre-(Madrid-Norte-%E2%88%92-REMOTO-100%25))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [Senior Tech Lead (🍌🍌🍌🍌🍌) para Zara.com (A Coruña)](https://github.com/getmanfred/offers/wiki/Senior-Tech-Lead-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C)-para-Zara.com-(A-Coru%C3%B1a))
@@ -114,6 +113,7 @@
 
 ## Backend
 
+* FINALIZADO [Odoo Senior Developer (entre €35 y 45K) para Factor Libre (Madrid Norte - REMOTO)](https://github.com/getmanfred/offers/wiki/Odoo-Senior-Developer-(entre-%E2%82%AC35-y-45K)-para-Factor-Libre-(Madrid-Norte-%E2%88%92-REMOTO-100%25))
 * FINALIZADO [Backend Developer (entre €45 y 50K) para Clarity (Madrid / Remote Friendly)](https://github.com/getmanfred/offers/wiki/JAVA-Backend-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * FINALIZADO [Node Developer para Product Hackers 🚀 (€30−40K) en Madrid (100% Remoto)](https://github.com/getmanfred/offers/wiki/Node-Developer-para-Product-Hackers-%F0%9F%9A%80-(%E2%82%AC30%E2%88%9240K)-en-Madrid-(100%25-Remoto))
 * FINALIZADO [Ruby Developer (hasta 42.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(hasta-42.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
