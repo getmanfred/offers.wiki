@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Badi ya tiene a su Desarollador :)
+
+***
+
 Estamos ayudando a nuestros amigos de Badi a hacer crecer su equipo técnico para seguir escalando un producto con todo para ser un estándar a nivel internacional. Buscan a un **Android Developer** que entre a trabajar con lo mejor de lo mejor a nivel técnico para seguir mejorando una idea cada vez más pulida. A base de últimas tecnologías, un UX/UI muy cuidado y el uso de datos, planean darle la vuelta al mercado inmobiliario.
 
 Fundado en 2015 en Barcelona, Badi está formado por un grupo de diseñadores, desarrolladores, científicos, creadores de contenido, ejecutores operativos y creadores de primer nivel. Un grupo de gente muy inteligente y con ese punto de locura para poner patas arriba un sector.
