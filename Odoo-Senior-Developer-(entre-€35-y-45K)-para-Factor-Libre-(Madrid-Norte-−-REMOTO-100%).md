@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Factor Libre ya tiene a su nuevo Developer :)
 
+***
 
 [Factor Libre](https://factorlibre.com/) nos ha encomendado un reto que ellos consideran IMPOSIBLE: **ampliar su equipo técnico con una (o varias) persona(s) con experiencia demostrable en Odoo**, considerado por muchos como mejor ERP de código abierto del mercado.
 Clientes como Scalpers, Alain Afflelou o Heineken ya han confiado en esta consultora tecnológica 100% especializada en Odoo y con foco en distribución y moda. Con casi 10 años a sus espaldas, han sido pioneros en España y son considerados **una empresa de referencia en esto.**
