@@ -20,7 +20,7 @@ Como siempre, desde Manfred no sólo ayudaremos a que tu candidatura sea un éxi
 
 ## Qué harás
 
-Serás el **responsable técnico del equipo y apoyo del actual CTO**, trabajando día a día con los fundadores y developers, actuando de bisagra entre la parte de negocio y la parte técnica para **implementar las nuevas lineas de negocio de la mejor manera**. Es un puesto estratégico pero no te vas a despegar del código. Se espera que un 50% de tu tiempo se dedique a labores técnicas, mientras que el otro 50% irá más hacia la parte estratégica y las labores de lead.
+Serás el **líder técnico del equipo y apoyo del actual CTO**, trabajando día a día con los fundadores y developers, actuando de bisagra entre la parte de negocio y la parte técnica para **implementar las nuevas lineas de negocio de la mejor manera**. Es un puesto estratégico pero no te vas a despegar del código. Se espera que un 50% de tu tiempo se dedique a labores técnicas, mientras que el otro 50% irá más hacia la parte estratégica y las labores de lead.
 
 En la parte de desarrollo te centrarás sobre todo en JS, dandole caña al back con Node, aunque también tendrás que estar pendiente del front.
 
