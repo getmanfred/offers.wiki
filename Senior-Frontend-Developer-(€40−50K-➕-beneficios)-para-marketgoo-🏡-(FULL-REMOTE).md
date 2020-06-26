@@ -64,7 +64,7 @@ Trabajan utilizando la metodología _["Shape Up](https://basecamp.com/shapeup)_"
 
 **El lenguaje natural en muchas reuniones y documentación será el inglés ya que parte del equipo habla poco o nada de castellano.** No se te pedirá que disecciones la lengua como Shakespeare pero sí que comprendas y te hagas comprender. 
 
-Utilizan _Basecamp _para organizar proyectos, Slack y Meet para comunicarse y Calendar para organizar _timeboxing_ y las reuniones. Los equipos de producto e ingeniería trabajan juntos como una entidad única que llaman "Desarrollo de Producto".
+Utilizan _Basecamp_ para organizar proyectos, Slack y Meet para comunicarse y Calendar para organizar _timeboxing_ y las reuniones. Los equipos de producto e ingeniería trabajan juntos como una entidad única que llaman "Desarrollo de Producto".
 
 Puedes buscar más información sobre marketgoo, sus valores y principios en el _[Libro de Cultura](https://www.marketgoo.com/culture/)_ que han desarrollado. 
 
@@ -155,7 +155,7 @@ Cosas que debes saber antes de aplicar:
 
 ## Qué ofrecen
 
-En marketgoo tienen su cultura muy bien definida y pensada. # No hacen casi nada al azar y eso también se ve en su política de remuneración, que hacen por fases. Su sistema de “Programas de Fases Culturales” divide la evolución de la compañía en fases según ciertos parámetros cuya evolución es pública para toda la compañía. 
+En marketgoo tienen su cultura muy bien definida y pensada. No hacen casi nada al azar y eso también se ve en su política de remuneración, que hacen por fases. Su sistema de “Programas de Fases Culturales” divide la evolución de la compañía en fases según ciertos parámetros cuya evolución es pública para toda la compañía. 
 
 Están ahora mismo en el indicador 3 de 5 y sigue mejorando. Dicho esto, este es el paquete salarial que te pueden ofrecer <span style="text-decoration:underline;">ahora</span>:
 
