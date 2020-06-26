@@ -61,9 +61,6 @@ Juntos trasladaréis las necesidades que surjan y en caso de ser necesario, gest
 *   [Ignacio Marcos](https://www.linkedin.com/in/ignacio-marcos-perez/) (CFO): ex _Head of Finance_ de Woonivers.
 *   [Cristian Pinto](https://www.linkedin.com/in/cristianpinto/) (CTO): Tu compañero de aventura,con un nivel técnico muy bueno sobretodo desde el lado backend, es capaz de materializar técnicamente las numerosas ideas y necesidades de la empresa.
 
-Tu día a día transcurrirá también con todos los cargos medios de la compañía. Personas jóvenes que tienen un factor común característico: Pasión por el proyecto y ganas de llevarlo al siguiente nivel.
-
-
 ![equipazo que conforma ThePowerMBA](https://github.com/getmanfred/offers/blob/master/images/thepower%20equipo.png)
 Parte del equipazo que conforma ThePowerMBA
 
