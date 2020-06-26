@@ -10,6 +10,7 @@
 
 # Backend
 
+* [Tech Lead (€45−50K ➕ Perks) para ThepowerMBA (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC45%E2%88%9250K-%E2%9E%95-Perks)-para-ThepowerMBA-(Madrid))
 * [Node Developer (Hasta 50K) para Payvision (Madrid−Remoto 40%)](https://github.com/getmanfred/offers/wiki/Node-Developer-(Hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25))
 * [.NET Developer (hasta 50K) para Payvision (Madrid-Remoto 40%)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25))
 * [Odoo Developer (€30K➕Variable) para Really Nice Things (Valencia o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Odoo-Developer-(%E2%82%AC30K%E2%9E%95Variable)-para-Really-Nice-Things-(Valencia-o-FULL-REMOTE))
@@ -92,6 +93,8 @@
 
 
 # Team Lead / Engineer Manager
+
+
 
 # Operations
 
