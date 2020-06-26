@@ -15,9 +15,9 @@ Como siempre, desde Manfred no sólo ayudaremos a que tu candidatura sea un éxi
 
 ## Qué harás
 
-Serás un **referente tecnico técnico del equipo y apoyo del actual CTO**. Es un puesto estratégico en el que **tendrás las riendas del desarrollo** de algunos de los proyectos para que todo evolucione y crezca. 
+Serás un **referente tecnico técnico del equipo y apoyo del actual CTO para resolver los problemas que se vaya encontrando el equipo**. Es un puesto estratégico en el que **tendrás las riendas del desarrollo** de algunos de los proyectos para que todo evolucione y crezca y siendo sincero, para que el CTO no tenga que hacer esperar a nadie que tenga un problema 😜 
 
-Te centrarás sobre todo en JS, dandole caña al back con Node, aunque también tendrás que estar mano a mano con el front.
+Todo su Stack gira alrededor de Js, pero están implantando TypeScript por lo que **el conocimiento de lenguajes tipados y POO será lo que te hará el _Master del Universo_**
 
 
 Trabajo no te va faltar, existe margen de mejora y deuda técnica en lo que está en uso actualmente y muchísimas funcionalidades nuevas que implementar. Algunas de las primeras funcionalidades a las que te tendrás que enfrentar junto con el resto del equipo son: hacer la plataforma LMS multidioma, añadir nuevas pasarelas de pago para afrontar la expansión internacional, mejorar la integración con las pasarelas de pago actuales, mejora de toda la parte de datos/analytics/reporting y mejorar la experiencia de las clases de los alumnos ¿Te ves con fuerzas?
@@ -49,7 +49,7 @@ Habrás participado en más de uno de los numerosos eventos con la más que acti
 
 ## Cómo lo harás
 
-Tu día a día se centrará en el equipo de ingenieros, junto a Cristian, el CTO, tendrás que afrontar todos los retos tecnológicos que se presentarán en los diferentes equipos de la empresa.
+Tu día a día se centrará en el equipo de ingenieros, junto a Cristian, el CTO, tendrás que afrontar todos los retos tecnológicos que se presentarán en los diferentes equipos de la empresa y ayudarles cuando encuentren un bloquer.
 
 Juntos trasladaréis las necesidades que surjan y en caso de ser necesario, gestionar las nuevas contrataciones o búsqueda de servicios externos que puedan ayudar.
 
@@ -85,9 +85,10 @@ Todavía no tienen nada cerrado pero sí que sabemos que seguro va a ser por la 
 
 Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
-Para esta posición, necesitan que **te desenvuelvas muy bien en el ecosistema JavaScript** y tengas **experiencia diseñando arquitecturas** en la parte del _backend_ con **NodeJS**. **Express y MongoDB** también formarán parte de tu día a día. La parte _frontend_ la tienen un poco más cubierta, pero desde la posición de Tech Lead **tendrás que conocer React** y preocuparte de que se está haciendo de la mejor forma posible. Irás con el CTO de la mano para que todo funcione y tenga la mayor calidad.
+Para esta posición, necesitan que **te desenvuelvas muy bien en el ecosistema JavaScript pero sobretodo que no te sea ajena la POO y los lenguajes tipados porque cada dia hay mas TypeScript en su código** y tengas **experiencia diseñando arquitecturas** en la parte del _backend_ con **NodeJS**. **Express y MongoDB** también formarán parte de tu día a día. La parte _frontend_ la tienen un poco más cubierta, pero desde la posición de Tech Lead **tendrás que conocer React** y preocuparte de que se está haciendo de la mejor forma posible. Irás con el CTO de la mano para que todo funcione y tenga la mayor calidad.
 Para resumir, el stack es:
 
+*   TypeScript
 *   NodeJS
 *   React
 *   Express
