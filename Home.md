@@ -38,7 +38,6 @@
 * [Frontend Tech Lead (entre €45 y 55K) para Soluble Studio en Barcelona 🏡 Remote 90%](https://github.com/getmanfred/offers/wiki/Frontend-Tech-Lead-(entre-%E2%82%AC45-y-55K)-para-Soluble-Studio-en-Barcelona-%F0%9F%8F%A1-Remote-90%25)
 * [Mid Frontender React (€30 ➖ 33K Fijos ➕ Perks) para ThepowerMBA en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Mid-Frontender-React-(€30-➖-33K-Fijos-➕-Perks)-para-ThepowerMBA-en-Madrid-con-Remoto)
 * [Senior Frontend Developer (€32K ➕ Equity) pata Fundeen 💚 (Ávila)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC32K-%E2%9E%95-Equity)-para-Fundeen-%F0%9F%92%9A-(%C3%81vila))
-* [Medior Frontend Developer para Product Hackers 🚀 (hasta 30K) en Madrid (100% Remoto)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-para-Product-Hackers-%F0%9F%9A%80-(hasta-30K)-en-Madrid-(100%25-Remoto)))
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 * [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
 
@@ -125,7 +124,7 @@
 * FINALIZADO [Node Developer (Hasta 50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Developer-(Hasta-50K)-para-Payvision-(Madrid))
 * FINALIZADO [.NET Developer (entre €30K y €50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer)
 * FINALIZADO [Senior Backend Engineer (30 40K) en Valencia para Homyspace 🏘️](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(entre-30-y-40K)-en-Valencia-para-Homyspace-%F0%9F%8F%98%EF%B8%8F)
-* [Ruby Developer (hasta 42.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(hasta-42.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
+* FINALIZADO [Ruby Developer (hasta 42.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(hasta-42.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * FINALIZADO [Python Medior Developer (entre 34K y 39K ➕ 10% de bonus) para QDQ Media (Madrid)](https://github.com/getmanfred/offers/wiki/Python-Medior-Developer-(entre-34K-y-39K-%E2%9E%95-10%25-de-bonus)-para-QDQ-Media-(Madrid))
 * FINALIZADO [.NET Developer (entre 20 y 30.000€) para Aracnosoft (Bergondo, Coruña)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(entre-20-y-30.000%E2%82%AC)-para-Aracnosoft-(Bergondo,-Coru%C3%B1a))
 * FINALIZADO [C# Junior Developer (27.000€) para Gesternova (Aravaca, Madrid)](https://github.com/getmanfred/offers/wiki/C%23-Junior-Developer-(27.000%E2%82%AC)-para-Gesternova-(Aravaca,-Madrid))
@@ -164,6 +163,7 @@
 
 ## Frontend
 
+* FINALIZADO [Medior Frontend Developer para Product Hackers 🚀 (hasta 30K) en Madrid (100% Remoto)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-para-Product-Hackers-%F0%9F%9A%80-(hasta-30K)-en-Madrid-(100%25-Remoto))
 * FINALIZADO [Junior Frontend Developer (€24−28K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(%E2%82%AC24%E2%88%9228K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
 * FINALIZADO [Medior Frontend Developer (entre €30K y 40K) para UrbanData Analytics (Madrid centro ➖ REMOTE)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-(entre-%E2%82%AC30K-y-40K)-para-UrbanData-Analytics-(Madrid-centro-%E2%9E%96-REMOTE))
 * FINALIZADO [Medior Front End Developer (entre 30 y 36.000€) en OpenExO (Granada)](https://github.com/getmanfred/offers/wiki/Medior-Front-End-Developer-(entre-30-y-36.000%E2%82%AC)-en-OpenExO-(Granada))
