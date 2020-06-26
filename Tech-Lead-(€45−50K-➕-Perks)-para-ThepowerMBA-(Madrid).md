@@ -7,7 +7,7 @@ Para que te hagas una idea del ritmo de crecimiento que tienen, aquí tienes alg
 *   €2M de facturación en 2018
 *   **€6M de facturación en 2019 ¡Un x3 en un año!**
 *   **€20M de previsión** en facturación para 2020
-*   **Ya son 80 personas** las que forman parte del proyecto, impresionante teniendo en cuenta que hace año y medio eran 10
+*   **Ya son 150 personas** las que forman parte del proyecto, impresionante teniendo en cuenta que hace dos años eran 10
 
 ![Landing](https://github.com/getmanfred/offers/blob/master/images/TPMBA.gif)
 
@@ -15,9 +15,10 @@ Como siempre, desde Manfred no sólo ayudaremos a que tu candidatura sea un éxi
 
 ## Qué harás
 
-Serás el/la **líder técnico/a del equipo y apoyo del actual CTO**, trabajando día a día con los fundadores y desarrolladores, actuando de bisagra entre la parte de negocio y la parte técnica para **implementar las nuevas lineas de negocio de la mejor manera**. Es un puesto estratégico pero **no te vas a despegar del código**. Se espera que el 50% de tu tiempo se dedique a labores técnicas, mientras que el otro 50% irá más orientado hacia la parte estratégica y las labores de liderazgo.
+Serás un **referente tecnico técnico del equipo y apoyo del actual CTO**. Es un puesto estratégico en el que **tendrás las riendas del desarrollo** de algunos de los proyectos para que todo evolucione y crezca. 
 
-En la parte de desarrollo te centrarás sobre todo en JavaScript, dandole caña al _backend_ con NodeJS, aunque también tendrás que estar pendiente del _frontend_.
+Te centrarás sobre todo en JS, dandole caña al back con Node, aunque también tendrás que estar mano a mano con el front.
+
 
 Trabajo no te va faltar, existe margen de mejora y deuda técnica en lo que está en uso actualmente y muchísimas funcionalidades nuevas que implementar. Algunas de las primeras funcionalidades a las que te tendrás que enfrentar junto con el resto del equipo son: hacer la plataforma LMS multidioma, añadir nuevas pasarelas de pago para afrontar la expansión internacional, mejorar la integración con las pasarelas de pago actuales, mejora de toda la parte de datos/analytics/reporting y mejorar la experiencia de las clases de los alumnos ¿Te ves con fuerzas?
 
@@ -107,7 +108,7 @@ Teniendo en cuenta la parte de interlocución con negocio/clientes, eres una per
 *   Banda salarial entre **€45-50K** según tus conocimientos y experiencia
 *   Ticket Restaurant
 *   Están introduciendo el seguro médico
-*   Una vez superada la primera fase de aterrizaje en la compañía y todo vaya rodado, podrás teletrabajar sin ningún problema
+*   Una vez superada la primera fase de aterrizaje en la compañía y todo vaya rodado, **podrás teletrabajar** sin ningún problema
 *   Durante los meses de julio y agosto tendrás horario de verano para poder disfrutar del buen tiempo
 *   Jornada intensiva todos los viernes del año
 
