@@ -86,7 +86,7 @@ Buscan alguien que aporte valor y conocimientos en este momento de internacional
 
 ## Qué ofrecen
 
-* Salario **hasta 35K**. 
+* Salario **hasta 30K**. 
 * **Jornada intensiva**. 🤩 Si eres madrugador y entras a las 7, a las 15h estarás de camino a casa 
 * 60 euros/mes para transporte
 * Comida pagada en la oficina
