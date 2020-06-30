@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de [Fútbol Factory](https://www.futbolfactory.es/) un proceso de selección para encontrar a su versión de Oliver Atom ⚽🤸‍♀️: **Un@ Medior PHP Developer** para enfrentarse a la internacionalización sin miedo.
+Estamos gestionando en exclusiva para nuestros amigos de [Fútbol Factory](https://www.futbolfactory.es/) un proceso de selección para encontrar a su versión de Oliver Atom ⚽🤸‍♀️: **Un@ PHP Developer** para enfrentarse a la internacionalización sin miedo.
 
 ¡Te damos la bienvenida a Fútbol Factory! Son una empresa con una amplia experiencia en el mundo del deporte y sobre todo en el mundo del fútbol con sede en Madrid, España. 
 
@@ -77,7 +77,7 @@ Están definiendo muchas cosas y en el futuro puede que haya días fijos de trab
 
 Buscan alguien que aporte valor y conocimientos en este momento de internacionalización del proyecto para remar todos juntos:
 
-* **2-3 años de experiencia con PHP y Laravel**. Esto no es un _Stopper_, si conoces otros frameworks también quieren conocerte :)
+* **2 años de experiencia con PHP y Laravel**. Esto no es un _Stopper_, si conoces otros frameworks también quieren conocerte :)
 * Tener en tu ADN las **integraciones con APIs de terceros**
 * Haber trabajado en ecommerce
 * **Conocimientos de JavaScriprt**. De todo hay en el Front, Bootstrap, Angular y algo de jQuery.. 
