@@ -26,6 +26,7 @@
 * [Junior PHP Developer (€24−30K ➕ beneficios) para marketgoo 🏡 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Junior-PHP-Developer-(%E2%82%AC24%E2%88%9230K-%E2%9E%95-beneficios)-para-marketgoo-%F0%9F%8F%A1-(FULL-REMOTE))
 * [Backend Node.js Developer (💰 Entre €40 y 45K) para Goxo FULL REMOTE 🌎](https://github.com/getmanfred/offers/wiki/Backend-Node.js-Developer-(💰-Entre-€40-y-45K)-para-Goxo-FULL-REMOTE-🌎)
 * [Point Cloud Data Processing Software Engineer (€35−45K) para SigmaRail 🚊 (Leganés o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Point-Cloud-Data-Processing-Software-Engineer-(%E2%82%AC35%E2%88%9245K)-para-SigmaRail-%F0%9F%9A%8A-(Legan%C3%A9s-o-FULL-REMOTE))
+* [Lead Software Engineer (€40−45K) para Smart IoT Labs 📟 (Sevilla)](https://github.com/getmanfred/offers/wiki/Lead-Software-Engineer-(%E2%82%AC40%E2%88%9245K)-para-Smart-IoT-Labs-%F0%9F%93%9F-(Sevilla))
 
 
 # Frontend
