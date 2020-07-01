@@ -1,6 +1,7 @@
-Estamos gestionando en exclusiva para nuestros amigos de [ThePowerMBA](https://thepowermba.com) un proceso de selección para encontrar UN UNICORNIO: **un/a Tech Lead** para continuar con el crecimiento de un proyecto que está revolucionando tecnológicamente la formación online en España y próximamente en el resto del mundo.
+Estamos gestionando en exclusiva para nuestros amigos de [ThePowerMBA](https://thepowermba.com) un proceso de selección para encontrar UN UNICORNIO: **un/a Tech Lead** para continuar con el crecimiento de un proyecto que ha revolucionado el sector de la formación online en España y que ya lo está haciendo en numerosos países de todo el mundo 🌎
 
 Así es, ThePowerMBA ha empezado el 2020 con un ambicioso plan de **expansión internacional** con el que pretende terminar el año teniendo presencia en 20 países y **tú eres la pieza que les falta**.
+Lejos de frenarles, la situación que estamos atravesando ha sido un trampolín para ésta y muchas otras plataformas de formación online, durante los últimos meses sus números se han disparado y el plan de crecimiento se ha acelerado sustancialmente.
 
 Para que te hagas una idea del ritmo de crecimiento que tienen, aquí tienes algunas cifras:
 
@@ -15,12 +16,12 @@ Como siempre, desde Manfred no sólo ayudaremos a que tu candidatura sea un éxi
 
 ## Qué harás
 
-Serás un **referente tecnico técnico del equipo y apoyo del actual CTO para resolver los problemas que se vaya encontrando el equipo**. Es un puesto estratégico en el que **tendrás las riendas del desarrollo** de algunos de los proyectos para que todo evolucione y crezca y siendo sincero, para que el CTO no tenga que hacer esperar a nadie que tenga un problema 😜 
+Serás un **referente tecnico técnico del equipo y la mano derecha de Cristian (CTO) para hacer crecer los proyectos actuales y ayudar a idear, materializar y levantar los nuevos**. Es un puesto estratégico en el que **tendrás las riendas del desarrollo** de algunos de los proyectos para que todo evolucione y crezca y darás apoyo al equipo además de trasladar las necesidades de negocio al desarrollo 🔥 
 
 Todo su Stack gira alrededor de Js, pero están implantando TypeScript por lo que **el conocimiento de lenguajes tipados y POO será lo que te hará el _Master del Universo_**
 
 
-Trabajo no te va faltar, existe margen de mejora y deuda técnica en lo que está en uso actualmente y muchísimas funcionalidades nuevas que implementar. Algunas de las primeras funcionalidades a las que te tendrás que enfrentar junto con el resto del equipo son: hacer la plataforma LMS multidioma, añadir nuevas pasarelas de pago para afrontar la expansión internacional, mejorar la integración con las pasarelas de pago actuales, mejora de toda la parte de datos/analytics/reporting y mejorar la experiencia de las clases de los alumnos ¿Te ves con fuerzas?
+Trabajo no te va faltar, existe margen de mejora en lo que está en uso actualmente y muchísimas funcionalidades nuevas que implementar. Algunas de las primeras funcionalidades a las que te tendrás que enfrentar junto con el resto del equipo son: hacer la plataforma LMS multidioma, añadir nuevas pasarelas de pago para afrontar la expansión internacional, mejorar la integración con las pasarelas de pago actuales, mejora de toda la parte de datos/analytics/reporting y mejorar la experiencia de las clases de los alumnos ¿Te ves con fuerzas?
 
 
 ### En 1 mes...
@@ -59,7 +60,7 @@ Juntos trasladaréis las necesidades que surjan y en caso de ser necesario, gest
 *   [Rafael Gozalo](https://www.linkedin.com/in/rafael-gozalo-corral-2a1a4913/) y [Borja Adanero](https://www.linkedin.com/in/borjaadanero/) (Founders y CO-CEOs): Su track record es impresionante, si quieres crecer en la parte más estratégica, no podrás tener mejores referencias.
 *   [Hugo Arévalo](https://www.linkedin.com/in/hugo-ar%C3%A9valo-%C3%A1lvarez-arenas-43699614a/) (Co-Founder y Presidente Ejecutivo): Inversor de startups como Cabify y Tuenti, sabe dónde se mete.
 *   [Ignacio Marcos](https://www.linkedin.com/in/ignacio-marcos-perez/) (CFO): ex _Head of Finance_ de Woonivers.
-*   [Cristian Pinto](https://www.linkedin.com/in/cristianpinto/) (CTO): Tu compañero de aventura,con un nivel técnico muy bueno sobretodo desde el lado backend, es capaz de materializar técnicamente las numerosas ideas y necesidades de la empresa.
+*   [Cristian Pinto](https://www.linkedin.com/in/cristianpinto/) (CTO): Tu compañero de aventura, tanto él como el resto del equipo técnico será con quien realmente pases tu tiempo. Es una máquina en el back, por lo que seguirás teniendo a alguien de quien tirar y aprender en todo momento, es capaz de materializar técnicamente las numerosas ideas y necesidades de la empresa.
 
 ![equipazo que conforma ThePowerMBA](https://github.com/getmanfred/offers/blob/master/images/thepower%20equipo.png)
 Parte del equipazo que conforma ThePowerMBA
