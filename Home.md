@@ -10,6 +10,7 @@
 
 # Backend
 
+* [Senior JAVA Developer (entre €35 y 50K ➕ Variable) para Orquest 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-JAVA-Developer-(entre-%E2%82%AC35-y-50K-%E2%9E%95-Variable)-para-Orquest-%F0%9F%8F%A1-Full-Remote)
 * [Tech Lead (€45−50K ➕ Perks) para ThepowerMBA (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC45%E2%88%9250K-%E2%9E%95-Perks)-para-ThepowerMBA-(Madrid))
 * [Node Developer (Hasta 50K) para Payvision (Madrid−Remoto 40%)](https://github.com/getmanfred/offers/wiki/Node-Developer-(Hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25))
 * [.NET Developer (hasta 50K) para Payvision (Madrid-Remoto 40%)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25))
