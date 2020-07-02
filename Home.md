@@ -3,6 +3,7 @@
 
 # Mobile
 
+* [Backend Developer (hasta 40K) para WideEyes (Barcelona−Remoto 80%)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40K)-para-WideEyes-(Barcelona%E2%88%92Remoto-80%25))
 * [Senior iOS Developer (hasta 45K) para Devengo 👛 (100%Remoto)](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-(hasta-45K)-para-Devengo-%F0%9F%91%9B-(100%25Remoto))
 * [Android Developer (entre 40 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-40-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Android-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
