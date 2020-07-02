@@ -73,6 +73,8 @@ En la oficina tenemos cocina propia, salas de reuniones y una impresionante terr
 
 Además, tenemos televisión, consola y unos _puffs_ para relajarse o echarse una cabezadita rápida.
 
+Pero muchas veces, trabajarás desde tu casa, porque tienen **hasta 4 dias de Remoto**, ¡el 5º se reunen todos en esa súperoficina!
+
 
 ![WideEyes place image](https://github.com/getmanfred/offers/blob/master/images/wideeyes-relax.jpg)
 
@@ -84,7 +86,7 @@ Un backend developer que sea un poco loco, o soñador, o geek o cualquiera de es
 Pero con un poco de: 
 
 
-*   Experiencia (demostrada) en Python.
+*   Experiencia (demostrada) en Python ó JAVA.
 *   Experiencia haciendo APIs REST.
 *   Experiencia con MongoDB y Redis.
 *   Experiencia en Docker y el cloud de Amazon.
@@ -107,6 +109,7 @@ Además, sumará puntos si tienes:
 
 *   Salario **hasta 40K**
 *   Seguro Médico
+*   Hasta **4 días de Teletrabajo**
 *   Oficina en el centro de Barcelona
 *   Compañeros de oficina de más de 10 países diferentes. 
 *   Un proyecto que realmente genera pasión. 
