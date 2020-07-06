@@ -81,9 +81,9 @@ En Sparta disfrutan de **flexibilidad horaria DE VERDAD**, y es que lo único qu
 
 ## Dónde lo harás
 
-La empresa es **100% remota**. Felipe está basado en Ginebra, Miles en Londres y Luis en Basilea. Quieren que su equipo de desarrollo esté en España. Creen firmemente en las ventajas de trabajar en remoto y en el equilibrio entre la vida laboral y familiar. 
+La empresa es 100% remota. Felipe está basado en Ginebra, Miles en Londres y Luis en Basilea. Quieren que su equipo de desarrollo esté en España. Creen firmemente en las ventajas de trabajar en remoto y en el equilibrio entre la vida laboral y familiar. 
 
-Podrás **compartir co-working con uno de tus compañeros en Valencia y aprender de el que tiene muchísimo que enseñar** ;)
+**Compartirás co-working con uno de tus compañeros en Valencia y aprender de el que tiene muchísimo que enseñar** ;)
 
 Y por si fuera poco, tienen intención de reunirse físicamente cada 3 meses en algún lugar, para que no sea todo virtual.
 
