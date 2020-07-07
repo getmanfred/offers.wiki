@@ -16,7 +16,6 @@
 * [Tech Lead (€45−50K ➕ Perks) para ThepowerMBA (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC45%E2%88%9250K-%E2%9E%95-Perks)-para-ThepowerMBA-(Madrid))
 * [Node Developer (Hasta 50K) para Payvision (Madrid−Remoto 40%)](https://github.com/getmanfred/offers/wiki/Node-Developer-(Hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25))
 * [.NET Developer (hasta 50K) para Payvision (Madrid-Remoto 40%)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25))
-* [Odoo Developer (€30K➕Variable) para Really Nice Things (Valencia o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Odoo-Developer-(%E2%82%AC30K%E2%9E%95Variable)-para-Really-Nice-Things-(Valencia-o-FULL-REMOTE))
 * [PHP Developer (€27-35K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27%E2%88%9235K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
 * [Sr. Staff Software Engineer − Backend & Performance (€70K − 90K ➕ $80K stock) en Zscaler en Valencia 🌊](https://github.com/getmanfred/offers/wiki/Sr.-Staff-Software-Engineer-%E2%88%92-Backend-&-Performance-(%E2%82%AC70K-%E2%88%92-90K-%E2%9E%95-$80K-stock)-en-Zscaler-en-Valencia-%F0%9F%8C%8A)
 * [PHP Developer (hasta 35K) en Fútbol Factory ⚽🤸‍♀️ (Madrid, Getafe)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-30K)-en-F%C3%BAtbol-Factory--%E2%9A%BD%F0%9F%A4%B8%E2%80%8D%E2%99%80%EF%B8%8F-(Madrid,-Getafe))
@@ -117,6 +116,7 @@
 
 ## Backend
 
+* FINALIZADO [Odoo Developer (€30K➕Variable) para Really Nice Things (Valencia o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Odoo-Developer-(%E2%82%AC30K%E2%9E%95Variable)-para-Really-Nice-Things-(Valencia-o-FULL-REMOTE))
 * FINALIZADO [Senior PHP Developer (hasta 45K) en Fútbol Factory ⚽🤸‍♀️ (Madrid, Getafe)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Developer-(hasta-45K)-en-F%C3%BAtbol-Factory--%E2%9A%BD%F0%9F%A4%B8%E2%80%8D%E2%99%80%EF%B8%8F-(Madrid,-Getafe))
 * FINALIZADO [Odoo Senior Developer (entre €35 y 45K) para Factor Libre (Madrid Norte - REMOTO)](https://github.com/getmanfred/offers/wiki/Odoo-Senior-Developer-(entre-%E2%82%AC35-y-45K)-para-Factor-Libre-(Madrid-Norte-%E2%88%92-REMOTO-100%25))
 * FINALIZADO [Backend Developer (entre €45 y 50K) para Clarity (Madrid / Remote Friendly)](https://github.com/getmanfred/offers/wiki/JAVA-Backend-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
