@@ -40,7 +40,7 @@ Te habrás convertido en otro superhéroe en sus equipos, por lo que serás una 
 
 ### En 6 meses...
 
-Estarás dirigiendo el proyecto, todos los equipos estaréis **trabajando al unísono, y el producto irá creciendo cada mes**. 
+Estarás al frente de un producto, todos los equipos estaréis **trabajando al unísono, y el producto irá creciendo cada mes**. 
 
 Este proyecto será tuyo y ahora se analizará desde diferentes métricas: análisis web, ingresos, impacto en el desarrollo ... En este punto, seguirás contribuyendo tanto como el primer día, tomando decisiones sobre las nuevas características que saldrán, y lo mejor de todo, continuarás aprendiendo algo nuevo todos los días, y te darás cuenta de que, ¡aún podrás seguir descubriendo cosas nuevas! 
 
@@ -58,18 +58,18 @@ Una cosa tienes que tener clara, y es que cuando entras a formar parte del equip
 Aparte de esto, te encargarás de :
 
 * Definir la **estrategia del producto** y su roadmap.
-* Crear y gestionar los Stories en Jira con tu equipo para nuevas características.
+* Crear y gestionar los _Stories_ en Jira con tu equipo para nuevas características.
 * Liderar las reuniones de **preparación del backlog**.
-* Ser el responsable del sistema y la documentación de QA del producto
+* Ser el responsable del sistema y la documentación de QA del producto.
 * Entregar MRD y PRD con las características priorizadas y la justificación correspondiente para el equipo.
-* Evaluar posibles asociaciones y oportunidades de licensing.
+* Evaluar posibles asociaciones y oportunidades de licenciamiento.
 * Ejecutar las versiones beta.
 * Actuar como **líder dentro de la empresa**.
 
 
 ## Con quién lo harás
 
-En Coches.com siempre hacen las cosas lo mejor posible y rodeados de los mejores. Por esta razón, han formado un equipo de héroes que hoy, más que compañeros de trabajo, se consideran amigos . Honestamente, les gusta ir a trabajar porque están rodeados por el mejor equipo, con un grado de brutal cohesión y afinidad.
+En Coches.com siempre hacen las cosas lo mejor posible y rodeados de los mejores. Por esta razón, han formado un equipo de héroes que hoy, más que compañeros de trabajo, se consideran amigos. Honestamente, les gusta ir a trabajar porque están rodeados por el mejor equipo, con un grado de brutal cohesión y afinidad.
 Aquí tiene parte del equipo con el que trabajará a diario, pero el equipo sigue creciendo, por lo que probablemente encontrará 3/4 personas más una vez que comience a trabajar con ellos 👯
 
 
@@ -89,7 +89,7 @@ Aquí tiene parte del equipo con el que trabajará a diario, pero el equipo sigu
 
 La teoría es que su horario de trabajo es de 9:00 a.m. a 6:00 p.m. y los viernes de 8:00 a.m. a 3:00 p.m.Pero la realidad es que cada uno adapta esas horas a sus circunstancias. Son **muy conscientes de las necesidades de horarios flexibles**, porque creen en el equilibrio entre la vida laboral y personal, lo que para ellos no es solo una frase hermosa, sino una realidad.
 
-Con respecto al teletrabajo , es importante decir que todo el equipo lo practica regularmente. Gracias a esto, el hecho de que hoy estén todos aislados en casa es una mera anécdota para ellos. (Y no es un hecho COVID, lo han estado haciendo durante años) 👩‍💻
+Con respecto al teletrabajo, es importante decir que todo el equipo lo practica regularmente. Gracias a esto, el hecho de que hoy estén todos aislados en casa es una mera anécdota para ellos. (Y no es un hecho COVID, lo han estado haciendo durante años) 👩‍💻
 
 
 
@@ -100,22 +100,22 @@ Las oficinas están en todo el centro de Madrid, literal. Al lado del Apple Stor
 
 ## Qué piden
 
-Buscan proactividad a tope, predisposición a ver y aprender cualquier cosa 🤓. Superimportante.. ¡que te guste trabajar en equipo!
+Buscan proactividad a tope, predisposición a ver y aprender cualquier cosa 🤓. Superimportante.. ¡que te guste trabajar en equipo!.
 
-Esta es su lista de deseos, pero si cree que puede ser un candidato adecuado a pesar de que no tiene una de las cosas que se mencionan a continuación, ¡háganoslo saber! Nos pondremos en contacto con usted para informarle si usted es la persona adecuada para el puesto, y si no lo es, ¡siempre le explicaremos por qué!
+Esta es su lista de deseos, pero si crees que puede ser un candidato adecuado a pesar de que no tienes algunas de las cosas que se mencionan a continuación, ¡háznoslo saber!. Nos pondremos en contacto contigo para informarte si podrías ser la persona adecuada para el puesto, y si no, ¡siempre te explicaremos por qué!.
 
 Requisitos:
 
 * Al menos **3 años de experiencia como Product Manager**
-* Experiencia demostrada en definición y lanzamiento de productos
+* Experiencia demostrada en definición y lanzamiento de productos.
 * **Conocimientos técnicos sólidos** en cualquier tecnología (como Java, PHP, Python, Ruby ...) para hablar en el mismo lenguaje que tus compañeros técnicos.
-* Experiencia trabajando con KPIs y definiendo OKRs
-* Haber trabajado en un entorno Agile
+* Experiencia trabajando con KPIs y definiendo OKRs.
+* Haber trabajado en un entorno Agile.
 
 Idealmente (😻):
 
-* Capacidad para guiar e influir en equipos interfuncionales sin autoridad formal
-* Excelentes habilidades de comunicación escrita y verbal
+* Capacidad para guiar e influir en equipos interfuncionales sin autoridad formal.
+* Excelentes habilidades de comunicación escrita y verbal.
 * Excelentes habilidades de trabajo en equipo .
 
 
@@ -123,7 +123,7 @@ Idealmente (😻):
 ## Qué ofrecen
 
 * Contrato indefinido.
-* Salario entre **36-42K** salario bruto dependiendo de su experiencia y habilidades.
+* Salario entre **€36-42K** bruto dependiendo de tu experiencia y habilidades.
 * **Horario flexible**
 * **Teletrabajo:** of course!
 * Oficinas en todo el centro de Madrid, literal. En plena puerta del Sol 😍
