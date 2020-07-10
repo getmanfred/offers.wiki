@@ -1,10 +1,10 @@
 [Coches.com](https://www.coches.com/) quiere expandir nuevos horizontes, plantear nuevos desafíos y es por eso que nos han pedido que los ayudemos en este proyecto genial y desafiante que les espera. Están buscando un nuevo **Product Manager** que quiera unirse a este gran equipo que han conformado en Coches.com. ¿Quieres saber más sobre este proyecto?
 
-Han estado trabajando durante más de 10 años en este proyecto llamado Coches.com 🏎️💨 Lo bueno que tienen y que los diferencia de otras compañías es que en Coches.com: **son “Product Centric”** y los Product Managers evolucionan los servicios de la compañía, conectando toda ​​de la empresa para lograr sus objetivos, por eso no les gusta confundir: Product Managers vs Project Managers.
+Han estado trabajando durante más de 10 años en este proyecto llamado Coches.com 🏎️💨 Lo bueno que tienen y que los diferencia de otras compañías es que en Coches.com: **son “Product Centric”**, así que los Product Managers se encargan de evolucionar los servicios de la compañía, conectando toda ​​de la empresa para lograr sus objetivos. Por esto mismo no les gusta confundir _Product Managers_ con _Project Managers_.
 
-"Pensar más en lo que se necesita que en lo que se solicita" es parte de su ADN, ya que no les gusta trabajar como máquinas, sino con criterios y autonomía. Es por eso que refuerzan la idea de tener un Equipo de Producto ágil y capacitado para Portugal que ayude y trabaje con Negocios, TI, Operaciones, Marketing, ...
+_"Pensar más en lo que se necesita que en lo que se solicita"_ es parte de su ADN, ya que no les gusta trabajar como máquinas, sino con **criterios** y **autonomía**. Es por eso que refuerzan la idea de tener un Equipo de Producto ágil y capacitado para Portugal que ayude y trabaje con Negocios, TI, Operaciones, Marketing, ...
 
-Estas **ideas increíbles y locas que las diferencian de la competencia** nacen en el Equipo de Producto. Gracias a ellos, el año pasado ganaron cuatro premios nacionales e internacionales y los empujaron a construir servicios y productos en otros países.
+Estas **ideas increíbles y locas que las diferencian de la competencia** nacen en el Equipo de Producto. Gracias a ellos, **el año pasado ganaron cuatro premios nacionales e internacionales** y los empujaron a construir servicios y productos en otros países.
 
 Desde un punto de vista técnico, los equipos de desarrollo también contribuyen a que esto suceda, por lo que siempre buscan la mejor calidad en su desarrollo.
 
@@ -17,7 +17,7 @@ Coches.com quiere expandir y abrir nuevas líneas dentro del producto. Es más, 
 
 Comenzarás a trabajar en un **ecosistema que impulsa la creatividad, la superación personal y la camaradería**. La cultura corporativa implementada, que odia los artefactos y es superficial, reúne mensualmente a todo el equipo para la dinámica personal y del equipo para llevar la innovación a la siguiente etapa.
 
-Día a día, recibirás formación específica en una variedad de disciplinas, SEO, Marketing, CRO, UX ... Dado que Coches.com cree que un PM debe tener la oportunidad de aprender sobre cualquier cosa. Te darás cuenta de que tu curva de aprendizaje acaba de comenzar 🤓
+Día a día, recibirás formación específica en una variedad de disciplinas, SEO, Marketing, CRO, UX ... Dado que Coches.com cree que **un PM debe tener la oportunidad de aprender sobre cualquier cosa**. Te darás cuenta de que tu curva de aprendizaje acaba de comenzar 🤓
 
 Una vez que hayas comenzado a trabajar en Coches.com, te despertarás todas las mañanas pensando en el increíble proyecto que debes desarrollar junto con un equipo increíble y multidisciplinario (backends, frontend, diseñador de experiencia de usuario ...).
 
@@ -26,14 +26,14 @@ Tu experiencia e ideas siempre serán importantes y, junto con el resto de los e
 
 ### En 1 mes...
 
-Habrás completado tu proceso de onboarding. Habrás conocido al equipo con el que trabajarás y habrás aprendido todo sobre su forma de trabajar y su organización. Nunca se sentirá solo, ya que trabajará y aprenderá de otros PM de la compañía.
+Habrás completado tu proceso de onboarding. Habrás conocido al equipo con el que trabajarás y habrás aprendido todo sobre su forma de trabajar y su organización. Nunca te sentirás solo, ya que trabajarás y aprenderás de otros PM de la compañía.
 
 
 ### En 3 meses...
 
 Ya conocerás a todos tus nuevos compañeros, quién hace qué y quién puede ayudarte cuando te sientas perdido/a. Te sentirás parte de Coches.com y su cultura.
 
-Te habrás convertido en otro superhéroe en sus equipos, por lo que serás una parte importante de su éxito porque lo más importante en este punto es que ya estarás tomando algunas decisiones, ya que comenzarás a ejecutar el proyecto. en proceso.
+Te habrás convertido en otro superhéroe en sus equipos, por lo que serás una parte importante de su éxito. A estas alturas ya habrás empezado a tener responsabilidades importantes, teniendo que realizar cosas tan _sencillas_ como tomar decisiones que afectarán al producto/procesos.
 
 
 
