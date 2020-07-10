@@ -4,7 +4,7 @@ Han estado trabajando durante más de 10 años en este proyecto llamado Coches.c
 
 _"Pensar más en lo que se necesita que en lo que se solicita"_ es parte de su ADN, ya que no les gusta trabajar como máquinas, sino con **criterios** y **autonomía**. Es por eso que refuerzan la idea de tener un Equipo de Producto ágil y capacitado para Portugal que ayude y trabaje con Negocios, TI, Operaciones, Marketing, ...
 
-Estas **ideas increíbles y locas que las diferencian de la competencia** nacen en el Equipo de Producto. Gracias a ellos, **el año pasado ganaron cuatro premios nacionales e internacionales** y los empujaron a construir servicios y productos en otros países.
+Estas **ideas locas que son las que les diferencian de la competencia** nacen en el Equipo de Producto. Gracias a ellos, **el año pasado ganaron cuatro premios nacionales e internacionales** y los empujaron a construir servicios y productos en otros países.
 
 Desde un punto de vista técnico, los equipos de desarrollo también contribuyen a que esto suceda, por lo que siempre buscan la mejor calidad en su desarrollo.
 
@@ -19,7 +19,7 @@ Comenzarás a trabajar en un **ecosistema que impulsa la creatividad, la superac
 
 Día a día, recibirás formación específica en una variedad de disciplinas, SEO, Marketing, CRO, UX ... Dado que Coches.com cree que **un PM debe tener la oportunidad de aprender sobre cualquier cosa**. Te darás cuenta de que tu curva de aprendizaje acaba de comenzar 🤓
 
-Una vez que hayas comenzado a trabajar en Coches.com, te despertarás todas las mañanas pensando en el increíble proyecto que debes desarrollar junto con un equipo increíble y multidisciplinario (backends, frontend, diseñador de experiencia de usuario ...).
+Una vez que hayas comenzado a trabajar en Coches.com, te despertarás todas las mañanas pensando en el increíble proyecto que debes desarrollar junto con un equipo proactivo y multidisciplinar (backends, frontend, diseñador de experiencia de usuario ...).
 
 Tu experiencia e ideas siempre serán importantes y, junto con el resto de los equipos, decidirás las mejores soluciones para implementar. En Coches.com creen en lo que hacen y en las personas que lo hacen, por eso, una vez que los conoces, nunca querrás irte.
 
