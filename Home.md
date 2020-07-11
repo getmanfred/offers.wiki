@@ -44,6 +44,8 @@
 * [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
 
 # Full-Stack
+
+* [Fullstack TDD Developer (€30−40K) para G Games 🎮 (Bilbao | Remoto💻)](https://github.com/getmanfred/offers/wiki/Fullstack-TDD-Developer-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%8E%AE-(Bilbao-%7C-Remoto%F0%9F%92%BB))
 * [JavaScript Developer (Node y React) para Badi en Barcelona ☀️ (entre €35 y 45K)](https://github.com/getmanfred/offers/wiki/JavaScript-Developer-(Node-y-React)-para-Badi-en-Barcelona-%E2%98%80%EF%B8%8F-(entre-%E2%82%AC35-y-45K))
 * [Cloud Apps Developer ☁️ (range €30K and 40.000€) in Comalatech (Bilbao)](https://github.com/getmanfred/offers/wiki/Cloud-Apps-Developer-%E2%98%81%EF%B8%8F-(range-%E2%82%AC30K-and-40.000%E2%82%AC)-in-Comalatech-(Bilbao))
 * [Senior Cloud Apps Developer ☁️ (range €40K and 50.000€) in Comalatech (Bilbao)](https://github.com/getmanfred/offers/wiki/Senior-Cloud-Apps-Developer-%E2%98%81%EF%B8%8F-(range-%E2%82%AC40K-and-50.000%E2%82%AC)-in-Comalatech-(Bilbao))
