@@ -2,18 +2,18 @@
 
 Han estado trabajando durante más de 10 años en este proyecto llamado Coches.com 🏎️💨 Lo bueno que tienen y que los diferencia de otras compañías es que en Coches.com: **son “Product Centric”**, así que los Product Managers se encargan de evolucionar los servicios de la compañía, conectando a todas las piezas del engranaje para lograr sus objetivos. Por esto mismo no les gusta confundir _Product Managers_ con _Project Managers_.
 
-_"Pensar más en lo que se necesita que en lo que se solicita"_ es parte de su ADN, ya que no les gusta trabajar como máquinas, sino con **criterios** y **autonomía**. Es por eso que refuerzan la idea de tener un Equipo de Producto ágil y capacitado para Portugal que ayude y trabaje con Negocios, TI, Operaciones, Marketing, ...
+_"Pensar más en lo que se necesita que en lo que se solicita"_ es parte de su ADN, ya que no les gusta trabajar como máquinas, sino con **criterio** y **autonomía**. Es por eso que refuerzan la idea de tener un Equipo de Producto ágil y capacitado que ayude y trabaje con Negocios, TI, Operaciones, Marketing, ...
 
 Estas **ideas locas que son las que les diferencian de la competencia** nacen en el Equipo de Producto. Gracias a ellos, **el año pasado ganaron cuatro premios nacionales e internacionales** y los empujaron a construir servicios y productos en otros países.
 
 Desde un punto de vista técnico, los equipos de desarrollo también contribuyen a que esto suceda, por lo que siempre buscan la mejor calidad en su desarrollo.
 
-Si está interesado en esta oportunidad, lo guiaremos a través de todo el proceso para asegurarnos de BRILLAR y tener éxito :)
+Si estás interesado/a en esta oportunidad, dínoslo, porque te guiaremos a través de todo el proceso para asegurarnos de que podáis BRILLAR y tener éxito :)
 
 
 ## Qué harás
 
-Coches.com quiere expandir y abrir nuevas líneas dentro del producto. Es más, tienen a punto de caramelo expandirse a Portugal :)
+Coches.com quiere expandir y abrir nuevas líneas dentro del producto. Es más, tienen a punto de caramelo [expandirse a Portugal](https://github.com/getmanfred/offers/wiki/Portuguese-Product-Manager-(%E2%82%AC45-%E2%88%92-50K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid-Portugal)) :)
 
 Comenzarás a trabajar en un **ecosistema que impulsa la creatividad, la superación personal y la camaradería**. La cultura corporativa implementada, que odia los artefactos y es superficial, reúne mensualmente a todo el equipo para la dinámica personal y del equipo para llevar la innovación a la siguiente etapa.
 
