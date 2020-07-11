@@ -1,6 +1,6 @@
 [Coches.com](https://www.coches.com/) quiere expandir nuevos horizontes, plantear nuevos desafíos y es por eso que nos han pedido que los ayudemos en este proyecto genial y desafiante que les espera. Están buscando un nuevo **Product Manager** que quiera unirse a este gran equipo que han conformado en Coches.com. ¿Quieres saber más sobre este proyecto?
 
-Han estado trabajando durante más de 10 años en este proyecto llamado Coches.com 🏎️💨 Lo bueno que tienen y que los diferencia de otras compañías es que en Coches.com: **son “Product Centric”**, así que los Product Managers se encargan de evolucionar los servicios de la compañía, conectando toda ​​de la empresa para lograr sus objetivos. Por esto mismo no les gusta confundir _Product Managers_ con _Project Managers_.
+Han estado trabajando durante más de 10 años en este proyecto llamado Coches.com 🏎️💨 Lo bueno que tienen y que los diferencia de otras compañías es que en Coches.com: **son “Product Centric”**, así que los Product Managers se encargan de evolucionar los servicios de la compañía, conectando a todas las piezas del engranaje para lograr sus objetivos. Por esto mismo no les gusta confundir _Product Managers_ con _Project Managers_.
 
 _"Pensar más en lo que se necesita que en lo que se solicita"_ es parte de su ADN, ya que no les gusta trabajar como máquinas, sino con **criterios** y **autonomía**. Es por eso que refuerzan la idea de tener un Equipo de Producto ágil y capacitado para Portugal que ayude y trabaje con Negocios, TI, Operaciones, Marketing, ...
 
