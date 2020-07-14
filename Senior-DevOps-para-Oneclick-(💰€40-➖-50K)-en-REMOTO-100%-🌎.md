@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Oneclick ya tiene su nuevo DevOps :)
 
+***
 ## Introducción
 
 Llevamos tiempo trabajando con nuestros amigos de [Oneclick](https://oneclick.es/), además de un/a [Drupal Senior Developer (Madrid 🏡 remote friendly)](https://github.com/getmanfred/offers/wiki/Drupal-Senior-Developer-(entre-30-y-45.000%E2%82%AC)-en-Oneclick-(Madrid-%F0%9F%8F%A1-Remote-friendly)), ya [finalizamos con éxito un proceso](https://github.com/getmanfred/offers/wiki/Quality-Assurance-Engineer-(entre-30-y-40.000%E2%82%AC)-en-Oneclick-(REMOTE-FULL-TIME)) para encontrar al que es ahora el encargado de QA. Y adivinad qué… ¡Necesita ayuda! Así que esta vez buscamos perfiles para el puesto de **DevOps Engineer.**
