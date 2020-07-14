@@ -91,7 +91,6 @@
 * [Linux SysAdmin (entre 25 y 35.000€) para Stackscale (Elda, Alicante)](https://github.com/getmanfred/offers/wiki/Linux-SysAdmin-(entre-25-y-35.000%E2%82%AC)-para-Stackscale-(Elda,-Alicante))
 * [Senior Linux SysAdmin (entre €45 y 55K) para Stackscale (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Linux-SysAdmin-(entre-%E2%82%AC45-y-55K)-para-Stackscale-(Madrid))
 * [Junior Sysadmin Linux (entre €25 y 30K) en STR Sistemas (Madrid con Remoto)](https://github.com/getmanfred/offers/wiki/Junior-Sysadmin-Linux-(entre-€25-y-30K)-en-STR-Sistemas-(Madrid-con-Remoto))
-* [Senior DevOps para Oneclick (💰€40 ➖ 50K) en REMOTO 100% 🌎](https://github.com/getmanfred/offers/wiki/Senior-DevOps-para-Oneclick-(💰€40-➖-50K)-en-REMOTO-100%25-🌎)
 
 # Scrum Master
 
@@ -256,6 +255,7 @@
 * FINALIZADO [SysAdmin (entre €30 y 35K) para MyValue (Alcorcón, Madrid)](https://github.com/getmanfred/offers/wiki/SysAdmin-(entre-%E2%82%AC30-y-35K)-para-MyValue-(Alcorc%C3%B3n,-Madrid))
 * FINALIZADO [Senior DevOps ➖ SysAdmin (entre €45 y 55K + Equity) para Clarity.ai en Madrid / Remote-Friendly](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-(entre-%E2%82%AC45-y-50K-%E2%9E%95-Equity)-para-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-friendly)
 * FINALIZADO [Lead of Infrastructure (entre €55 y 75K) para Ninety Nine (Madrid)](https://github.com/getmanfred/offers/wiki/Lead-of-Infrastructure-(entre-€55-%E2%88%92-75K)-en-Ninety-Nine-(Madrid))
+* FINALIZADO [Senior DevOps para Oneclick (💰€40 ➖ 50K) en REMOTO 100% 🌎](https://github.com/getmanfred/offers/wiki/Senior-DevOps-para-Oneclick-(💰€40-➖-50K)-en-REMOTO-100%25-🌎)
 
 ## Scrum Master
 
