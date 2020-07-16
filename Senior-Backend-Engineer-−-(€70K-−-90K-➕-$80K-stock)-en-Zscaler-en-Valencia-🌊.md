@@ -1,5 +1,5 @@
 
-Volvemos a Valencia, que vemos como cada día crece como _hub_ nacional de _startups_ y empresas tecnológicas, y lo hacemos con cuatro posiciones para nuestros amigos de [Zscaler](https://www.zscaler.com/). En esta nos vamos centrar en la posición de **Senior Staff Software Engineer (Backend & Performance)**, pero podéis ver también la de [Senior QA Automation Engineer (€50−60K ➕ stock)](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(€50%E2%88%92-60K-➕-stock)-en-Zscaler-(Valencia-🌊)), [Principal Software Engineer - Infrastructure & Reliability (€90−100K ➕ stock)](https://github.com/getmanfred/offers/wiki/Principal-Software-Engineer---Infrastructure-&-Reliability-(€80%E2%88%92100K-➕--stock)-en-Zscaler-(Valencia-🌊)) y la posición de [Principal Infrastructure DevOps Engineer (€70−90K ➕ stock)](https://github.com/getmanfred/offers/wiki/Principal-Infrastructure-DevOps-Engineer-(€70%E2%88%9290K-➕--stock)-en-Zscaler-(Valencia-🌊)).
+Volvemos a Valencia, que vemos como cada día crece como _hub_ nacional de _startups_ y empresas tecnológicas, y lo hacemos con cuatro posiciones para nuestros amigos de [Zscaler](https://www.zscaler.com/). En esta nos vamos centrar en la posición de **Senior Backend Engineer**, pero podéis ver también la de [Senior QA Automation Engineer (€50−60K ➕ stock)](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(€50%E2%88%92-60K-➕-stock)-en-Zscaler-(Valencia-🌊)), [Principal Software Engineer - Infrastructure & Reliability (€90−100K ➕ stock)](https://github.com/getmanfred/offers/wiki/Principal-Software-Engineer---Infrastructure-&-Reliability-(€80%E2%88%92100K-➕--stock)-en-Zscaler-(Valencia-🌊)) y la posición de [Principal Infrastructure DevOps Engineer (€70−90K ➕ stock)](https://github.com/getmanfred/offers/wiki/Principal-Infrastructure-DevOps-Engineer-(€70%E2%88%9290K-➕--stock)-en-Zscaler-(Valencia-🌊)).
 
 Zscaler es una empresa nacida en el corazón de Silicon Valley, especializada en la **seguridad del nuevo centro de gravedad de Internet: la nube**. Y quién mejor que su CEO para explicar la visión a largo plazo para Zscaler:
 
@@ -109,7 +109,6 @@ Es un puesto que requiere de años de experiencia, pero además de las canas, te
 Además, todas las ventajas de pertenecer a la familia Zscaler, un Unicornio de Silicon Valley, trabajarás en la plataforma SaaS de seguridad líder en el mundo. Sus ventajas se engloban en varios puntos, **Salud y Bienestar**:
 
 
-
 *   **Seguro de vida** con Allianz, esperemos que no haga falta, pero te proporcionará tranquilidad para tus seres queridos.
 *   **Plan médico** con Sanitas, para tí y tu pareja.
 
@@ -136,4 +135,4 @@ Además:
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente escríbeme a jose@getmanfred.com y si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Sr. Staff Software Engineer - Backend & Performance ¡Graciñas!
+Si ya eres manfredita, simplemente escríbeme a jose@getmanfred.com y si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Backend Engineer ¡Graciñas!
