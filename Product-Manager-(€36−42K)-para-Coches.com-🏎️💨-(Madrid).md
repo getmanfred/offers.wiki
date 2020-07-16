@@ -129,7 +129,7 @@ Idealmente (😻):
 * Oficinas en todo el centro de Madrid, literal. En plena puerta del Sol 😍
 * **Formación**: Siempre! 🤓 Intentan apuntarse a cursos y saraos tecnológicos (_we love commitConf_) que alimenten las ganas de superarse.
 * Clases de inglés gratuitas, se dan por las tardes y el día depende de tu level :D
-* 22 días de vacaciones. Para que nada falle, hacen guardias los fines de semanas. Pero tranqui! Sólo trabajarías unas 2 horas ese fin de semana, porque sólo hay que revisar que no haya fallos en la app. ¿Por qué te cuento esto aquí? Porque por cada fin de semana, tendrás 1 día más de vacaciones para disfrutar cuando tu quieras 🤗
+* 22 días de vacaciones. 🤗
 
 
 ## ¿Cómo aplico?
