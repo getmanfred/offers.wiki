@@ -45,11 +45,11 @@ Están en pleno proceso de crecimiento, así que ¡pasan muchas cosas todo el ti
 
 ## Con quién lo  harás
 
-**[Alejandro Berzosa](https://www.linkedin.com/in/aberigle/) (Director de Desarrollo) Diez años desarrollando y un experto en medios de pago. 🎸 Músico apasionado y buena gente
+* [Alejandro Berzosa](https://www.linkedin.com/in/aberigle/) (Director de Desarrollo) Diez años desarrollando y un experto en medios de pago. 🎸 Músico apasionado y buena gente
 
-**[Julen Garcia](https://www.linkedin.com/in/julen-garc%C3%ADa-montoya-03844155/) (Full-stack developer) Diez años desarrollando y experto en medios de pago. Fue el CTO de Boletus y ahora es el copiloto de Alejandro. Aita primerizo, mendizale aficionado y leyenda del FIFA 🎮
+* [Julen Garcia](https://www.linkedin.com/in/julen-garc%C3%ADa-montoya-03844155/) (Full-stack developer) Diez años desarrollando y experto en medios de pago. Fue el CTO de Boletus y ahora es el copiloto de Alejandro. Aita primerizo, mendizale aficionado y leyenda del FIFA 🎮
 
-**[José María Martín Díez](https://www.linkedin.com/in/jmartinonline/) (CEO) Emprendedor en serie. Más de 20 años creando y dirigiendo empresas, experto en medios de pago y desarrollador encubierto, está también al mando del producto. Castellano empedernido y gourmet profesional. 🍳
+* [José María Martín Díez](https://www.linkedin.com/in/jmartinonline/) (CEO) Emprendedor en serie. Más de 20 años creando y dirigiendo empresas, experto en medios de pago y desarrollador encubierto, está también al mando del producto. Castellano empedernido y gourmet profesional. 🍳
 
 <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/PAYMATICO_Team.jpg" /></p>
 
