@@ -1,5 +1,5 @@
 
-Estamos gestionando en exclusividad para nuestros amigos de [Vital Innova](https://www.vitalinnova.com) un proceso de selección para encontrar la pieza que les falta: un medior developer para seguir haciendo crecer su proyecto y el equipazo que han montado.
+Estamos gestionando en exclusividad para nuestros amigos de [Vital Innova](https://www.vitalinnova.com) un proceso de selección para encontrar la pieza que les falta: un/a medior developer para seguir haciendo crecer su proyecto y el equipazo que han montado.
 
 Vital Innova es una agencia de marketing online original de Valladolid especializada en estrategia digital, desarrollo web y comercio electrónico que se compromete con los resultados y sobre todo, con las personas que conforman la compañía. A día de hoy necesitan reforzar el equipo para poder abordar proyectos más complejos. Su prioridad no es el crecimiento desmedido y sin sentido, sino que ponen el foco en ser sostenibles en el largo plazo.
 
@@ -40,14 +40,14 @@ Habrás asistido a un _vitalday_, un día en el que se juntan todos para hacer l
 
 ### En 6 meses...
 
-Estarás totalmente integrado en el equipo y empezarás a asumir el liderazgo de alguno de los proyectos nuevos. Participarás como un ‘vitalinnovero’ más en la toma de decisiones estratégicas: tecnología  a utilizar, metodología, etc.
+Estarás totalmente integrado/a en el equipo y empezarás a asumir el liderazgo de alguno de los proyectos nuevos. Participarás como un ‘vitalinnovero’ más en la toma de decisiones estratégicas: tecnología  a utilizar, metodología, etc.
 
 Podrás tener, si lo deseas, interlocución directa con el cliente, asistir a reuniones, etc. Colaborarás con diseño y marketing en la definición estratégica de los proyectos y ayudarás a desarrollo de negocio a estimar correctamente los presupuestos.
 
 
 ## Cómo lo harás
 
-Trabajarás mano con todo el equipo de Vital Innova, en especial con tus compañeros de diseño y desarrollo. Están todos en remoto, con reuniones presenciales una vez a la semana si estás en Valladolid, y procuran verse todos las caras en los vitaldays, que celebran cada dos o tres meses.
+Trabajarás mano con todo el equipo de Vital Innova, en especial con tus compañeros/as de diseño y desarrollo. Están todos en remoto, con reuniones presenciales una vez a la semana si estás en Valladolid, y procuran verse todos las caras en los vitaldays, que celebran cada dos o tres meses.
 
 Estarán encantados de escuchar todas tus propuestas de mejora.
 
