@@ -5,7 +5,7 @@ Vital Innova es una agencia de marketing online original de Valladolid especiali
 
 A pesar de que naciesen en el corazón de Castilla hace ya más de 11 años, no es necesario que la persona que se incorpore con ellos viva allí, ya que trabajan **100% en remoto.**
 
-Además lo hacen en **JORNADA INTENSIVA DURANTE TODO EL AÑO**. Son una agencia ejemplar en lo que a Conciliación se refiere. Están certificados por la Fundación Másfamilia como empresa que fomenta la conciliación laboral, colaboran con varios proyectos para mejorar la empleabilidad de personas en riesgo de exclusión social y apoyo a emprendedores locales.
+Además lo hacen en **JORNADA INTENSIVA DURANTE TODO EL AÑO**. Son una agencia ejemplar en lo que a Conciliación se refiere. Están certificados por la Fundación Másfamilia como empresa que fomenta la conciliación laboral y colaboran con varios proyectos para mejorar la empleabilidad de personas en riesgo de exclusión social y apoyo a emprendedores locales.
 
 Y por si eso fuera poco, son unos apasionados del vino, y organizan todos los años el Marketing & Wine Summit, el primer punto de encuentro en España exclusivo entre los profesionales del sector de vino y del marketing.
 
@@ -42,7 +42,7 @@ Habrás asistido a un _vitalday_, un día en el que se juntan todos para hacer l
 
 Estarás totalmente integrado en el equipo y empezarás a asumir el liderazgo de alguno de los proyectos nuevos. Participarás como un ‘vitalinnovero’ más en la toma de decisiones estratégicas: tecnología  a utilizar, metodología, etc.
 
-Podrás tener, si lo deseas, interlocución directa con el cliente, asistir a reuniones. Colaborarás con diseño y marketing en la definición estratégica de los proyectos y ayudarás a desarrollo de negocio a estimar correctamente los presupuestos.
+Podrás tener, si lo deseas, interlocución directa con el cliente, asistir a reuniones, etc. Colaborarás con diseño y marketing en la definición estratégica de los proyectos y ayudarás a desarrollo de negocio a estimar correctamente los presupuestos.
 
 
 ## Cómo lo harás
