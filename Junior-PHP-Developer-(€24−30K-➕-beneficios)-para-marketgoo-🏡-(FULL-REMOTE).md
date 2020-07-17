@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Marketgoo ya tiene su nuevo Developer :)
+
+***
 Estamos gestionando en exclusiva para nuestros amigos de [marketgoo](https://www.marketgoo.com/) dos posiciones, un perfil **junior de PHP backend** y uno **senior de Front**, este último os lo contamos en [esta oferta](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-%E2%82%AC40-y-50K-%E2%9E%95-beneficios)-para-marketgoo-%F0%9F%8F%A1-Full-Remote). Centrándonos en el backend buscan a una persona que encaje en un equipo compacto y productivo y quiera aprender a largo plazo.  
 
 En marketgoo tenían todos los ingredientes necesarios para ver el Covidgedón como una oportunidad, y lo están logrando. Empresa remota, cerca de la tecnología y con un equipo cohesionado y muy productivo. marketgoo no es solo una herramienta SEO basada en el lema “do it yourself”, sino un cohete con una cultura especial.
