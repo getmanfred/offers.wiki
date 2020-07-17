@@ -1,3 +1,7 @@
+> PROCESO PAUSADO
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [Emjoy](https://letsemjoy.com/) un proceso de selección para encontrar UN UNICORNIO: un/a Medior Developer especializado/a en React Native para seguir haciendo crecer su proyecto de empoderar a las mujeres ;) 
 
 Emjoy es una **startup de Barcelona** luchando día a día por el bienestar sexual de las mujeres a través de sesiones de audio y vídeo. Están construyendo una **guía completa donde las mujeres podamos aprender técnicas y prácticas que nos hagan crecer y creer en nosotras mismas** como mujeres. Buscan aumentar nuestra líbido, mejorando nuestra autoestima erótica y comunicación en la cama 😍
