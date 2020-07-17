@@ -26,7 +26,6 @@
 * [Backend Developer (entre €35 y 45K) para Alea Soluciones en Madrid / Remote Friendly)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(entre-%E2%82%AC35-y-45K-%E2%9E%95-Perks)-para-Alea-Soluciones-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
 * [Backend Developer (hasta €40K) para WideEyes (Barcelona)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40.000€)-para-WideEyes-(Barcelona))
 * [Senior Java Backend Developer (€30−40K) para Corunet (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9240K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A))
-* [Junior PHP Developer (€24−30K ➕ beneficios) para marketgoo 🏡 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Junior-PHP-Developer-(%E2%82%AC24%E2%88%9230K-%E2%9E%95-beneficios)-para-marketgoo-%F0%9F%8F%A1-(FULL-REMOTE))
 * [Backend Node.js Developer (💰 Entre €40 y 45K) para Goxo FULL REMOTE 🌎](https://github.com/getmanfred/offers/wiki/Backend-Node.js-Developer-(💰-Entre-€40-y-45K)-para-Goxo-FULL-REMOTE-🌎)
 * [Point Cloud Data Processing Software Engineer (€35−45K) para SigmaRail 🚊 (Leganés o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Point-Cloud-Data-Processing-Software-Engineer-(%E2%82%AC35%E2%88%9245K)-para-SigmaRail-%F0%9F%9A%8A-(Legan%C3%A9s-o-FULL-REMOTE))
 * [Lead Software Engineer (€40−45K) para Smart IoT Labs 📟 (Sevilla)](https://github.com/getmanfred/offers/wiki/Lead-Software-Engineer-(%E2%82%AC40%E2%88%9245K)-para-Smart-IoT-Labs-%F0%9F%93%9F-(Sevilla))
@@ -120,6 +119,7 @@
 
 ## Backend
 
+* FINALIZADO [Junior PHP Developer (€24−30K ➕ beneficios) para marketgoo 🏡 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Junior-PHP-Developer-(%E2%82%AC24%E2%88%9230K-%E2%9E%95-beneficios)-para-marketgoo-%F0%9F%8F%A1-(FULL-REMOTE))
 * FINALIZADO [Odoo Developer (€30K➕Variable) para Really Nice Things (Valencia o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Odoo-Developer-(%E2%82%AC30K%E2%9E%95Variable)-para-Really-Nice-Things-(Valencia-o-FULL-REMOTE))
 * FINALIZADO [Senior PHP Developer (hasta 45K) en Fútbol Factory ⚽🤸‍♀️ (Madrid, Getafe)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Developer-(hasta-45K)-en-F%C3%BAtbol-Factory--%E2%9A%BD%F0%9F%A4%B8%E2%80%8D%E2%99%80%EF%B8%8F-(Madrid,-Getafe))
 * FINALIZADO [Odoo Senior Developer (entre €35 y 45K) para Factor Libre (Madrid Norte - REMOTO)](https://github.com/getmanfred/offers/wiki/Odoo-Senior-Developer-(entre-%E2%82%AC35-y-45K)-para-Factor-Libre-(Madrid-Norte-%E2%88%92-REMOTO-100%25))
