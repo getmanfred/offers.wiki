@@ -83,7 +83,7 @@ Como entienden que hay gente que no quiere mezclar su lugar de trabajo con su es
 
 Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿Cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
-Lo que necesitan principalmente es que hayas trabajado con **Wordpress y WooCommerce** yendo mucho más allá de simplemente tocar plantillas, necesitan que te desenvuelvas con soltura a la hora de **desarrollar un tema o plugin desde cero**.
+Lo que necesitan principalmente es que hayas trabajado con **WordPress y WooCommerce** yendo mucho más allá de simplemente tocar plantillas, necesitan que te desenvuelvas con soltura a la hora de **desarrollar un tema o plugin desde cero**.
 
 Una experiencia de unos 3 años en desarrollo con estas tecnologías sería el ideal pero prefieren calidad que cantidad, si no llegas a esos 3 años pero crees que tienes mucho que aportar, estarán encantados de conocerte.
 
