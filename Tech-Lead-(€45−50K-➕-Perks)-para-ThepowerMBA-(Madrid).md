@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. ThePowerMBA ya tiene su nuevo Tech Lead :)
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [ThePowerMBA](https://thepowermba.com) un proceso de selección para encontrar UN UNICORNIO: **un/a Tech Lead** para continuar con el crecimiento de un proyecto que ha revolucionado el sector de la formación online en España y que ya lo está haciendo en numerosos países de todo el mundo 🌎
 
 Así es, ThePowerMBA ha empezado el 2020 con un ambicioso plan de **expansión internacional** con el que pretende terminar el año teniendo presencia en 20 países y **tú eres la pieza que les falta**.
