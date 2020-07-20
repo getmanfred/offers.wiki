@@ -79,7 +79,7 @@ Son un equipo pequeño y cercano por lo que aunque podrás teletrabajar, todos s
 
 ## Qué ofrecen
 
-* Salario bruto de **€24-27K** según conocimientos y habilidades
+* Salario bruto de **€24-28K** según conocimientos y habilidades
 * Contrato indefinido
 * Programa de retribución flexible
 * Proyección dentro de la empresa. Están creciendo así que hay muchas cosas por hacer y mucho camino por recorrer.
