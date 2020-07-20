@@ -1,4 +1,8 @@
 
+> PROCESO FINALIZADO CON ÉXITO. Geoblink ya tiene su Frontend Developer :)
+
+***
+
 Estamos ayudando a nuestros amigos de [Geoblink](https://www.geoblink.com/es/) a encontrar un **Frontend Developer**, un compañero del metal con experiencia en las trincheras de la programación y con ganas de crecer de la mano en un equipazo.
 
 Geoblink es una **startup de producto**, y qué producto. Están especializados en el ecosistema Retail y han montado una plataforma que permite a sus clientes tomar y medir **decisiones de negocio basadas en la ubicación y en tecnología GIS**. Así, disponen de acceso instantáneo a todo tipo de grandes fuentes de datos exclusivas y pueden hacer análisis geoespaciales.
