@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Comunitelia ya tiene su nuevo Project Manager :)
 
+***
 
 Estamos gestionando en exclusiva para nuestros amigos de Comunitelia un proceso de selección para encontrar un Project Manager para arrancar un proyecto de IOT que pretende modernizar la gestión de las pequeñas ciudades.
 
