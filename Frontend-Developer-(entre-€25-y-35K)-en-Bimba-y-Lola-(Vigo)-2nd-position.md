@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Bimba y Lola ya tiene su Frontend Developer :)
+
+***
+
 Estamos de vuelta con una empresa que nos encanta: **[Bimba y Lola](https://www.bimbaylola.com/es_es/)**. Tenemos muchas razones para quererlos:
 
 1. Tienen 100 puntos de galleguismo (nivel empanada de pulpo).
