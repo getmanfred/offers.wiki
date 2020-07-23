@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO.
+
+***
+
 Estamos ayudando a nuestros camaradas del cloud de [Stackscale](https://www.stackscale.com/es/) a escalar un equipazo que ha dado con la tecla técnica y quiere crecer. Buscan a varios SysAdmin que estén preparados para seguir desarrollándose profesionalmente y que enriquezcan un equipo pequeño, ágil y con ganas de ir a por todas.
 
 **Stackscale está especializada en soluciones de Cloud Privado** actualmente operando en España y Países Bajos, con oficinas en Madrid, Alicante y Almere. Quieren montar un equipo técnico en la que hasta ahora era su oficina comercial en Madrid y quieren contar contigo para ello.
