@@ -1,3 +1,5 @@
+> PROCESO FINALIZADO
+
 > Por la publicación de esta oferta, Zara.com ha donado 500€ al awesómico [CoruñaJUG](https://www.meetup.com/es-ES/CorunaJUG/) para apoyar sus actividades a favor de la Comunidad. Si quieres más información acerca de la política de transparencia salarial de Manfred, tienes más info [aquí](https://www.getmanfred.com/blog/salarios-manfred/).
 
 Nuestros vecinos de Zara.com nos han pedido que les ayudemos a encontrar un Tech Lead “de lo bueno lo mejor de lo mejor lo superior” para guiar al equipo técnico a cargo de **la implementación de la joya de la corona de la tienda online de INDITEX: la gestión de stocks**.
