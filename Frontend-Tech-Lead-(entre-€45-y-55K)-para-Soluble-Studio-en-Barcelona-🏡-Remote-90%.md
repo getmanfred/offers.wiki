@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Soluble Studio ya tiene su Tech Lead :)
+
+***
+
 En [Soluble Studio](https://solublestudio.com/) están buscando a uno de los pilares sobre el que levantar un equipo de desarrollo que les permita seguir creciendo en su misión por ayudar a startups y empresas a crear marcas activas. Les conocemos desde hace tiempo y teníamos ganas de ayudarles a encontrar a este **Frontend Tech Lead que esté cerca del código y sea clave en el fichaje y acople de varios desarrolladores más**. 
 
 La mejor manera de definir a Soluble es decir que es ese personaje outsider de la peli que te atrapa precisamente porque hace las cosas a su manera, y le funcionan. Arrancaron como empresa en 2016 después de que las trayectorias como freelances de sus dos socios fundadores se les fueran de las manos.
