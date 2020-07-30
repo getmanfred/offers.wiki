@@ -83,7 +83,7 @@ En nuestra lista de los Reyes Magos nos hemos pedido a **un/a desarrollador/a _o
 
 ### NICE TO HAVEs
 
-* Usamos **Node** en el back y lo que podamos en el front, así que si estás familiarizado/a con ese stack mejor que mejor, pero si vienes de otro y tienes ganas de pegar el salto, sin problema.
+* Usamos **Node** en el back y **React** o HTML/JS vanilla en el front, así que si estás familiarizado/a con ese stack mejor que mejor, pero si vienes de otro y tienes ganas de pegar el salto, sin problema.
 * Usamos Mongo como base de datos porque hacemos más updates a nuestro modelo que Elon Musk al autopilot de Tesla, así que si estás acostumbro/a a trabajar con No-SQL pues mira que bien.
 * Si tienes algo de experiencia con WordPress, mejor que mejor.
 * Experiencia trabajando con datos personales, especialmente sensibles, y bastionando software para asegurar la integridad y privacidad de los mismos. 
