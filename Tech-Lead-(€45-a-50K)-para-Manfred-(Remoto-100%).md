@@ -6,7 +6,7 @@ Para conseguirlo, buscamos un/a **Tech Lead** que trabaje sobre los cimientos de
 
 ## ¿Qué harás?
 
-Si tuviéramos que definir en una sola frase qué queremos hacer, sería algo así como “_LinkedIn, pero bien hecho_”, pero si nos das algo más de chancecita, lo dejaríamos en u**na web donde los técnicos -gente como tú- puedan gestionar su carrera profesional y recibir valor, independientemente de que estén o no buscando empleo de forma activa**. Una de nuestras obsesiones es la privacidad de nuestros usuarios -los “manfreditas”- y garantizar que, al contrario de lo que ocurre en otros servicios, estos conserven el control y la propiedad de sus datos.
+Si tuviéramos que definir en una sola frase qué queremos hacer, sería algo así como “_LinkedIn, pero bien hecho_”, pero si nos das algo más de chancecita, lo dejaríamos en **una web donde los técnicos -gente como tú- puedan gestionar su carrera profesional y recibir valor, independientemente de que estén o no buscando empleo de forma activa**. Una de nuestras obsesiones es la privacidad de nuestros usuarios -los “manfreditas”- y garantizar que, al contrario de lo que ocurre en otros servicios, estos conserven el control y la propiedad de sus datos.
 
 ¿Te suena bien? Normal, vas a construir algo que probablemente tú mismo/a usarías... si ya existiera :)
 
