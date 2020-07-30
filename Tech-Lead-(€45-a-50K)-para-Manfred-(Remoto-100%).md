@@ -2,7 +2,7 @@ En Manfred estamos convencidos de que **todo el mundo merece un trabajo que le g
 
 Sinceramente, aún tenemos MUCHO campo de mejora, pero -después de 2 años y cientos de procesos de selección cerrados con éxito- creemos que hemos dado con la tecla para conseguirlo, y **queremos construir una plataforma tecnológica** que nos permita lograrlo con la mayor eficiencia y transparencia posible. No un mero repositorio de curriculums, sino una verdadera Comunidad que aporte servicios y valor añadido a los manfreditas.
 
-Para conseguirlo, buscamos un/a **Tech Lead** que trabaje sobre los cimientos de la misma y sea capaz de convertir nuestro backlog en software eficiente y sencillo que sea sencillo de mantener y usar eficientemente.
+Para conseguirlo, buscamos un/a **Tech Lead** que trabaje sobre los cimientos de la misma y sea capaz de convertir nuestro backlog en software eficiente y sencillo que sea fácil de mantener y usar.
 
 ## ¿Qué harás?
 
