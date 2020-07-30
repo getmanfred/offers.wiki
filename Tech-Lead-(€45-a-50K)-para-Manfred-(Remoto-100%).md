@@ -8,7 +8,7 @@ Para conseguirlo, buscamos un/a **Tech Lead** que trabaje sobre los cimientos de
 
 Si tuviéramos que definir en una sola frase qué queremos hacer, sería algo así como “_LinkedIn, pero bien hecho_”, pero si nos das algo más de chancecita, lo dejaríamos en u**na web donde los técnicos -gente como tú- puedan gestionar su carrera profesional y recibir valor, independientemente de que estén o no buscando empleo de forma activa**. Una de nuestras obsesiones es la privacidad de nuestros usuarios -los “manfreditas”- y garantizar que, al contrario de lo que ocurre en otros servicios, estos conserven el control y la propiedad de sus datos.
 
-![Qué me estás container](https://github.com/getmanfred/offers/blob/master/images/itcrowd.gif)
+¿Te suena bien? Normal, vas a construir algo que probablemente tú mismo/a usarías... si ya existiera :)
 
 * **Desarrollar Asgard**, la plataforma tecnológica que dará soporte a nuestra visión. Una web donde cualquiera pueda gestionar su carrera profesional, empezando por definir un formato de CV open source que pueda ser exportado y consumido por cualquier aplicación del mundo. Por si lo de “LinkedIn, pero bien hecho” te había parecido poco ambicioso.
 * **Crear herramientas internas** que nos ayuden a completar nuestra misión de forma más eficiente. Por ejemplo, desarrollamos “Manara” -un dashboard interno- para tener métricas sobre nuestra velocidad y conversión medias en los procesos de recruiting.
@@ -17,7 +17,7 @@ Si tuviéramos que definir en una sola frase qué queremos hacer, sería algo as
 * **Acudir a meetups y conferencias técnicas**, para aprender y, también, interactuar con la Comunidad para la que trabajarás día a día.
 * **Escribir posts o informes sobre lo que hacemos y cómo lo hacemos**, que puedan aportar valor a esa Comunidad.
 
-¿Te suena bien? Normal, vas a construir algo que tú mismo/a usarías, si ya existiera :)
+![Qué me estás container](https://github.com/getmanfred/offers/blob/master/images/itcrowd.gif)
 
 ### En 1 mes...
 Aprenderás. Habrás completado tu MAC (Manfred Awesomic CV), escribirás tu post de presentación, conocerás todos los procesos de Manfred y las herramientas que usamos para gestionarlos, te habrás hecho con el software que hace que Manfred funcione y la infraestructura que lo soporta.
