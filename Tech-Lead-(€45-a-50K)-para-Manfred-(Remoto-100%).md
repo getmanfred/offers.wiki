@@ -44,6 +44,9 @@ Usamos **Slack** para comunicarnos continuamente, **Whereby** para vernos y ver 
 * [Marta Lora](https://www.getmanfred.com/hola-soy-marta-lora/) (Exploradora): nuestra última incorporación, ha subido una marcha la velocidad del equipo. Combina entusiasmo y efectividad. Nos ha animado a documentar, medir y optimizar todos nuestros procesos. Le gusta viajar, los molletes de Antequera y C. Tangana.
 * [Yago Cousiño](https://www.getmanfred.com/presentacion-manfred-yago-cousino/) (Explorador): llegó aquí cuando todo esto era campo y sobrevivió. Es el ejemplo de lo que debe ser cualquier manfredita: siempre dispuesto a ayudar y a echar una mano. Permanentemente lesionado, algún día retomará su carrera profesional en el mundo del basket.
 * [David Bonilla](https://twitter.com/david_bonilla) (Fundador): si un explorador ayuda a abrir rutas, la principal labor de David es identificar el destino donde nos deben llevar esas rutas e intentar que no nos desviemos demasiado. Definirá el roadmap de Producto que tendrás que convertir en un software funcional.
+
+![Equipo de Manfred](https://github.com/getmanfred/offers/blob/master/images/Manfred_team-2048x1536.jpg)
+
 ## Cuándo lo harás
 
 **Tenemos jornada flexible**. Sólo te pedimos que estés disponible en la franja de 10:00h a 15:00h, horario peninsular español, pero el equipo se reparte durante todo el día. Por ejemplo David suele empezar a trabajar a una hora absurda (alrededor de las 5 de la mañana) y Marina es un “espíritu libre” que puede desaparecer un rato y volver a actuar a las 8 de la tarde. Siempre tendrás compañía 😃 
