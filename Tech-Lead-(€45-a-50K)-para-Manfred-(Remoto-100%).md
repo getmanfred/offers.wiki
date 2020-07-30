@@ -98,12 +98,19 @@ Probablemente el perfil que mejor encaje es el de alguien que haya tenido que de
 Además de **un salario entre 45 y 50.000€ brutos anuales** contarás con:
 
 🏖️ 25 días de vacaciones (los 22 de toda la vida + tu cumpleaños + nochebuena + fin de año)
-📡 Trabajo remoto 100%. Podrás trabajar desde donde quieras, pero siempre tendrás la posibilidad de acudir a la oficina de Madrid cuando quieras y, también, a cualquiera de las oficinas de Sngular por todo el mundo.
+
+📡 Trabajo remoto 100%, pero siempre con la posibilidad de acudir a la oficina de Madrid cuando quieras.
+
 🕓 Horario flexible (sólo se pide que estés disponible de 10:00 a 16:00h).
+
 🗺️ Plan de carrera.
+
 💻 Equipo necesario para que puedas trabajar cómodamente (portátil, monitor de 24' y Passion Planner).
+
 🧸 Posibilidad de elegir tu entorno de trabajo: Linux, MacOS o Güindous.
+
 💂 Clases de Inglés subvencionadas parcialmente por la empresa.
+
 🍲 Posibilidad de recibir parte de tu retribución en especie (cheques restaurant, guardería, seguro médico).
 
 ## ¿Cómo aplico?
