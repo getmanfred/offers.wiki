@@ -17,6 +17,8 @@ Si tuviéramos que definir en una sola frase qué queremos hacer, sería algo as
 * **Acudir a meetups y conferencias técnicas**, para aprender y, también, interactuar con la Comunidad para la que trabajarás día a día.
 * **Escribir posts o informes sobre lo que hacemos y cómo lo hacemos**, que puedan aportar valor a esa Comunidad.
 
+![Qué me estás container](https://github.com/getmanfred/offers/blob/master/images/wat_.gif)
+
 ### En 1 mes...
 Aprenderás. Habrás completado tu MAC (Manfred Awesomic CV), escribirás tu post de presentación, conocerás todos los procesos de Manfred y las herramientas que usamos para gestionarlos, te habrás hecho con el software que hace que Manfred funcione y la infraestructura que lo soporta.
 ### En 3 meses...
