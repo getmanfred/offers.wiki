@@ -127,6 +127,6 @@ Nuestro proceso de selección tendrá la siguiente estructura:
 
 Por puras matemáticas, no todos podréis llegar hasta el final, pero os daremos feedback de cada una de las fases que vayáis atravesando con el objetivo de que, a cambio del tiempo y esfuerzo invertido en el proceso, al menos aprendáis y os divirtáis.
 
-![Solo puede quedar uno o una](https://github.com/getmanfred/offers/blob/master/images/inmortal.gif
+![Solo puede quedar uno o una](https://github.com/getmanfred/offers/blob/master/images/inmortal.gif)
 
 Si ya eres manfredita, simplemente péganos un toque, escribiendo directamente a Candela ([candela@getmanfred.com](mailto:candela@getmanfred.com)). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/BWIPLf). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Tech Lead en Manfred ¡Graciñas!
