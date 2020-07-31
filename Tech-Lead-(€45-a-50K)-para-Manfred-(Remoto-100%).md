@@ -47,6 +47,8 @@ Usamos **Slack** para comunicarnos continuamente, **Whereby** para vernos y ver 
 * [Candela Milán](https://www.linkedin.com/in/candelamilan/) (Operaciones): es la que paga las nóminas y las facturas, así que, es _la jefa_. Está a cargo de las Operaciones y de cuidar tanto a la comunidad de manfreditas como al resto del equipo.
 * [David Bonilla](https://twitter.com/david_bonilla) (Fundador): si un explorador ayuda a abrir rutas, la principal labor de David es identificar el destino donde nos deben llevar esas rutas e intentar que no nos desviemos demasiado. Definirá el roadmap de Producto que tendrás que convertir en un software funcional.
 
+Como REALMENTE somos una empresa remota, no tenemos ni una sola foto en la que estemos todos juntos. Menos mal que **somos maestros del _Fotosoc_**:
+
 ![Equipo de Manfred](https://github.com/getmanfred/offers/blob/master/images/Manfred_team-2048x1536.jpg)
 
 ## Cuándo lo harás
