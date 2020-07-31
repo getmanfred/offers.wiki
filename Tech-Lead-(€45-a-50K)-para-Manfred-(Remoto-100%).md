@@ -125,6 +125,8 @@ Nuestro proceso de selección tendrá la siguiente estructura:
 4. Pair Programming remoto, para evaluar cómo programas (y que tú evalúes cómo programamos) (Javi)
 5. Entrevista final con David de 30m
 
-Por puras matemáticas, no todos podréis llega hasta el final, pero os daremos feedback de cada una de las fases que vayáis atravesando con el objetivo de que, a cambio del tiempo y esfuerzo invertido en el proceso, al menos aprendáis y os divirtáis.
+Por puras matemáticas, no todos podréis llegar hasta el final, pero os daremos feedback de cada una de las fases que vayáis atravesando con el objetivo de que, a cambio del tiempo y esfuerzo invertido en el proceso, al menos aprendáis y os divirtáis.
+
+![Solo puede quedar uno o una](https://github.com/getmanfred/offers/blob/master/images/inmortal.gif
 
 Si ya eres manfredita, simplemente péganos un toque, escribiendo directamente a Candela ([candela@getmanfred.com](mailto:candela@getmanfred.com)). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/BWIPLf). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Tech Lead en Manfred ¡Graciñas!
