@@ -124,7 +124,7 @@ Nuestro proceso de selección tendrá la siguiente estructura:
 1. Primera comprobación de idoneidad con la carta/video de presentación y tu CV (Candela)
 2. Cuestionario de 3 preguntas abiertas que podrás contestar desde casa (Marina)
 3. Reunión con el equipo para comprobar el encaje cultural (dos personas, a elegir entre Yago, Marina, Jose o Marta)
-4. _Pair Programming_ remoto, para evaluar cómo programas (y que tú evalúes cómo programamos) (Javi)
+4. _Pair Programming_ remoto, para evaluar cómo programas (y que tú evalúes cómo programamos) (Javi, [nuestro actual CTO](https://www.getmanfred.com/new-manfredite-javi-hello-world/), al cual sustituirás porque ha decidido fundar su propia empresa)
 5. Entrevista final de 30m, para aclarar dudas y gestionar expectativas (David)
 
 Por puras matemáticas, no todos podréis llegar hasta el final, pero os daremos feedback de cada una de las fases que vayáis atravesando con el objetivo de que, a cambio del tiempo y esfuerzo invertido en el proceso, al menos aprendáis y os divirtáis.
