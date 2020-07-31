@@ -115,4 +115,16 @@ Además de **un salario entre 45 y 50.000€ brutos anuales** contarás con:
 
 ## ¿Cómo aplico?
 
+Sabemos perfectamente que buscamos un _unicornio_, un hombre/mujer orquesta, así que nos gustaría que nos mandaras no solo tu CV, sino **una carta o un video de presentación** en la que nos expliques tu motivación para el puesto y cómo te ves en cada uno de los puntos que mencionamos como MUST HAVE y NICE TO HAVE.
+
+Nuestro proceso de selección tendrá la siguiente estructura:
+
+1. Primera comprobación de idoneidad con la carta/video de presentación y tu CV (Candela)
+2. Cuestionario de 3 preguntas abiertas que podrás contestar desde casa (Marina)
+3. Entrevista de encaje cultural con el equipo (dos personas entre Yago, Marina, Jose o Marta)
+4. Pair Programming remoto, para evaluar cómo programas (y que tú evalúes cómo programamos) (Javi)
+5. Entrevista final con David de 30m
+
+Por puras matemáticas, no todos podréis llega hasta el final, pero os daremos feedback de cada una de las fases que vayáis atravesando con el objetivo de que, a cambio del tiempo y esfuerzo invertido en el proceso, al menos aprendáis y os divirtáis.
+
 Si ya eres manfredita, simplemente péganos un toque, escribiendo directamente a Candela ([candela@getmanfred.com](mailto:candela@getmanfred.com)). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/BWIPLf). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Tech Lead en Manfred ¡Graciñas!
