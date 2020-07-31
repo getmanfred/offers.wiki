@@ -34,7 +34,7 @@ Somos una empresa que acaba de cumplir sus dos primeros años de vida, así que,
 
 A nivel de Product Management usamos **_Manban_**, la adaptación de Kanban a nuestra peculiar idiosincrasia:
 
-TBD
+![Kanban alla Otogami](https://github.com/getmanfred/offers/blob/master/images/mamban.001.jpeg)
 
 Usamos **Slack** para comunicarnos continuamente, **Whereby** para vernos y ver a otros, **Trello** para organizarnos, **Confluence** para recoger todo el conocimiento de la empresa, **Airtable** para administrar nuestra base de datos de candidatos y **Pipedrive** para gestionar los procesos de selección.
 
@@ -103,7 +103,7 @@ Además de **un salario entre 45 y 50.000€ brutos anuales** contarás con:
 
 📡 Trabajo remoto 100%, pero siempre con la posibilidad de acudir a la oficina de Madrid cuando quieras.
 
-🕓 Horario flexible (sólo se pide que estés disponible de 10:00 a 16:00h).
+🕓 Horario flexible (sólo se pide que estés disponible de 10:00 a 15:00h).
 
 🗺️ Plan de carrera.
 
