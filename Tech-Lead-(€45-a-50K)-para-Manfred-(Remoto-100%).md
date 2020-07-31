@@ -40,11 +40,11 @@ Usamos **Slack** para comunicarnos continuamente, **Whereby** para vernos y ver 
 
 ## Con quién lo harás
 
-* [Candela Milán](https://www.linkedin.com/in/candelamilan/) (Jefaza): es la que paga las nóminas y las facturas. Está a cargo de las Operaciones y de cuidar tanto a la comunidad de manfreditas como al resto del equipo.
 * [Marina Ramos](https://www.getmanfred.com/presentacion-manfred-marina-ramos/) (Exploradora): frontender de pura cepa. Siempre con una sonrisa en la boca y con la fuerza interior suficiente para mover montañas. Si te toca hablar con algún manfredita o cliente que haya tratado antes con ella, estás perdido/a, no vas a poder mantener el listón.
 * [Jose Martín](https://www.getmanfred.com/jose-el-fichaje-del-mercado-de-verano/) (Explorador): el dandy del equipo. Unos 10 meses al año te contará las aventuras inverosímiles en entornos naturales que son sus fines de semana, sospechamos que algunas son películas de Netflix. Es el maestro de LinkedIn del equipo y como buen manfredita, ha hecho sus pinitos en programación.
 * [Marta Lora](https://www.getmanfred.com/hola-soy-marta-lora/) (Exploradora): nuestra última incorporación, ha subido una marcha la velocidad del equipo. Combina entusiasmo y efectividad. Nos ha animado a documentar, medir y optimizar todos nuestros procesos. Le gusta viajar, los molletes de Antequera y C. Tangana.
 * [Yago Cousiño](https://www.getmanfred.com/presentacion-manfred-yago-cousino/) (Explorador): llegó aquí cuando todo esto era campo y sobrevivió. Es el ejemplo de lo que debe ser cualquier manfredita: siempre dispuesto a ayudar y a echar una mano. Permanentemente lesionado, algún día retomará su carrera profesional en el mundo del basket.
+* [Candela Milán](https://www.linkedin.com/in/candelamilan/) (Operaciones): es la que paga las nóminas y las facturas, así que, es _la jefa_. Está a cargo de las Operaciones y de cuidar tanto a la comunidad de manfreditas como al resto del equipo.
 * [David Bonilla](https://twitter.com/david_bonilla) (Fundador): si un explorador ayuda a abrir rutas, la principal labor de David es identificar el destino donde nos deben llevar esas rutas e intentar que no nos desviemos demasiado. Definirá el roadmap de Producto que tendrás que convertir en un software funcional.
 
 ![Equipo de Manfred](https://github.com/getmanfred/offers/blob/master/images/Manfred_team-2048x1536.jpg)
