@@ -65,7 +65,7 @@ El coworking cuenta con cafetería, una pequeña cocina, varias salas de reunion
 
 ![Coworking Cink 2](https://github.com/getmanfred/offers/blob/master/images/Cink%20Castellana%20Cafeteria.jpg)
 
-Todavía preferimos trabajar juntos porque todavía no hemos dado con la tecnología que nos permita la interacción que se genera cuando se trabaja codo con codo, pero **no descartaremos a nadie por su lugar de residencia**. De hecho, desde el 10 de marzo de 2019, todos estamos trabajando 100% en remoto desde sitios tan exóticos como Sevilla, Vitoria, Salamanca, Vigo, A Coruña o Santiago de Chile y aún no tenemos una fecha para volver a la oficina.
+Todavía preferimos trabajar juntos porque todavía no hemos dado con la tecnología que nos permita la interacción que se genera cuando se trabaja codo con codo, pero **no descartaremos a nadie por su lugar de residencia**. De hecho, desde el 10 de marzo de 2020, todos estamos trabajando 100% en remoto desde sitios tan exóticos como Sevilla, Vitoria, Salamanca, Vigo, A Coruña o Santiago de Chile y aún no tenemos una fecha para volver a la oficina.
 
 ## Qué pedimos
 
