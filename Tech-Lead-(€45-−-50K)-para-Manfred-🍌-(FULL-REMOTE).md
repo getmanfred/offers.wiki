@@ -24,7 +24,7 @@ Además de **un salario entre 45 y 50.000€ brutos anuales** contarás con:
 
 🍲 Posibilidad de recibir parte de tu retribución en especie (cheques restaurant, guardería, seguro médico).
 
-Si te cuadra, genial; y, si no es así, colocando esta sección aquí -antes que el resto- te habremos ahorrado la lectura de 1.500 palabras ^_____^
+Si te cuadra, GENIAL; y, si no es así, mala suerte para nosotros. Al menos, colocando esta sección aquí, te hemos ahorrado la lectura de 1.500 palabras ^_____^
 
 ## Qué harás
 
@@ -34,7 +34,7 @@ Si tuviéramos que definir en una sola frase lo qué queremos hacer, sería algo
 
 * **Desarrollar Asgard**, la plataforma tecnológica que dará soporte a nuestra visión. Una web donde cualquiera pueda gestionar su carrera profesional, empezando por definir [un formato de CV _open source_](https://www.youtube.com/watch?v=KB2DkeQo8d8) que pueda ser exportado y consumido por cualquier aplicación del mundo. Por si lo de “LinkedIn, pero bien hecho” te había parecido poco ambicioso.
 * **Crear herramientas internas** que nos ayuden a completar nuestra misión de forma más eficiente. Por ejemplo, desarrollamos “Manara” -un dashboard interno- para tener métricas sobre nuestra velocidad y conversión medias en los procesos de recruiting.
-* **Mantener en marcha la infraestructura actual de la empresa**, que es bastante básica. Incluye desde una web y un blog, hasta un servicio hecho en Node que publica en nuestro canal de Telegram de forma recurrente.
+* **Mantener en marcha la infraestructura actual de la empresa**, que hoy por hoy bastante básica. Incluye una web, un blog, un servicio hecho en Node que publica en nuestro canal de Telegram de forma recurrente y el embrión de Asgard, un CRUD en Node. No es tecnología extraterrestre, vaya 👽
 * **Echar una mano al equipo de exploradores**, si hiciera falta, para cerrar un proceso de selección. Bien para comprobar que las motivaciones y características de nuestros manfreditas encajan con el puesto, bien para asegurarnos de que entendemos las necesidades de las empresas. En Manfred tenemos una máxima, da igual lo que hagas, “todos somos recruiters, todos somos desarrolladores”.
 * **Acudir a meetups y conferencias técnicas**, para aprender y, también, interactuar con la Comunidad para la que trabajarás día a día.
 * **Escribir de vez en cuando posts o informes sobre lo que hacemos y cómo lo hacemos**, que puedan aportar valor a esa Comunidad.
