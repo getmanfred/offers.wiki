@@ -4,7 +4,29 @@ Sinceramente, aún tenemos MUCHO campo de mejora, pero -después de 2 años y ci
 
 Para conseguirlo, buscamos un/a **Tech Lead** que trabaje sobre los cimientos de la misma y sea capaz de convertir nuestro backlog en software eficiente y sencillo que sea fácil de mantener y usar.
 
-## ¿Qué harás?
+## Qué ofrecemos
+
+Además de **un salario entre 45 y 50.000€ brutos anuales** contarás con:
+
+🏖️ 25 días de vacaciones (los 22 de toda la vida + tu cumpleaños + nochebuena + fin de año)
+
+📡 Trabajo remoto 100%, pero siempre con la posibilidad de acudir a la oficina de Madrid cuando quieras.
+
+🕓 Horario flexible (sólo se pide que estés disponible de 10:00 a 15:00h).
+
+🗺️ Plan de carrera.
+
+💻 Equipo necesario para que puedas trabajar cómodamente (portátil, monitor de 24' y Passion Planner).
+
+🧸 Posibilidad de elegir tu entorno de trabajo: Linux, MacOS o Güindous.
+
+💂 Clases de Inglés subvencionadas parcialmente por la empresa.
+
+🍲 Posibilidad de recibir parte de tu retribución en especie (cheques restaurant, guardería, seguro médico).
+
+Si te cuadra, genial; y si no es así, colocando esta sección aquí te habremos ahorrado la lectura de 1.500 palabras ^_____^
+
+## Qué harás
 
 Si tuviéramos que definir en una sola frase lo qué queremos hacer, sería algo así como “_LinkedIn, pero bien hecho_”, pero si nos das algo más de chancecita, lo dejaríamos en **una web donde los técnicos -gente como tú- puedan gestionar su carrera profesional y recibir valor, independientemente de que estén o no buscando empleo de forma activa**. Una de nuestras obsesiones es la privacidad de nuestros usuarios -los “manfreditas”- y garantizar que, al contrario de lo que ocurre en otros servicios, estos conserven el control y la propiedad de sus datos.
 
@@ -69,27 +91,7 @@ El coworking cuenta con cafetería, una pequeña cocina, varias salas de reunion
 
 Todavía preferimos trabajar juntos porque todavía no hemos dado con la tecnología que nos permita la interacción que se genera cuando se trabaja codo con codo, pero **no descartaremos a nadie por su lugar de residencia**. De hecho, desde el 10 de marzo de 2020, todos estamos trabajando 100% en remoto desde sitios tan exóticos como Sevilla, Vitoria, Salamanca, Vigo, A Coruña o Santiago de Chile y aún no tenemos una fecha para volver a la oficina.
 
-## Qué ofrecemos
-
-Además de **un salario entre 45 y 50.000€ brutos anuales** contarás con:
-
-🏖️ 25 días de vacaciones (los 22 de toda la vida + tu cumpleaños + nochebuena + fin de año)
-
-📡 Trabajo remoto 100%, pero siempre con la posibilidad de acudir a la oficina de Madrid cuando quieras.
-
-🕓 Horario flexible (sólo se pide que estés disponible de 10:00 a 15:00h).
-
-🗺️ Plan de carrera.
-
-💻 Equipo necesario para que puedas trabajar cómodamente (portátil, monitor de 24' y Passion Planner).
-
-🧸 Posibilidad de elegir tu entorno de trabajo: Linux, MacOS o Güindous.
-
-💂 Clases de Inglés subvencionadas parcialmente por la empresa.
-
-🍲 Posibilidad de recibir parte de tu retribución en especie (cheques restaurant, guardería, seguro médico).
-
-## Qué pedimos
+## Qué necesitamos
 
 Llevamos suficiente tiempo en esto como para no cometer la absurdez de intentar cubrir diferentes roles con un solo sueldo. Lo que buscamos es un [T-Shaped Engineer](https://ingenieriadesoftware.es/que-es-t-shaped-developer-y-como-serlo/). Lo que toda la vida se ha llamado "generalista", vamos. De esa "T" de habilidades, esperamos que el palo gordo sea el de programación.
 
@@ -120,7 +122,7 @@ En nuestra _lista de los Reyes Magos_ nos hemos pedido a **un/a desarrollador/a 
 
 Probablemente el perfil que mejor encaje es el de alguien que haya tenido que desarrollar, desplegar y mantener una aplicación web de cabo a rabo, bien en su día a día profesional, bien como _side project_. Alguien que quiera ser el líder técnico de una compañía, pero que no busque llegar “a mesa puesta” sino en ese momento de una empresa en el que -para bien o para mal- “todo esto era campo”.
 
-## ¿Cómo aplico?
+## Cómo puedes aplicar
 
 Sabemos perfectamente que buscamos un _unicornio_, un hombre/mujer orquesta, así que nos gustaría que nos mandaras no solo tu CV, sino **una carta o un video de presentación** en la que nos expliques tu motivación para el puesto y cómo te ves en cada uno de los puntos que mencionamos como MUST HAVE y NICE TO HAVE.
 
