@@ -17,6 +17,8 @@ Si tuviéramos que definir en una sola frase lo qué queremos hacer, sería algo
 * **Acudir a meetups y conferencias técnicas**, para aprender y, también, interactuar con la Comunidad para la que trabajarás día a día.
 * **Escribir de vez en cuando posts o informes sobre lo que hacemos y cómo lo hacemos**, que puedan aportar valor a esa Comunidad.
 
+¡Tranquilidad! No esperamos que lo hagas todo a la vez, de golpe y sin ayuda 😄 
+
 ![Qué me estás container](https://github.com/getmanfred/offers/blob/master/images/itcrowd.gif)
 
 ### En 1 mes...
