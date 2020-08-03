@@ -69,38 +69,6 @@ El coworking cuenta con cafetería, una pequeña cocina, varias salas de reunion
 
 Todavía preferimos trabajar juntos porque todavía no hemos dado con la tecnología que nos permita la interacción que se genera cuando se trabaja codo con codo, pero **no descartaremos a nadie por su lugar de residencia**. De hecho, desde el 10 de marzo de 2020, todos estamos trabajando 100% en remoto desde sitios tan exóticos como Sevilla, Vitoria, Salamanca, Vigo, A Coruña o Santiago de Chile y aún no tenemos una fecha para volver a la oficina.
 
-## Qué pedimos
-
-Llevamos suficiente tiempo en esto como para no cometer la absurdez de intentar cubrir diferentes roles con un solo sueldo. Buscamos un [T-Shaped Engineer](https://ingenieriadesoftware.es/que-es-t-shaped-developer-y-como-serlo/), lo que toda la vida se ha llamado "generalista", vamos. De esa "T" de habilidades, esperamos que el palo gordo sea el de programación.
-
-TBD
-
-En nuestra _lista de los Reyes Magos_ nos hemos pedido a **un/a desarrollador/a _oldskool_**. Una persona capaz de implementar la lógica de negocio en el back, hacer lo que pueda en el front -aunque sólo sea modificar minimamente HTML y CSS, sin destrozarlo), pueda hacer una JOIN en SQL sin que se le ponga el pelo verde y sea capaz de poner en producción su propio software. Es MUY probable que tenga que mentorizar a desarrolladores con menos experiencia en un futuro MUY cercano, así que, le tiene que gustar transmitir conocimiento. Más allá de eso, aquí tienes nuestra lista:
-
-### MUST HAVEs
-
-* Buenas capacidades de comunicación, tanto oral como escrita.
-* Que te guste trabajar con personas y para personas.
-* Que puedas trabajar en equipo: pedir ayuda y saber prestarla cuando sea necesario.
-* Que sepas trabajar en una empresa orientada a objetivos no a horarios. Un gran poder implica una gran responsabilidad.
-* Que sepas **programar bien** en el lenguaje que sea, pero bien. Programación SOLIDa.
-* Que te guste el [pragmatismo y economía a la hora de desarrollar](https://www.tarugoconf.com/blog/programania-tarugo3-como-gastarte-bien-los-cuartos-desarrollando-software/). No nos gustan las deudas, como a nadie, pero somos una compañía pequeña que se financia con recursos propios, así que, a veces estaremos dispuestos a endeudarnos -también técnicamente- a cambio de solucionar un problema o aportar valor a nuestros usuarios lo antes posible. Las “catedrales de código” se las dejamos a los apóstoles, nosotros somos currantes. Si para ti KISS es algo más que un grupo de música, vamos bien.
-* Que te guste **desarrollar de forma iterativa e incremental**, DE VERDAD. Si en implementar un formulario en React tardamos 2 días y en HTML puro y duro 2 horas, construye un maldito formulario que Producto pueda validar y los usuarios disfrutar; y ya si eso luego lo alicatas hasta el techo. 
-* Que seas **capaz de desplegar tu propio software en una nube**. No necesitarás ser un/a experto/a, pero sí ser capaz de configurar la infraestructura necesaria para establecer un entorno de integración y producción. Ahora mismo, usamos **Heroku**.
-
-### NICE TO HAVEs
-
-* Usamos **Node** en el back y **React** o HTML/JS vanilla en el front, así que si estás familiarizado/a con ese stack mejor que mejor, pero si vienes de otro y tienes ganas de pegar el salto, sin problema.
-* Usamos Mongo como base de datos porque hacemos más updates a nuestro modelo que Elon Musk al autopilot de Tesla, así que si estás acostumbrado/a a trabajar con No-SQL pues mira que bien.
-* Si tienes algo de experiencia tocando WordPress sin romperlo, mejor que mejor.
-* Que tengas conocimientos mínimos de Administración de Sistemas, siempre orientados al desarrollo. Hasta que ampliemos plantilla serás la primera y última linea de defensa técnica y te puede tocar desde configurar el enrutado de aplicaciones web -con Nginx o Apache-, configurar una cuenta de correo o levantar el blog si se ha caído.
-* Experiencia trabajando con datos personales, especialmente sensibles, y bastionando software para asegurar la integridad y privacidad de los mismos. 
-* Experiencia gestionando pequeños equipos de 3-5 personas, tanto internos como externos. Vamos a ampliar plantilla técnica SI o SI y, mientras tanto, trabajaremos coordinados con equipos de Sngular y otras compañías de consultoría.
-* Experiencia trabajando con metodologías ágiles.
-* Saber gallego (es broma, el gallego siempre bien bien, pero para este puesto es opcional 😄)
-
-Probablemente el perfil que mejor encaje es el de alguien que haya tenido que desarrollar, desplegar y mantener una aplicación web de cabo a rabo, bien en su día a día profesional, bien como _side project_. Alguien que quiera ser el líder técnico de una compañía, pero que no busque llegar “a mesa puesta” sino en ese momento de una empresa en el que -para bien o para mal- “todo esto era campo”.
-
 ## Qué ofrecemos
 
 Además de **un salario entre 45 y 50.000€ brutos anuales** contarás con:
@@ -120,6 +88,37 @@ Además de **un salario entre 45 y 50.000€ brutos anuales** contarás con:
 💂 Clases de Inglés subvencionadas parcialmente por la empresa.
 
 🍲 Posibilidad de recibir parte de tu retribución en especie (cheques restaurant, guardería, seguro médico).
+
+## Qué pedimos
+
+Llevamos suficiente tiempo en esto como para no cometer la absurdez de intentar cubrir diferentes roles con un solo sueldo. Lo que buscamos es un [T-Shaped Engineer](https://ingenieriadesoftware.es/que-es-t-shaped-developer-y-como-serlo/). Lo que toda la vida se ha llamado "generalista", vamos. De esa "T" de habilidades, esperamos que el palo gordo sea el de programación.
+
+![Tipos de ingenieros](https://github.com/getmanfred/offers/blob/master/images/1_3jJEfx1B2xX86Uc1_e0r1Q.png)
+
+En nuestra _lista de los Reyes Magos_ nos hemos pedido a **un/a desarrollador/a _oldskool_**. Una persona capaz de implementar la lógica de negocio en el back, hacer lo que pueda en el front -aunque sólo sea modificar minimamente HTML y CSS, sin destrozarlo), pueda hacer una JOIN en SQL sin que se le ponga el pelo verde y sea capaz de poner en producción su propio software.
+
+### MUST HAVEs
+
+* Buenas **capacidades de comunicación**, tanto oral como escrita.
+* Que puedas **trabajar en equipo**: pedir ayuda y saber prestarla cuando sea necesario. Es MUY probable que tenga que mentorizar a desarrolladores con menos experiencia en un futuro MUY cercano, así que, te tiene que gustar transmitir conocimiento.
+* Que sepas trabajar en una empresa orientada a objetivos no a horarios. Un gran poder implica una gran responsabilidad.
+* Que sepas **programar bien** en el lenguaje que sea, pero bien. Programación SOLIDa.
+* Que te guste el [pragmatismo y economía a la hora de desarrollar](https://www.tarugoconf.com/blog/programania-tarugo3-como-gastarte-bien-los-cuartos-desarrollando-software/). No nos gustan las deudas, como a nadie, pero somos una compañía pequeña que se financia con recursos propios, así que, a veces estaremos dispuestos a endeudarnos -también técnicamente- a cambio de solucionar un problema o aportar valor a nuestros usuarios lo antes posible. Las “catedrales de código” se las dejamos a los apóstoles, nosotros somos currantes. Si para ti KISS es algo más que un grupo de música, vamos bien.
+* Que te guste **desarrollar de forma iterativa e incremental**, DE VERDAD. Si en implementar un formulario en React tardamos 2 días y en HTML puro y duro 2 horas, construye un maldito formulario que Producto pueda validar y los usuarios disfrutar; y ya si eso luego lo alicatas hasta el techo. 
+* Que seas **capaz de desplegar tu propio software en una nube**. No necesitarás ser un/a experto/a, pero sí ser capaz de configurar la infraestructura necesaria para establecer un entorno de integración y producción. Ahora mismo, usamos **Heroku**.
+
+### NICE TO HAVEs
+
+* Usamos **Node** en el back y **React** o HTML/JS vanilla en el front, así que si estás familiarizado/a con ese stack mejor que mejor, pero si vienes de otro y tienes ganas de pegar el salto, sin problema.
+* Usamos Mongo como base de datos porque hacemos más updates a nuestro modelo que Elon Musk al autopilot de Tesla, así que si estás acostumbrado/a a trabajar con No-SQL pues mira que bien.
+* Si tienes algo de experiencia tocando WordPress sin romperlo, mejor que mejor.
+* Que tengas conocimientos mínimos de Administración de Sistemas, siempre orientados al desarrollo. Hasta que ampliemos plantilla serás la primera y última linea de defensa técnica y te puede tocar desde configurar el enrutado de aplicaciones web -con Nginx o Apache-, configurar una cuenta de correo o levantar el blog si se ha caído.
+* Experiencia trabajando con datos personales, especialmente sensibles, y bastionando software para asegurar la integridad y privacidad de los mismos. 
+* Experiencia gestionando pequeños equipos de 3-5 personas, tanto internos como externos. Vamos a ampliar plantilla técnica SI o SI y, mientras tanto, trabajaremos coordinados con equipos de Sngular y otras compañías de consultoría.
+* Experiencia trabajando con metodologías ágiles.
+* Saber gallego (es broma, el gallego siempre bien bien, pero para este puesto es opcional 😄)
+
+Probablemente el perfil que mejor encaje es el de alguien que haya tenido que desarrollar, desplegar y mantener una aplicación web de cabo a rabo, bien en su día a día profesional, bien como _side project_. Alguien que quiera ser el líder técnico de una compañía, pero que no busque llegar “a mesa puesta” sino en ese momento de una empresa en el que -para bien o para mal- “todo esto era campo”.
 
 ## ¿Cómo aplico?
 
