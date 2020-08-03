@@ -6,13 +6,13 @@ Para conseguirlo, buscamos un/a **Tech Lead** que trabaje sobre los cimientos de
 
 ## ¿Qué harás?
 
-Si tuviéramos que definir en una sola frase qué queremos hacer, sería algo así como “_LinkedIn, pero bien hecho_”, pero si nos das algo más de chancecita, lo dejaríamos en **una web donde los técnicos -gente como tú- puedan gestionar su carrera profesional y recibir valor, independientemente de que estén o no buscando empleo de forma activa**. Una de nuestras obsesiones es la privacidad de nuestros usuarios -los “manfreditas”- y garantizar que, al contrario de lo que ocurre en otros servicios, estos conserven el control y la propiedad de sus datos.
+Si tuviéramos que definir en una sola frase lo qué queremos hacer, sería algo así como “_LinkedIn, pero bien hecho_”, pero si nos das algo más de chancecita, lo dejaríamos en **una web donde los técnicos -gente como tú- puedan gestionar su carrera profesional y recibir valor, independientemente de que estén o no buscando empleo de forma activa**. Una de nuestras obsesiones es la privacidad de nuestros usuarios -los “manfreditas”- y garantizar que, al contrario de lo que ocurre en otros servicios, estos conserven el control y la propiedad de sus datos.
 
 ¿Te suena bien? Normal, vas a construir algo que probablemente tú mismo/a usarías... si ya existiera :)
 
 * **Desarrollar Asgard**, la plataforma tecnológica que dará soporte a nuestra visión. Una web donde cualquiera pueda gestionar su carrera profesional, empezando por definir [un formato de CV _open source_](https://www.youtube.com/watch?v=KB2DkeQo8d8) que pueda ser exportado y consumido por cualquier aplicación del mundo. Por si lo de “LinkedIn, pero bien hecho” te había parecido poco ambicioso.
 * **Crear herramientas internas** que nos ayuden a completar nuestra misión de forma más eficiente. Por ejemplo, desarrollamos “Manara” -un dashboard interno- para tener métricas sobre nuestra velocidad y conversión medias en los procesos de recruiting.
-* **Mantener en marcha la infraestructura actual de la empresa**, que incluye desde una web y un blog, hasta un servicio hecho en Node que publica en nuestro canal de Telegram de forma recurrente.
+* **Mantener en marcha la infraestructura actual de la empresa**, que es bastante básica. Incluye desde una web y un blog, hasta un servicio hecho en Node que publica en nuestro canal de Telegram de forma recurrente.
 * **Echar una mano al equipo de exploradores**, si hiciera falta, para cerrar un proceso de selección. Bien para comprobar que las motivaciones y características de nuestros manfreditas encajan con el puesto, bien para asegurarnos de que entendemos las necesidades de las empresas. En Manfred tenemos una máxima, da igual lo que hagas, “todos somos recruiters, todos somos desarrolladores”.
 * **Acudir a meetups y conferencias técnicas**, para aprender y, también, interactuar con la Comunidad para la que trabajarás día a día.
 * **Escribir posts o informes sobre lo que hacemos y cómo lo hacemos**, que puedan aportar valor a esa Comunidad.
@@ -80,18 +80,18 @@ En nuestra lista de los Reyes Magos nos hemos pedido a **un/a desarrollador/a _o
 * Que sepas **programar bien** en el lenguaje que sea, pero bien. Programación SOLIDa.
 * Que te guste el [pragmatismo y economía a la hora de desarrollar](https://www.tarugoconf.com/blog/programania-tarugo3-como-gastarte-bien-los-cuartos-desarrollando-software/). No nos gustan las deudas, como a nadie, pero somos una compañía pequeña que se financia con recursos propios, así que, a veces estaremos dispuestos a endeudarnos -también técnicamente- a cambio de solucionar un problema o aportar valor a nuestros usuarios lo antes posible. Las “catedrales de código” se las dejamos a los apóstoles, nosotros somos currantes. Si para ti KISS es algo más que un grupo de música, vamos bien.
 * Que te guste **desarrollar de forma iterativa e incremental**, DE VERDAD. Si en implementar un formulario en React tardamos 2 días y en HTML puro y duro 2 horas, construye un maldito formulario que Producto pueda validar y los usuarios disfrutar; y ya si eso luego lo alicatas hasta el techo. 
-* Que seas **capaz de desplegar tu propio software en una nube**, desde Heroku a AWS. No te pedimos que seas un experto, pero si que seas capaz de configurar la infraestructura necesaria para establecer un entorno de integración y producción.
-* **Que haya un mini-SysAdmin dentro de ti**. Hasta que ampliemos nuestra plantilla serás la primera y última linea de defensa técnica. Eso quiere decir que, más allá de tu trabajo habitual, te puede tocar desde configurar el enrutado de aplicaciones web -con Nginx o Apache- o levantar el blog si se ha caído.
+* Que seas **capaz de desplegar tu propio software en una nube**, desde Heroku a AWS. No te pedimos que seas un experto, pero sí que seas capaz de configurar la infraestructura necesaria para establecer un entorno de integración y producción.
 
 ### NICE TO HAVEs
 
 * Usamos **Node** en el back y **React** o HTML/JS vanilla en el front, así que si estás familiarizado/a con ese stack mejor que mejor, pero si vienes de otro y tienes ganas de pegar el salto, sin problema.
-* Usamos Mongo como base de datos porque hacemos más updates a nuestro modelo que Elon Musk al autopilot de Tesla, así que si estás acostumbro/a a trabajar con No-SQL pues mira que bien.
-* Si tienes algo de experiencia con WordPress, mejor que mejor.
+* Usamos Mongo como base de datos porque hacemos más updates a nuestro modelo que Elon Musk al autopilot de Tesla, así que si estás acostumbrado/a a trabajar con No-SQL pues mira que bien.
+* Si tienes algo de experiencia tocando WordPress sin romperlo, mejor que mejor.
+* Que tengas conocimientos mínimos de Administración de Sistemas, siempre orientados al desarrollo. Hasta que ampliemos plantilla serás la primera y última linea de defensa técnica y te puede tocar desde configurar el enrutado de aplicaciones web -con Nginx o Apache- o levantar el blog si se ha caído.
 * Experiencia trabajando con datos personales, especialmente sensibles, y bastionando software para asegurar la integridad y privacidad de los mismos. 
-* Experiencia gestionando equipos, tanto internos como externos. Vamos a ampliar plantilla técnica SI o SI y, mientras tanto, trabajaremos coordinados con equipos de Sngular y otras compañías de consultoría.
+* Experiencia gestionando pequeños equipos de 3-5 personas, tanto internos como externos. Vamos a ampliar plantilla técnica SI o SI y, mientras tanto, trabajaremos coordinados con equipos de Sngular y otras compañías de consultoría.
 * Experiencia trabajando con metodologías ágiles.
-* Saber gallego.
+* Saber gallego (es broma, el gallego siempre bien bien, pero para este puesto es opcional 😄)
 
 Probablemente el perfil que mejor encaje es el de alguien que haya tenido que desarrollar, desplegar y mantener una aplicación web de cabo a rabo, bien en su día a día profesional, bien como _side project_. Alguien que quiera ser el líder técnico de una compañía, pero que no busque llegar “a mesa puesta” sino en ese momento de una empresa en el que -para bien o para mal- “todo esto era campo”.
 
