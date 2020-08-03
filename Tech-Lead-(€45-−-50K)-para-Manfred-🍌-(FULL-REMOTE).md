@@ -100,7 +100,7 @@ En nuestra _lista de los Reyes Magos_ nos hemos pedido a **un/a desarrollador/a 
 ### MUST HAVEs
 
 * Buenas **capacidades de comunicación**, tanto oral como escrita.
-* Que puedas **trabajar en equipo**: pedir ayuda y saber prestarla cuando sea necesario. Es MUY probable que tenga que mentorizar a desarrolladores con menos experiencia en un futuro MUY cercano, así que, te tiene que gustar transmitir conocimiento.
+* Que puedas **trabajar en equipo**: pedir ayuda y saber prestarla cuando sea necesario. Es MUY probable que tengas que mentorizar a desarrolladores con menos experiencia en un futuro MUY cercano, así que, te tiene que gustar transmitir conocimiento.
 * Que sepas trabajar en una empresa orientada a objetivos no a horarios. Un gran poder implica una gran responsabilidad.
 * Que sepas **programar bien** en el lenguaje que sea, pero bien. Programación SOLIDa.
 * Que te guste el [pragmatismo y economía a la hora de desarrollar](https://www.tarugoconf.com/blog/programania-tarugo3-como-gastarte-bien-los-cuartos-desarrollando-software/). No nos gustan las deudas, como a nadie, pero somos una compañía pequeña que se financia con recursos propios, así que, a veces estaremos dispuestos a endeudarnos -también técnicamente- a cambio de solucionar un problema o aportar valor a nuestros usuarios lo antes posible. Las “catedrales de código” se las dejamos a los apóstoles, nosotros somos currantes. Si para ti KISS es algo más que un grupo de música, vamos bien.
