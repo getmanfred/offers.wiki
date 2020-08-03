@@ -97,7 +97,7 @@ Llevamos suficiente tiempo en esto como para no cometer la absurdez de intentar 
 
 ![Tipos de ingenieros](https://github.com/getmanfred/offers/blob/master/images/1_3jJEfx1B2xX86Uc1_e0r1Q.png)
 
-En nuestra _lista de los Reyes Magos_ nos hemos pedido a **un/a desarrollador/a _oldskool_**. Una persona capaz de implementar la lógica de negocio en el back, hacer lo que pueda en el front -aunque sólo sea modificar minimamente HTML y CSS, sin destrozarlo), pueda hacer una JOIN en SQL sin que se le ponga el pelo verde y sea capaz de poner en producción su propio software.
+En nuestra _lista de los Reyes Magos_ nos hemos pedido a **un/a desarrollador/a _oldskool_**. Una persona capaz de implementar la lógica de negocio en el back, hacer lo que pueda en el front -aunque sólo sea modificar mínimamente HTML y CSS, sin destrozarlo), pueda hacer una JOIN en SQL sin que se le ponga el pelo verde y sea capaz de poner en producción su propio software.
 
 ### MUST HAVEs
 
@@ -114,11 +114,11 @@ En nuestra _lista de los Reyes Magos_ nos hemos pedido a **un/a desarrollador/a 
 * Usamos **Node** en el back y **React** o HTML/JS vanilla en el front, así que si estás familiarizado/a con ese stack mejor que mejor, pero si vienes de otro y tienes ganas de pegar el salto, sin problema.
 * Usamos Mongo como base de datos porque hacemos más updates a nuestro modelo que Elon Musk al autopilot de Tesla, así que si estás acostumbrado/a a trabajar con No-SQL pues mira que bien.
 * Si tienes algo de experiencia tocando WordPress sin romperlo, mejor que mejor.
-* Que tengas conocimientos mínimos de Administración de Sistemas, siempre orientados al desarrollo. Hasta que ampliemos plantilla serás la primera y última linea de defensa técnica y te puede tocar desde configurar el enrutado de aplicaciones web -con Nginx o Apache-, configurar una cuenta de correo o levantar el blog si se ha caído.
+* Que tengas conocimientos mínimos de Administración de Sistemas, siempre orientados al desarrollo. Hasta que ampliemos plantilla serás la primera y última línea de defensa técnica y te puede tocar desde configurar el enrutado de aplicaciones web -con Nginx o Apache-, configurar una cuenta de correo o levantar el blog si se ha caído.
 * Experiencia trabajando con datos personales, especialmente sensibles, y bastionando software para asegurar la integridad y privacidad de los mismos. 
-* Experiencia gestionando pequeños equipos de 3-5 personas, tanto internos como externos. Vamos a ampliar plantilla técnica SI o SI y, mientras tanto, trabajaremos coordinados con equipos de Sngular y otras compañías de consultoría.
+* Experiencia gestionando pequeños equipos de 3-5 personas, tanto internos como externos. Vamos a ampliar plantilla técnica SÍ o SÍ y, mientras tanto, trabajaremos coordinados con equipos de Sngular y otras compañías de consultoría.
 * Experiencia trabajando con metodologías ágiles.
-* Saber gallego (es broma, el gallego siempre bien bien, pero para este puesto es opcional 😄)
+* Saber gallego (es broma, el gallego siempre viene bien, pero para este puesto es opcional 😄)
 
 Probablemente el perfil que mejor encaje es el de alguien que haya tenido que desarrollar, desplegar y mantener una aplicación web de cabo a rabo, bien en su día a día profesional, bien como _side project_. Alguien que quiera ser el líder técnico de una compañía, pero que no busque llegar “a mesa puesta” sino en ese momento de una empresa en el que -para bien o para mal- “todo esto era campo”.
 
