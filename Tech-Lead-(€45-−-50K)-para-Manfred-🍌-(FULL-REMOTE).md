@@ -24,7 +24,7 @@ Además de **un salario entre 45 y 50.000€ brutos anuales** contarás con:
 
 🍲 Posibilidad de recibir parte de tu retribución en especie (cheques restaurant, guardería, seguro médico).
 
-Si te cuadra, genial; y si no es así, colocando esta sección aquí te habremos ahorrado la lectura de 1.500 palabras ^_____^
+Si te cuadra, genial; y, si no es así, colocando esta sección aquí -antes que el resto- te habremos ahorrado la lectura de 1.500 palabras ^_____^
 
 ## Qué harás
 
