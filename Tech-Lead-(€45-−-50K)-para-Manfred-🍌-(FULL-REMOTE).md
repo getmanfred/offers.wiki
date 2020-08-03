@@ -138,4 +138,4 @@ Por puras matemáticas, no todos podréis llegar hasta el final, pero os daremos
 
 ![Solo puede quedar uno o una](https://github.com/getmanfred/offers/blob/master/images/inmortal.gif)
 
-Si ya eres manfredita, simplemente péganos un toque, escribiendo directamente a Candela ([candela@getmanfred.com](mailto:candela@getmanfred.com)). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/BWIPLf). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Tech Lead en Manfred ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque, escribiendo directamente a Candela ([candela@getmanfred.com](mailto:candela@getmanfred.com)). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred_github). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Tech Lead en Manfred ¡Graciñas!
