@@ -15,7 +15,7 @@ Si tuviéramos que definir en una sola frase lo qué queremos hacer, sería algo
 * **Mantener en marcha la infraestructura actual de la empresa**, que es bastante básica. Incluye desde una web y un blog, hasta un servicio hecho en Node que publica en nuestro canal de Telegram de forma recurrente.
 * **Echar una mano al equipo de exploradores**, si hiciera falta, para cerrar un proceso de selección. Bien para comprobar que las motivaciones y características de nuestros manfreditas encajan con el puesto, bien para asegurarnos de que entendemos las necesidades de las empresas. En Manfred tenemos una máxima, da igual lo que hagas, “todos somos recruiters, todos somos desarrolladores”.
 * **Acudir a meetups y conferencias técnicas**, para aprender y, también, interactuar con la Comunidad para la que trabajarás día a día.
-* **Escribir posts o informes sobre lo que hacemos y cómo lo hacemos de vez en cuando**, que puedan aportar valor a esa Comunidad.
+* **Escribir de vez en cuando posts o informes sobre lo que hacemos y cómo lo hacemos**, que puedan aportar valor a esa Comunidad.
 
 ![Qué me estás container](https://github.com/getmanfred/offers/blob/master/images/itcrowd.gif)
 
