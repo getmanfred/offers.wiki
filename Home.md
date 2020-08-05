@@ -4,8 +4,6 @@
 # Mobile
 
 * [Senior iOS Developer (hasta 45K) para Devengo 👛 (100%Remoto)](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-(hasta-45K)-para-Devengo-%F0%9F%91%9B-(100%25Remoto))
-
-* [Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Android-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 * [Medior React Native Developer (hasta 45K) para Emjoy (Barcelona)](https://github.com/getmanfred/offers/wiki/Medior-React-Native-Developer-(hasta-45K)-para-Emjoy-(Barcelona))
 
 # Backend
@@ -107,7 +105,7 @@
 * FINALIZADO [Medior iOS Developer para Badi en Barcelona (Entre 45 y 50K)](https://github.com/getmanfred/offers/wiki/Medior-iOS-Developer-para-Badi-en-Barcelona-(Entre-45-y-50K))
 * FINALIZADO [Medior iOS Developer para Corporalabs en Madrid ➖Remote friendly➖ (€40 ➖ 45K)](https://github.com/getmanfred/offers/wiki/Medior-iOS-Developer-para-Corporalabs-en-Madrid-➖Remote-friendly➖-(€40-➖-45K))
 * FINALIZADO [FULL REMOTE iOS Developer (entre €35 y 37K) para Passporter App](https://github.com/getmanfred/offers/wiki/FULL-REMOTE-iOS-Developer-(entre-€35-y-37K)-para-Passporter-App)
-* FINALIZADO [Android Developer (entre 40 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Android-Developer-(entre-40-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
+* FINALIZADO [Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Android-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
 
 ## Backend
 
