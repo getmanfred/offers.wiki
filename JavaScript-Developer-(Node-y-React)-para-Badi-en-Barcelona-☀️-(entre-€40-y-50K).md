@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Badi ya tiene su Senior JS Developer :)
+
+***
 Estamos ayudando a nuestros amigos de [Badi](https://badi.com/es/) a hacer crecer su equipo técnico para seguir escalando un producto con todo para ser un estándar a nivel internacional. Buscan a un **JavaScript Developer** que ayude a echar a andar una nueva plataforma, [Badi Homes](https://www.ejeprime.com/empresa/badi-a-por-la-fiebre-del-alquiler-crea-badi-homes-para-gestionar-pisos-de-grandes-empresas.html), desde dentro del equipo técnico. 
 
 Fundado en 2015 en Barcelona, Badi está formado por un grupo de diseñadores, ingenieros, científicos, creadores de contenido, ejecutores operativos y creadores de primer nivel. Un grupo de gente inteligente y con ese punto de locura para poner patas arriba un sector a base de últimas tecnologías, un UX/UI muy cuidado y el uso de datos. 
