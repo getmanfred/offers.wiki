@@ -1,4 +1,5 @@
-
+> PROCESO FINALIZADO CON ÉXITO. Aragon ya tiene su UI Engineer :)
+## Introducción
 Nuestros amigos de [Aragon One](https://aragon.one) nos han pedido que les echemos una mano para encontrar una pieza clave para su equipo, un **UI Engineer - Pixel Perfect para trabajar en remoto desde cualquier lugar del globo.**
 
 ¿Todavía no les conoces?
