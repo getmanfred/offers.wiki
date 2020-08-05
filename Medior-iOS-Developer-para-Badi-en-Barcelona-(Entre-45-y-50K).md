@@ -1,4 +1,4 @@
-> PROCESO FINALIZADO CON ÉXITO. Caravelo ya tiene su Senior iOS Engineer :)
+> PROCESO FINALIZADO CON ÉXITO. Badi ya tiene su Senior iOS Engineer :)
 
 ***
 Estamos ayudando a nuestros amigos de [Badi](https://badi.com) a hacer crecer su equipo técnico para seguir escalando un producto que lo tiene  todo para ser un estándar a nivel internacional. Buscan a un **iOS Developer** que entre a trabajar con lo mejor de lo mejor a nivel técnico para seguir mejorando una idea cada vez más pulida. 
