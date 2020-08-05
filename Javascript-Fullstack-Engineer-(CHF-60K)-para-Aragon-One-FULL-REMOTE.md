@@ -1,4 +1,5 @@
-
+> PROCESO FINALIZADO CON ÉXITO. Aragon ya tiene su Fullstack :)
+## Introducción
 
 Nuestros amigos de [Aragon One](https://aragon.one) nos han pedido que les echemos una mano para encontrar una pieza clave para su equipo, un **Fullstack Engineer de Javascript (Node + React)  para trabajar en remoto desde cualquier lugar del globo.**
 
