@@ -43,7 +43,7 @@
 * [JavaScript Developer (Node y React) para Badi en Barcelona ☀️ (entre €35 y 45K)](https://github.com/getmanfred/offers/wiki/JavaScript-Developer-(Node-y-React)-para-Badi-en-Barcelona-%E2%98%80%EF%B8%8F-(entre-%E2%82%AC35-y-45K))
 * [Cloud Apps Developer ☁️ (range €30K and 40.000€) in Comalatech (Bilbao)](https://github.com/getmanfred/offers/wiki/Cloud-Apps-Developer-%E2%98%81%EF%B8%8F-(range-%E2%82%AC30K-and-40.000%E2%82%AC)-in-Comalatech-(Bilbao))
 * [Senior Cloud Apps Developer ☁️ (range €40K and 50.000€) in Comalatech (Bilbao)](https://github.com/getmanfred/offers/wiki/Senior-Cloud-Apps-Developer-%E2%98%81%EF%B8%8F-(range-%E2%82%AC40K-and-50.000%E2%82%AC)-in-Comalatech-(Bilbao))
-* [Javascript Fullstack Engineer (CHF 60K) para Aragon One FULL REMOTE](https://github.com/getmanfred/offers/wiki/Javascript-Fullstack-Engineer-(CHF-60K)-para-Aragon-One-FULL-REMOTE)
+
 
 # Data
 
@@ -208,6 +208,7 @@
 * FINALIZADO [CTO ➖ Cofounder técnico con PHP y JS para Beam en Barcelona (Hasta 50k ➕ Equity)](https://github.com/getmanfred/offers/wiki/CTO-➖-Cofounder-técnico-con-PHP-y-JS-para-Beam-en-Barcelona-(Hasta-50k-➕-Equity))
 * FINALIZADO [Senior PHP Symfony Developer para Corporalabs Remote Friendly (Entre €35 y 40k)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Symfony-Developer-para-Corporalabs-Remote-Friendly-(Entre-€35-y-40k))
 * FINALIZADO [Principal Full Stack Developer (€65K) en Factorial (Barcelona o FULL REMOTE 🏖️)](https://github.com/getmanfred/offers/wiki/Principal-Full-Stack-Developer-(%E2%82%AC65K)-en-Factorial-(Barcelona-o-FULL-REMOTE-%F0%9F%8F%96%EF%B8%8F))
+* FINALIZADO [Javascript Fullstack Engineer (CHF 60K) para Aragon One FULL REMOTE](https://github.com/getmanfred/offers/wiki/Javascript-Fullstack-Engineer-(CHF-60K)-para-Aragon-One-FULL-REMOTE)
 
 ## Data
 * FINALIZADO [Data Engineer (hasta €55K + Equity) para Clarity (Madrid / Remote-Friendly)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(hasta-55.000%E2%82%AC-%E2%9E%95-Equity)-en-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
