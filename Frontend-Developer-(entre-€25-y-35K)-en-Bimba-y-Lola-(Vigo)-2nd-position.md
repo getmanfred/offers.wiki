@@ -64,9 +64,11 @@ Empezarás la jornada a las 9, y la terminarás a las 17:35h. Pero sólo de lune
 
 ## Dónde lo harás
 
-Las oficinas están en Mos, a pocos kilómetros de Vigo. 
+Las oficinas están en Mos, justo al lado de la A-55, lo que te permitirá conectarte tanto con Vigo como con zonas cercanas con rapidez. Podrás ir a ver al dinoseto siempre que quieras :)  
 
-En el equipo de Digital son 22 personas, pero en todas las oficinas 290. Trabajarás en un ambiente joven, muy dinámico y con mucha ilusión por el proyecto. 
+El Covid-19 ha acelerado una tendencia y han implantado el teletrabajo de manera parcial, algo que seguro que te hará estar más cerca de los tuyos.
+
+En el equipo de Digital son 22 personas, pero en todas las oficinas cerca de 290. Trabajarás en un ambiente joven, muy dinámico y con mucha ilusión por el proyecto. 
 
 
 ## Qué piden	
@@ -97,8 +99,9 @@ Puntos extra:
 ## Qué ofrecen
 
 *   Salario bruto de entre 25K y 35K € anuales según experiencia
+* Posibilidad de teletrabajo
 *   Menú diario 🦐🦐🦐
-*   Descuentos para empleados
+*   Descuentos para empleados en sus productos
 *   Viajes de empresa
 *   Horario intensivo los viernes TODO el año
 *   Formación interna y externa, cursos, eventos…
@@ -107,4 +110,4 @@ Puntos extra:
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Este proceso lo lleva Gorka, así que si tienes cualquier duda escríbele a gorka at getmanfred dot com. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Bimba y Lola frontend ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Este proceso lo lleva Yago, así que si tienes cualquier duda [escríbele](mailto:yago@getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Bimba y Lola frontend ¡Graciñas!
