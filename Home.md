@@ -29,6 +29,7 @@
 
 # Frontend
 
+* [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
 * [Senior Frontend Developer (€35−45K) para Innoveo (Valencia ☀️)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC35%E2%88%9245K)-para-Innoveo-(Valencia-%E2%98%80%EF%B8%8F))
 * [Senior Frontend Developer (entre €40 y 50K ➕ beneficios) para marketgoo 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40%E2%88%9250K-%E2%9E%95-beneficios)-para-marketgoo-%F0%9F%8F%A1-(FULL-REMOTE))
 * [Senior Frontend Developer (€32K ➕ Equity) pata Fundeen 💚 (Ávila)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC32K-%E2%9E%95-Equity)-para-Fundeen-%F0%9F%92%9A-(%C3%81vila))
@@ -56,6 +57,7 @@
 
 # Sales
 
+* [Business Developer (€25K ➕ 10K Bonus) para DeciData (Bilbao ➖ Madrid ➖ Barcelona)](https://github.com/getmanfred/offers/wiki/Business-Developer-(%E2%82%AC25K-%E2%9E%95-10K-Bonus)-para-DeciData-(Bilbao-%E2%9E%96-Madrid-%E2%9E%96-Barcelona))
 * [Account Executive (€35K ➕ 5K Gastos ➕ Bonus Ilimitado) para DeciData (Bilbao ➖ Madrid ➖ Barcelona)](https://github.com/getmanfred/offers/wiki/Account-Executive-(%E2%82%AC35K-%E2%9E%95-5K-Gastos-%E2%9E%95-Bonus-Ilimitado)-para-DeciData-(Bilbao-%E2%9E%96-Madrid-%E2%9E%96-Barcelona))
 
 # C Level
@@ -164,7 +166,6 @@
 ## Frontend
 
 * FINALIZADO [Frontend Developer (€30−38K) para Geoblink 🌐 (Madrid o 100% Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30%E2%88%9238K)-para-Geoblink-%F0%9F%8C%90-(Madrid-o-100%25-Remote))
-* FINALIZADO [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
 * FINALIZADO [Frontend Tech Lead (entre €45 y 55K) para Soluble Studio en Barcelona 🏡 Remote 90%](https://github.com/getmanfred/offers/wiki/Frontend-Tech-Lead-(entre-%E2%82%AC45-y-55K)-para-Soluble-Studio-en-Barcelona-%F0%9F%8F%A1-Remote-90%25)
 * FINALIZADO [Junior Frontend Developer (€25−30K) para Sparta (FULL REMOTE, Valencia)](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(%E2%82%AC25%E2%88%9230K)-para-Sparta-(FULL-REMOTE,-Valencia))
 * FINALIZADO [C# WPF Developer (entre 40 y 45.000€ ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/C%23-WPF-Developer-(entre-40-y-45.000%E2%82%AC-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
