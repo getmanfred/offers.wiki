@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO. QDQ ya tiene a su frontender!
+
+***
 Estamos buscando para nuestros amigos de [QDQ media](https://www.qdqmedia.com/) UN UNICORNIO: un/a desarrollador/a **Medior Frontend en Angular**. No buscan un fullstack, pero si estás familiarizado con la parte back (Sobre todo con Node.js) seguro que lo tienes más fácil.
 
 Y lo buscan para trabajar en **jornada intensiva durante todo el año y con teletrabajo.**
