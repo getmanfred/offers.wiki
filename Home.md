@@ -8,6 +8,7 @@
 
 # Backend
 
+* [Tech Lead (entre €50 y 65K ➕ Stock Options) para Capchase en Madrid 🏡 Remote 100%](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC50-y-65K-%E2%9E%95--Stock-Options)-para-Capchase-en-Madrid-%F0%9F%8F%A1-Remote-100%25)
 * [Junior NodeJS Developer (€24−28K) para PAYMATICO (Bilbao 🥩)](https://github.com/getmanfred/offers/wiki/Junior-NodeJS-Developer-(%E2%82%AC24%E2%88%9228K)-para-PAYMATICO-(Bilbao-%F0%9F%A5%A9))
 * [Backend Developer (hasta 40K) para WideEyes (Barcelona−Remoto 80%)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40K)-para-WideEyes-(Barcelona%E2%88%92Remoto-80%25))
 * [Senior JAVA Developer (entre €35 y 50K ➕ Variable) para Orquest 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-JAVA-Developer-(entre-%E2%82%AC35-y-50K-%E2%9E%95-Variable)-para-Orquest-%F0%9F%8F%A1-Full-Remote)
