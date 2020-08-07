@@ -52,7 +52,7 @@ _At first, It sounds scary but it becomes normal in time. Their documentation, t
 * [Eduardo F. Casal](https://www.linkedin.com/in/eduardofcasal/): Un veterano de guerra, con gran formación, un fullstack de pro, desde el principio en el proyecto, se lo conoce todo al dedillo y es responsable de que todo siga funcionando después de todo este tiempo. 
 * [David Garcia Lorigados](https://www.linkedin.com/in/davidgarcialorigados/): Al igual que Edu, fullstack de pro, se conoce la plataforma al dedillo y es capaz de encontrar soluciones bien diseñadas respetando todas las buenas prácticas de desarrollo.
 * [Roberto Martinez](https://www.linkedin.com/in/robermf/): Teleco de formación (se lo perdonamos) y data engineer de profesión. Lleva años en el proyecto y se conoce toda la magia negra que hace funcionar, entre otras cosas, al Google BigQuery que alimenta la plataforma. No le preguntes cómo optimizar una query porque te meterá una chapa, ;).
-* [Roberto Pastor](https://www.linkedin.com/in/rpastormoro/): Completa nuestra pareja de data engineers. Desde el 2015 en el proyecto, ha hecho todas las integraciones posibles que nuestros clientes han pedido y le verás trabajando, al igual que a Roberto Martinez, con Google BigQuery y el resto del pipeline de datos. Son los Robers.
+* [Roberto Pastor](https://www.linkedin.com/in/rpastormoro/): Completa nuestra pareja mutante de data engineers. Desde el 2015 en el proyecto, ha hecho todas las integraciones posibles que nuestros clientes han pedido y le verás trabajando, al igual que a Roberto Martinez, con Google BigQuery y el resto del pipeline de datos. Son _los Robers_.
 
 ![Equipo ClickDimensions](https://github.com/getmanfred/offers/blob/master/images/clickdimensions_team.jpg)
 
