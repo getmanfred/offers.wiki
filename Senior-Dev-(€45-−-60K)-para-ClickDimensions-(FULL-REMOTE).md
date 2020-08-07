@@ -58,15 +58,15 @@ _At first, It sounds scary but it becomes normal in time. Their documentation, t
 
 ## Cuándo lo harás
 
-Como ya te hemos comentado, la empresa está formada por unas 230 personas trabajando desde una docena de países, así que, el concepto horario de oficina no es el habitual.
+Como ya te hemos comentado, la empresa está formada por unas 230 personas trabajando desde una docena de países, así que, **el concepto de "horario de oficina" no es el habitual**.
 
-Creen que partiendo de un conjunto mínimo de horas en común con el equipo, el trabajo puede ser flexible y nadie te preguntará por ello si tu trabajo habla por tí.  
+Partiendo de un conjunto mínimo de horas en común con el equipo, el horario puede ser flexible y nadie te preguntará por ello si tu trabajo habla por tí.  
 
-Durante la integración que acaban de terminar experimentaron en sus propias carnes lo difícil que es coordinar equipos en medio mundo. Duele, por lo que progresivamente irán apostando por una comunicación más asíncrona basada en discusiones escritas en vez de en interminables reuniones. 
+Durante la integración que acaban de terminar experimentaron en sus propias carnes lo difícil que es coordinar equipos en medio mundo. DUELE, por lo que irán apostando progresivamente por una comunicación más asíncrona basada más en discusiones escritas que en reuniones. 
 
 ## Dónde lo harás
 
-Tienen una oficina estupenda en el centro de Gijón, a 1min de la playa pero por el COVID-19 están trabajando todos desde sus casas.
+Tienen una oficina estupenda en el centro de Gijón, a un minuto de la playa, pero por el COVID-19, están trabajando todos desde sus casas.
 
 Son **remote friendly**, la oficina es un plus para cuando recuperemos la antigua normalidad, pero si no puedes o quieres **no hay ningún problema que trabajes desde donde quiera que seas feliz**.
 
@@ -78,7 +78,7 @@ Son **remote friendly**, la oficina es un plus para cuando recuperemos la antigu
 
 ## Qué piden
 
-Buscan un/a desarrollador/a de software con fundamentos muy sólidos y experiencia para tomar decisiones y ejecutarlas usando buenas prácticas no el último framework de moda.
+Buscan un/a desarrollador/a de software con fundamentos sólidos y experiencia para tomar decisiones y ejecutarlas usando buenas prácticas no el último framework de moda.
 
 Les encantaría que tuvieras:
 
