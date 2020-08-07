@@ -13,13 +13,13 @@ Te unirás a su equipo de Analytics como Desarrollador/a Senior.
 
 El equipo de analytics pertenecía anteriormente a [Sweetspot](https://www.sweetspot.com/en) hasta que la compañía fue adquirida hace algo más de un año y durante este tiempo ha completado una primera integración de ambas soluciones para que encajen perfectamente.
 
-El reto ahora, contigo dentro, será modernizar la plataforma para dar servicio a potenciales miles de clientes nuevos, actualizar su arquitectura y desarrollar nuevas funcionalidades a partir de los datos recogidos.
+El reto ahora, contigo dentro, será **modernizar la plataforma para dar servicio a potenciales miles de clientes nuevos**, actualizar la arquitectura y desarrollar nuevas funcionalidades a partir de los datos recogidos.
 
 ### En 1 mes...
 
-Dominarás el Quién es Quién de la empresa, ya te habrás acostumbrado a bucear por el código de su plataforma para familiarizarte con él, participarás en la toma de decisiones de arquitectura y tendrás una visión completa de dónde están, lo que quieren hacer y cómo quieren hacerlo.
+Dominarás el Quién es Quién de la empresa, ya te habrás acostumbrado a bucear por el código de la plataforma para familiarizarte con él, participarás en la toma de decisiones de arquitectura y tendrás una visión completa de dónde están, lo que quieren hacer y cómo quieren hacerlo.
 
-En tu proceso de aprendizaje les ayudarás a documentar su arquitectura para no depender tanto de la transmisión oral de conocimiento y tomar decisiones mejor informadas.
+En tu proceso de aprendizaje les ayudarás a documentar su arquitectura para no depender tanto de la _transmisión oral_ de conocimiento y tomar decisiones mejor informadas.
 
 ### En 3 meses...
 
@@ -31,28 +31,28 @@ Te habrás acostumbrado a trabajar 100% en inglés y ya no te extrañará la col
 
 Estarás al 100% integrado en el equipo y en la empresa. Aún habrá algún pequeño detalle que no domines, pero podrás proponer y ejecutar soluciones completas a las necesidades de Producto.
 
-Si el COVID lo permite, habréis hecho alguna actividad juntos fuera del trabajo para conoceros todos un poco mejor y te habrás lanzado a participar en alguna conferencia para contar el proceso de modernización de un stack sin romper nada en el camino.
+Si el COVID lo permite, habréis hecho alguna actividad juntos fuera del trabajo para conoceros todos un poco mejor y te habrás lanzado a participar en alguna conferencia para contar cómo se moderniza un stack sin romper nada en el camino.
 
 ![ClickDimensions](https://media.giphy.com/media/5w4QZx27jDM8U/giphy.gif)
 
 ## Cómo lo harás
 
-Trabajan con la suite de Atlassian, como en Manfred. Es decir, planifican su trabajo con JIRA, documentan en Confluence y gestionan su código con Bitbucket (GIT). Su objetivo a corto plazo es mover sus tests y despliegues de Jenkins a Bitbucket Pipelines para tener un ciclo de desarrollo mejor integrado.
+Trabajan con la suite de Atlassian (como nosotros en Manfred :P), es decir, planifican su trabajo con JIRA, documentan en Confluence y gestionan su código con Bitbucket (GIT). Su objetivo a corto plazo es mover sus tests y despliegues de Jenkins a Bitbucket Pipelines para tener un ciclo de desarrollo mejor integrado.
 
 Durante los últimos meses han estado gestionando la integración de las plataformas con un modelo Kanban, pero para cuando te unas al equipo ya habrán vuelto a adoptar  SCRUM para la organización de trabajo.
 
-_We work in english._
+_They work in english._
 
-_At first, It sounds scary but it becomes normal in time. Our documentation, our calls with our colleagues in Tel Aviv, Kyiv, Atlanta … we need you to speak pretty good english._
+_At first, It sounds scary but it becomes normal in time. Their documentation, the calls with the colleagues in Tel Aviv, Kyiv, Atlanta … they need you to speak pretty good english._
 
 ## Con quién lo harás
 
-* [Alfredo Mezquita](): Es el Site & Product manager para España y Analytics respectivamente. Ingeniero informático de formación, lleva desde siempre en la empresa, se lo conoce todo al dedillo y es fantástico tanto en lo personal como en lo profesional.
-* [Iván Arrizabalaga](): Es el Head of Engineering de Analytics. Experimentado en 1000 batallas, analytics, manager, arquitecto de software freelance, fundador de Zapiens y desde Julio responsable del equipo. Entre nosotros, cuando empieces estará más o menos como tú de empanao pero sabemos que es un fenómeno.
-* [Eduardo F. Casal](): Un veterano de guerra, con gran formación, un fullstack de pro, desde el principio en el proyecto, se lo conoce todo al dedillo y es responsable de que todo siga funcionando después de todo este tiempo. 
-* [David Garcia Lorigados](): Al igual que Edu, fullstack de pro, se conoce la plataforma al dedillo y es capaz de encontrar soluciones bien diseñadas respetando todas las buenas prácticas de desarrollo.
-* [Roberto Martinez](): Teleco de formación (se lo perdonamos) y data engineer de profesión. Lleva años en el proyecto y se conoce toda la magia negra que hace funcionar, entre otras cosas, al Google BigQuery que alimenta la plataforma. No le preguntes cómo optimizar una query porque te meterá una chapa, ;).
-* [Roberto Pastor](): Completa nuestra pareja de data engineers. Desde el 2015 en el proyecto, ha hecho todas las integraciones posibles que nuestros clientes han pedido y le verás trabajando, al igual que a Roberto Martinez, con Google BigQuery y el resto del pipeline de datos. Son los Robers.
+* [Alfredo Mezquita](https://www.linkedin.com/in/alfredomezquita/): Es el Site & Product manager para España y Analytics respectivamente. Ingeniero informático de formación, lleva desde siempre en la empresa, se conoce todo al dedillo y es fantástico tanto en lo personal como en lo profesional.
+* [Iván Arrizabalaga](https://www.linkedin.com/in/ivanarrizabalaga/): Es el Head of Engineering de Analytics. Experimentado en 1000 batallas, analytics, manager, arquitecto de software freelance, fundador de Zapiens y, desde Julio, responsable del equipo. Entre nosotros, cuando empieces estará más o menos como tú de empanao pero sabemos que es un fenómeno.
+* [Eduardo F. Casal](https://www.linkedin.com/in/eduardofcasal/): Un veterano de guerra, con gran formación, un fullstack de pro, desde el principio en el proyecto, se lo conoce todo al dedillo y es responsable de que todo siga funcionando después de todo este tiempo. 
+* [David Garcia Lorigados](https://www.linkedin.com/in/davidgarcialorigados/): Al igual que Edu, fullstack de pro, se conoce la plataforma al dedillo y es capaz de encontrar soluciones bien diseñadas respetando todas las buenas prácticas de desarrollo.
+* [Roberto Martinez](https://www.linkedin.com/in/robermf/): Teleco de formación (se lo perdonamos) y data engineer de profesión. Lleva años en el proyecto y se conoce toda la magia negra que hace funcionar, entre otras cosas, al Google BigQuery que alimenta la plataforma. No le preguntes cómo optimizar una query porque te meterá una chapa, ;).
+* [Roberto Pastor](https://www.linkedin.com/in/rpastormoro/): Completa nuestra pareja de data engineers. Desde el 2015 en el proyecto, ha hecho todas las integraciones posibles que nuestros clientes han pedido y le verás trabajando, al igual que a Roberto Martinez, con Google BigQuery y el resto del pipeline de datos. Son los Robers.
 
 ![Equipo ClickDimensions](https://github.com/getmanfred/offers/blob/master/images/clickdimensions_team.jpg)
 
