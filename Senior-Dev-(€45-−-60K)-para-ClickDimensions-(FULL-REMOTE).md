@@ -5,7 +5,7 @@ ClickDimensions es la principal plataforma de automatización de marketing para 
 
 Acaban de cumplir 10 años, creciendo de forma constante hasta formar un equipo de 230 personas que trabajan desde una docena de ubicaciones diferentes -desde la sede central en Atlanta, hasta oficinas en Fargo, Greenville, Tel Aviv, Cork, La Haya, Sydney y, por supuesto, Gijón- y, también, completamente en remoto (si, son **remote friendly**). Evidentemente, en un entorno así el **inglés** se convertirá en tu idioma por defecto.
 
-Con más de 3.700 clientes en 61 países, a los que ayudan a descubrir quién está interesado en sus productos, cuantificar el nivel de interés y tomar las medidas apropiadas. El ciclo completo de marketing, vaya. Desde la creación de correos electrónicos, encuestas, landing pages o redes sociales hasta la recolección de todos los datos que generan. ClickDimensions ayuda a interpretarlos y tomar decisiones basados en los mismos.
+Con más de 3.700 clientes en 61 países, a los que ayudan a descubrir quién está interesado en sus productos, cuantificar el nivel de interés y tomar las medidas apropiadas. El ciclo completo de marketing, vaya: desde la creación de correos electrónicos, encuestas, landing pages o redes sociales hasta la recolección de todos los datos que generan. ClickDimensions ayuda a interpretarlos y tomar decisiones basados en los mismos.
 
 ## Qué harás
 
