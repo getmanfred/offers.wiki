@@ -94,6 +94,8 @@ Como buena startup, en Capchase tienen horario flexible y podrás trabajar en re
 
 Por último, y esto forma parte de la relación transparente que esperan, **son conscientes de que mientras el equipo crezca y se ponga la base técnica de la compañía, el equipo estará en modo startup**. Es decir, los primeros meses habrá muchas más necesidades que recursos y habrá que fajarse en la trinchera. Una oportunidad muy grande para aprender haciendo y hacer el producto tuyo, pero que requerirá dedicación. 
 
+![Equipo Capchase](https://github.com/getmanfred/offers/blob/master/images/Capchase%20Equipo.png)
+
 ## Dónde lo harás
 
 La empresa vivirá a caballo entre Boston y Madrid aunque el equipo técnico crecerá en España, por eso tendréis oficinas en ambas ciudades. En el caso español será una oficina en la calle Bailén donde, siempre sujetos a las limitaciones del COVID-19, se reunirá el equipo cuando sea necesario. El resto del tiempo **el equipo será considerado remote-first, siempre y cuando no haya más de tres horas de diferencia**, para maximizar el tiempo juntos. 
