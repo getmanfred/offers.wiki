@@ -135,7 +135,7 @@ En Capchase quieren formar un equipo con lo mejor de lo mejor, para ello serás 
 **Una cultura de la que sentirte orgulloso/a**, estos son algunos de sus principios fundacionales:
 
 * _KiSS Mentality → Our philosophy is to keep things simple and elegant. We don't reinvent the wheel, we put it to good use. If a solution to a problem exists, we apply it. There is a time and place for innovation (see below)._
-* _Talent First → Talent attracts talent. We all know that. We're putting together a world class team for a world class product. We prefer to have a few great people than many mediocre ones. We don't care so much about your experience or languages you know as your potential to learn and ambition (e.g. that's how we hired Manu in Geoblink)._
+* _Talent First → Talent attracts talent. We all know that. We're putting together a world class team for a world class product. We prefer to have a few great people than many mediocre ones. We don't care so much about your experience or languages you know as your potential to learn and ambition (e.g. it’s how we have hired our stellar Data Scientist, Manu)._
 * _Innovation First → We want to build great products that add real value. Sometimes this means thinking outside the box and trying new things. Every sprint our employees can take a full day to work on their innovation projects._
 * _World Class Investors, World Class Network → Our investors come from the very best of Silicon Valley, and are some of the most hands on in the industry (it's not [us](https://techcrunch.com/2020/07/14/the-vcs-who-founders-love-the-most/) who says it, it’s TechCrunch). As an early stage worker here, you'll have access to them and their network._
 
