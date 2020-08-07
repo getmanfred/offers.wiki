@@ -28,7 +28,7 @@ Ya habrás definido tu Plan de Acción y los recursos, procesos y tiempos de ent
 
 You will work in English day by day... and now on your way with executing your plan. You will manage platform health and optimizing performance and operations run cost. You will mentor the rest of the DevOps teams to share in the transformation plans. 
 
-![ClickDimensions](https://media.giphy.com/media/5w4QZx27jDM8U/giphy.gif)
+![ClickDimensions](https://media.giphy.com/media/jS27LWasgUIYrXtP83/giphy.gif)
 
 ## Cómo lo harás
 
