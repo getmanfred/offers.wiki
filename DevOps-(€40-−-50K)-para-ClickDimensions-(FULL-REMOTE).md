@@ -1,7 +1,6 @@
 
-Estamos gestionando un proceso de selección para nuestros amigos de [ClickDimensions](https://clickdimensions.com/), que están buscando **un/a DevOps** para reforzar su equipo, pero con una particularidad: ni quieren _cowboys_ ni _ninjas_, sino **jugadores de equipo que se integren con los diferentes grupos de trabajo hasta ser parte de los mismos**.
+Estamos gestionando un proceso de selección para nuestros amigos de [ClickDimensions](https://clickdimensions.com/), la principal plataforma de automatización de marketing para Microsoft Dynamics. La empresa cuenta con oficinas por todo el mundo, pero ahora están buscando **un/a DevOps** para reforzar su equipo en España, con una particularidad: no quieren _cowboys_ ni _ninjas_, sino **jugadores de equipo que se integren con los diferentes grupos de trabajo hasta ser parte de los mismos**.
 
-ClickDimensions es la principal plataforma de automatización de marketing para Microsoft Dynamics. La empresa cuenta con oficinas por todo el mundo, pero ahora están buscando un/a desarrollador/a de software senior para su equipo en España.
 
 Acaban de cumplir 10 años, creciendo de forma constante hasta formar un equipo de 230 personas que trabajan desde una docena de ubicaciones diferentes -desde la sede central en Atlanta, hasta oficinas en Fargo, Greenville, Tel Aviv, Cork, La Haya, Sydney y, por supuesto, Gijón- y, también, completamente en remoto (si, son **remote friendly**). Evidentemente, en un entorno así el **inglés** se convertirá en tu idioma por defecto.
 
