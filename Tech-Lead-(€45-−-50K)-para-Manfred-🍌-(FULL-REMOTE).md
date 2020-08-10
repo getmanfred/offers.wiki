@@ -1,4 +1,4 @@
-> PROCESO PAUSADO. Hemos recibido más de 70 candidaturas para el puesto, por eso hemos decidido pausar el proceso y no aceptar más hasta poder atender adecuadamente a la gente que ya ha aplicado. Puede que así nos arriesguemos a no conocer a alguien superespecial, pero si pretendemos atenderos a todos con la misma profesionalidad y cariño que nos habéis mostrado, para admitir más candidaturas tendríamos que paralizar la empresa ¡Muchas gracias a todos!
+> PROCESO PAUSADO. Hemos recibido más de 70 candidaturas para el puesto, por eso hemos decidido pausar el proceso y no aceptar más hasta poder atender adecuadamente a la gente que ya ha aplicado. Puede que así nos arriesguemos a dejar pasar a alguien superespecial, pero si pretendemos atenderos a todos con la misma profesionalidad y cariño que nos habéis mostrado, para admitir más candidaturas tendríamos que paralizar la empresa ¡Muchas gracias a todos!
 
 En Manfred estamos convencidos de que **todo el mundo merece un trabajo que le guste** y nuestra misión es ayudarles a conseguirlo.
 
