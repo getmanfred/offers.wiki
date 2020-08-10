@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Vital Innova ya tiene a su Wordpress Developer :)
 
+***
 Estamos gestionando en exclusividad para nuestros amigos de [Vital Innova](https://www.vitalinnova.com) un proceso de selección para encontrar la pieza que les falta: un/a medior developer para seguir haciendo crecer su proyecto y el equipazo que han montado.
 
 Vital Innova es una agencia de marketing online original de Valladolid especializada en estrategia digital, desarrollo web y comercio electrónico que se compromete con los resultados y sobre todo, con las personas que conforman la compañía. A día de hoy necesitan reforzar el equipo para poder abordar proyectos más complejos. Su prioridad no es el crecimiento desmedido y sin sentido, sino que ponen el foco en ser sostenibles en el largo plazo.
