@@ -1,10 +1,8 @@
-
-
-## Introducción
-
 Estamos gestionando en exclusiva para nuestros amigos de<span style="text-decoration:underline;"> [Ninety Nine](https://www.ninetynine.com/)</span> un proceso de selección para encontrar a un nuevo integrante del equipo de backend, para diseñar y desarrollar los sistemas que hablan con su abanico de partners y sobre los que fundamenta el producto (más info [en su blog de Medium](https://medium.com/ninetyniners/engineering-a-fintech-from-scratch-from-zero-to-one-93899ad9cac0)).
 
 En Mayo de 2020 lanzaron una app para acercar el funcionamiento de la bolsa a ese 99% de las personas que nunca ha invertido, permitiendo operar a cualquier persona con las comisiones más bajas del mercado, con cualquier importe y de manera sencilla e intuitiva.
+
+Por cierto, ¡también buscan un Tech Lead para liderar los proyectos internos de la compañía! [Backoffice Tech Lead (entre €45 − 55K) en Ninety Nine (Remoto Ok 🏡)](https://github.com/getmanfred/offers/wiki/Backoffice-Tech-Lead-(entre-€45-%E2%88%92-55K)-en-Ninety-Nine-(Remoto-Ok-🏡))
 
 Si os interesa el puesto ([Here you have the english version](https://www.notion.so/ninetynine99/Senior-Backend-Engineer-b6cb5b99736e4a209877dbe2545c064a)), nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
