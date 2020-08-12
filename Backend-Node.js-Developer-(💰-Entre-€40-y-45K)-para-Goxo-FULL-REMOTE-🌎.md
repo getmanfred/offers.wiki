@@ -82,8 +82,7 @@ Les gustaría **que tengas ganas de no dejar nunca de aprender y construir tecno
 Realmente, su único requisito imprescindible es este:
 
 
-
-*   Amplio conocimiento de ECMA JS6, Express y Node.JS 
+*   Amplio conocimiento de ECMA JS6, Express y Node.JS. En torno a un mínimo de 3 años desarrollando en el back podría ser una buena referencia.
 
 Por supuesto, la “lista de la compra” es mucho más amplia. No quieren que seas un experto en todo pero ganarás muchos _goxopuntos_ por cada una de estas habilidades y experiencias que traigas en la mochila:
 
