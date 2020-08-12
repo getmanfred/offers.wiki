@@ -60,6 +60,7 @@ En Ninety Nine tienen una política abierta de horarios flexibles y trabajo en r
 En remoto, desde donde más te apetezca ;)
 
 Están abiertos al trabajo en remoto, aunque les gusta que sus equipos puedan verse de vez en cuando (Cuando todo se normalice).
+Cuando decidas ir por la ofi, la tienen en Plaza Castilla en Madrid.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Vital_remote.gif)
 
