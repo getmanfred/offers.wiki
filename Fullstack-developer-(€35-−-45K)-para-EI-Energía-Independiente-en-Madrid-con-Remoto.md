@@ -52,7 +52,7 @@ Lideras una parte del equipo técnico y tienes contacto fluído con el equipo de
 
 Trabajarás mano a mano con Jorge y el equipo de Autentia en la parte técnica, con Marta, Ana, Nacho, Agustín, Jeremías y Alex en producto y UX, y con el resto de stakeholders, que están muy involucrados en los ciclos de desarrollo.
 
-Te sentirás como Magallanes, serás uno de los primeros aventureros en entrar a formar parte del proyecto y cuando dentro de un tiempo eches la vista atrás, verás lo que has hecho con algo ¡que antes era campo!
+**Te sentirás como Magallanes**, serás uno de los primeros aventureros en entrar a formar parte del proyecto y cuando dentro de un tiempo eches la vista atrás, verás lo que has hecho con algo ¡que antes era campo!
 
 
 ## Con quién lo harás
