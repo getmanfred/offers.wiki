@@ -109,6 +109,8 @@ Tendrás una entrevista técnica, una pequeña prueba técnica que ayude a tener
 
 Porque entendemos que tú también tendrás tu lista de los Reyes Magos :)
 
+**Para nosotros** y aunque ellos no lo destaquen, lo más interesante es entrar en un **proyecto totalmente de nueva creación**, en un **entorno startup** pero con el **músculo financiero de una empresa gigante** y trabajando en algo **con un componente social tan alto como es el medio ambiente** y los hábitos de consumo energético
+
 *   Salario base entre **€45 y 50K**.
 *   **Horario flexible y trabajo por objetivos**. No son amigos del calentar la silla :)
 *   **Presupuesto para formación y eventos…** ¡Cuando podamos ir!
