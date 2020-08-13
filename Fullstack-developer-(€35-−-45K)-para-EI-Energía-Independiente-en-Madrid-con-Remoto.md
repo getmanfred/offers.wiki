@@ -1,7 +1,7 @@
 
 Estamos gestionando en exclusiva para nuestros amigos de [“ei Energía Independiente”](https://www.eienergia.com/es/) un proceso de selección para encontrar un Full stack developer y así hacer crecer un proyecto de nueva creación que pretende revolucionar la forma en que consumimos energía.
 
-Por cierto, también buscan un/a [Software Architect (€45 − 50K)](https://github.com/getmanfred/offers/wiki/Software-Architect-(€45-%E2%88%92-50K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
+Por cierto, también buscan un/a [Software Architect (€45 − 50K)](https://github.com/getmanfred/offers/wiki/Software-Architect-(€45-%E2%88%92-50K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto).
 
 Ei Energía Independiente **es un spin off de Galp**, la petrolera portuguesa, que surge como un **entorno startup independiente** con el músculo de una gran empresa y que pretende **revolucionar desde el punto de vista de la tecnología el aprovechamiento y la gestión de la energía.**
 
@@ -113,7 +113,7 @@ Tendrás una entrevista técnica, una pequeña prueba técnica que ayude a tener
 
 Porque entendemos que tú también tendrás tu lista de los Reyes Magos :)
 
-
+**Para nosotros** y aunque ellos no lo destaquen, lo más interesante es entrar en un **proyecto totalmente de nueva creación**, en un **entorno startup** pero con el **músculo financiero de una empresa gigante** y trabajando en algo **con un componente social tan alto como es el medio ambiente** y los hábitos de consumo energético
 
 *   Salario base entre **€35 y 45K.**
 *   **Horario flexible y trabajo por objetivos.**
