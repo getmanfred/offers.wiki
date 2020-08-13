@@ -1,6 +1,6 @@
 Estamos gestionando en exclusiva para nuestros amigos de “[ei Energía Independiente](https://www.eienergia.com/es/)” un proceso de selección para encontrar un Software Architect y así hacer crecer un proyecto de nueva creación que pretende revolucionar la forma en que consumimos energía.
 
-Por cierto, también buscan un/a [Developer](https://github.com/getmanfred/offers/wiki/Fullstack-developer-(€35-%E2%88%92-45K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
+Por cierto, también buscan un/a [Fullstack developer (€35 − 45K)](https://github.com/getmanfred/offers/wiki/Fullstack-developer-%28€35-%E2%88%92-45K%29-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto/_edit)
 
 Ei Energía Independiente es un **spin off de Galp**, la petrolera portuguesa, que surge como un **entorno startup independiente** con el músculo de una gran empresa y que pretende revolucionar desde el punto de vista de la tecnología el aprovechamiento y la gestión de la energía.
 
