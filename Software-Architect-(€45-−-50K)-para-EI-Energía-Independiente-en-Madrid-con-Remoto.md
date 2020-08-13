@@ -7,8 +7,6 @@ Ei Energía Independiente es un **spin off de Galp**, la petrolera portuguesa, q
 Ei es el proyecto de energías renovables cuya misión es utilizar la tecnología y la digitalización para, de esta manera, **generar las mejores propuestas de autoconsumo.**
 En un primer momento, la idea se ha materializado en un proyecto de autoconsumo mediante paneles fotovoltaicos donde la pieza clave de la fórmula será el software que hay por detrás. Como decimos, éste es sólo el primero de los pasos en la visión del proyecto.
 
-**Esta aventura está participada por Galp**, una de las empresas más relevantes de Portugal (el HQ de ei está en Madrid ;)) 
-
 Si te interesa el puesto, nosotros te acompañaremos durante todo el proceso. No sólo te informaremos sobre las diferentes entrevistas y pruebas técnicas sino que te ayudaremos a afrontarlas con todas las garantías posibles para BRILLAR en ellas.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Galp_here%20we%20go.gif)
