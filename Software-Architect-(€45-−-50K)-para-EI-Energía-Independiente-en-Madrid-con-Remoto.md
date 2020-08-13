@@ -5,6 +5,7 @@ Por cierto, también buscan un/a [Fullstack developer (€35 − 45K)](https://g
 Ei Energía Independiente es un **spin off de Galp**, la petrolera portuguesa, que surge como un **entorno startup independiente** con el músculo de una gran empresa y que pretende revolucionar desde el punto de vista de la tecnología el aprovechamiento y la gestión de la energía.
 
 Ei es el proyecto de energías renovables cuya misión es utilizar la tecnología y la digitalización para, de esta manera, **generar las mejores propuestas de autoconsumo.**
+
 En un primer momento, la idea se ha materializado en un proyecto de autoconsumo mediante paneles fotovoltaicos donde la pieza clave de la fórmula será el software que hay por detrás. Como decimos, éste es sólo el primero de los pasos en la visión del proyecto.
 
 Si te interesa el puesto, nosotros te acompañaremos durante todo el proceso. No sólo te informaremos sobre las diferentes entrevistas y pruebas técnicas sino que te ayudaremos a afrontarlas con todas las garantías posibles para BRILLAR en ellas.
