@@ -16,7 +16,7 @@ Vas a formar parte de un equipo que pretende revolucionar el mercado energético
 
 *   **Hardware propio**. Sí, el modelo de ei es _phygital_… ¡no todo es Software! Es un ecosistema que combina dispositivos físicos diferentes de última generación.
 *   **Stack tecnológico y frameworks punteros**. También somos fans de las metodologías ágiles y trabajamos codo con codo (aunque sea virtualmente) con los equipos de producto, ventas, _delivery_, finanzas, personas… ¡Una gran familia!
-*   Por cierto, algunas personas del equipo hablan inglés y portugués. Si te llevas bien con la lengua de Shakespeare, mejor 💂
+*   Por cierto, algunas personas del equipo hablan inglés y portugués. Si dominas la lengua de Shakespeare, mejor 💂
 *   **Big data**. Explotan toooooda la información de las instalaciones fotovoltaicas, mientras salga el sol :)
 *   **Machine learning, Digital Twins, Pattern Recognition**. Están construyendo un modelo excelente que les ayude a entender mejor a sus clientes presentes y futuros.
 
@@ -48,38 +48,32 @@ Te sentirás como un/a auténtico/a pionero/a por ser uno de los primeros miembr
 *   [Jorge Baez](https://www.linkedin.com/in/jorgebaez/) - **CTO y Manfredita**, que entró en el proyecto de la mano de Manfred (nos lo trajimos desde New York) y, además de tu principal apoyo, puede ser una muy buena referencia de por qué deberías entrar en ei.
 *   [Ignacio Madrid](https://www.linkedin.com/in/ignaciomadrid/) - CEO, con muchos _tiros pegaos_ en el sector energético.
 *   [Alejandro Mena](https://www.linkedin.com/in/alejandro-mena-ortega/) - B2B y Producto, otro veterano que conoce el sector como la palma de su mano y que está dispuesto a cambiarlo por completo.
-*   [Andreas Nicolet](https://www.linkedin.com/in/anicolet/) - B2C, danés con una larguísima trayectoria internacional
+*   [Andreas Nicolet](https://www.linkedin.com/in/anicolet/) - B2C, danés con una larguísima trayectoria internacional.
 *   y muchos más compañeros como Ana, Marta, Nacho (Producto) o Javi, Jesús y Miguel Ángel (Tecnología)
 
 Además, actualmente trabajan con un equipo externo de [Autentia](www.autentia.com) que les está ayudando a coger velocidad, así que junto con Jorge serás uno de los puntales del equipo que están montando in-house.
 
 ## Cuándo lo harás
 
-**No son muy amigos de calentar la silla**, con la situación actual, están buscando el mejor modelo para poder hacer equipo y conciliar el trabajo con la vida personal y familiar.
-
-Se trata de un **trabajo por objetivos** en el que tú serás quien distribuya el tiempo como mejor consideres.
-
+En ei **no son muy amigos de calentar la silla** y, en la situación actual, consideran que el mejor modelo para "hacer equipo" y, al mismo tiempo, conciliar el trabajo con la vida personal y familiar es trabajar por objetivos y que diseñes tu horario como mejor consideres.
 
 ## Dónde lo harás
 
-Por el momento y durante la situación excepcional, trabajarás desde casa como el resto del equipo. Después la idea es que el equipo se vea frecuentemente.
+Por el momento y durante esta situación excepcional, trabajarás desde casa como el resto del equipo. Después la idea es que el equipo se vea frecuentemente.
 
-Ahora mismo la oficina está en la sede de Galp, en Alcobendas, pero **la idea en el corto plazo es mover la oficina al centro**.
-
-En el momento que todo vuelva a la normalidad podrás seguir disfrutando del teletrabajo cuando lo necesites. No será en un modelo remoto 100%, ya que les gusta verse y poner ideas en común.
+En el momento que todo vuelva a la normalidad, **podrás seguir disfrutando del teletrabajo cuando lo necesites**. Eso sí, no será en un modelo remoto 100%, ya que les gusta verse y poner ideas en común. Ahora mismo su oficina está en la sede de Galp, en Alcobendas, pero la idea es moverse al centro de la ciudad a corto plazo.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Vital_remote.gif)
 
 ## Qué piden
 
-Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿Cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
+Por pedir que no quede. Ei ha hecho **su lista de los Reyes Magos**, pero ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho? ;)
 
-Lo imprescindible es que seas una persona autónoma y resolutiva, con **unos 3 años de experiencia** construyendo software en la parte del back, **experiencia liderando** algún proyecto desde el punto de vista técnico y **un par de años en la parte de diseño e infraestructura** sería una buena referencia. ¡Ah! y que seas capaz de **comunicarte fluidamente en inglés.**
+Lo imprescindible es que seas una persona autónoma y resolutiva, con al menos **unos 3 años de experiencia** construyendo software en la parte del back, **experiencia liderando** algún proyecto desde el punto de vista técnico y **un par de años en la parte de diseño e infraestructura**. ¡Ah! y que seas capaz de **comunicarte fluidamente en inglés.** 
 
-Conocimientos deseados ¡pero no se puede saber de todo!:
+Conocimientos _deseados_... pero asumiendo que **nadie puede saber de todo**:
 
-
-*   Has trabajado con **ALGUNO** de estos lenguajes de programación: **Java, Kotlin, JavaScript, Typescript, Python**.
+*   Has trabajado con ALGUNO de estos lenguajes de programación: **Java, Kotlin, JavaScript, Typescript, Python**.
 *   Frameworks y tecnologías backend: **Spring, Micronaut.**
 *   Frameworks y tecnologías frontend: **HTML/CSS, Angular, Apps híbridas, Android, iOS.**
 *   Middleware & Base de datos: **SQL, NoSQL**, eventos, cachés distribuida.
@@ -88,24 +82,23 @@ Conocimientos deseados ¡pero no se puede saber de todo!:
 
 **Proceso**
 
-Tendrás una entrevista técnica, una pequeña prueba técnica que ayude a tener una conversación con un poco más de detalle de tu manera de trabajar y, finalmente, a gente de los equipos de negocio en una sesión un poco más larga (2h) para cerrar el proceso.
-
+Tendrás una primera entrevista técnica, después una pequeña prueba técnica que sirva para arrancar una conversación que les permita conocer un poco mejor tu manera de pensar y de trabajar; y, finalmente, una sesión un poco más larga (unas 2h) con de los equipos de negocio. Ya ves que no es ninguna marcianada 👽
 
 ## Qué ofrecen
 
 Porque entendemos que tú también tendrás tu lista de los Reyes Magos :)
 
-**Para nosotros** y aunque ellos no lo destaquen, lo más interesante es entrar en un **proyecto totalmente de nueva creación**, en un **entorno startup** pero con el **músculo financiero de una empresa gigante** y trabajando en algo **con un componente social tan alto como es el medio ambiente** y los hábitos de consumo energético
+Para nosotros -y aunque ellos no lo destaquen- lo más interesante es entrar en un **proyecto totalmente nuevo**, con un **entorno startapil** pero con el **músculo financiero de una empresa gigante** y trabajando en algo con **un componente social tan alto como es el medio ambiente** y los hábitos de consumo energético
 
 *   Salario base entre **€45 y 50K**.
-*   **Horario flexible y trabajo por objetivos**. No son amigos del calentar la silla :)
-*   **Presupuesto para formación y eventos…** ¡Cuando podamos ir!
-*   Equipo tope de gama para que puedas trabajar agusto.
-*   **Otros Perks**: Aún están definiendo esta parte. Lo que tienen claro es que tendrás una bolsa económica para dedicar a beneficios sociales.
+*   **Horario flexible y trabajo por objetivos**.
+*   **Presupuesto para formación y eventos** (De momento, en el horizonte tenemos la [Tarugoconf](https://www.tarugoconf.com/), pero seguro que pronto volverán el resto de conferencias técnicas)
+*   Equipo "tope de gama" para que puedas trabajar agusto.
+*   Otros Perks: Aún están definiendo esta parte. Lo que tienen claro es que tendrás una bolsa económica para dedicar a beneficios sociales.
 *   **Teletrabajo** cuando lo necesites.
 *   Días de vacaciones: 24 + 2 de formación.
 
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Arquitecto en ei ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, **indica en tu "Dream Job" que aplicas para el puesto de Arquitecto en ei  Energía Independiente** ¡Graciñas!
