@@ -39,27 +39,21 @@ Trabajaras en el diseño de nuevos productos y necesidades velando por la seguri
 
 ## Cómo lo harás
 
-Trabajarás mano a mano con Jorge y el equipo de Autentia en la parte técnica, con Marta, Ana, Nacho, Agustín, Jeremías y Alex en producto y UX, y con el resto de stakeholders, que están muy involucrados en los ciclos de desarrollo.
+Trabajarás mano a mano con Jorge y el equipo de Autentia en la parte técnica; con Marta, Ana, Nacho, Agustín, Jeremías y Alex en Producto y UX, y colaborarás con el resto de la compañía que está muy involucrada en los ciclos de desarrollo.
 
-**Te sentirás como Magallanes**, serás uno de los primeros aventureros en entrar a formar parte del proyecto y cuando dentro de un tiempo eches la vista atrás, verás lo que has hecho con algo ¡que antes era campo!
-
+Te sentirás como un/a auténtico/a pionero/a por ser uno de los primeros miembros del equipo y, cuando eches la vista atrás, podrás comprobar todo lo que has construido donde antes "sólo había campo".
 
 ## Con quién lo harás
 
-Con un equipazo de gente, tanto interno como externo:
+*   [Jorge Baez](https://www.linkedin.com/in/jorgebaez/) - **CTO y Manfredita**, que entró en el proyecto de la mano de Manfred (nos lo trajimos desde New York) y, además de tu principal apoyo, puede ser una muy buena referencia de por qué deberías entrar en ei.
+*   [Ignacio Madrid](https://www.linkedin.com/in/ignaciomadrid/) - CEO, con muchos _tiros pegaos_ en el sector energético.
+*   [Alejandro Mena](https://www.linkedin.com/in/alejandro-mena-ortega/) - B2B y Producto, otro veterano que conoce el sector como la palma de su mano y que está dispuesto a cambiarlo por completo.
+*   [Andreas Nicolet](https://www.linkedin.com/in/anicolet/) - B2C, danés con una larguísima trayectoria internacional
+*   y muchos más compañeros como Ana, Marta, Nacho (Producto) o Javi, Jesús y Miguel Ángel (Tecnología)
 
-*   [Jorge Baez](https://www.linkedin.com/in/jorgebaez/) - **CTO y Manfredita**, entró en el proyecto de la mano de Manfred (nos lo trajimos desde _New York_), además de tu principal apoyo puede ser una muy buena referencia de por qué deberías entrar en ei.
-*   [Ignacio Madrid](https://www.linkedin.com/in/ignaciomadrid/) - CEO
-*   [Alejandro Mena](https://www.linkedin.com/in/alejandro-mena-ortega/) - B2B y Producto
-*   [Andreas Nicolet](https://www.linkedin.com/in/anicolet/) - B2C
-*   Ana, Marta, Nacho - Producto
-*   Javi, Jesús, Miguel Ángel - Tecnología
-*   Aprox. 15 developers - Tecnología
-
-Actualmente, trabajan con un equipo externo de Autentia ([www.autentia.com](www.autentia.com)), que son muy cracks , así que serás una de las personas clave del equipo in-house, junto al CTO.
+Además, actualmente trabajan con un equipo externo de [Autentia](www.autentia.com) que les está ayudando a coger velocidad, así que junto con Jorge serás uno de los puntales del equipo que están montando in-house.
 
 ## Cuándo lo harás
-
 
 **No son muy amigos de calentar la silla**, con la situación actual, están buscando el mejor modelo para poder hacer equipo y conciliar el trabajo con la vida personal y familiar.
 
