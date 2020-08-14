@@ -1,33 +1,24 @@
-Estamos gestionando en exclusiva para nuestros amigos de “[ei Energía Independiente](https://www.eienergia.com/es/)” un proceso de selección para encontrar un Software Architect y así hacer crecer un proyecto de nueva creación que pretende revolucionar la forma en que consumimos energía.
+Estamos gestionando en exclusiva para nuestros amigos de [ei](https://www.eienergia.com/es/) un proceso de selección para encontrar un/a Full-Stack developer que les ayude a construir un proyecto que pretende **revolucionar la forma en que consumimos energía**.
 
-Por cierto, también buscan un/a [Fullstack developer (€35 − 45K)](https://github.com/getmanfred/offers/wiki/Fullstack-developer-%28€35-%E2%88%92-45K%29-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto/_edit)
+Ei (Energía Independiente) es **un _spin-off_ de Galp** -la gran petrolera portuguesa- de la que surge como una **startup independiente** con la misión de utilizar la tecnología y la digitalización para generar las mejores propuestas de autoconsumo energético, pero con el músculo de una gran empresa detrás. En una primer fase, acometerán un proyecto de autoconsumo mediante paneles fotovoltaicos donde el software será una pieza clave, pero este es sólo un primer paso.
 
-Ei Energía Independiente es un **spin off de Galp**, la petrolera portuguesa, que surge como un **entorno startup independiente** con el músculo de una gran empresa y que pretende revolucionar desde el punto de vista de la tecnología el aprovechamiento y la gestión de la energía.
-
-Ei es el proyecto de energías renovables cuya misión es utilizar la tecnología y la digitalización para, de esta manera, **generar las mejores propuestas de autoconsumo.**
-
-En un primer momento, la idea se ha materializado en un proyecto de autoconsumo mediante paneles fotovoltaicos donde la pieza clave de la fórmula será el software que hay por detrás. Como decimos, éste es sólo el primero de los pasos en la visión del proyecto.
-
-Si te interesa el puesto, nosotros te acompañaremos durante todo el proceso. No sólo te informaremos sobre las diferentes entrevistas y pruebas técnicas sino que te ayudaremos a afrontarlas con todas las garantías posibles para BRILLAR en ellas.
+Por cierto, también buscan un/a [Fullstack developer (€35 − 45K)](https://github.com/getmanfred/offers/wiki/Fullstack-developer-%28€35-%E2%88%92-45K%29-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto/_edit). Si te interesa alguno de los dos puestos, nosotros te acompañaremos durante todo el proceso. Te informaremos sobre las diferentes entrevistas y pruebas técnicas e intentaremos que las afrontes con todas las garantías posibles.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Galp_here%20we%20go.gif)
 
 ## Qué harás
 
-Trabajarás en un proyecto de nueva creación, innovador en el que **la tecnología es el centro de la estrategia**, que impulsa las energías renovables y descentralizadas.
+Trabajarás en un proyecto innovador en el que la tecnología es el centro de la estrategia para impulsar las energías renovables y descentralizadas. Contarás con libertad, los medios necesarios para hacer tu trabajo y -sobre todo- un equipo joven, con talento y buen rollo.
 
-En un equipo joven con mucho talento y muy buen rollo, con profesionales que vienen de grandes empresas y con diferentes grados de libertad y todos los medios necesarios para que no eches en falta nada a la hora de trabajar.
-
-Tus tareas principales serán ayudar y asegurar que los desarrollos que se realicen sean con la mejor arquitectura, componentes, herramientas, seguridad, calidad y enfoque posible. **Ayudarás con una visión técnica durante la definición y diseño de nuevos productos** buscando sinergias y reutilización de servicios proponiendo activamente nuevas soluciones y componentes.
+Tus tareas principales serán ayudar y asegurar que los diferentes desarrollos cuenten con la arquitectura, componentes y herramientas más óptimas en cada caso. **Aportarás visión técnica durante la definición y diseño de nuevos productos**, buscando la reutilización de servicios o proponiendo activamente nuevas soluciones y componentes.
 
 Vas a formar parte de un equipo que pretende revolucionar el mercado energético:
 
-*   **Tecnología propia**. Sí, el modelo de ei es phygital… No todo es Software! Es un ecosistema que combina dispositivos físicos diferentes de última generación.
-*   **Stack tecnológico y frameworks punteros**. También somos fans de las metodologías ágiles y trabajan codo con codo (a veces virtualmente) con los equipos de producto, ventas, delivery, finanzas, personas… ¡Una gran familia!
-*   Por cierto, algunas personas del equipo hablan inglés y portugués. Si te llevas bien con la lengua de Shakespeare, mejor.
-*   **Big data**. Toooooda la información de las instalaciones fotovoltaicas, mientras salga el sol, las tienen almacenadas y las explotan con su equipo :)
+*   **Hardware propio**. Sí, el modelo de ei es _phygital_… ¡no todo es Software! Es un ecosistema que combina dispositivos físicos diferentes de última generación.
+*   **Stack tecnológico y frameworks punteros**. También somos fans de las metodologías ágiles y trabajamos codo con codo (aunque sea virtualmente) con los equipos de producto, ventas, _delivery_, finanzas, personas… ¡Una gran familia!
+*   Por cierto, algunas personas del equipo hablan inglés y portugués. Si te llevas bien con la lengua de Shakespeare, mejor 💂
+*   **Big data**. Explotan toooooda la información de las instalaciones fotovoltaicas, mientras salga el sol :)
 *   **Machine learning, Digital Twins, Pattern Recognition**. Están construyendo un modelo excelente que les ayude a entender mejor a sus clientes presentes y futuros.
-
 
 ### En 1 mes...
 
@@ -37,12 +28,12 @@ Conocerás a todas las personas de la empresa, lo que hace cada área, los retos
 
 ### En 3 meses...
 
-Ya tienes suficiente contexto como para ayudar a negocio a definir nuevas historias mirando al futuro y podrás, mientras, ayudar en el día a día a los desarrolladores en la codificación de los componentes más complejos o clave. Tendrás control sobre la infraestructura Cloud con herramientas IaC. 
+Ya tienes suficiente contexto como para ayudar a negocio a definir nuevas historias de usuario y, mientras, ayudarás a los desarrolladores en la codificación de los componentes más complejos. Tendrás control sobre la infraestructura Cloud con herramientas IaC. 
 
 
 ### En 6 meses...
 
-Trabajaras en el diseño de nuevos productos y necesidades velando por la seguridad y calidad. Propondrás soluciones y componentes de manera proactiva ayudando con una visión técnica en la búsqueda de sinergias entre productos y áreas de negocio. Participarás en la evolución del marco arquitectónico y tecnológico de la compañía. Aquí es cuando EI empezará a comerse el mercado y tú vas a ser partícipe de ello. Con la mirada puesta, no solo en lo conseguido, sino también en todo lo que está por venir te acabas de dar cuenta de que este viaje no ha hecho más que empezar.
+Trabajaras en el diseño de nuevos productos y necesidades velando por la seguridad y calidad de los mismos. Propondrás soluciones y componentes de manera proactiva aportando una visión técnica en la búsqueda de sinergias entre productos y áreas de negocio. Participarás en la evolución del marco arquitectónico y tecnológico de la compañía. Aquí es cuando EI empezará a comerse el mercado y tú vas a ser partícipe de ello. Con la mirada puesta, no solo en lo conseguido, sino también en todo lo que está por venir te acabas de dar cuenta de que este viaje no ha hecho más que empezar.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Galp_Energy.gif)
 
