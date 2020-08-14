@@ -8,36 +8,30 @@ Por cierto, también buscan un/a [Software Architect (€45 − 50K)](https://gi
 
 ## Qué harás
 
-Trabajarás en un **proyecto de nueva creación**, innovador en el que **la tecnología es el centro de la estrategia** que impulsa las energías renovables y descentralizadas.
-
-En un equipo joven con mucho talento y muy buen rollo, con profesionales que vienen de grandes empresas y con diferentes grados de libertad y todos los medios necesarios para que no eches en falta nada a la hora de trabajar.
+Trabajarás en un proyecto innovador en el que la tecnología es el centro de la estrategia para impulsar las energías renovables y descentralizadas. Contarás con libertad, los medios necesarios para hacer tu trabajo y -sobre todo- un equipo joven, con talento y buen rollo.
 
 Tus tareas principales se centrarán en el backend de la aplicación, **trabajando sobre todo con Kotlin / Micronaut (si sabes Java / Spring te subirás al tren sin problemas)** pero estarán encantados de que no le temas al front y puedas estar cerca de ello (¿te gusta Angular?).
 
 Vas a formar parte de un equipo que pretende revolucionar el mercado energético:
 
-
-*   **Tecnología propia.** Sí, el modelo de ei es phygital… No todo es Software! Es un ecosistema que combina dispositivos físicos diferentes de última generación.
-*   **Stack tecnológico y frameworks punteros.** También son fans de las metodologías ágiles y trabajan codo con codo (a veces virtualmente) con los equipos de producto, ventas, delivery, finanzas, personas… ¡Una gran familia!
-*   Por cierto, algunas personas del equipo hablan inglés y portugués. Si te llevas bien con la lengua de Shakespeare, mejor.
-*   **Big data.** Toooooda la información de las instalaciones fotovoltáicas, mientras salga el sol, las tenemos almacenadas y las explotamos con nuestro equipo :)
-*   **Machine learning, Digital Twins, Pattern Recognition.** Creemos que construir un modelo excelente nos ayuda a entender mejor a nuestros clientes y futuros clientes.
-
+*   **Hardware propio**. Sí, el modelo de ei es _phygital_… ¡no todo es Software! Es un ecosistema que combina dispositivos físicos diferentes de última generación.
+*   **Stack tecnológico y frameworks punteros**. También somos fans de las metodologías ágiles y trabajamos codo con codo (aunque sea virtualmente) con los equipos de producto, ventas, _delivery_, finanzas, personas… ¡Una gran familia!
+*   Por cierto, algunas personas del equipo hablan inglés y portugués. Si te llevas bien con la lengua de Shakespeare, mejor 💂
+*   **Big data**. Explotan toooooda la información de las instalaciones fotovoltaicas, mientras salga el sol :)
+*   **Machine learning, Digital Twins, Pattern Recognition**. Están construyendo un modelo excelente que les ayude a entender mejor a sus clientes presentes y futuros.
 
 ### En 1 mes...
 
 Te van a recibir con los brazos abiertos :)
 Conocerás a todas las personas de la empresa, lo que hace cada área, los retos técnicos y de negocio y tendrás una primera idea de cómo funciona el stack tecnológico y los equipos de desarrollo. Has superado con éxito el proceso de onboarding y te han enseñado todo lo que tenías que saber para ser totalmente operativo.
 
-
 ### En 3 meses...
 
-Ya estás funcionando, conoces el proyecto y estás adaptado al equipo. Si venías de trabajar con Kotlin esto habrá sido más ligero, si no, llevas tres meses absorbiendo como una esponja. Ya estarás participando activamente y colaborando con los equipos para hacer tus primeras contribuciones a los productos que tenemos en producción.
-
+Ya estás a pleno rendimiento, conoces el proyecto y te estás adaptado al equipo. Si venías de trabajar con Kotlin este proceso habrá sido más sencillo, si no, llevarás tres meses absorbiendo conocimiento como una esponja. Ya estarás participando activamente y colaborando con los equipos para hacer tus primeras contribuciones a los productos que tenemos en producción.
 
 ### En 6 meses...
 
-Lideras una parte del equipo técnico y tienes contacto fluído con el equipo de producto Aquí es cuando ei empezará a comerse el mercado y tú vas a ser partícipe de ello. Con la mirada puesta no solo en lo conseguido sino también en todo lo que está por venir te acabas de dar cuenta de que este viaje no ha hecho más que empezar.
+Liderarás una parte del equipo técnico y tendrás contacto constante con el equipo de producto Aquí es cuando ei empezará a comerse el mercado y tú vas a ser partícipe de ello. Con la mirada puesta no solo en lo conseguido sino también en todo lo que está por venir te acabas de dar cuenta de que este viaje no ha hecho más que empezar.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Galp_Energy.gif)
 
