@@ -69,7 +69,8 @@ Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿Cuá
 
 
 *   **En torno a 5 años de experiencia en desarrollo de software**, idealmente construyendo aplicaciones de cero, tanto monolitos como microservicios.
-*   No necesitan experiencia en un lenguaje o framework concreto sino experiencia y **buenas prácticas en programación backend**. En Ninety Nine entienden la tecnología como una herramienta, no como un fin en sí mismo. Las buenas prácticas, los principios **SOLID, TDD y el código limpio en general** no son solo siglas para ti.
+*   No necesitan experiencia en un lenguaje o framework concreto sino experiencia y **buenas prácticas en programación backend**. En Ninety Nine entienden la tecnología como una herramienta, no como un fin en sí mismo. Las buenas prácticas, los principios **SOLID, TDD y el código limpio en general** no son solo siglas para ti. 
+*   Sería genial que tuvieses experiencia en las tecnologías que conforman su stack: Kotlin/JVM, Mongo, Postgres y algo de Node.js.
 *   Experiencia con **AWS o GCP** y alguno de sus servicios de administración (SQS, Lambdas/Functions o RDS).
 *   Kudos extra si has trabajado antes en una _fintech_ o similar.
 *   Eres curioso, independiente y te gusta resolver problemas técnicos
