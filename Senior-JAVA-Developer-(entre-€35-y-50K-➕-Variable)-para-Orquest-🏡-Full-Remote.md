@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. ORQUEST ya tiene su Backend Developer :)
+
+***
+
 Estamos buscando para nuestros amigos de [ORQUEST](orquest.com) un nuevo compañero de aventuras, un/a **Senior Backend Developer acostumbrado/a al trabajo en equipos de producto y que sea cuidadoso/a con la calidad del código**. Alguien que aporte experiencia y pueda ayudar a crecer a un equipo de desarrollo con una muy buena base técnica. 
 
 **ORQUEST nació como una spin-off especializada en la industria del retail de Decide Soluciones, una empresa con más de 12 años de experiencia en la consultoría de analítica avanzada e inteligencia artificial.** Con cerca de cinco años a sus espaldas, dos como entidad independiente, ya cuentan con clientes del tamaño de Inditex, Douglas o McDonalds y buscan seguir mejorando y expandiendo su producto. 
