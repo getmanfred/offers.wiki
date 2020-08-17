@@ -4,7 +4,7 @@ Ei (Energía Independiente) es **un _spin-off_ de Galp** -la gran petrolera port
 
 Por cierto, también buscan un/a [Fullstack developer (€35 − 45K)](https://github.com/getmanfred/offers/wiki/Fullstack-developer-%28€35-%E2%88%92-45K%29-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto/_edit). Si te interesa alguno de los dos puestos, nosotros te acompañaremos durante todo el proceso. Te informaremos sobre las diferentes entrevistas y pruebas técnicas e intentaremos que las afrontes con todas las garantías posibles.
 
-![](https://github.com/getmanfred/offers/blob/master/images/Galp_here%20we%20go.gif)
+![](https://github.com/getmanfred/offers/blob/master/EI_.gif)
 
 ## Qué harás
 
@@ -63,7 +63,7 @@ Por el momento y durante esta situación excepcional, trabajarás desde casa com
 
 En el momento que todo vuelva a la normalidad, **podrás seguir disfrutando del teletrabajo cuando lo necesites**. Eso sí, no será en un modelo remoto 100%, ya que les gusta verse y poner ideas en común. Ahora mismo su oficina está en la sede de Galp, en Alcobendas, pero la idea es moverse al centro de la ciudad a corto plazo.
 
-![](https://github.com/getmanfred/offers/blob/master/images/Vital_remote.gif)
+![](https://github.com/getmanfred/offers/blob/master/EI_Galp_.gif)
 
 ## Qué piden
 
