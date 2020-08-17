@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Payvision ya tiene a su nuevo Developer :)
 
+***
 Estamos gestionando una vacante para buscar un **desarrollador _Node-lover_** para [Payvision](https://www.payvision.com/). No tenemos exclusividad así que, si así lo preferís, podéis puentearnos y aplicar directamente en su página web, pero **si nos permitís acompañaros durante todo el proceso de selección intentaremos que todo sea más cómodo y sencillo**, sin que eso suponga ningún coste para vosotros, por supuesto. Nuestros servicios los paga Payvision.
 
 Los conocemos mucho y si pudiéramos, nos iríamos también a trabajar allí, ¡Son una maravilla de equipo! Os van a encantar ❤️
