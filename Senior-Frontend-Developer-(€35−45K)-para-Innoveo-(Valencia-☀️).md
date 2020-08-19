@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Innoveo ya tiene a su nuevo Developer :)
 
+***
 Estamos gestionando en exclusiva para nuestros amigos de [Innoveo](https://www.innoveo.com/) un proceso de selección para encontrar LA PIEZA DE LEGO 🧩 que les falta: **un/a Senior Frontend Developer**.
 
 Innoveo nace en 2007 en Suiza y desde entonces **no ha parado de crecer hasta hoy**. Con presencia en varios países, tienen el equipo de desarrollo distribuido entre Zurich, Budapest y Valencia. Un ambiente internacional inmejorable para crear un producto que ayude a las empresas a tener una **plataforma personalizada sin tener que escribir una sola línea de código** 😍
