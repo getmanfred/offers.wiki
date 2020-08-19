@@ -11,8 +11,6 @@
 * [Tech Lead (entre €50 y 65K ➕ Stock Options) para Capchase en Madrid 🏡 Remote 100%](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC50-y-65K-%E2%9E%95--Stock-Options)-para-Capchase-en-Madrid-%F0%9F%8F%A1-Remote-100%25)
 * [Junior NodeJS Developer (€24−28K) para PAYMATICO (Bilbao 🥩)](https://github.com/getmanfred/offers/wiki/Junior-NodeJS-Developer-(%E2%82%AC24%E2%88%9228K)-para-PAYMATICO-(Bilbao-%F0%9F%A5%A9))
 * [Backend Developer (hasta 40K) para WideEyes (Barcelona−Remoto 80%)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40K)-para-WideEyes-(Barcelona%E2%88%92Remoto-80%25))
-* [Senior JAVA Developer (entre €35 y 50K ➕ Variable) para Orquest 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-JAVA-Developer-(entre-%E2%82%AC35-y-50K-%E2%9E%95-Variable)-para-Orquest-%F0%9F%8F%A1-Full-Remote)
-* [Medior PHP Developer (entre €28 y 35K) para Tot em en Madrid 🏡 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Medior-PHP-Developer-(entre-%E2%82%AC28-y-35K)-para-Tot-em-en-Madrid-%F0%9F%8F%A1-(FULL-REMOTE))
 * [.NET Developer (hasta 50K) para Payvision (Madrid-Remoto 40%)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25))
 * [PHP Developer (€27-35K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27%E2%88%9235K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
 * [Senior Backend Engineer (€70K − 90K ➕ $80K stock) en Zscaler en Valencia 🌊](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-%E2%88%92-(%E2%82%AC70K-%E2%88%92-90K-%E2%9E%95-$80K-stock)-en-Zscaler-en-Valencia-%F0%9F%8C%8A)
@@ -110,6 +108,8 @@
 
 ## Backend
 
+* FINALIZADO [Senior JAVA Developer (entre €35 y 50K ➕ Variable) para Orquest 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-JAVA-Developer-(entre-%E2%82%AC35-y-50K-%E2%9E%95-Variable)-para-Orquest-%F0%9F%8F%A1-Full-Remote)
+* FINALIZADO [Medior PHP Developer (entre €28 y 35K) para Tot em en Madrid 🏡 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Medior-PHP-Developer-(entre-%E2%82%AC28-y-35K)-para-Tot-em-en-Madrid-%F0%9F%8F%A1-(FULL-REMOTE))
 * FINALIZADO [Node Developer (Hasta 50K) para Payvision (Madrid−Remoto 40%)](https://github.com/getmanfred/offers/wiki/Node-Developer-(Hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25))
 * FINALIZADO [Senior Tech Lead (🍌🍌🍌🍌🍌) para Zara.com (A Coruña)](https://github.com/getmanfred/offers/wiki/Senior-Tech-Lead-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C)-para-Zara.com-(A-Coru%C3%B1a))
 * FINALIZADO [Backend Developer (entre €35 y 45K) para Alea Soluciones en Madrid / Remote Friendly)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(entre-%E2%82%AC35-y-45K-%E2%9E%95-Perks)-para-Alea-Soluciones-en-Madrid-%F0%9F%8F%A1-Remote-Friendly)
