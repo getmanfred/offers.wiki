@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. PAYMATICO ya tiene a su Developer :)
+
+***
+
 Nuestros amigos de [PAYMATICO](https://www.paymatico.com/) están esprintando y buscan hacer crecer el equipo con un/a corredor/a de fondo: Un/a **NodeJS developer que adore JavaScript** y todas sus posibilidades :)
 
 PAYMATICO es un proveedor de **servicios de pago de la nueva generación #fintech**. Su misión es centralizar y automatizar todas las operaciones de pago de una empresa para hacerles la vida más fácil.
