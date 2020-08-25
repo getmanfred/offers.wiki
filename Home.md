@@ -74,7 +74,6 @@
 
 * [Cloud Solution Architect (€80 − 100 K ➕ stock) en Zscaler (Valencia 🌊)](https://github.com/getmanfred/offers/wiki/Cloud-Solution-Architect-(%E2%82%AC80%E2%88%92100K-%E2%9E%95--stock)-en-Zscaler-(Valencia-%F0%9F%8C%8A))
 * [Head of DevOps (€70 − 90 K ➕ stock) en Zscaler (Valencia 🌊)](https://github.com/getmanfred/offers/wiki/Head-of-DevOps-(%E2%82%AC70%E2%88%9290K-%E2%9E%95--stock)-en-Zscaler-(Valencia-%F0%9F%8C%8A))
-* [☁️ Cloud Administrator ☁️ (€30K fijo ➕ 6K variable) para Sales Layer en Valencia ](https://github.com/getmanfred/offers/wiki/%E2%98%81%EF%B8%8F-Cloud-Administrator-%E2%98%81%EF%B8%8F-(%E2%82%AC30K-fijo-%E2%9E%95-6K-variable)-para-Sales-Layer-en-Valencia)
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
 * [Junior Sysadmin Linux (entre €25 y 30K) en STR Sistemas (Madrid con Remoto)](https://github.com/getmanfred/offers/wiki/Junior-Sysadmin-Linux-(entre-€25-y-30K)-en-STR-Sistemas-(Madrid-con-Remoto))
 
@@ -264,6 +263,7 @@
 * FINALIZADO [Senior DevOps ➖ SysAdmin (entre €45 y 55K + Equity) para Clarity.ai en Madrid / Remote-Friendly](https://github.com/getmanfred/offers/wiki/Senior-DevOps-%E2%9E%96-SysAdmin-(entre-%E2%82%AC45-y-50K-%E2%9E%95-Equity)-para-Clarity.ai-en-Madrid-%F0%9F%8F%A1-Remote-friendly)
 * FINALIZADO [Lead of Infrastructure (entre €55 y 75K) para Ninety Nine (Madrid)](https://github.com/getmanfred/offers/wiki/Lead-of-Infrastructure-(entre-€55-%E2%88%92-75K)-en-Ninety-Nine-(Madrid))
 * FINALIZADO [Senior DevOps para Oneclick (💰€40 ➖ 50K) en REMOTO 100% 🌎](https://github.com/getmanfred/offers/wiki/Senior-DevOps-para-Oneclick-(💰€40-➖-50K)-en-REMOTO-100%25-🌎)
+* FINALIZADO [☁️ Cloud Administrator ☁️ (€30K fijo ➕ 6K variable) para Sales Layer en Valencia ](https://github.com/getmanfred/offers/wiki/%E2%98%81%EF%B8%8F-Cloud-Administrator-%E2%98%81%EF%B8%8F-(%E2%82%AC30K-fijo-%E2%9E%95-6K-variable)-para-Sales-Layer-en-Valencia)
 
 ## Scrum Master
 
