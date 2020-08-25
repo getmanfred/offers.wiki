@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO. Sales Layer ya tiene su nuevo Cloud Admin :)
+
+***
 Estamos gestionando en exclusiva para nuestros amigos de [Sales Layer](https://saleslayer.com) un proceso de selección para encontrar al próximo miembro del equipazo que están montando en Valencia: **un SysAdmin con experiencia en Cloud** ☁️ para seguir haciendo crecer un producto, un [PIM (Product Information Manager)](https://saleslayer.com/es/pim?utm_term=&utm_campaign=ES+-+ES+-+DSA&utm_source=adwords&utm_medium=ppc&hsa_tgt=dsa-490446912868&hsa_grp=105869398744&hsa_src=g&hsa_net=adwords&hsa_mt=b&hsa_ver=3&hsa_ad=425316169429&hsa_acc=3334332787&hsa_kw=&hsa_cam=9611771480&gclid=EAIaIQobChMIke3gl7D36AIVF7TVCh2uTQlFEAAYASAAEgJoYvD_BwE) centrado en ayudar a las empresas en la parte del Product Management.
 
 Sales Layer ayuda a mejorar los procesos de product management a través de 3 fases:
