@@ -69,7 +69,7 @@ En el momento que todo vuelva a la normalidad, **podrás seguir disfrutando del 
 
 Por pedir que no quede. Ei ha hecho **su lista de los Reyes Magos**, pero ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho? ;)
 
-Lo imprescindible es que seas una persona autónoma y resolutiva, con al menos **unos 3 años de experiencia** construyendo software en la parte del back, **experiencia liderando** algún proyecto desde el punto de vista técnico y **un par de años en la parte de diseño e infraestructura**. ¡Ah! y que seas capaz de **comunicarte fluidamente en inglés.** 
+Lo imprescindible es que seas una persona autónoma y resolutiva, con al menos **unos 3 años de experiencia** construyendo software en la parte del back, y **un par de años en la parte de diseño e infraestructura**. ¡Ah! y que seas capaz de **comunicarte fluidamente en inglés.** 
 
 Conocimientos _deseados_... pero asumiendo que **nadie puede saber de todo**:
 
