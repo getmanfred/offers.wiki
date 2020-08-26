@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Devengo tiene a su nuevo Developer :)
+
+***
 
 Estamos gestionando para nuestros amigos de [Devengo](https://www.devengo.com/) un proceso para encontrar la pieza que les falta: un/a **desarrollador/a iOS experimentado** que sea el puntal del equipo mobile para esa plataforma 💚
 
