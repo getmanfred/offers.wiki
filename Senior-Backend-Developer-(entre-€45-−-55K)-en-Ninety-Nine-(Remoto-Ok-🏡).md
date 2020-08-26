@@ -74,7 +74,6 @@ Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿Cuá
 *   Experiencia con **AWS o GCP** y alguno de sus servicios de administración (SQS, Lambdas/Functions o RDS).
 *   Kudos extra si has trabajado antes en una _fintech_ o similar.
 *   Eres curioso, independiente y te gusta resolver problemas técnicos
-*   
 
 ## Qué ofrecen
 
