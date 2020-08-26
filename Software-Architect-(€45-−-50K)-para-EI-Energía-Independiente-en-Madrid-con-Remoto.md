@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de [ei](https://www.eienergia.com/es/) un proceso de selección para encontrar un/a Full-Stack developer que les ayude a construir un proyecto que pretende **revolucionar la forma en que consumimos energía**.
+Estamos gestionando en exclusiva para nuestros amigos de [ei](https://www.eienergia.com/es/) un proceso de selección para encontrar un/a Mid Software Architect que les ayude a construir un proyecto que pretende **revolucionar la forma en que consumimos energía**.
 
 Ei (Energía Independiente) es **un _spin-off_ de Galp** -la gran petrolera portuguesa- de la que surge como una **startup independiente** con la misión de utilizar la tecnología y la digitalización para generar las mejores propuestas de autoconsumo energético, pero con el músculo de una gran empresa detrás. En una primer fase, acometerán un proyecto de autoconsumo mediante paneles fotovoltaicos donde el software será una pieza clave, pero este es sólo un primer paso.
 
