@@ -24,6 +24,7 @@
 
 # Frontend
 
+* [Senior Fronted Developer (hasta 45K) para Holaluz 💡💚 en Barcelona](https://github.com/getmanfred/offers/wiki/Senior-Fronted-Developer-(hasta-45K)-para-Holaluz-%F0%9F%92%A1%F0%9F%92%9A-en-Barcelona)
 * [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
 * [Senior Frontend Developer (entre €40 y 50K ➕ beneficios) para marketgoo 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40%E2%88%9250K-%E2%9E%95-beneficios)-para-marketgoo-%F0%9F%8F%A1-(FULL-REMOTE))
 * [Senior Frontend Developer (€32K ➕ Equity) pata Fundeen 💚 (Ávila)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC32K-%E2%9E%95-Equity)-para-Fundeen-%F0%9F%92%9A-(%C3%81vila))
