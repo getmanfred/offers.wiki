@@ -14,7 +14,7 @@ Si os interesa el puesto, os acompañaremos durante todo el proceso. No sólo os
 
 **Vas a trabajar en uno de los principales productos de la compañía** con el objetivo principal (en palabras de Aracnosoft) de “llevarlo al siguiente nivel”. La idea es que tanto tú como la empresa crezcáis juntos y puedas desarrollarte tanto profesional como personalmente.
 
-Uno de los objetivos de Aracnosoft con la persona que entre en el equipo es **enseñarle habilidades y herramientas que le ayudarán a crecer a nivel profesional **en el día a día y de cara a futuro.
+Uno de los objetivos de Aracnosoft con la persona que entre en el equipo es **enseñarle habilidades y herramientas que le ayudarán a crecer a nivel profesional** en el día a día y de cara a futuro.
 
 
 ### En 1 mes...
@@ -30,7 +30,7 @@ Estás totalmente integrado en el equipo, ya entiendes todas las bromas internas
 
 Conocerás el día a día de la empresa y sus dinámicas. Estarás totalmente implicado en el proyecto, pudiendo no solo ayudar, sino también aportar tu punto de vista, opinión y opciones de mejora.
 
-Serás capaz de trabajar como un miembro más del equipo, **tendrás autonomía **para encargarte de las tareas en las que te veas más fuerte y colaborar en otras más complejas para ir aprendiendo.
+Serás capaz de trabajar como un miembro más del equipo, **tendrás autonomía** para encargarte de las tareas en las que te veas más fuerte y colaborar en otras más complejas para ir aprendiendo.
 
 
 ### En 6 meses...
@@ -51,9 +51,9 @@ Trabajarás mano a mano con todo el equipo de **desarrollo, teniendo muy cerca a
 
 
 
-*   **[Jorge Dapena](https://es.linkedin.com/in/jdapena) (CEO)** – Más de 20 años de CEO en AracnoSoft. Amante de la tecnología y los procesos bien optimizados. Alguien de quien sin duda podrás aprender, su predisposición es digna de admiración. \
+*   **[Jorge Dapena](https://es.linkedin.com/in/jdapena) (CEO)** – Más de 20 años de CEO en AracnoSoft. Amante de la tecnología y los procesos bien optimizados. Alguien de quien sin duda podrás aprender, su predisposición es digna de admiración.
 
-*   **[Pablo González](https://www.linkedin.com/in/pablo-gonz%C3%A1lez-2b541389/) (Responsable técnico)** – Con más 10 años de experiencia de soporte en distintas empresas y sectores. Hace malabares con las incidencias y siempre encuentra el lado positivo de las cosas. Es otro de los pilares en los que podrás apoyarte en tu día a día. \
+*   **[Pablo González](https://www.linkedin.com/in/pablo-gonz%C3%A1lez-2b541389/) (Responsable técnico)** – Con más 10 años de experiencia de soporte en distintas empresas y sectores. Hace malabares con las incidencias y siempre encuentra el lado positivo de las cosas. Es otro de los pilares en los que podrás apoyarte en tu día a día.
 
 *   **Marta Ares (Responsable de organización)** – 15 años en AracnoSoft dan para mucho y Marta ya conoce hasta el último entresijo del negocio. Capaz de dormir 1 hora por cada 23 de trabajo y organizar tareas a velocidad del rayo, le sobra tiempo para coordinar el día a día.
 
@@ -61,7 +61,7 @@ Trabajarás mano a mano con todo el equipo de **desarrollo, teniendo muy cerca a
 ## Cuándo lo harás
 
 
-En principio, de **lunes a jueves de 9 a 18h **como franja de referencia con flexibilidad y libertad para comer y descansar, ir a correr o a montar en parapente al mediodía. **Los viernes**, aunque igual de intensos, son más cortos, **trabajarás de 9 a 14h** y podrás dedicar la tarde a lo que más te apetezca.
+En principio, de **lunes a jueves de 9 a 18h** como franja de referencia con flexibilidad y libertad para comer y descansar, ir a correr o a montar en parapente al mediodía. **Los viernes**, aunque igual de intensos, son más cortos, **trabajarás de 9 a 14h** y podrás dedicar la tarde a lo que más te apetezca.
 
 **Los meses de verano, julio y agosto, tienen intensiva de 8 a 15h todos los días**. Por las tardes podrás disfrutar de lo que vas a ver un poco más abajo si sigues leyendo...
 
@@ -105,13 +105,13 @@ Nos han pasado su lista de los reyes magos y si crees que cumples con los requis
 
 
 
-*   Un _Juan sin miedo _al que le motivan los nuevos retos.
+*   Un _Juan sin miedo_ al que le motivan los nuevos retos.
 *   Trabajo en equipo. Saber pedir ayuda y saber prestarla.
 
 ## Qué ofrecen
 
 *   La libertad para cometer errores, corregirlos y aprender de ellos. Estarán encantados de acompañarte en este trayecto. Tener a profesionales de su experiencia enseñandote en el día a día es algo a tener muy en cuenta.
-*   **Banda salarial entre €20 y 30K, **en función de tu experiencia y conocimientos previos.
+*   **Banda salarial entre €20 y 30K** en función de tu experiencia y conocimientos previos.
 *   **Trabajo 90% remoto.**
 *   **Acceso a formación constante**, quieren que evoluciones a la velocidad que lo hace el mercado de las tecnologías
 *   Barra libre de café, agua, infusiones o refrescos
