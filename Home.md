@@ -21,6 +21,7 @@
 * [Software Architect (€45 − 50K) para EI Energía Independiente en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Software-Architect-(€45-%E2%88%92-50K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
 * [Senior Backend Developer (entre €45 − 55K) en Ninety Nine (Remoto Ok 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(entre-€45-%E2%88%92-55K)-en-Ninety-Nine-(Remoto-Ok-🏡))
 * [Backoffice Tech Lead (entre €45 − 55K) en Ninety Nine (Remoto Ok 🏡)](https://github.com/getmanfred/offers/wiki/Backoffice-Tech-Lead-(entre-€45-%E2%88%92-55K)-en-Ninety-Nine-(Remoto-Ok-🏡))
+* [Mid .Net Developer (€20−30K) Para Aracnosoft en Coruña con Remoto 🌊](https://github.com/getmanfred/offers/wiki/Mid-.Net-Developer-(€20%E2%88%9230K)-Para-Aracnosoft-en-Coruña-con-Remoto-🌊)
 
 # Frontend
 
