@@ -4,7 +4,7 @@ Estamos gestionando en exclusiva para nuestros amigos de [Aracnosoft](https://ww
 
 Con 21 años de trayectoria, Aracnosoft aporta un valor añadido real y muy tangible a sus clientes, sobre todo a PYMES. **Desarrollan productos propios -principalmente ERP, CRM, Web y  e-commerce- ofreciendo un trato personalizado.** Pero esto es solo la punta del iceberg, cada vez apuntan más alto y asumen retos más grandes.
 
-Para todo el equipo de Aracnosoft es muy importante, además de la calidad del desarrollo, que la implantación en el cliente vaya como la seda. Es ese “ir más allá” lo que les permite competir de tú a tú con empresas mucho más grandes. Es un “David contra Goliat” en el que tú serás la honda que lance… ¡UN PRODUCTO IMPECABLE!
+Para todo el equipo de Aracnosoft es muy importante, además de la calidad del desarrollo, que la implantación en el cliente vaya como la seda. Es ese “ir más allá” lo que les permite competir de tú a tú con empresas mucho más grandes. Es un “David contra Goliat” en el que tú serás la honda que lance… **¡UN PRODUCTO IMPECABLE!**
 
 Si os interesa el puesto, os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
