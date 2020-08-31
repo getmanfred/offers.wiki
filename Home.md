@@ -15,7 +15,6 @@
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [Backend Developer (hasta €40K) para WideEyes (Barcelona)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40.000€)-para-WideEyes-(Barcelona))
 * [Senior Java Backend Developer (€30−40K) para Corunet (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9240K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A))
-* [Backend Node.js Developer (💰 Entre €40 y 45K) para Goxo FULL REMOTE 🌎](https://github.com/getmanfred/offers/wiki/Backend-Node.js-Developer-(💰-Entre-€40-y-45K)-para-Goxo-FULL-REMOTE-🌎)
 * [Point Cloud Data Processing Software Engineer (€35−45K) para SigmaRail 🚊 (Leganés o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Point-Cloud-Data-Processing-Software-Engineer-(%E2%82%AC35%E2%88%9245K)-para-SigmaRail-%F0%9F%9A%8A-(Legan%C3%A9s-o-FULL-REMOTE))
 * [Lead Software Engineer (€40−45K) para Smart IoT Labs 📟 (Sevilla)](https://github.com/getmanfred/offers/wiki/Lead-Software-Engineer-(%E2%82%AC40%E2%88%9245K)-para-Smart-IoT-Labs-%F0%9F%93%9F-(Sevilla))
 * [Software Architect (€45 − 50K) para EI Energía Independiente en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Software-Architect-(€45-%E2%88%92-50K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
@@ -164,6 +163,7 @@
 * FINALIZADO [Medior PHP Developer (€30K fijo ➕ 6K variable)para Sales Layer en Valencia](https://github.com/getmanfred/offers/wiki/Medior-PHP-Developer-(€30K-fijo-➕-6K-variable)para-Sales-Layer--en-Valencia)
 * FINALIZADO [Java Backend Developer (entre 40 y 45.000€ ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Java-Backend-Developer-(entre-40-y-45.000€-➕-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * FINALIZADO [Desarrollador Wordpress React (💰 A partir de €24K) para Vital Innova FULL REMOTE](https://github.com/getmanfred/offers/wiki/Desarrollador-Wordpress---React-(💰-A-partir-de-€24K)-para-Vital-Innova-FULL-REMOTE)
+* FINALIZADO [Backend Node.js Developer (💰 Entre €40 y 45K) para Goxo FULL REMOTE 🌎](https://github.com/getmanfred/offers/wiki/Backend-Node.js-Developer-(💰-Entre-€40-y-45K)-para-Goxo-FULL-REMOTE-🌎)
 
 ## Frontend
 
