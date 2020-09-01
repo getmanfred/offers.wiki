@@ -99,7 +99,7 @@ Todo suma, así que si tienes alguna de estas cosas 💖 :
 
 ## Qué ofrecen
 
-* Salario **hasta 45K** bruto anual 
+* Salario **hasta 47K** bruto anual 
 * **Horario flexible**, son un equipo orientado a objetivos y promueven la responsabilidad y la autonomía.
 * Están **certificados como Baby friendly Company**, igualan la baja paternal a la maternal, tienen guardería y "casals" esas semanas del año que hay que compaginar vacaciones escolares y trabajo. Todo para facilitar la conciliación real de la vida familiar, 
 * Biblioteca de libros técnicos y no técnicos - podrás sugerir cualquiera que aporte valor - 📚 
