@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de [Holaluz](https://www.holaluz.com/) un proceso de selección para encontrar a un/a **Senior Frontend developer**. 
+Estamos gestionando en exclusiva para el equipazo de [Holaluz](https://www.holaluz.com/) un proceso de selección para encontrar a un/a **Senior Frontend developer**. 
 
 Holaluz nace para hacer el mundo mejor, en [este video](https://www.youtube.com/watch?v=jUErcztBtYg) te lo cuenta la propia fundadora. Llevan casi una década en el sector eléctrico con una visión única: ligar la comodidad y el ahorro a la energía 100% verde, ya sea solar, hidráulica, eólica, biomasa o biogás. **Toda la energía que comercializan es de origen renovable** 💡 💚
 
@@ -45,7 +45,7 @@ Además, habrás tenido varias **reuniones con tu responsable para saber cómo t
 
 ## Cómo lo harás
 
-Lo primero que notarás es que todo funciona basandose en el _#KeepRowing_, el trabajo en equipo es la base de todo y estar alineados para que todo fluya como debe y **llegar a la meta JUNTOS**
+Lo primero que notarás es que todo funciona basándose en el **trabajo en equipo**.
 
 Todo Holaluz **trabaja de forma iterativa incremental con Scrum ó Kanban segun el equipo y desplegando varias veces al día** ¡incluso los viernes!. Tienen un **sistema organizativo robusto y en constante iteración**, que les permite adaptarse a los cambios constantes que exige el sector y el propósito que persiguen. No te sorprendas si alguna vez tienes que cambiar de User Story sobre la marcha :)
 
@@ -56,7 +56,7 @@ Trabajarás mano a mano con todo el equipo de tecnología. Tienen una muy **buen
 
 ## Con quién lo harás
 
-Son un **equipo de casi 40 personas** con un ambiente inmejorable.. ¿No me crees? Te presento a muchos de tus compañeros 😁
+Son un **equipo de casi 40 personas** con un ambiente inmejorable 😁
 
 
 ![Holaluz photo](https://github.com/getmanfred/offers/blob/master/images/Holaluz-team.png)
@@ -104,7 +104,7 @@ Todo suma, así que si tienes alguna de estas cosas 💖 :
 * Están **certificados como Baby friendly Company**, igualan la baja paternal a la maternal, tienen guardería y "casals" esas semanas del año que hay que compaginar vacaciones escolares y trabajo. Todo para facilitar la conciliación real de la vida familiar, 
 * Biblioteca de libros técnicos y no técnicos - podrás sugerir cualquiera que aporte valor - 📚 
 * **Clases de inglés y catalán en la oficina**. La formación es básica en Holaluz por lo que imparten formaciones internas, cursos y asisten a eventos y conferencias.
-* Suscripción con cuota reducida a G4L (incluye actividades como Yoga y Crossfit en la oficina) ¡Mens sana in corpore sano! 🧘🏾
+* Suscripción con cuota reducida a Andjoy (incluye actividades como Yoga y Crossfit en la oficina) ¡Mens sana in corpore sano! 🧘🏾
 * Cuota muy reducida de mutua médica.
 * Una empresa donde las personas son lo primero y que juntas quieren cambiar el mundo 🌎
 * Tarifa especial en las bicis y motos de eCooltra
