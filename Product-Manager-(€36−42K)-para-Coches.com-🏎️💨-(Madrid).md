@@ -108,7 +108,7 @@ Requisitos:
 
 * Al menos **3 años de experiencia como Product Manager**
 * Experiencia demostrada en definición y lanzamiento de productos.
-* **Conocimientos técnicos sólidos** en cualquier tecnología (como Java, PHP, Python, Ruby ...) para hablar en el mismo lenguaje que tus compañeros técnicos.
+* **Conocimientos técnicos** en cualquier tecnología (como Java, PHP, Python, Ruby ...) para hablar en el mismo lenguaje que tus compañeros técnicos.
 * Experiencia trabajando con KPIs y definiendo OKRs.
 * Haber trabajado en un entorno Agile.
 
