@@ -35,6 +35,7 @@
 * [Cloud Apps Developer ☁️ (range €30K and 40.000€) in Comalatech (Bilbao)](https://github.com/getmanfred/offers/wiki/Cloud-Apps-Developer-%E2%98%81%EF%B8%8F-(range-%E2%82%AC30K-and-40.000%E2%82%AC)-in-Comalatech-(Bilbao))
 * [Senior Cloud Apps Developer ☁️ (range €40K and 50.000€) in Comalatech (Bilbao)](https://github.com/getmanfred/offers/wiki/Senior-Cloud-Apps-Developer-%E2%98%81%EF%B8%8F-(range-%E2%82%AC40K-and-50.000%E2%82%AC)-in-Comalatech-(Bilbao))
 * [Fullstack developer (€35 − 45K) para EI Energía Independiente en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Fullstack-developer-(€35-%E2%88%92-45K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
+* [Fullstack Engineer 💻 (€45 − 60K Fijo ➕ €5 − 10K Stock Options) para OriGenAI en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Fullstack-Engineer-💻-(€45-%E2%88%92-60K-Fijo-➕-€5-%E2%88%92-10K-Stock-Options)-para-OriGenAI-en-Madrid-con-Remoto)
 
 # Data
 
