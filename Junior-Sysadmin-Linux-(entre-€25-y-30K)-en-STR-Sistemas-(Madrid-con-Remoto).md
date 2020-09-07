@@ -1,9 +1,9 @@
 
-Estamos gestionando en exclusiva para nuestros amigos de STR Sistemas un proceso de selección para encontrar a un **Administrador de Sistemas Junior preparado para aprender DE TODO**. Que tenga una muy buena base de Linux con la que seguir sumando a un equipo pequeño, compenetrado y remote-friendy. Suena bien ¿verdad?
+Volvemos a gestionar en exclusiva para nuestros amigos de STR Sistemas un proceso de selección para encontrar a un **Administrador de Sistemas Junior preparado para aprender DE TODO**. Que tenga una muy buena base de Linux con la que seguir sumando a un equipo pequeño, compenetrado y remote-friendy. Suena bien ¿verdad?
 
 En 2007 txetxu y Sebastián, dos amigos de la universidad, se lanzaron a constituir STR Sistemas, un proyecto de dos amigos que 12 años después ha crecido sin inversión ni nuevos socios. Todo a base de trabajo duro. 
 
-Cuentan ahora con un equipo de 5 personas con un reto técnico constante pero moderado. De hecho ya administran de manera delegada más de 20 plataformas de Internet con tráfico, proyectos puntuales y otras ideas aparte. 
+Cuentan ahora con un equipo de 6 personas, con un reto técnico constante pero moderado. De hecho ya administran de manera delegada más de 20 plataformas de Internet con tráfico, proyectos puntuales y otras ideas aparte. 
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
@@ -63,6 +63,7 @@ Cada jornada será diferente de la anterior (y por lo tanto más entretenidas). 
 
 El equipo de STR Sistemas es pequeño y está muy unido, lo que hace que tu tiempo con ellos cuente por un x3 respecto al de una empresa grande. El conocimiento se comparte y podrás hacerte tan importante como quieras. Sebas y txetxu llevan trabajando juntos desde la universidad, con startups cuando esa palabra ni existía, y con empresas de gran tamaño. 
 
+Además, ya cuentan con un manfredita entre sus filas, por lo que os vamos presentando a parte del equipo:
 
 
 *   [txetxu Velayos (Socio):](https://www.linkedin.com/in/jesusvelayos/?lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_people%3B%2FBvsBeSjT124XTz3gFdNmQ%3D%3D&licu=urn%3Ali%3Acontrol%3Ad_flagship3_search_srp_people-search_srp_result&lici=4Oj%2BqALdRSCzbt21pWJhZQ%3D%3D) junto con Sebastián llevan más de 10 años al frente de STR Sistemas. Es un religioso de Linux como pocos y siempre está dispuesto a compartir sus bondades. Le gustaría estar más tiempo cerca de la parte técnica pero emplea parte de su tiempo en captar clientes y asegurarse de que los siguientes pasos de la empresa se cumplen. Tiene una caravana y le saca todo el jugo que puede. Le puedes encontrar en Twitter en @txetxuvel.
