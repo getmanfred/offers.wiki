@@ -1,3 +1,6 @@
+> PROCESO PAUSADO
+
+***
 ## Introduction
 
 In September we did our first [job posting](https://github.com/getmanfred/offers/wiki/Software-Engineer-(range-%E2%82%AC30K-and-40.000%E2%82%AC)-in-Comalatech-(Bilbao)) in English for a very special company to us, [Comalatech](https://comalatech.com/). A couple of weeks ago, we posted an [awesome new opportunity](https://github.com/getmanfred/offers/wiki/Cloud-Apps-Developer-%E2%98%81%EF%B8%8F-(range-%E2%82%AC30K-and-40.000%E2%82%AC)-in-Comalatech-(Bilbao)) with them. Why is it so special? Because [David](https://twitter.com/david_bonilla) and [Gorka](https://www.getmanfred.com/blog/uno-mas-en-el-equipo-gorka/) worked together there 🤟🏻, and still they love it. Comalatech is an international company with the **team members spread around the world**: Business, marketing and support members are based in Canada, the CTO is in Australia, and the **product and development team is in Spain**.
