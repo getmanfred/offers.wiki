@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. :)
+
+***
 Estamos gestionando en exclusiva para nuestros amigos de [Abiquo](https://www.abiquo.com/) un proceso de selección para fichar a un/a **QA Automation Manager** que se integrará al equipo de ingeniería y cuya misión será nada menos que liderar y hacer crecer el departamento de QA a su gusto y semejanza 🥰
 
 ¿Ya te parece interesante? Pues sigue leyendo… 
