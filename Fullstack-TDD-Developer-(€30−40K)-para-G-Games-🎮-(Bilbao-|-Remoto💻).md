@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. :)
+
+***
 [G Games](https://g.games/) es una de las empresas más innovadoras del **mercado i-gaming**  🎮, capturando la imaginación con juegos de habilidad, estrategia y juegos instantáneos. 
 
 La empresa se constituyó en Londres en 2013, y **está en fase de crecimiento**. Y son más de 50 personas que están repartidas entre Reino Unido, Alemania y España. A día de hoy, tienen una oficina física en Bilbao y otra en Londres, aunque la mayoría trabajan en remoto y sólo van a las oficinas para socializar de vez en cuando.  
