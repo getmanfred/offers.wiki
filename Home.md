@@ -39,6 +39,7 @@
 
 # Product
 
+* [Product Manager (€36−45K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC36%E2%88%9245K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
 * [Portuguese Product Manager (€45 − 50K) para Coches.com 🏎️💨 (Madrid | Portugal)](https://github.com/getmanfred/offers/wiki/Portuguese-Product-Manager-(%E2%82%AC45-%E2%88%92-50K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid-Portugal))
 * [Senior Product Designer (€40−50K) en Factorial (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Product-Designer-(%E2%82%AC40%E2%88%9250K)-en-Factorial-(Barcelona))
 
