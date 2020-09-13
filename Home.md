@@ -5,6 +5,7 @@
 
 # Backend
 
+* [Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
 * [Tech Lead (entre €50 y 65K ➕ Stock Options) para Capchase en Madrid 🏡 Remote 100%](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC50-y-65K-%E2%9E%95--Stock-Options)-para-Capchase-en-Madrid-%F0%9F%8F%A1-Remote-100%25)
 * [Backend Developer (hasta 40K) para WideEyes (Barcelona−Remoto 80%)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40K)-para-WideEyes-(Barcelona%E2%88%92Remoto-80%25))
 * [.NET Developer (hasta 50K) para Payvision (Madrid-Remoto 40%)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25))
