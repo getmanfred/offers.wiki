@@ -103,7 +103,7 @@ Eso sí, **los viernes trabajan hasta las 15:00** para que el fin de semana sea 
 ## Dónde lo harás
 
 ¡Donde tú quieras!
-Son un equipo en remoto aunque tienen una [oficina en Madrid](https://goo.gl/maps/2pg2kGmGcG2ohxVC6). 
+Son un **equipo en remoto** aunque tienen una [oficina en Madrid](https://goo.gl/maps/2pg2kGmGcG2ohxVC6). 
 Saben gestionar un equipo distribuido y para que no se pierdan las relaciones personales entre los diferentes equipos, les gusta montar dinámicas y eventos en las que participan todos. 
  
 
