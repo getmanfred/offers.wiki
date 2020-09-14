@@ -86,7 +86,7 @@ Estarás en constante comunicación con el resto de Tech Leads y con el CTO para
 Como a todos nos gusta cotillear, os dejamos _miguitas_ para ello 😝
 
 *   [Javier Perea](https://www.linkedin.com/in/javierperea/) - CEO. 
-*   [Raúl Gonzalez](https://www.linkedin.com/in/raulgzm/) - Head of Engieneering
+*   [Raúl Gonzalez](https://www.linkedin.com/in/raulgzm/) - Head of Engineering
 *   [Ionut Bostan](https://www.linkedin.com/in/ionutbostan/) - Tech Lead
 *   [Giorgio Salluzzo](https://www.linkedin.com/in/giorgiosalluzzo/) - Tech Lead
 *   [Carlos Gil](https://www.linkedin.com/in/carlosgiljimenez/) - Tech Lead
