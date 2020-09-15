@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Capchase ya tiene su Tech Lead :)
+
+***
+
 Los compañeros del metal de Capchase están buscando a una persona clave en los siguientes pasos técnicos de la empresa. **Esta startup que busca ser un cohete está buscando transformar radicalmente la financiación de las compañías SaaS** al proporcionarles por adelantado el montante de los contratos que firmen llevándose a cambio una pequeña cuota. 
 
 Su labor facilita enormemente el crecimiento de estas empresas, pero se necesita un gran músculo financiero detrás. 
