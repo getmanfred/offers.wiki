@@ -38,6 +38,9 @@
 
 # Data
 
+* [Senior Data Engineer (hasta €55K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC55K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
+* [Data Scientist (entre €50 y 60K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Scientist-(entre-%E2%82%AC50-y-60K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
+
 # Product
 
 * [Product Manager (€36−45K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC36%E2%88%9245K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
