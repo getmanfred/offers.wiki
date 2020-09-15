@@ -1,6 +1,6 @@
 Estamos buscando en exclusiva para nuestros amigos de [Smart Protection](https://smartprotection.com/es/) un/a **Data Scientist** entusiasta, que evalúe y mejore los productos de Smart Protection, aportando rigor científico y métodos estadísticos a los desafíos que se presenten durante la creación, el desarrollo y la mejora de sus productos poniendo siempre el foco en el usuario final. Tus responsabilidades abarcarán muchas áreas, incluidos sus algoritmos de personalización, clasificación de contenido y optimización de búsqueda, entre otros.
 
-Creemos que las personas son uno de los activos más importantes de Smart Protection y, por eso, fomentamos un entorno que da la bienvenida a diferentes puntos de vista, por eso fomentamos un entorno de flexibilidad y trabajo en equipo. 
+Creemos que las personas son uno de los activos más importantes de Smart Protection y, por eso, fomentan un entorno que da la bienvenida a diferentes puntos de vista, un entorno de flexibilidad y trabajo en equipo. 
 
 Smart Protection **nace en 2015 para luchar contra la piratería digital y proteger a las marcas de la falsificación online**.
 Desde entonces, se ha convertido en la primera empresa española dedicada a proteger contenidos audiovisuales de la industria cinematográfica.
@@ -11,8 +11,7 @@ Están creciendo rápidamente  y han ampliado su gama de servicios para incluir 
 
 Viven el producto como equipo y juntos crean soluciones para combatir la piratería, la falsificación y el abuso de marca. ¡siempre viendo los desafíos como oportunidades!
 
-
-Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas, también os ayudaremos a afrontarlas con todas las garantías posibles.
+Si te interesa el puesto, nosotros te acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas, también os ayudaremos a afrontarlas con todas las garantías posibles.
 
 
 ## Qué harás
@@ -30,7 +29,7 @@ Como Data Scientist de alguno de estos equipos podrás:
 * Construir y modelar el análisis de pipelines de forma iterativa para proporcionar información a escala. 
 * **Investigar y desarrollar métodos de análisis, previsión y optimización** de forma que mejore la calidad de los productos de Smart Protection.
 
-![Gif](https://github.com/getmanfred/offers/blob/master/images/SmartProtection-TechLead.gif)
+![Gif](https://github.com/getmanfred/offers/blob/master/images/Smart%20Protection%20Data.gif)
 
 ### En 1 mes...
 
