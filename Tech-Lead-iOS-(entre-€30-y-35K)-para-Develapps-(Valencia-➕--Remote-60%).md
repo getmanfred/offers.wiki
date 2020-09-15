@@ -1,10 +1,10 @@
 ¿Eres de los que disfrutabas con Objective-C, pero llevas **Swift** en las venas? ¿Tienes experiencia dirigiendo equipos técnicos?
 
-![SWIFT](https://github.com/getmanfred/offers/blob/master/images/swift.png)
-
-Estamos gestionando en exclusiva para **Develapps**, un proceso de selección de un **Team Leader** para su equipo de **desarrollo iOS**. Una persona capaz de liderar, ser autónomo, vigilancia y alta capacidad de autoaprendizaje.  
+Estamos gestionando en exclusiva para **Develapps**, un proceso de selección de un **Tech Leader** para su equipo de **desarrollo iOS**. Una persona capaz de liderar, ser autónomo, vigilancia y alta capacidad de autoaprendizaje.  
 
 [Develapps](http://www.develapps.com/) es una empresa pionera en España en el sector del desarrollo móvil iOS y Android, **con más de 12 años de experiencia y ganadores de varios premios internacionales** de diseño y desarrollo, incluyendo el premio de **"Mejor APP de España”** y hasta un Récord Guinness!!!
+
+<p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/swift.png" /></p>
 
 Es por tanto una empresa consolidada, con un espíritu joven, innovador y con la necesidad de llevar el desarrollo móvil a un nuevo LEVEL!
 
