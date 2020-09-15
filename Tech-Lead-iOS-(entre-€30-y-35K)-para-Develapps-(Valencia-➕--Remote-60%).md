@@ -32,7 +32,8 @@ Habrás organizado a tu equipo y **habrás dejado tu impronta**, te conocerán y
 
 El equipo técnico funcionará como un reloj suizo (en este caso como un apple watch ⌚), probablemente reforzado con otras personas y funcionando al 100%. **Analizarás proyectos, realizarás estimaciones, y te encargarás de potenciar las capacidades de tu equipo**, garantizando el cumplimiento de los objetivos de la empresa y de los clientes, así como del buen hacer y, muy importante, el bienestar del equipo.
 
-![Develapps a tope de power](https://github.com/getmanfred/offers/blob/master/images/nc43.gif?raw=true)
+<p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/nc43.gif?raw=true" /></p>
+
 
 ## Cómo lo harás
 
@@ -40,8 +41,7 @@ Como Team Leader serás una persona involucrada en las **decisiones técnicas** 
 
 En resumen… !You will be the Boss!… ¡Ah no! Que el Boss es este tío.. Tiene mala pinta pero en el fondo es majo. Además ahora ya no lleva barba...
 
-![The Boss](https://github.com/getmanfred/offers/blob/master/images/Develapps%20Boss.jpg)
-
+<p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Develapps%20Boss.jpg" /></p>
 
 ¡Organización! ¿Alguien sabe cómo ordenar este barullo de sprints, deadlines, milestones, publicaciones y entregables...? 
 En nuestra organización, el contacto directo con el cliente lo realiza normalmente el Account Manager de cada proyecto, si bien para resolver cualquier duda técnica, realizar estimaciones, o consultoría, es probable que estés involucrado en reuniones técnicas con el cliente.
@@ -54,7 +54,7 @@ El micro-management lo dejan para ti 😄 En **Develapps** les gusta la auto-org
 
 El equipo de Develapps es un grupo de gente con mucho talento, unida, comprometida y muy muy divertida. Les gusta gastar bromas, divertirse, y salir de vez en cuando a que les dé el aire. Aunque parezca mentira hay vida después de la oficina, y algunos tienen hobbies tan dispares como ser bailarín de Hip Hop, papiroflexia, bajar ríos en Kayak, ser árbitro de Karate, aprender chino, jugar a pádel, machacarse en el Gym (Sin resultados), hacer barbacoas o ir al parque con los peques. Y por supuesto hay grandes gamers; tenemos un campeón de Mario Kart y una leyenda del Age of Empires! 
 
-![Develapps TEAM](https://github.com/getmanfred/offers/blob/master/images/Develapps%20TEAM.jpg)
+ <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Develapps%20TEAM.jpg" /></p>
 
 * [Juan Hontanilla](https://www.linkedin.com/in/jhontanilla/)  - **CEO de la empresa**
 * [Víctor Planes](https://www.linkedin.com/in/victor-planes/) - **Director de proyectos agilista**
@@ -65,7 +65,7 @@ El equipo de Develapps es un grupo de gente con mucho talento, unida, comprometi
 
 Por un tiempo también tuvieron una mascota... pero desgraciadamente ya no está entre ellos. Tuvieron que devolverla a Amazon cuando se quedó sin batería… D.E.P.
 
-![Mascota Develapps](https://github.com/getmanfred/offers/blob/master/images/Develapps%20mascota.jpg)
+ <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Develapps%20mascota.jpg" /></p>
 
 ## Cuándo lo harás
 
@@ -78,17 +78,16 @@ En Develapps trabajan la **flexibilidad de horarios** y fomentan la confianza, p
 
 Pues ahora, por suerte o por desgracia, **desde casa**!  Aunque solíamos trabajar en una moderna y tranquila oficina con terraza en la calle Doctor Manuel Candela, nº 8 de Valencia. 
 
-![Develapps Ofi Valencia](https://github.com/getmanfred/offers/blob/master/images/Develapps%20ofi%20Valencia.png)
+ <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Develapps%20PRL.png" /></p>
 
 Ahora las jornadas transcurren desde casa y acuden a la oficina bajo demanda, para reuniones puntuales según cada proyecto. Es probable que en algún momento tengas que ir un **par de días a la semana a la oficina de forma presencial**, así que es importante que no vivas muy lejos de Valencia en caso de que tengáis que reuniros en equipo o con algún cliente.
 
 ¡Oye! ¿Pero qué hace el tío ese subido a la mesa?! ¡Llamad al servicio de PRL!
 
-![Develapps Avisen PRL](https://github.com/getmanfred/offers/blob/master/images/Develapps%20PRL.png)
-
 También disponen de una oficina comercial en Madrid en Nuevos Ministerios, que no pisan desde febrero, pero que es una auténtica pasada y donde nos gusta relajarnos o quedar con algún cliente cuando pasamos por la capital.
 
-![Develapps Ofi Madrid](https://github.com/getmanfred/offers/blob/master/images/Develapps%20Ofi%20Madrid.jpg)
+ <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Develapps%20Ofi%20Madrid.jpg" /></p>
+
 
 ## Qué piden
 
