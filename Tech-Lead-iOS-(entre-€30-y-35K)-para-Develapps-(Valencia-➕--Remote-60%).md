@@ -1,14 +1,14 @@
 ¿Eres de los que disfrutabas con Objective-C, pero llevas **Swift** en las venas? ¿Tienes experiencia dirigiendo equipos técnicos?
 
-Estamos gestionando en exclusiva para **Develapps**, un proceso de selección de un **Tech Leader** para su equipo de **desarrollo iOS**. Una persona capaz de liderar, ser autónomo, vigilancia y alta capacidad de autoaprendizaje.  
+Estamos gestionando en exclusiva para **Develapps**, un proceso de selección de un **Tech Leader** para su equipo de **desarrollo iOS**. Una persona capaz de liderar, ser autónomo y con alta capacidad de autoaprendizaje.  
 
 [Develapps](http://www.develapps.com/) es una empresa pionera en España en el sector del desarrollo móvil iOS y Android, **con más de 12 años de experiencia y ganadores de varios premios internacionales** de diseño y desarrollo, incluyendo el premio de **"Mejor APP de España”** y hasta un Récord Guinness!!!
 
 <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/swift.png" /></p>
 
-Es por tanto una empresa consolidada, con un espíritu joven, innovador y con la necesidad de llevar el desarrollo móvil a un nuevo LEVEL!
+Es una empresa consolidada, con un espíritu joven, innovador y con la necesidad de llevar el desarrollo móvil a un nuevo _LEVEL_!
 
-**Develapps®** trabaja siempre con las **últimas tecnologías** y dada la gran cantidad y **diversidad de proyectos**, no tendrás tiempo de aburrirte. Han desarrollado proyectos relacionados con la salud, el deporte, la banca, logística, comercio electrónico, para startups y también multinacionales ¡Casi nada!, en este camino han acumulado mucha experiencia en la integración de dispositivos IoT, comunicaciones Bluetooth/NFC y otros servicios.
+**Develapps®** trabaja siempre con las **últimas tecnologías** y dada la gran cantidad y **diversidad de proyectos**, no tendrás tiempo de aburrirte. Han desarrollado proyectos relacionados con la salud, el deporte, la banca, la logística o el comercio electrónico.. para startups y también multinacionales ¡Casi nada!, en este camino han acumulado mucha experiencia en la integración de dispositivos IoT, comunicaciones Bluetooth/NFC y otros servicios.
 
 Si te interesa, nosotros te acompañaremos durante todo el proceso. No sólo te informaremos sobre las diferentes entrevistas y/o pruebas técnicas sino que te ayudaremos a afrontarlas con todas las garantías posibles.
 
@@ -16,7 +16,7 @@ Si te interesa, nosotros te acompañaremos durante todo el proceso. No sólo te 
 
 **Liderarás un equipo de 4 programadores IOS**. Es un equipo MUY humano y no solo le dan importancia a la parte profesional :) 
 
-Te encargarás de **definir la arquitectura, liderar y desarrollar** con la flexibilidad y escalabilidad necesaria para proveer a nuestros clientes de aplicaciones de calidad que evolucionaremos en el tiempo.
+Te encargarás de **definir la arquitectura, liderar y desarrollar** con la flexibilidad y escalabilidad necesaria para proveer a sus clientes de aplicaciones basadas en la calidad que iréis evolucionando con el tiempo.
 
 Su objetivo es seguir creciendo, así que además de seguir en las trincheras, podrás ayudar a seguir haciendo crecer el equipo ¿algún amigo que se apunte a un bombardeo?
 
@@ -26,33 +26,34 @@ Conocerás a todo el equipo y **sabrás cómo lo tienen todo montado**, el tipo 
 
 ### En 3 meses...
 
-Habrás organizado a tu equipo y **habrás dejado tu impronta**, te conocerán y sabrán que es lo que quieres y esperas de ellos, habrás definido las tecnologías y metodología que más os encajen y habréis podido gestionar proyectos y objetivos de principio a fin ¡¡El aroma de tu perfume ya estará en el ambiente!! 
+Habrás organizado a tu equipo y habrás dejado tu impronta. Te conocerán y sabrán que es lo que quieres y esperas de ellos.
+
+En este punto **habrás definido las tecnologías y metodología que más os encajen** y habréis podido gestionar proyectos y objetivos de principio a fin ¡¡El aroma de tu perfume ya estará en el ambiente!! 
 
 ### En 6 meses...
 
-El equipo técnico funcionará como un reloj suizo (en este caso como un apple watch ⌚), probablemente reforzado con otras personas y funcionando al 100%. **Analizarás proyectos, realizarás estimaciones, y te encargarás de potenciar las capacidades de tu equipo**, garantizando el cumplimiento de los objetivos de la empresa y de los clientes, así como del buen hacer y, muy importante, el bienestar del equipo.
+El equipo técnico funcionará como un reloj suizo (en este caso como un _apple watch_ ⌚), probablemente reforzado con mas compañeros y funcionando al 100%. **Analizarás proyectos, realizarás estimaciones, y te encargarás de potenciar las capacidades de tu equipo**, garantizando el cumplimiento de los objetivos de la empresa y de los clientes, así como del buen hacer y, muy importante, el bienestar del equipo.
 
 <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/nc43.gif?raw=true" /></p>
 
 
 ## Cómo lo harás
 
-Como Team Leader serás una persona involucrada en las **decisiones técnicas** de la empresa y podrás tomar decisiones que creas convenientes acerca del código, metodología de trabajo, mejora continua, etc. siempre buscando conseguir los mejores resultados.  
+Como Team Leader estarás muy involucrado en las **decisiones técnicas** de la empresa y podrás tomar decisiones que creas convenientes acerca del código, metodología de trabajo, mejora continua, etc. siempre buscando conseguir los mejores resultados.  
 
-En resumen… !You will be the Boss!… ¡Ah no! Que el Boss es este tío.. Tiene mala pinta pero en el fondo es majo. Además ahora ya no lleva barba...
+En resumen… _!You will be the Boss!_… ¡Ah no! Que el Boss es este tío.. Tiene mala pinta pero en el fondo es majo. Además ahora ya no lleva barba...😉
 
 <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Develapps%20Boss.jpg" /></p>
 
-¡Organización! ¿Alguien sabe cómo ordenar este barullo de sprints, deadlines, milestones, publicaciones y entregables...? 
-En nuestra organización, el contacto directo con el cliente lo realiza normalmente el Account Manager de cada proyecto, si bien para resolver cualquier duda técnica, realizar estimaciones, o consultoría, es probable que estés involucrado en reuniones técnicas con el cliente.
+El contacto directo con el cliente lo hace el Account Manager de cada proyecto. Pero en Develapps son un equipo y no hay departamentos estancos, por lo que, cuando las reuniones con el cliente sean tecnicas ¡Ahí estarás tu para resolverlas!, realizar estimaciones, resolver dudas técnicas e incluso consultoria.
 
 Tendrás que sincronizar tu trabajo con el Director de Proyectos, Víctor (más apañao que un jarrillo de lata) y con la dirección de la empresa. En general habrá mucha interacción con miembros de otros equipos, como el Departamento de Usabilidad y Diseño, el Equipo de Android,...
 
-El micro-management lo dejan para ti 😄 En **Develapps** les gusta la auto-organización y se preocupan de velar por ella.
+El micro-management lo dejan para ti 😄 En **Develapps les gusta la auto-organización y se preocupan de velar por ella**.
 
 ## Con quién lo harías
 
-El equipo de Develapps es un grupo de gente con mucho talento, unida, comprometida y muy muy divertida. Les gusta gastar bromas, divertirse, y salir de vez en cuando a que les dé el aire. Aunque parezca mentira hay vida después de la oficina, y algunos tienen hobbies tan dispares como ser bailarín de Hip Hop, papiroflexia, bajar ríos en Kayak, ser árbitro de Karate, aprender chino, jugar a pádel, machacarse en el Gym (Sin resultados), hacer barbacoas o ir al parque con los peques. Y por supuesto hay grandes gamers; tenemos un campeón de Mario Kart y una leyenda del Age of Empires! 
+El equipo de Develapps es un grupo de **gente con mucho talento, unida, comprometida y muy muy divertida**. Les gusta gastar bromas, divertirse, y salir de vez en cuando a que les dé el aire. Aunque parezca mentira hay vida después de la oficina, y algunos tienen hobbies tan dispares como ser bailarín de Hip Hop, papiroflexia, bajar ríos en Kayak, ser árbitro de Karate, aprender chino, jugar a pádel, machacarse en el Gym (Sin resultados), hacer barbacoas o ir al parque con los peques. Y por supuesto hay grandes gamers; tenemos un campeón de Mario Kart y una leyenda del Age of Empires! 
 
  <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Develapps%20TEAM.jpg" /></p>
 
@@ -69,14 +70,13 @@ Por un tiempo también tuvieron una mascota... pero desgraciadamente ya no está
 
 ## Cuándo lo harás
 
-En Develapps trabajan la **flexibilidad de horarios** y fomentan la confianza, por lo que si necesitas trabajar en remoto algunos días, solo tienes que comunicarlo al equipo. El horario base suele ser el europeo (entrada entre las 8 y las 9 y salida entre las 17 y 18), pero hay una cosa que comentar ;)
+En Develapps trabajan con **flexibilidad de horarios** y fomentan la confianza, por lo que si necesitas trabajar en remoto algunos días, solo tienes que comunicarlo al equipo. El horario base suele ser el europeo (entrada entre las 8 y las 9 y salida entre las 17 y 18), pero hay una cosa que comentar:
 
-* **Los viernes, a las 15:00** el equipo estará camino de sus hogares, cuando no han pensado un sitio para tomar algo de comida y unas cervezas todos juntos.
-
+**Los viernes, a las 15:00** el equipo estará camino de sus hogares, cuando no han pensado un sitio para tomar algo de comida y unas cervezas todos juntos ;)
 
 ## Dónde lo harás
 
-Pues ahora, por suerte o por desgracia, **desde casa**!  Aunque solíamos trabajar en una moderna y tranquila oficina con terraza en la calle Doctor Manuel Candela, nº 8 de Valencia. 
+Pues ahora, por suerte o por desgracia, **desde casa**!  Aunque tienen una moderna y tranquila oficina con terraza en la calle Doctor Manuel Candela, nº 8 de Valencia. 
 
  <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Develapps%20PRL.png" /></p>
 
@@ -84,7 +84,7 @@ Ahora las jornadas transcurren desde casa y acuden a la oficina bajo demanda, pa
 
 ¡Oye! ¿Pero qué hace el tío ese subido a la mesa?! ¡Llamad al servicio de PRL!
 
-También disponen de una oficina comercial en Madrid en Nuevos Ministerios, que no pisan desde febrero, pero que es una auténtica pasada y donde nos gusta relajarnos o quedar con algún cliente cuando pasamos por la capital.
+También disponen de una oficina comercial en Madrid en Nuevos Ministerios, que no pisan desde febrero, pero que es una auténtica pasada y donde les gusta relajarse o quedar con algún cliente cuando pasamos por la capital.
 
  <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Develapps%20Ofi%20Madrid.jpg" /></p>
 
@@ -102,7 +102,7 @@ Y por supuesto… algunas **habilidades técnicas**:
 * Desarrollo de aplicaciones **nativas iOS** con UIKit/Swift5, Playgrounds, SwiftUI, etc.
 * Integración de **Apps con API Rest o sistemas de terceros**.
 
-Como estamos escribiendo la carta a los reyes, **si quieres ir a por el 10**, se valorará positivamente el conocimiento de otros lenguajes de programación móvil como Objective-C u otras tecnologías/plataformas (Kotlin, Android, Javascript, ...). Y también vemos importante conocer los patrones de diseño más usuales como MVVM y MVC 
+Como están escribiendo la carta a los reyes, **si quieres ir a por el 10**, se valorará positivamente el conocimiento de otros lenguajes de programación móvil como Objective-C u otras tecnologías/plataformas (Kotlin, Android, Javascript, ...). Y también ven importante conocer los patrones de diseño más usuales como MVVM y MVC 
 
 Ah, se nos olvidaba!! Son amantes de las nuevas tecnologías, así que si tienes inquietudes por la IA, Machine Learning, Blockchain, etc... tendrás temas de conversación para cuando vuelvan los cafés de pasillo.
 
@@ -121,4 +121,4 @@ En definitiva lo que te ofrecen:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Develapps ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, **indica en tu "Dream Job" que aplicas para el puesto de Develapps** ¡Graciñas!
