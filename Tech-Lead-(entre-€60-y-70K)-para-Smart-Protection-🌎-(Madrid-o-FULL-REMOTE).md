@@ -121,13 +121,13 @@ Necesitan una mezcla de Skills técnicas y personales para hacer crecer al equip
 
 ## Qué ofrecen
 
-* * Salario entre **€60 y 70K** fijos con contrato indefinido.
-* * Posibilidad de **trabajar en Remoto**. Aunque tienen unas oficinas geniales en las que disfrutar con tus compañeros. Ellos ponen el café, el té y hasta la fruta.
-* * **Flexibilidad horaria y capacidad de autogestión** del tiempo de trabajo.
-* * **Plan de retribución flexible** con seguro médico, ticket restaurante o abono transporte.
-* * **Ambiente multicultural** con personas de 23 nacionalidades :)
-* * Eventos internos y días para asistir a conferencias fuera. ¡A algunos iréis todos juntos!
-* * Plan de carrera y posibilidad de crecimiento en un entorno donde tener ideas y tratar de llevarlas a cabo se valora enormemente.
+* Salario entre **€60 y 70K** fijos con contrato indefinido.
+* Posibilidad de **trabajar en Remoto**. Aunque tienen unas oficinas geniales en las que disfrutar con tus compañeros. Ellos ponen el café, el té y hasta la fruta.
+* **Flexibilidad horaria y capacidad de autogestión** del tiempo de trabajo.
+* **Plan de retribución flexible** con seguro médico, ticket restaurante o abono transporte.
+* **Ambiente multicultural** con personas de 23 nacionalidades :)
+* Eventos internos y días para asistir a conferencias fuera. ¡A algunos iréis todos juntos!
+* Plan de carrera y posibilidad de crecimiento en un entorno donde tener ideas y tratar de llevarlas a cabo se valora enormemente.
 
 ## ¿Cómo aplico?
 
