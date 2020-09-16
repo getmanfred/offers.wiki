@@ -64,7 +64,7 @@
 # Support
 * [Técnico de Soporte ➖ Sysadmin para Aracnosoft en Bergondo (Entre 18k y 22k)](https://github.com/getmanfred/offers/wiki/Técnico-de-Soporte-➖-Sysadmin-para-Aracnosoft-en-Bergondo-(Entre-18k-y-22k))
 # QA
-* [QA Automation Engineer (hasta 40K ➕ Perks) para LIFULL Connect (Barcelona)](https://github.com/getmanfred/offers/wiki/QA-Automation-Engineer-(hasta-40K-%E2%9E%95-Perks)-para-LIFULL-Connect-(Barcelona))
+
 
 # DevOps, SRE, SysAd
 
@@ -252,6 +252,7 @@
 ## QA
 * FINALIZADO [QA Automation Manager (entre €40K y 50K ➕ PERKS) para Abiquo (Barcelona) 🏡 Remote Friendly](https://github.com/getmanfred/offers/wiki/QA-Automation-Manager-(entre-%E2%82%AC40K-y-50K-%E2%9E%95-PERKS)-para-Abiquo-(Barcelona)-%F0%9F%8F%A1-Remote-Friendly))
 * FINALIZADO [Senior QA Automation Engineer (€50 − 60 K ➕ stock) en Zscaler (Valencia 🌊)](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(€50%E2%88%92-60K-➕-stock)-en-Zscaler-(Valencia-🌊))
+* FINALIZADO [QA Automation Engineer (hasta 40K ➕ Perks) para LIFULL Connect (Barcelona)](https://github.com/getmanfred/offers/wiki/QA-Automation-Engineer-(hasta-40K-%E2%9E%95-Perks)-para-LIFULL-Connect-(Barcelona))
 
 * FINALIZADO [Quality Assurance Engineer (entre 30 y 40.000€) en Oneclick (REMOTE FULL TIME)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-Engineer-(entre-30-y-40.000%E2%82%AC)-en-Oneclick-(REMOTE-FULL-TIME))
 * FINALIZADO [Quality Assurance Engineer (entre 25 y 32.000€) en Oneclick (REMOTE FULL TIME 🗺️)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-Engineer-(entre-25-y-32.000%E2%82%AC)-en-Oneclick-(REMOTE-FULL-TIME-%F0%9F%97%BA%EF%B8%8F))
