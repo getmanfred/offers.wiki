@@ -66,7 +66,7 @@ Como buena startup, en OriGenAI tienen horario flexible. Parte de la oficina tra
 
 OriGenAI es una compañía estadounidense con sede central en Nueva York y oficina en el centro de Madrid.
 
-Inicialmente la posición será en remoto, hasta que sea posible volver a la normalidad.  A partir de ese momento, volverás a ocupar con el resto del equipo una oficina en pleno centro de Madrid -en la zona de Alonso Martinez- aunque podrás trabajar en remoto puntualmente si lo necesitas. De vez en cuando, tendrás que viajar a Nueva York.
+Inicialmente la posición será en remoto, hasta que sea posible volver a la normalidad.  A partir de ese momento, volverás a ocupar con el resto del equipo **una oficina en pleno centro de Madrid -en la zona de Alonso Martinez-** aunque podrás trabajar en remoto puntualmente si lo necesitas. De vez en cuando, tendrás que viajar a Nueva York.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/OriGen_NYC2.gif)
 
