@@ -10,7 +10,6 @@
 * [Tech Lead (entre €50 y 65K ➕ Stock Options) para Capchase en Madrid 🏡 Remote 100%](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC50-y-65K-%E2%9E%95--Stock-Options)-para-Capchase-en-Madrid-%F0%9F%8F%A1-Remote-100%25)
 * [Backend Developer (hasta 40K) para WideEyes (Barcelona−Remoto 80%)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40K)-para-WideEyes-(Barcelona%E2%88%92Remoto-80%25))
 * [.NET Developer (hasta 50K) para Payvision (Madrid-Remoto 40%)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25))
-* [PHP Developer (hasta 35K) en Fútbol Factory ⚽🤸‍♀️ (Madrid, Getafe)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-30K)-en-F%C3%BAtbol-Factory--%E2%9A%BD%F0%9F%A4%B8%E2%80%8D%E2%99%80%EF%B8%8F-(Madrid,-Getafe))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [Backend Developer (hasta €40K) para WideEyes (Barcelona)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40.000€)-para-WideEyes-(Barcelona))
@@ -103,6 +102,7 @@
 ## Backend
 
 * FINALIZADO [PHP Developer (€27-35K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27%E2%88%9235K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
+* FINALIZADO [PHP Developer (hasta 35K) en Fútbol Factory ⚽🤸‍♀️ (Madrid, Getafe)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-30K)-en-F%C3%BAtbol-Factory--%E2%9A%BD%F0%9F%A4%B8%E2%80%8D%E2%99%80%EF%B8%8F-(Madrid,-Getafe))
 * FINALIZADO [Senior Backend Engineer (€70K − 90K ➕ $80K stock) en Zscaler en Valencia 🌊](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-%E2%88%92-(%E2%82%AC70K-%E2%88%92-90K-%E2%9E%95-$80K-stock)-en-Zscaler-en-Valencia-%F0%9F%8C%8A)
 * FINALIZADO [Junior NodeJS Developer (€24−28K) para PAYMATICO (Bilbao 🥩)](https://github.com/getmanfred/offers/wiki/Junior-NodeJS-Developer-(%E2%82%AC24%E2%88%9228K)-para-PAYMATICO-(Bilbao-%F0%9F%A5%A9))
 * FINALIZADO [Senior JAVA Developer (entre €35 y 50K ➕ Variable) para Orquest 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-JAVA-Developer-(entre-%E2%82%AC35-y-50K-%E2%9E%95-Variable)-para-Orquest-%F0%9F%8F%A1-Full-Remote)
