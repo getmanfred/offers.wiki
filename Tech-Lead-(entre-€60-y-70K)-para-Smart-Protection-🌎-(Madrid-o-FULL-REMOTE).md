@@ -3,7 +3,7 @@ Estamos buscando en exclusiva para nuestros amigos de [Smart Protection](https:/
 Smart Protection nace en 2015 para luchar contra la piratería digital y proteger a las marcas de la falsificación online.
 Desde entonces, se ha convertido en la **primera empresa española dedicada a proteger contenidos audiovisuales de la industria cinematográfica**.
 
-Están creciendo rápidamente  y han ampliado su gama de servicios para incluir películas y series, eventos online, publicaciones, marcas y productos de **¡TODO EL MUNDO!**🌎
+Están creciendo rápidamente  y han ampliado su gama de servicios para incluir películas y series, eventos online, publicaciones, marcas y productos de **¡TODO EL MUNDO!** 🌎
 
 Tienen como objetivo convertirse en líder MUNDIAL del mercado en la protección de activos online y para eso tienen la combinación ganadora: **ADN tecnológico, priorización del cliente y foco en la eliminación de las infracciones online**.
 
