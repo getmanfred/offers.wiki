@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [LIFULL Connect](https://www.lifullconnect.com/) un proceso de selección para encontrar a un/a **QA Automation Engineer** para ayudar a crear y definir el _delivery pipeline_ y la automatización de pruebas.
 
 LIFULL Connect **se encuentra entre los más grandes del mundo en la agregación de anuncios** de casas, coches y trabajo. Está en 63 países y tiene más de **250 webs que reciben más de 180 millones de visitas al mes**. Una de las webs más conocidas de LIFULL Connect es la de [Trovit](https://www.trovit.es/), y pasarías a formar parte del equipo que está trabajando en ella. **Trovit es un portal de agregación de anuncios inmobiliarios, coches y de puestos de trabajo.**
