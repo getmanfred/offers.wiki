@@ -117,6 +117,7 @@ Necesitan una mezcla de Skills técnicas y personales para hacer crecer al equip
 * Tienes conocimientos de datos, desde arquitectura de plataformas de Big Data a soluciones de almacenamientos en caché y cómo integrarlas en sistemas complejos.
 * No tienes problema en **adaptarte a los cambios** que pueden surgir en un entorno start up.
 * **Has gestionado equipos** técnicos y es algo que te gusta.
+* **Buena comunicación en la lengua de Shakespeare**. Son un equipo multicultural y mucha comunicación será en inglés 💂‍♀️
 
 
 ## Qué ofrecen
