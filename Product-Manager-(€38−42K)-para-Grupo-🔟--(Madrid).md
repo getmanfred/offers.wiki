@@ -50,7 +50,7 @@ Dominarás como un usuario avanzado todos los detalles de los productos actuales
 Ya se te empezará a encender la bombilla con **propuestas de mejora**, nuevos productos, etc. Tendrás el **roadmap** para los próximos meses, alineando al equipo técnico con la estrategia co-definida con la parte de negocio y dirección. Seguramente ya no serás el más nuevo y habrás participado en procesos de selección para hacer crecer aún más el equipo :) 
 
 
-![Grupo10 cat Watermelon](/getmanfred/offers/blob/master/images/Corunet_cat_beach.gif "Corunet Cat Watermelon")
+![Grupo 10 - Thats Awesome](https://github.com/getmanfred/offers/blob/master/images/Grupo%2010%20-%20Thats%20Awesome.gif)
 
 
 
