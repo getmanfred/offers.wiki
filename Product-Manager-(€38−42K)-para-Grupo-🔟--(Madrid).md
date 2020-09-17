@@ -10,7 +10,7 @@ Ponen muchos esfuerzos en que se viva un **buen ambiente de trabajo**, de hecho,
 
 ¿Te apuntas? No creas que vas a estar solo, nosotros te acompañaremos durante todo el proceso. Entendemos que puede parecer complejo sin el contexto adecuado, por eso no sólo te informaremos sobre las diferentes fases del proceso sino que te ayudaremos a afrontarlas con todas las garantías posibles y SACAR LO MEJOR DE TI en cada una de ellas, porque nos encanta trabajar en equipo.
 
-[Grupo 10](https://www.youtube.com/watch?v=NXUYxFvoyn4)
+[![Grupo10-video](https://github.com/getmanfred/offers/blob/master/images/Grupo10_video.png)](https://www.youtube.com/watch?v=NXUYxFvoyn4)
 
 
 ## Qué harás
