@@ -121,6 +121,7 @@ Necesitan una mezcla de Skills técnicas y personales para hacer crecer al equip
 * **Experiencia con software estadístico** (por ejemplo, Python, R, MATLAB, pandas) y lenguajes de bases de datos (por ejemplo, SQL)
 * Experiencia aplicada con **ML en grandes conjuntos de datos**.
 * Experiencia demostrable y práctica en el desarrollo de modelos estadísticos, así como poseer altos conocimientos sobre ML (como el modelado predictivo, árboles de decisión, modelos de clasificación, técnicas de agrupamiento,..).
+* Hacerte entender en el idioma de Shakespeare.
 * Tener un enfoque orientado a la resolución de problemas, junto con **habilidades de comunicación efectivas y alta capacidad de motivación**.
 * Habilidades para adaptarse y enfocarse en soluciones más simples, eficientes y confiables.
 * Te apasiona lo que haces y abrazas la diversidad y la humildad.
