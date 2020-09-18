@@ -9,7 +9,6 @@
 
 * [ERP .NET Developer (entre €37 y 45K) para Lucera en Valencia 🏡 80% Remote](https://github.com/getmanfred/offers/wiki/ERP-.NET-Developer-(entre-%E2%82%AC37-y-45K)-para-Lucera-en-Valencia-%F0%9F%8F%A1--80%25-Remote)
 * [Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
-* [Tech Lead (entre €50 y 65K ➕ Stock Options) para Capchase en Madrid 🏡 Remote 100%](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC50-y-65K-%E2%9E%95--Stock-Options)-para-Capchase-en-Madrid-%F0%9F%8F%A1-Remote-100%25)
 * [Backend Developer (hasta 40K) para WideEyes (Barcelona−Remoto 80%)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40K)-para-WideEyes-(Barcelona%E2%88%92Remoto-80%25))
 * [.NET Developer (hasta 50K) para Payvision (Madrid-Remoto 40%)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
@@ -27,7 +26,6 @@
 
 * [Senior Fronted Developer (hasta 47K) para Holaluz 💡💚 en Barcelona con Remoto](https://github.com/getmanfred/offers/wiki/Senior-Fronted-Developer-(hasta-47K)-para-Holaluz-%F0%9F%92%A1%F0%9F%92%9A-en-Barcelona-con-Remoto)
 * [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
-* [Senior Frontend Developer (entre €40 y 50K ➕ beneficios) para marketgoo 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40%E2%88%9250K-%E2%9E%95-beneficios)-para-marketgoo-%F0%9F%8F%A1-(FULL-REMOTE))
 * [Senior Frontend Developer (€32K ➕ Equity) pata Fundeen 💚 (Ávila)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC32K-%E2%9E%95-Equity)-para-Fundeen-%F0%9F%92%9A-(%C3%81vila))
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 
@@ -104,6 +102,7 @@
 
 ## Backend
 
+* FINALIZADO [Tech Lead (entre €50 y 65K ➕ Stock Options) para Capchase en Madrid 🏡 Remote 100%](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC50-y-65K-%E2%9E%95--Stock-Options)-para-Capchase-en-Madrid-%F0%9F%8F%A1-Remote-100%25)
 * FINALIZADO [PHP Developer (€27-35K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27%E2%88%9235K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
 * FINALIZADO [PHP Developer (hasta 35K) en Fútbol Factory ⚽🤸‍♀️ (Madrid, Getafe)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-30K)-en-F%C3%BAtbol-Factory--%E2%9A%BD%F0%9F%A4%B8%E2%80%8D%E2%99%80%EF%B8%8F-(Madrid,-Getafe))
 * FINALIZADO [Senior Backend Engineer (€70K − 90K ➕ $80K stock) en Zscaler en Valencia 🌊](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-%E2%88%92-(%E2%82%AC70K-%E2%88%92-90K-%E2%9E%95-$80K-stock)-en-Zscaler-en-Valencia-%F0%9F%8C%8A)
@@ -168,6 +167,7 @@
 
 ## Frontend
 
+* FINALIZADO [Senior Frontend Developer (entre €40 y 50K ➕ beneficios) para marketgoo 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40%E2%88%9250K-%E2%9E%95-beneficios)-para-marketgoo-%F0%9F%8F%A1-(FULL-REMOTE))
 * FINALIZADO [Senior Frontend Developer (€35−45K) para Innoveo (Valencia ☀️)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC35%E2%88%9245K)-para-Innoveo-(Valencia-%E2%98%80%EF%B8%8F))
 * FINALIZADO [Frontend Developer (€30−38K) para Geoblink 🌐 (Madrid o 100% Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30%E2%88%9238K)-para-Geoblink-%F0%9F%8C%90-(Madrid-o-100%25-Remote))
 * FINALIZADO [Frontend Tech Lead (entre €45 y 55K) para Soluble Studio en Barcelona 🏡 Remote 90%](https://github.com/getmanfred/offers/wiki/Frontend-Tech-Lead-(entre-%E2%82%AC45-y-55K)-para-Soluble-Studio-en-Barcelona-%F0%9F%8F%A1-Remote-90%25)
