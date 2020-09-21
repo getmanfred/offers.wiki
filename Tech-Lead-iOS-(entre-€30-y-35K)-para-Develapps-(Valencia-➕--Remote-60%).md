@@ -41,7 +41,7 @@ El equipo técnico funcionará como un reloj suizo (en este caso como un _apple 
 
 Como Team Leader estarás muy involucrado en las **decisiones técnicas** de la empresa y podrás tomar decisiones que creas convenientes acerca del código, metodología de trabajo, mejora continua, etc. siempre buscando conseguir los mejores resultados.  
 
-En resumen… _!You will be the Boss!_… ¡Ah no! Que el Boss es este tío.. Tiene mala pinta pero en el fondo es majo. Además ahora ya no lleva barba...😉
+En resumen… _You will be the Boss!_… ¡Ah no! Que el Boss es este tío.. Tiene mala pinta pero en el fondo es majo. Además ahora ya no lleva barba...😉
 
 <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Develapps%20Boss.jpg" /></p>
 
