@@ -86,7 +86,7 @@ Tienen la oficina en Sor Joaquina 6 Zona de San Roque de Afuera (A Coruña), con
 
 ## Qué piden
 
-**Fundamentalmente, que tengas un buen nivel de Java**, además de:
+**Fundamentalmente, que tengas un buen nivel de JAVA**, además de:
 
 *   Experiencia trabajando con **APIs REST**.
 *   Capacidad de transformar un diseño en una implementación modular y eficiente.
@@ -113,15 +113,13 @@ Son un equipo de más de **65 personas** que se dedican al desarrollo de **softw
 
 
 *   **Flexibilidad horaria.** Para compaginar el trabajo con el resto de tu vida. Entrada de 08:00 a 10:00 horas y el tiempo que quieras para comer en la oficina o ir a casa.
-*   **Salario.** Para este puesto un **salario bruto de entre €30-40K** dependiendo de tu experiencia y habilidades.
-
-> Sus salarios son públicos: > 18.000€ para perfiles junior, > 24.000€ para developers con experiencia, > 30.000€ para seniors y > 40.000€ para _principals_ y líderes técnicos. Todos ellos ampliables en función de la experiencia, capacidades y valor aportado.
-
-*   **Localización.** Están en A Coruña, al pie del paseo marítimo y al lado del MUNCYT: es fácil llegar en transporte público, caminando y aparcar cerca.
+*   **Salario.** Para este puesto un **salario bruto de entre €30-37K** dependiendo de tu experiencia y habilidades.
+*   **Localización.** Están en A Coruña, al pie del paseo marítimo y al lado del MUNCYT: es fácil llegar en transporte público, caminando y aparcar cerca. Pero como mandan las circunstancias, **ahora mismo están trabajando en REMOTO**
 *   **Puesto estable.** Tienen un índice de rotación muy bajo (3%) y les gusta incorporar a personas que piensan en el medio/largo plazo.
-*   **Café, té, Coca-Cola, fruta...** a tu libre disposición en la oficina, nevera, microondas, hornillo y dos salas de descanso, una habilitada para comer y otra con sofá y puffs.
-*   **Viernes de cañas.** No trabajan los viernes por la tarde y de 14:00 a 15:00 se toman unas cañas todos los equipos juntos.
-*   Conciliación familiar y calidad de vida.
+*   **Plan de carrera con revisiones semestrales :)**
+*   Café, té, Coca-Cola, fruta... a tu libre disposición en la oficina, nevera, microondas, hornillo y dos salas de descanso, una habilitada para comer y otra con sofá y puffs.
+*   Viernes de cañas. No trabajan los viernes por la tarde y de 14:00 a 15:00 se toman unas cañas todos los equipos juntos.
+*   **Conciliación familiar** y calidad de vida.
 *   Una oficina _dog-friendly._
 *   Pack de bienvenida (_delicatessen_ locales, entradas para algún espectáculo o acontecimiento deportivo).
 *   Carrera profesional para que no te estanques.
