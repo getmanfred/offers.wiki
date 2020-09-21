@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO
+***
+
 Estamos gestionando para nuestros amigos de [Wide Eyes](https://wideeyes.ai) un proceso de selección para encontrar a un nuevo compañero de aventuras: un backend developer para seguir haciendo crecer un proyecto que está a la vanguardia en Inteligencia Artificial. 
 
 **Wide Eyes** es una empresa de pura Inteligencia Artificial, de las que usan GPUs, visión por computador, NLP y esas cosas tan molonas. A día de hoy ofrecen servicios de **_similares_**, recomendaciones, **_visual search_** y **_tagging_** a grandes marcas reconocidas de ropa y complementos de **todo el mundo**.  Eso significa que sus sistemas gestionan la suma de  de todos los volúmenes que sus clientes, incluyendo esas fechas claves como rebajas, black fridays y navidades. Más de **10 Billones de búsquedas mensuales** (**B**illones) y más de **20 millones de productos al día** que se indexan en su motor de búsqueda. 
