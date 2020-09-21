@@ -95,9 +95,9 @@ Tienen la oficina en Sor Joaquina 6 Zona de San Roque de Afuera (A Coruña), con
 
 *   Te preocupas por hacer **aplicaciones web sólidas** y con buen **rendimiento**.
 *   Has trabajado en entornos bajo **metodologías ágiles**.
-*   Dominas **git y gitflow**.
+*   Dominas git y gitflow.
 *   Tienes conocimientos o experiencia trabajando con mensajería por colas, bases de datos documentales y/o gRPC como sistema de comunicación.
-*   Tienes proactividad y preocupación en buscar la **mejora continua del equipo**.
+*   Tienes **proactividad** y preocupación en buscar la mejora continua del equipo.
 *   Guías tus desarrollos bajo los principios de **Clean Code**.
 *   Tienes experiencia trabajando con entornos de Integración continua / Despliegue continuo.
 
@@ -112,15 +112,15 @@ Sabemos que no es tarea fácil, pero **para el pleno al 10**:
 Son un equipo de más de **65 personas** que se dedican al desarrollo de **software a medida** y están muy orgullosos del **buen ambiente** que siempre han tenido, e intentan crear las mejores condiciones posibles para mantenerlo (rmmbr _Manfred Certified™_):
 
 
-*   **Flexibilidad horaria.** Para compaginar el trabajo con el resto de tu vida. Entrada de 08:00 a 10:00 horas y el tiempo que quieras para comer en la oficina o ir a casa.
-*   **Salario.** Para este puesto un **salario bruto de entre €30-37K** dependiendo de tu experiencia y habilidades.
-*   **Localización.** Están en A Coruña, al pie del paseo marítimo y al lado del MUNCYT: es fácil llegar en transporte público, caminando y aparcar cerca. Pero como mandan las circunstancias, **ahora mismo están trabajando en REMOTO**
+*   Para compaginar el trabajo con el resto de tu vida, **Flexibilidad horaria.** Entrada de 08:00 a 10:00 horas y el tiempo que quieras para comer en la oficina o ir a casa.
+*   Para este puesto un **Salario bruto de entre €30-37K** dependiendo de tu experiencia y habilidades.
+*   **Están en A Coruña**, al pie del paseo marítimo y al lado del MUNCYT: es fácil llegar en transporte público, caminando y aparcar cerca. Pero como mandan las circunstancias, **ahora mismo están trabajando en REMOTO**
 *   **Puesto estable.** Tienen un índice de rotación muy bajo (3%) y les gusta incorporar a personas que piensan en el medio/largo plazo.
 *   **Plan de carrera con revisiones semestrales :)**
 *   Café, té, Coca-Cola, fruta... a tu libre disposición en la oficina, nevera, microondas, hornillo y dos salas de descanso, una habilitada para comer y otra con sofá y puffs.
 *   Viernes de cañas. No trabajan los viernes por la tarde y de 14:00 a 15:00 se toman unas cañas todos los equipos juntos.
 *   **Conciliación familiar** y calidad de vida.
-*   Una oficina _dog-friendly._
+*   Una oficina _dog-friendly._🐶
 *   Pack de bienvenida (_delicatessen_ locales, entradas para algún espectáculo o acontecimiento deportivo).
 *   Carrera profesional para que no te estanques.
 
