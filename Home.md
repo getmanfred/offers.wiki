@@ -228,7 +228,7 @@
 * FINALIZADO [Product Manager (40.000€ ➕ 25% de variable ➕ equity) para OpenWebinars (Sevilla)](https://github.com/getmanfred/offers/wiki/Product-Manager-(40.000%E2%82%AC-%E2%9E%95-25%25-de-variable-%E2%9E%95-equity)-para-OpenWebinars-(Sevilla))
 * FINALIZADO [Senior Product Manager (entre €45K y 60.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
 * FINALIZADO [Project Manager (Entre €33 y 38K) para Comunitelia en Tomelloso con Remoto Parcial](https://github.com/getmanfred/offers/wiki/Project-Manager-(Entre-€33-y-38K)-para-Comunitelia-en-Tomelloso-con-Remoto-Parcial)
-* FINALIZADO [Product Manager (€38−42K) para Grupo 🔟 (Madrid)](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC38%E2%88%9242K)-para-Grupo-%F0%9F%94%9F---(Madrid))
+* FINALIZADO [Product Manager (€38−42K) para Grupo 🔟 (Madrid)](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC38%E2%88%9242K)-para-Grupo-%F0%9F%94%9F--(Madrid))
 
 ## Marketing
 * FINALIZADO [SEM Performance Lead (desde 40 a 60.000€ ➕ Equity) para Alqua (Madrid)](https://github.com/getmanfred/offers/wiki/SEM-Performance-Lead-(desde-40-a-60.000%E2%82%AC-%E2%9E%95--Equity)-para-Alqua-(Madrid))
