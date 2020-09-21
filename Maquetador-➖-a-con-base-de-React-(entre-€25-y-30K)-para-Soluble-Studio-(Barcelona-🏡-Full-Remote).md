@@ -62,10 +62,6 @@ El día a día de Soluble Studio lo forman nueve personas que están deseando co
 *   [Máximo Gavete (Brand Experience Designer):](https://www.linkedin.com/in/maximogavete/) cara conocida de la comunidad de diseño. Máximo lleva en Soluble desde hace tres años y es una de las cabezas pensantes detrás de la identidad  de marca y UI de sus proyectos. Además, colabora en UXER School desde hace años como profesor así que seguro que ambos podréis aprender mucho en vuestro día a día . Es capaz de montar [hilos en Twitter tan chulos como este](https://twitter.com/omixam/status/1114953578031013889) y tiene una [newsletter sobre diseño](https://www.honos.es/) que es espectacular. 
 *   [Pablo Ortuño (Tech Lead)](https://www.linkedin.com/in/pablortusal/) La última incorporación al equipo, desarrollador y emprendedor  con mucha pasión por la gestión de equipos y la planificación de proyectos, el será el encargado de planificar las tareas  y el calendario de trabajo de todo el desarrollo. Defensor a capa y espada de las cosas bien hechas y de Notion. Manfredita, por supuesto.
 
-
-![Equipo Soluble Studio](https://github.com/getmanfred/offers/blob/master/images/Soluble-Equipo-Gif.gif)
-
-
 ## Cuándo lo harás
 
 Debido al Covidgedón el equipo está ahora mismo en remoto completo y todo sigue funcionando muy bien. Tienen una Daily a las 9:30 pero priorizan la flexibilidad y capacidad de conciliación de todos. Todo (prácticamente) se puede hablar con cercanía y franqueza, que seguro que encontráis una solución. 
