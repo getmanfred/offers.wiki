@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO
+***
+
 ## Introducción
 
 Estamos gestionando en exclusiva para nuestros amigos de [Grupo 10 empresarial IP software](http://www.grupo10.com) un proceso de selección para encontrar un/a **Product Manager**; figura que se encargará de entender necesidades de los clientes, y proponer soluciones en base a lo que se necesita (no a lo que se le pide), tendrá la **innovación** entre ceja y ceja y estará al día del ‘estado del arte’ de la propiedad intelectual a nivel mundial. En pocas palabras será **el/la encargado/a de que los productos se adecuen a las necesidades del mercado**, apoyándose para ello en las tecnologías más vanguardistas. 
