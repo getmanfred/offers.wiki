@@ -7,6 +7,7 @@
 
 # Backend
 
+* [Senior Java Backend Developer (€30−40K) para Corunet (A Coruña 🌊 con Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9237K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A-con-Remoto))
 * [PHP Developer (entre €28 y 32k) para Innovative Hall (Barakaldo 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC28-y-32k)-para-Innovative-Hall-(Barakaldo-%F0%9F%8F%A1-Full-Remote))
 * [ERP .NET Developer (entre €37 y 45K) para Lucera en Valencia 🏡 80% Remote](https://github.com/getmanfred/offers/wiki/ERP-.NET-Developer-(entre-%E2%82%AC37-y-45K)-para-Lucera-en-Valencia-%F0%9F%8F%A1--80%25-Remote)
 * [Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
@@ -14,7 +15,6 @@
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [Backend Developer (hasta €40K) para WideEyes (Barcelona)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40.000€)-para-WideEyes-(Barcelona))
-* [Senior Java Backend Developer (€30−40K) para Corunet (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9240K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A))
 * [Point Cloud Data Processing Software Engineer (€35−45K) para SigmaRail 🚊 (Leganés o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Point-Cloud-Data-Processing-Software-Engineer-(%E2%82%AC35%E2%88%9245K)-para-SigmaRail-%F0%9F%9A%8A-(Legan%C3%A9s-o-FULL-REMOTE))
 * [Lead Software Engineer (€40−45K) para Smart IoT Labs 📟 (Sevilla)](https://github.com/getmanfred/offers/wiki/Lead-Software-Engineer-(%E2%82%AC40%E2%88%9245K)-para-Smart-IoT-Labs-%F0%9F%93%9F-(Sevilla))
 * [Software Architect (€45 − 50K) para EI Energía Independiente en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Software-Architect-(€45-%E2%88%92-50K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
