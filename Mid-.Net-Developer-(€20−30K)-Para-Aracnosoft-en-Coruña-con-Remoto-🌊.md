@@ -38,7 +38,7 @@ Serás capaz de trabajar como un miembro más del equipo, **tendrás autonomía*
 En este punto se espera que estés en el equilibrio perfecto entre seguir absorbiendo como una esponja y tener autonomía suficiente para **autogestionar tu trabajo y tu tiempo**.
 
 
-Cómo lo harás
+## Cómo lo harás
 
 **Si decides hacerlo en la oficina**, tu día comenzará tomándote un café o infusión en la zona de relax, y más de un día te sorprenderás con las aportaciones culinarias de tus compañeros, porque como en Galicia _non se come ningures_ :) 
 
