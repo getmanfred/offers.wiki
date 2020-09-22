@@ -26,7 +26,7 @@ Y algo que valoran, y esperan de ti, es que no tengas miedo a cuestionar y mejor
 
 Deberías haber empezado con ellos antes, ya lo sabemos, pero ha sido ahora, así que deja de lamentarte y disfruta de tu nuevo equipo. Y también de Piti. Piti es una perrita rescatada que será tu compañera también 🐶
 
-Habrás conocido a muchos de tus 65 nuevos compañeros, los retos técnicos a los que te enfrentarás los próximos meses y quién te puede echar una mano cuando no sepas de dónde crear una rama para ese nuevo componente en el que estás trabajando.
+Habrás conocido a muchos de tus 80 nuevos compañeros, los retos técnicos a los que te enfrentarás los próximos meses y quién te puede echar una mano cuando no sepas de dónde crear una rama para ese nuevo componente en el que estás trabajando.
 
 
 ### En 3 meses...
