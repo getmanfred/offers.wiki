@@ -115,7 +115,7 @@ Son un equipo de **80 personas** que se dedican al desarrollo de **software a me
 *   Para compaginar el trabajo con el resto de tu vida, **Flexibilidad horaria.** Entrada de 08:00 a 10:00 horas y el tiempo que quieras para comer en la oficina o ir a casa.
 *   Para este puesto un **Salario bruto de entre €30-37K** dependiendo de tu experiencia y habilidades.
 *   **Están en A Coruña**, al pie del paseo marítimo y al lado del MUNCYT: es fácil llegar en transporte público, caminando y aparcar cerca. Pero como mandan las circunstancias, **ahora mismo están trabajando en REMOTO**
-*   **Puesto estable.** Tienen un índice de rotación muy bajo (7%) y les gusta incorporar a personas que piensan en el medio/largo plazo.
+*   **Puesto estable.** Tienen un índice de rotación muy bajo y les gusta incorporar a personas que piensan en el medio/largo plazo.
 *   **Plan de carrera con revisiones semestrales :)**
 *   Café, té, Coca-Cola, fruta... a tu libre disposición en la oficina, nevera, microondas, hornillo y dos salas de descanso, una habilitada para comer y otra con sofá y puffs.
 *   Viernes de cañas, refrescos o similares. No trabajan los viernes por la tarde y de 14:00 a 15:00 se toman algo todos los equipos juntos.
