@@ -2,7 +2,7 @@
 
 Hace poco publicamos una oferta para buscarles [un/a nuevo/a Senior Frontend Developer](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-Angular-(entre-%E2%82%AC30-y-37K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A)) y hoy de nuevo volvemos con una de nuestras empresas favoritas: [Corunet](https://coru.net). Esta empresa **lleva 20 años** (este año 2020 celebran el aniversario, estamos esperando la invitación todavía) como uno de los líderes tecnológicos gallegos, y está _Manfred Certified™_ por su transparencia (encontraréis todos los rangos salariales en web) y por el cariño que procesan a las personas que trabajan ahí 🥰
 
-Están especializados en en la creación de entornos para la gestión de grandes volúmenes de datos (tamaño comida de boda gallega), medios de pago, noSQL y ETL en tiempo real. Y están buscando a varios/as **Senior Java Backend Developers** para seguir desarrollando el back de uno de sus principales clientes, pero siempre, desde sus oficinas al lado de la Torre de Hércules, no en la de su cliente :)
+Están especializados en la creación de entornos para la gestión de grandes volúmenes de datos (tamaño comida de boda gallega), medios de pago, noSQL y ETL en tiempo real. Y están buscando a varios/as **Senior Java Backend Developers** para seguir desarrollando el back de uno de sus principales clientes, pero siempre, desde sus oficinas con vistas la Torre de Hércules, no en la de su cliente :)
 
 En verano les echamos una mano con la operación [morriña](https://xn--operacionmorria-crb.com/es/), para ayudar a que el talento gallego pudiera volver a casa, ¡y fue todo un éxito! 
 
@@ -24,14 +24,14 @@ Y algo que valoran, y esperan de ti, es que no tengas miedo a cuestionar y mejor
 
 ### En 1 mes…
 
-Deberías haber empezado con ellos antes, ya lo sabemos, pero ha sido ahora, así que deja de lamentarte y disfruta de tu nuevo equipo. Y también de Piti, Piti es una perrita rescatada que será tu compañera también 🐶
+Deberías haber empezado con ellos antes, ya lo sabemos, pero ha sido ahora, así que deja de lamentarte y disfruta de tu nuevo equipo. Y también de Piti. Piti es una perrita rescatada que será tu compañera también 🐶
 
 Habrás conocido a muchos de tus 65 nuevos compañeros, los retos técnicos a los que te enfrentarás los próximos meses y quién te puede echar una mano cuando no sepas de dónde crear una rama para ese nuevo componente en el que estás trabajando.
 
 
 ### En 3 meses...
 
-Trabajas en una oficina con vistas a la Torre de Hércules, ya conoces tus responsabilidades, a tu equipo, y has discutido con Daniel y David (los fundadores) sobre cómo va el Dépor este año.
+Trabajas en una oficina con vistas a la Torre de Hércules, a la playa de Riazor y Orzán. Ya conoces tus responsabilidades, a tu equipo, y has discutido con Daniel y David (los fundadores) sobre cómo va el Dépor este año.
 
 Has comprobado de primera mano que este trabajo es compatible con estudios, con tu vida privada y con la vida más allá del trabajo: si sabes cantar (y/o te atreves), tienen un grupo, _The Corunettes_, que aunque hace un tiempo que no se juntan, igual eres el catalizador para hacer de nuevo _jam sessions_. Además, les gustan los juegos mesa y hay algún aficionado a las _sneakers_…
 
@@ -51,11 +51,11 @@ Corunet es una gran familia... y como en todas las familias, hay a quien le gust
 
 Saben que no es fácil coordinar el trabajo, el colegio y la familia, así que si lo necesitas, puedes llevarte a la oficina a quién te haga falta, CUANDO QUIERAS.
 
-En cuanto a la metodología de trabajo, trabajan de forma ágil y pragmática. Internamente, organizan **sprints cortos** (de 15 días) para desarrollar funcionalidades muy definidas, y asegurándose de que el proyecto **crezca de forma muy estable**. 
+En cuanto a la metodología de trabajo, trabajan de forma ágil y pragmática. Internamente, organizan **sprints cortos** (de 15 días) para desarrollar funcionalidades muy definidas, y asegurarse de que el proyecto **crezca de forma muy estable**. 
 
 **Al final de cada sprint**, comunican la evolución al cliente y **actualizan la versión** correspondiente.
 
-Ni que decir que todas las propuestas que hacen están **abiertas a cambios**, en la medida en que no interfiera con los objetivos del cliente. LES GUSTA Y MUCHO que todas **las personas del equipo aporten su visión y experiencia** para evolucionar lo que ya existe.
+Ni que decir que todas las propuestas que hacen están **abiertas a cambios**, en la medida en que no interfieran con los objetivos del cliente. LES GUSTA Y MUCHO que todas **las personas del equipo aporten su visión y experiencia** para evolucionar lo que ya existe.
 
 Una cosa IMPORTANTE es que **eres de Corunet y trabajas en Corunet**, no trabajarás en el cliente, aunque tengas que visitarle puntualmente para hacer reuniones de seguimiento, para discutir sobre el proyecto e incluso tomarte un café. 
 
@@ -64,7 +64,7 @@ Una cosa IMPORTANTE es que **eres de Corunet y trabajas en Corunet**, no trabaja
 
 
 *   **Félix Horro Pita.** Lleva en Corunet _toda la vida_, por lo que puedes pedirle ayuda con cualquier tema: si no lo resuelve él directamente, seguro que consigue a quién pueda hacerlo.
-*   **David Pardo Villaverde.** Uno de los dos fundadores de Corunet. Es el encargado de la dirección de producción en la empresa. Cuenta con experiencia en la gestión de proyectos desde hace veinte años. Él, junto con el equipo te asignará el destino en el proyecto más adecuado a tus capacidades.
+*   **David Pardo Villaverde.** Uno de los dos fundadores de Corunet. Es el encargado de la dirección de producción en la empresa. Cuenta con experiencia en la gestión de proyectos desde hace veinte años. Él, junto con el equipo, te asignará el destino en el proyecto más adecuado a tus capacidades.
 
 
 ![Corunet](/getmanfred/offers/blob/master/images/Corunet-team.jpg "Team Corunet")
@@ -72,7 +72,7 @@ Una cosa IMPORTANTE es que **eres de Corunet y trabajas en Corunet**, no trabaja
 
 ## Cuándo lo harás
 
-En Corunet tiene flexibilidad horaria DE VERDAD, la entrada es **de 08:00 a 10:00 horas** y el tiempo que quieras para comer en la oficina o ir a casa. Los viernes acabarás tomando unas cañas con el equipo a las 14:00, porque por las tardes no trabajan, el fin de semana empieza antes :)
+En Corunet hay flexibilidad horaria DE VERDAD, la entrada es **de 08:00 a 10:00 horas** y tendrás el tiempo que quieras para comer en la oficina o ir a casa. Los viernes acabarás tomando algo (ahora viturlamente ;) con el equipo a las 14:00, porque por las tardes no trabajan, el fin de semana empieza antes :)
 
 
 ## Dónde lo harás
@@ -115,10 +115,10 @@ Son un equipo de **80 personas** que se dedican al desarrollo de **software a me
 *   Para compaginar el trabajo con el resto de tu vida, **Flexibilidad horaria.** Entrada de 08:00 a 10:00 horas y el tiempo que quieras para comer en la oficina o ir a casa.
 *   Para este puesto un **Salario bruto de entre €30-37K** dependiendo de tu experiencia y habilidades.
 *   **Están en A Coruña**, al pie del paseo marítimo y al lado del MUNCYT: es fácil llegar en transporte público, caminando y aparcar cerca. Pero como mandan las circunstancias, **ahora mismo están trabajando en REMOTO**
-*   **Puesto estable.** Tienen un índice de rotación muy bajo (3%) y les gusta incorporar a personas que piensan en el medio/largo plazo.
+*   **Puesto estable.** Tienen un índice de rotación muy bajo (7%) y les gusta incorporar a personas que piensan en el medio/largo plazo.
 *   **Plan de carrera con revisiones semestrales :)**
 *   Café, té, Coca-Cola, fruta... a tu libre disposición en la oficina, nevera, microondas, hornillo y dos salas de descanso, una habilitada para comer y otra con sofá y puffs.
-*   Viernes de cañas. No trabajan los viernes por la tarde y de 14:00 a 15:00 se toman unas cañas todos los equipos juntos.
+*   Viernes de cañas, refrescos o similares. No trabajan los viernes por la tarde y de 14:00 a 15:00 se toman algo todos los equipos juntos.
 *   **Conciliación familiar** y calidad de vida.
 *   Una oficina _dog-friendly._🐶
 *   Pack de bienvenida (_delicatessen_ locales, entradas para algún espectáculo o acontecimiento deportivo).
