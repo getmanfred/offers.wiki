@@ -109,7 +109,7 @@ Sabemos que no es tarea fácil, pero **para el pleno al 10**:
 ## Qué ofrecen
 
 
-Son un equipo de más de **65 personas** que se dedican al desarrollo de **software a medida** y están muy orgullosos del **buen ambiente** que siempre han tenido, e intentan crear las mejores condiciones posibles para mantenerlo (rmmbr _Manfred Certified™_):
+Son un equipo de **80 personas** que se dedican al desarrollo de **software a medida** y están muy orgullosos del **buen ambiente** que siempre han tenido, e intentan crear las mejores condiciones posibles para mantenerlo (rmmbr _Manfred Certified™_):
 
 
 *   Para compaginar el trabajo con el resto de tu vida, **Flexibilidad horaria.** Entrada de 08:00 a 10:00 horas y el tiempo que quieras para comer en la oficina o ir a casa.
@@ -127,4 +127,4 @@ Son un equipo de más de **65 personas** que se dedican al desarrollo de **softw
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Este proceso lo lleva [Gorka](https://www.getmanfred.com/blog/uno-mas-en-el-equipo-gorka/), le puedes escribir directamente a gorka arroba getmanfred punto com. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Corunet Java ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Este proceso lo lleva [Marina](https://www.getmanfred.com/presentacion-manfred-marina-ramos/), le puedes escribir directamente. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Corunet Java ¡Graciñas!
