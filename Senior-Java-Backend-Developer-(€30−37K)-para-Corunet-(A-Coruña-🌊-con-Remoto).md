@@ -62,9 +62,11 @@ Una cosa IMPORTANTE es que **eres de Corunet y trabajas en Corunet**, no trabaja
 
 ## Con quién lo harás
 
+En Corunet tienen **Líderes de Equipo para ayudarte a sacar lo mejor de ti mismo y desplegar todo tu potencial**...
 
-*   **Félix Horro Pita.** Lleva en Corunet _toda la vida_, por lo que puedes pedirle ayuda con cualquier tema: si no lo resuelve él directamente, seguro que consigue a quién pueda hacerlo.
-*   **David Pardo Villaverde.** Uno de los dos fundadores de Corunet. Es el encargado de la dirección de producción en la empresa. Cuenta con experiencia en la gestión de proyectos desde hace veinte años. Él, junto con el equipo, te asignará el destino en el proyecto más adecuado a tus capacidades.
+Su equipo _Delta force_ de Principals, está formado por Félix Horro, Alfonso Parga y Pedro Menchén. Mezclan experiencia, buen hacer y siempre estarán para "remangarse" y apoyar donde sea necesario.
+
+Además, tendrás a tu lado **David Pardo** Uno de los dos fundadores de Corunet. Es el encargado de la dirección de producción en la empresa. Cuenta con experiencia en la gestión de proyectos desde hace veinte años. Él, junto con el equipo, te asignará el destino en el proyecto más adecuado a tus capacidades.
 
 
 ![Corunet](/getmanfred/offers/blob/master/images/Corunet-team.jpg "Team Corunet")
