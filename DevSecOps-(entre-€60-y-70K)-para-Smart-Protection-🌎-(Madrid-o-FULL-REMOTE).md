@@ -1,4 +1,4 @@
-Nuestros amigos de [Smart Protection](https://smartprotection.com/es/) están creciendo rápidamente, y por ello, se han puesto en contacto con nosotros, para que los ayudemos a encontrar el talento que necesitan para seguir evolucionando. En esta ocasión, nos vamos a centrar en la figura de **SecDevOps** , pero podéis echar un vistazo a otras posiciones que estamos gestionando en exclusiva con ellos: [Tech Lead (entre €60 y 70K)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE)) , [Data Scientist (entre €50 y 60K)](https://github.com/getmanfred/offers/wiki/Data-Scientist-(entre-%E2%82%AC50-y-60K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE)) y la de [SRE/DevOps]().
+Nuestros amigos de [Smart Protection](https://smartprotection.com/es/) están creciendo rápidamente, y por ello, se han puesto en contacto con nosotros, para que los ayudemos a encontrar el talento que necesitan para seguir evolucionando. En esta ocasión, nos vamos a centrar en la figura de **DevSecOps** , pero podéis echar un vistazo a otras posiciones que estamos gestionando en exclusiva con ellos: [Tech Lead (entre €60 y 70K)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE)) , [Data Scientist (entre €50 y 60K)](https://github.com/getmanfred/offers/wiki/Data-Scientist-(entre-%E2%82%AC50-y-60K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE)) y la de [SRE/DevOps]().
 
 Smart Protection nace en 2015 para luchar contra la piratería digital y proteger a las marcas de la falsificación online.
 Desde entonces, se ha convertido en la **primera empresa española dedicada a proteger contenidos audiovisuales de la industria cinematográfica**.
@@ -17,7 +17,7 @@ Smart Protection es una máquina compleja donde trabajarás en el core que hace 
 
 ¿Cómo están organizados? Tienen un equipo del set-up automático de sus clientes y productos, otro a cargo de la búsqueda y captura de piratería, uno más para el análisis y clasificación de los contenidos detectados y otro, por supuesto, responsable de la aplicación de sus clientes y de toda la interacción e información que se les proporciona.
 
-Como **SecDevOps** de alguno de estos equipos podrás: 
+Como **DevSecOps** de alguno de estos equipos podrás: 
 * Implementarás _**Shift Security Left**_, incluyendo la seguridad en el comienzo del desarrollo.
 * Promoverás las buenas prácticas de desarrollo seguro.
 * Trabajarás con metodologías ágiles dotando a los squads de la mayor autonomía.
@@ -51,9 +51,10 @@ Serás parte de la solución, ya que un aspecto muy importante a señalar en Sma
 
 ### En 6 meses...
 
-Ya serás uno más, y te sentirás parte de este gran equipo que están formando..
+Ya serás uno más, y te sentirás parte de este gran equipo que están formando.. Habréis puesto en marcha mejoras de las propuestas y estaréis empezando a abordar ese roadmap diseñado. Seguro que tendréis los primeros análisis de seguridad, vulnerabilidades y amenazas dentro de los pipelines de CI.
 
-Con tu equipo, habrás logrado alcanzar varios retos propuestos y los habréis celebrado como equipo. 🤜🤛 Aquí en Smart Protection, los objetivos los pelean como equipo y los celebran también juntos como equipo.
+
+Con tu equipo, habrás logrado alcanzar varios de esos retos propuestos y los habréis celebrado como equipo. 🤜🤛 Aquí en Smart Protection, los objetivos los pelean como equipo y los celebran también juntos como equipo.
 
 Tendrás una visión más global de la compañía, pudiendo localizar áreas de mejora y proponiendo posibles soluciones que serán debatidas y consensuadas entre todo el equipo.
 
@@ -140,4 +141,4 @@ Buena comunicación en la lengua de Shakespeare. Son un equipo multicultural y m
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escríbeme a marta@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de SecDevOps de Smart Protection ¡Graciñas!**
+Si ya eres manfredita, simplemente escríbeme a marta@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de DevSecOps de Smart Protection ¡Graciñas!**
