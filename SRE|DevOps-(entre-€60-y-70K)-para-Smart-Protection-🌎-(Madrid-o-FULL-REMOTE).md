@@ -51,10 +51,9 @@ Serás parte de la solución, ya que un aspecto muy importante a señalar en Sma
 
 ### En 6 meses...
 
-Ya serás uno más, y te sentirás parte de este gran equipo que están formando.. 
+Ya serás uno más, y te sentirás parte de este gran equipo que están formando.. Habrás participado muy proactivamente en construir esas mejoras que habrás visto sobre la plataforma, sobre su robustez, su escalabilidad, su seguridad y su telemetría. Están deseando escuchar todas las propuestas que tienes para hacer que mejoren.
 
-
-Con tu equipo, habrás logrado alcanzar varios de esos retos propuestos y los habréis celebrado como equipo. 🤜🤛 Aquí en Smart Protection, los objetivos los pelean como equipo y los celebran también juntos como equipo.
+Habrás participado en reuniones de ingeniería con tus squads para diseñar y definir cómo abordar de la manera más efectiva y Lean una nueva solución de ingeniería o arquitectura. Con tu equipo, habrás logrado alcanzar varios de esos retos propuestos y los habréis celebrado como equipo. 🤜🤛 Aquí en Smart Protection, los objetivos los pelean como equipo y los celebran también juntos como equipo.
 
 Tendrás una visión más global de la compañía, pudiendo localizar áreas de mejora y proponiendo posibles soluciones que serán debatidas y consensuadas entre todo el equipo.
 
