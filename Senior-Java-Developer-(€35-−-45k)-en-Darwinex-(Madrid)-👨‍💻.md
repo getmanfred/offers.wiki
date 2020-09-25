@@ -4,7 +4,7 @@ Situada como una de las start-ups Fintech con más éxito en el ámbito nacional
 
 **Hacen desarrollo de producto propio**. De hecho, llevan haciéndolo desde 2012 y no les ha ido nada mal. En 2015 lanzaron su propia plataforma de Trading e Inversión que se ha convertido en un producto disruptor muy valorado dentro del sector. 
 
-Y han recibido su debido reconocimiento por hecho: fueron seleccionados como una de las 50 empresas Fintech que están transformando el mundo de las finanzas y en 2017 ganaron el [premio a la Start up con el producto más destacable del South Summit](https://es.southsummit.co/en/startup/microsite/208) 🤗
+Y han recibido su debido reconocimiento por hecho: fueron seleccionados como una de las 50 empresas Fintech que están transformando el mundo de las finanzas y en 2017 ganaron el [premio a la Start up con el producto más destacable del South Summit](https://es.southsummit.co/en/startup/microsite/208) 🤗.
 
 [![Video](https://img.youtube.com/vi/q5roaogb2co/0.jpg)](https://www.youtube.com/watch?v=q5roaogb2co#action=share&ab_channel=Darwinex
 )
