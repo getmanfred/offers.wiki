@@ -67,7 +67,7 @@ Tu día a día estará marcado por objetivos (lo que facilita el teletrabajo y h
 * [Diego López (CEO)](https://www.linkedin.com/in/diegolf/) - El líder del barco y el que hace que las luces se mantengan encendidas. Como ingeniero informático, tiene un pasado en el desarrollo de software en el sector privado y público, pero su alma es de vendedor. +22 años de mediocentro.
 *   [Alberto López (CTO)](https://www.linkedin.com/in/alberto-l%C3%B3pez-ferreiro-17928a29) - Ingeniero informático con experiencia de más de 10 años de desarrollo en el ámbito privado y público y proyectos internacionales. Ahora es el líder tecnológico de Cluber y lo mismo te cambia unas css que te levanta un servidor. +20 años de defensa.
 *   [Rubén Martínez (Responsable de Producto)](https://www.linkedin.com/in/martinezvegar/) - Ingeniero informático y MBA, pasó del desarrollo de software al lado oscuro de las ventas y desarrollo de negocio en el sector telco y audiovisual, primero en España y posteriormente en Latam. Ahora diseña y prioriza lo que debe ir al horno. Como era muy malo como jugador, probó como atleta, entrenador y directivo. Ahora une dos de sus principales motivaciones en Siguetuliga. 
-*   [Fernando García (Responsable de Frontend)](https://www.linkedin.com/in/fernandogarcia/) -  Una de las personas con más peso en el equipo técnico de Siguetuliga. Formado como Ingeniero en la Universidad de A Coruña, ha pasado por varios equipos donde ha acabado llevando gran parte los recursos de Frontend. Le encanta el balonmano y por eso colabora con las Escuelas de Balonmano Xiria. 
+*   [Fernando García (Responsable de Frontend)](https://www.linkedin.com/in/fernandogarcia/) -  Una de las personas con más peso en el equipo técnico de Siguetuliga. Formado como Ingeniero en la Universidad de A Coruña, ha dedicado buena parte de su carrera gestionando los Frontend en el sector de los videojuegos. Ahora, sobrevive como soldado a los mandos del Frontend de Siguetuliga. Siempre fue de marcar goles con las manos y por eso también colabora con las Escuelas de Balonmano Xiria. 
 
 
 ![Siguetuliga Equipo](https://github.com/getmanfred/offers/blob/master/images/Siguetuliga%20Equipo.png)
@@ -83,6 +83,10 @@ Como buena startup, en Siguetuliga tienen horario flexible y podrás trabajar en
 
 El equipo está actualmente basado en las oficinas del edificio Abanca Innova, un edificio moderno en el que nos cuentan que están muy cómodos. Está en el polígono del POCOMACO, que si bien no es lo más atractivo del mundo, te permite tener un edificio totalmente adaptado a sus necesidades, sin problemas de aparcamiento y perfectamente comunicado con la entrada y salida de A Coruña.
 
+![Siguetuliga Plano Largo](https://github.com/getmanfred/offers/blob/master/images/SigueligaPlanoLargo.jpg)
+![SigueTuLiga Oficina](https://github.com/getmanfred/offers/blob/master/images/SiguetuligaOficina.jpg)
+![SigueTuLiga Portería](https://github.com/getmanfred/offers/blob/master/images/SiguetuligaPorteria.jpg)
+![SigueTuLiga Reuniones](https://github.com/getmanfred/offers/blob/master/images/SiguetuligaSofaREuniones.jpg)
 
 ## Qué piden
 
