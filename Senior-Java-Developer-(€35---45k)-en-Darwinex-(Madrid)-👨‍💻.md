@@ -97,8 +97,7 @@ Si vives por aquí cerca, perfecto. Si no, es una de las zonas mejor comunicadas
 En Darwinex son bastante flexibles con el trabajo remoto y podrás teletrabajar algún día a la semana desde casa (o desde donde tú desees). Debido a la situación actual todos están trabajando, pero esperan poder volver a las oficinas el año que viene.
 
 
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/darwinex_team.png)
-
+![paella](https://github.com/getmanfred/offers/blob/master/images/darwinex_team.png)
 
 
 ## Qué piden
