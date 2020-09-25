@@ -123,7 +123,7 @@ Son un equipo de **80 personas** que se dedican al desarrollo de **software a me
 *   Café, té, Coca-Cola, fruta... a tu libre disposición en la oficina, nevera, microondas, hornillo y dos salas de descanso, una habilitada para comer y otra con sofá y puffs.
 *   Viernes de cañas, refrescos o similares. No trabajan los viernes por la tarde y de 14:00 a 15:00 se toman algo todos los equipos juntos.
 *   **Conciliación familiar** y calidad de vida.
-*   Una oficina _dog-friendly._🐶
+*   Una oficina _dog-friendly_. 🐶
 *   Pack de bienvenida (_delicatessen_ locales, entradas para algún espectáculo o acontecimiento deportivo).
 *   Carrera profesional para que no te estanques.
 
