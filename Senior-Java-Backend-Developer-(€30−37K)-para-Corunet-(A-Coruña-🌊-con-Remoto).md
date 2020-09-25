@@ -92,6 +92,7 @@ Tienen la oficina en Sor Joaquina 6 Zona de San Roque de Afuera (A Coruña), con
 
 *   Experiencia trabajando con **APIs REST**.
 *   Capacidad de transformar un diseño en una implementación modular y eficiente.
+*   Haber trabajado con Spring ó Spring boot
 
  **Les convencerás aún más si…** 
 
