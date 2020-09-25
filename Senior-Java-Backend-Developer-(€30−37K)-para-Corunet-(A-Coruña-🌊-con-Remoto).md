@@ -41,7 +41,7 @@ Has comprobado de primera mano que este trabajo es compatible con estudios, con 
 Conocerás proyectos en los que hay retos que no puedes dejar pasar, habrás aprendido de compañeros y aportado tu experiencia en diferentes soluciones… Eres uno más de la familia 🤟🏼 _benvido_!
 
 
-![Corunet cat Watermelon](/getmanfred/offers/blob/master/images/Corunet_cat_beach.gif "Corunet Cat Watermelon")
+![Corunet gif](https://github.com/getmanfred/offers/blob/master/images/Corunet.gif)
 
 
 
