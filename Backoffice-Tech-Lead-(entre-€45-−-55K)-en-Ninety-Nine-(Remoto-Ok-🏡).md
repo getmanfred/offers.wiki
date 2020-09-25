@@ -1,3 +1,6 @@
+> PROCESO CERRADO
+****
+
 Estamos gestionando en exclusiva para nuestros amigos de<span style="text-decoration:underline;"> [Ninety Nine](https://www.ninetynine.com/)</span> un proceso de selección para encontrar a [la](https://gameofthrones.fandom.com/wiki/Hand_of_the_King) persona que liderará el desarrollo de las aplicaciones y definición de algunos de los procesos internos de la compañía, reportando al [CTO](https://gameofthrones.fandom.com/wiki/Hand_of_the_King) [Miguel Ángel Fajardo](https://www.linkedin.com/in/mifajardo/) (más info [en su blog de Medium](https://medium.com/ninetyniners/engineering-a-fintech-from-scratch-from-zero-to-one-93899ad9cac0)).
 
 En Mayo de 2020 lanzaron una app para acercar el funcionamiento de la bolsa a ese 99% de las personas que nunca ha invertido, permitiendo operar a cualquier persona con las comisiones más bajas del mercado, con cualquier importe y de manera sencilla e intuitiva. 
