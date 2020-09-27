@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. ClickDimensions ya tiene a su nuevo DevOps :)
 
+***
 Estamos gestionando un proceso de selección para nuestros amigos de [ClickDimensions](https://clickdimensions.com/), la principal plataforma de automatización de marketing para Microsoft Dynamics. La empresa cuenta con oficinas por todo el mundo, pero ahora están buscando **un/a DevOps** para reforzar su equipo en España, con una particularidad: no quieren _cowboys_ ni _ninjas_, sino **jugadores de equipo que se integren con los diferentes grupos de trabajo hasta ser parte de los mismos**.
 
 
