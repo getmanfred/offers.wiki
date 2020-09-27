@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. ClickDimensions ya tiene a su nuevo Developer :)
 
+***
 Estamos gestionando un proceso de selección para nuestros amigos de [ClickDimensions](https://clickdimensions.com/), que están buscando **un/a desarrollador/a senior** para reforzar su equipazo.
 
 ClickDimensions es la principal plataforma de automatización de marketing para Microsoft Dynamics. La empresa cuenta con oficinas por todo el mundo, pero ahora están buscando un/a desarrollador/a de software senior para su equipo en España.
