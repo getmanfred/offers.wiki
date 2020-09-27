@@ -104,6 +104,7 @@
 
 ## Backend
 
+* FINALIZADO [Senior Dev (€45 − 60K) para ClickDimensions (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Dev-(%E2%82%AC45-%E2%88%92-60K)-para-ClickDimensions-(FULL-REMOTE))
 * FINALIZADO [Backend Developer (hasta 40K) para WideEyes (Barcelona−Remoto 80%)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40K)-para-WideEyes-(Barcelona%E2%88%92Remoto-80%25))
 * FINALIZADO [Tech Lead (entre €50 y 65K ➕ Stock Options) para Capchase en Madrid 🏡 Remote 100%](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC50-y-65K-%E2%9E%95--Stock-Options)-para-Capchase-en-Madrid-%F0%9F%8F%A1-Remote-100%25)
 * FINALIZADO [PHP Developer (€27-35K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27%E2%88%9235K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
@@ -268,6 +269,7 @@
 
 ## DevOps, SRE, SysAd
 
+* FINALIZADO [DevOps (€40 − 50K) para ClickDimensions (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/DevOps-(%E2%82%AC40-%E2%88%92-50K)-para-ClickDimensions-(FULL-REMOTE))
 * FINALIZADO [Cloud Solution Architect (€80 − 100 K ➕ stock) en Zscaler (Valencia 🌊)](https://github.com/getmanfred/offers/wiki/Cloud-Solution-Architect-(%E2%82%AC80%E2%88%92100K-%E2%9E%95--stock)-en-Zscaler-(Valencia-%F0%9F%8C%8A))
 * FINALIZADO [Head of DevOps (€70 − 90 K ➕ stock) en Zscaler (Valencia 🌊)](https://github.com/getmanfred/offers/wiki/Head-of-DevOps-(%E2%82%AC70%E2%88%9290K-%E2%9E%95--stock)-en-Zscaler-(Valencia-%F0%9F%8C%8A))
 * FINALIZADO [Linux SysAdmin (entre 25 y 35.000€) para Stackscale (Elda, Alicante)](https://github.com/getmanfred/offers/wiki/Linux-SysAdmin-(entre-25-y-35.000%E2%82%AC)-para-Stackscale-(Elda,-Alicante))
