@@ -71,7 +71,7 @@
 * [DevSecOps (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/DevSecOps-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
 * [SRE|DevOps (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/SRE%7CDevOps-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
-* [Junior Sysadmin Linux (entre €25 y 30K) en STR Sistemas (Madrid con Remoto)](https://github.com/getmanfred/offers/wiki/Junior-Sysadmin-Linux-(entre-€25-y-30K)-en-STR-Sistemas-(Madrid-con-Remoto))
+* [Junior Sysadmin Linux (entre €25 y 30K) en STR Sistemas (Madrid con Remoto)](https://github.com/getmanfred/offers/wiki/Junior-Sysadmin-Linux-(entre-%E2%82%AC25-y-30K)-en-STR-Sistemas-(Madrid-con-Remoto))
 
 # Scrum Master
 
