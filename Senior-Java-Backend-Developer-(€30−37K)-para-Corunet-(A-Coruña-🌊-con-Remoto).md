@@ -64,7 +64,7 @@ Una cosa IMPORTANTE es que **eres de Corunet y trabajas en Corunet**, no trabaja
 
 En Corunet tienen **Líderes de Equipo para ayudarte a sacar lo mejor de ti mismo y desplegar todo tu potencial**...
 
-Su equipo _Delta force_ de Principals, está formado por Félix Horro, Alfonso Parga y Pedro Menchén. Mezclan experiencia, buen hacer y siempre estarán para "remangarse" y apoyar donde sea necesario.
+Su equipo _Delta force_ de Principals, está formado por [Felix Horro](https://www.linkedin.com/in/felixhorro/), Alfonso Parga y [Pedro Menchén](https://www.linkedin.com/in/pedro-mench%C3%A9n-l%C3%B3pez-863b1266/). Mezclan experiencia, buen hacer y siempre estarán para "remangarse" y apoyar donde sea necesario. Quieren que la comunicación fluya lo mejor posible y esta nueva organización gira entorno a esa idea. 
 
 Además, tendrás a tu lado **David Pardo** Uno de los dos fundadores de Corunet. Es el encargado de la dirección de producción en la empresa. Cuenta con experiencia en la gestión de proyectos desde hace veinte años. Él, junto con el equipo, te asignará el destino en el proyecto más adecuado a tus capacidades.
 
@@ -117,7 +117,7 @@ Son un equipo de **80 personas** que se dedican al desarrollo de **software a me
 
 *   Para compaginar el trabajo con el resto de tu vida, **Flexibilidad horaria.** Entrada de 08:00 a 10:00 horas y el tiempo que quieras para comer en la oficina o ir a casa.
 *   Para este puesto un **Salario bruto de entre €30-37K** dependiendo de tu experiencia y habilidades.
-*   **Están en A Coruña**, al pie del paseo marítimo y al lado del MUNCYT: es fácil llegar en transporte público, caminando y aparcar cerca. Pero como mandan las circunstancias, **ahora mismo están trabajando en REMOTO**
+*   **Están en A Coruña**, al pie del paseo marítimo y al lado del MUNCYT: es fácil llegar en transporte público, caminando y aparcar cerca. Pero como mandan las circunstancias, **ahora mismo están trabajando en REMOTO**. En un futuro, su idea mas allá de que les gusta estar juntos es coincidir periódicamente pero poder seguir teletrabajando según las necesidades de cada uno.
 *   **Puesto estable.** Tienen un índice de rotación muy bajo y les gusta incorporar a personas que piensan en el medio/largo plazo.
 *   **Plan de carrera con revisiones semestrales :)**
 *   Café, té, Coca-Cola, fruta... a tu libre disposición en la oficina, nevera, microondas, hornillo y dos salas de descanso, una habilitada para comer y otra con sofá y puffs.
