@@ -31,7 +31,7 @@ Como manager...
 Como ingeniero/a de software...
 
 *   Serás el ejemplo a seguir en cuanto a **buenas prácticas** se refiere 🧹.
-*   Estará en tu mano la **optimización **de las aplicaciones.
+*   Estará en tu mano la **optimización** de las aplicaciones.
 *   Mimarás la documentación y la manera de compartir el conocimiento.
 *   **Mentorizarás** a otros/as ingenieros/as para que todo el equipo pueda seguir creciendo.
 *   Son un equipo, así que cuando encuentres un problema, tendrás que compartirlo con los demás y buscar una solución de manera conjunta.
