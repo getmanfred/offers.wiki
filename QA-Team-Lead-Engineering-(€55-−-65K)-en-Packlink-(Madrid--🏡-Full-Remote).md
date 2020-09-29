@@ -37,7 +37,7 @@ Como ingeniero/a de software...
 *   Son un equipo, así que cuando encuentres un problema, tendrás que compartirlo con los demás y buscar una solución de manera conjunta.
 *   **Aportarás** ideas, conceptos y tecnologías al equipo.
 *   Evangelizarás y fomentarás los estándares de **calidad**, participando en las revisiones de código y decisiones técnicas ⚔ ️.
-*   **Crecerás **y hacer crecer a tu equipo en Packlink.
+*   **Crecerás** y hacer crecer a tu equipo en Packlink.
 *   Serás parte de un innovador enfoque en el área de QA con nuestro rol de Quality Assistance.
 *   Tendrás autonomía y libertad para aportar valor a los equipos desde cualquiera de los diferentes ámbitos relacionados con la calidad del software
 *   Trabajarás con el resto de ingenieros/as en el equipo para llevar la tecnología de Packlink al siguiente nivel: **aplicar buenas prácticas, promover la excelencia** ⚔️
