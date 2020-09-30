@@ -97,7 +97,7 @@ Por cierto, no trabajarás en tu cumpleaños 🤗
 
 ## Dónde lo harás
 
-Packlink tiene sus oficinas en Madrid, muy céntricas, [cerca de la estación de Atocha](https://goo.gl/maps/ZK7bqmtmFfrk9P9m8).
+Si eres más de ir a la oficina y prefieres la opción **Remote-Friendly**, Packlink tiene sus oficinas en Madrid, muy céntricas, [cerca de la estación de Atocha](https://goo.gl/maps/ZK7bqmtmFfrk9P9m8).
 
 
 ![Packlink office](https://github.com/getmanfred/offers/blob/master/images/packlink_office2.jpg)
@@ -150,8 +150,7 @@ Y lo que te dará puntos extras y te hará destacar al resto:
 *   Un presupuesto de hasta €2.000 al año para que sigas mejorando como profesional.
 *   Oportunidad para ir y hablar en eventos, tanto locales como internacionales.
 *   Horario flexible.
-*   Remoto cuando lo necesites.
-*   Vacaciones en tu cumpleaños 🎂.
+*   *   Vacaciones en tu cumpleaños 🎂.
 *   Unas oficinas en el centro de Madrid (cerca de la estación de Atocha)
 *   Clases de inglés/español/francés.
 *   Gimnasio o seguro médico privado, 100% cubierto 😀.
