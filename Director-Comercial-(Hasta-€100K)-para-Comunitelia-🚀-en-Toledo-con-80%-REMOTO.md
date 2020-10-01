@@ -19,8 +19,6 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 Conocerás en profundidad el proyecto, lo que se ha hecho hasta ahora y los objetivos que se desean conseguir. Conocerás a todos los compañeros implicados, e irás asimilando el rol que vas a llevar dentro de la compañía.
 
-Tendrás presentes las oportunidades 
-
 Se esperará que puedas empezar a evaluar los objetivos realistas del equipo comercial y que elabores un plan de incentivos acorde al mismo.
 
 
