@@ -57,6 +57,7 @@
 
 * [Business Developer (€25K ➕ 10K Bonus) para DeciData (Bilbao ➖ Madrid ➖ Barcelona)](https://github.com/getmanfred/offers/wiki/Business-Developer-(%E2%82%AC25K-%E2%9E%95-10K-Bonus)-para-DeciData-(Bilbao-%E2%9E%96-Madrid-%E2%9E%96-Barcelona))
 * [Account Executive (€35K ➕ 5K Gastos ➕ Bonus Ilimitado) para DeciData (Bilbao ➖ Madrid ➖ Barcelona)](https://github.com/getmanfred/offers/wiki/Account-Executive-(%E2%82%AC35K-%E2%9E%95-5K-Gastos-%E2%9E%95-Bonus-Ilimitado)-para-DeciData-(Bilbao-%E2%9E%96-Madrid-%E2%9E%96-Barcelona))
+* [Director Comercial (Hasta €100K) para Comunitelia 🚀 en Toledo con 80% REMOTO](https://github.com/getmanfred/offers/wiki/Director-Comercial-(Hasta-€100K)-para-Comunitelia-🚀-en-Toledo-con-80%25-REMOTO)
 
 # C Level
 * [CTO (€90−115K) para Tangelo Games 🕹️ (Barcelona)](https://github.com/getmanfred/offers/wiki/CTO-(%E2%82%AC90%E2%88%92115K)-para-Tangelo-Games-%F0%9F%95%B9%EF%B8%8F-(Barcelona))
