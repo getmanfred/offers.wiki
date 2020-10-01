@@ -1,5 +1,5 @@
 
-Estamos gestionando para nuestros amigos de [Devengo](https://www.devengo.com/) un proceso para encontrar la pieza que les falta: un/a **desarrollador/a iOS experimentado** que sea el puntal del equipo mobile para esa plataforma 💚
+Estamos gestionando para nuestros amigos de [Devengo](https://www.devengo.com/) un proceso para encontrar la pieza que les falta: un/a **desarrollador/a de backend con tiros pegaos** que les ayude a crear un backend *fino pochettino* del que exponer APIs que puedan consumir todo tipo de aplicaciones y servicios. 💚
 
 Devengo es una Startup que nace de la mano de sus fundadores, Fernando Cabello-Astolfi y Alberto Molpeceres, con la idea de crear un producto que sea realmente un beneficio social para los empleados. Devengo se encuadra dentro del sector fintech (pero de verdad) y pretenden aportar valor real a sus usuarios permitiendo **flexibilizar algo tan importante como los salarios** de miles de personas.
 
