@@ -122,14 +122,14 @@ Ante la duda, te animarán siempre a preguntar :)
 
 Un puesto de esta magnitud tendrá una remuneración acorde: 
 
-* Salario competitivo hasta €65k 
-* Bono anual basado en resultados de hasta el 25% del salario bruto
+* Salario competitivo **hasta €65k** 
+* Bono anual basado en resultados de hasta el **25% del salario bruto**
 * Oportunidad de trabajar en full remote dentro del horario CET 
-* 24 días de vacaciones pagadas
+* **24 días** de vacaciones pagadas
 * Adicionalmente al salario:
-> * Ticket Restaurant (max deducible fiscalmente)
-> * Seguro Salud privado familiar
-> * Seguro de vida
+> * **Ticket Restaurant (max deducible fiscalmente)**
+> * **Seguro Salud privado familiar**
+> * **Seguro de vida**
 
 
 ## ¿Cómo aplico?
