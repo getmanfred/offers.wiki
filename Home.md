@@ -40,6 +40,7 @@
 
 # Data
 
+* [Data Analyst (hasta €65K ➕ 25% Bonus ➕ Perks) para TheVentureCity 🏡 (Madrid ➖ Full Remote)](https://github.com/getmanfred/offers/wiki/Data-Analyst-(hasta-%E2%82%AC65K-%E2%9E%95-25%25-Bonus-%E2%9E%95-Perks)-para-TheVentureCity-%F0%9F%8F%A1-(Madrid--%E2%9E%96-Full-Remote))
 * [Senior Deep Learning Researcher (€50 − 60k ➕ Stock options) para OriGenAi (Madrid 🧪 con Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Deep-Learning-Researcher-(%E2%82%AC50-%E2%88%92-60k-%E2%9E%95-Stock-options)-para-OriGenAi-(Madrid-%F0%9F%A7%AA-con-Remoto))
 * [Senior Data Engineer (hasta €55K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC55K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * [Data Scientist (entre €50 y 60K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Scientist-(entre-%E2%82%AC50-y-60K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
