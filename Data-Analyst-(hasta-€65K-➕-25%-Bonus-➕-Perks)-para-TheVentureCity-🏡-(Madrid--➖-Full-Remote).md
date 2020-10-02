@@ -134,4 +134,4 @@ Un puesto de esta magnitud tendrá una remuneración acorde:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque o escribe directamente a yago@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Product Data Analyst TheVentureCity** ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque o escribe directamente a juanan@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Product Data Analyst TheVentureCity** ¡Graciñas!
