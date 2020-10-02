@@ -91,7 +91,7 @@ La fase inicial requerirá de más presencialidad para que puedas ponerte al dí
 La lista de los Reyes Magos de Comunitelia no es muy extensa ni muy compleja, creemos que tiene todo el sentido del mundo.
 
 *   Esperan que tengas experiencia como director comercial, nada muy loco, ¿no?
-*   Conoces el sector de la tecnología y has trabajado antes en él.
+*   Conoces el sector de la tecnología y has trabajado antes en él, es decir, has trabajado en compañías de productos tech y las siglas "Iot" y las _smart cities_ no te suenan a chino.
 *   Tienes experiencia desarrollando estrategias comerciales y “profesionalizando” el proceso de venta.
 *   Formación universitaria en Económicas o Administración de Empresas, Informática, Telecomunicaciones o ingeniería Mecánica, Industrial… y Master en Dirección de Empresas sería lo ideal.
 
