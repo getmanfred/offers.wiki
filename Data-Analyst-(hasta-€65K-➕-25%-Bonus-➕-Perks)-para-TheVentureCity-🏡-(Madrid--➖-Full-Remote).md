@@ -35,13 +35,13 @@ Estarás al día sobre las empresas de nuestro portfolio, habrás obtenido acces
 
 Serás uno más del equipo y habrás ampliado tu marco de competencias, agregando nuevas habilidades que estarás aplicando en TheVentureCity. Esto incluye el aprendizaje y la realización de presentaciones orientadas al análisis de datos para el Growth Program. 
 
-Participarás en las Due Diligences de las potenciales empresas donde invertimos, habrás asesorado o realizado análisis de datos para las startups en el programa de aceleración y tendrás una visión más profunda sobre el client journey y la instrumentación mediante soluciones como Segment/Amplitude.
+Participarás en las Due Diligences de las potenciales empresas donde invierten, habrás asesorado o realizado análisis de datos para las startups en el programa de aceleración y tendrás una visión más profunda sobre el client journey y la instrumentación mediante soluciones como Segment/Amplitude.
 
 ![The Venture City Big Bang Theory](https://github.com/getmanfred/offers/blob/master/images/The%20venture%20City%20Team%20BigBangtheory%20.gif)
 
 ### En 6 meses...
 
-Serás completamente operativ@. Esto incluye estar list@ para servir como “Lab Lead” para una startup que pasa por el programa de Growth; asesorarás a las empresas del portfolio sobre todo tipo de retos relacionados con la gestión de datos datos, escribirás publicaciones en blogs, impartirás eventos para la comunidad, seminarios web y participarás en la creación de herramientas de datos para startups.
+Serás completamente operativ@. Esto incluye estar list@ para servir como **“Lab Lead”** para una startup que pasa por el programa de Growth; asesorarás a las empresas del portfolio sobre todo tipo de retos relacionados con la gestión de datos datos, escribirás publicaciones en blogs, impartirás eventos para la comunidad, seminarios web y participarás en la creación de herramientas de datos para startups.
 
 ## Cómo lo harás
 
@@ -66,7 +66,7 @@ Y muchos más!
 
 **El horario es flexible**, aunque siempre intentando que el trabajo en equipo no sufra. Su franja se rige por el “estándar” laboral, 8 horas de lunes a viernes con entrada y salida entre las 8:00 y las 19:00 CET. 
 
-Dada la naturaleza internacional de su negocio, necesitan que seas flexible en asistir a **reuniones ocasionales** con miembros del equipo en América que se extienden más allá de las 19:00 CET. A cambio somos flexibles con la forma en que pasas tu tiempo durante la jornada laboral y siempre aplica el sentido común para que la conciliación sea la mejor posible. No estamos rastreando las horas, lo que importa son los resultados y la contribución al equipo. Con trabajo remoto, tú te organizas para poder aportar el mayor valor posible.
+Dada la naturaleza internacional de su negocio, necesitan que seas flexible en asistir a **reuniones ocasionales** con miembros del equipo en América que se extienden más allá de las 19:00 CET. A cambio somos flexibles con la forma en que pasas tu tiempo durante la jornada laboral y siempre aplica el sentido común para que la conciliación sea la mejor posible. No estamos rastreando las horas, **lo que importa son los resultados y la contribución al equipo**. Con trabajo remoto, tú te organizas para poder aportar el mayor valor posible.
 
 Sentidiño que decimos en Manfred :D
 
@@ -74,7 +74,7 @@ Sentidiño que decimos en Manfred :D
 
 ## Dónde lo harás 
 
-**Podrás trabajar 100% en remoto desde el inicio** Trabajarás desde donde más te guste 🌍, siempre y cuando tengas una buena conexión a Internet, un perk que hoy en día cobra más valor que nunca.
+**Podrás trabajar 100% en remoto desde el inicio** Trabajarás desde donde más te guste 🌍, siempre y cuando tengas **una buena conexión a Internet, un perk que hoy en día cobra más valor que nunca**.
 
 Su equipo está compuesto de gente dinámica con un sentimiento de familia y piña que todos se esforzan por mantener. Es por ello que creen que tiene sentido trabajar que semanalmente el equipo se vea y trabaje junto, pero en este puesto podrás decidir y planificar con tu equipo cómo quieres trabajar. De hecho, tienen personas del equipo trabajando con ellos en remoto desde el sus inicios así que eso no es un inconveniente. 
 
