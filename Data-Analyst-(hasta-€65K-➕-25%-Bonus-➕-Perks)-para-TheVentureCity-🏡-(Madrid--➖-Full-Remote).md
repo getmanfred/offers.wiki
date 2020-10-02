@@ -1,4 +1,4 @@
-Ayudar a los emprendedores a conseguir un impacto global es un objetivo más que plausible y si a esto sumamos que el 100% de estas start-ups son tecnológicas, lo hace más atractivo si cabe. Han contado con nosotros para echar una mano en la búsqueda de un Data Analyst cuya principal virtud, más allá de que se sepa mover como pez en el agua en el mundo de los datos, sea la versatilidad y capacidad de adaptación a diferentes registros... ¿Estás preparado? vamos a detallarte entonces todos los aspectos relevantes de su proyecto.
+Ayudar a los emprendedores a conseguir un impacto global es un objetivo más que plausible y si a esto sumamos que el 100% de estas start-ups son tecnológicas, lo hace más atractivo si cabe. Han contado con nosotros para echar una mano en la búsqueda de un **Data Analyst** cuya principal virtud, más allá de que se sepa mover como pez en el agua en el mundo de los datos, sea **la versatilidad y capacidad de adaptación a diferentes registros**... ¿Estás preparado? vamos a detallarte entonces todos los aspectos relevantes de su proyecto.
 
 [TheVentureCity](https://theventure.city/) es un nuevo modelo de inversión y aceleración que ayuda a start-ups a crecer y escalar. Tienen sede en Miami y Madrid y han invertido desde su creación en 2017 más 40M€ en más de 70 Start-ups de 12 países. Su equipo está formado por profesionales que vienen de empresas líderes a nivel mundial (Facebook, Whatsapp, Ebay, Milicom, Google, Pinterest y Vodafone, entre otras).
 
@@ -29,7 +29,7 @@ Están buscando alguien que combine la capacidad analítica con la empatía y la
 
 Habrás podido familiarizarte con los aspectos clave de trabajar en el equipo de datos de TheVentureCity. Esto incluye hacer 1:1s con miembros del equipo; establecer relaciones y aprender cómo puedes ayudar a las empresas que participan en el Growth Program. 
 
-Estarás al día sobre las empresas de nuestro portfolio, habrás obtenido acceso a sus  “tech stack” y la canalización de datos sin procesar (raw data pipeline); y habrás aprendido nuestro enfoque para evaluar empresas utilizando nuestra metodología  (“growth accounting analysis framework”)
+Estarás al día sobre las empresas de nuestro portfolio, habrás obtenido acceso a sus “tech stack” y la canalización de datos sin procesar (raw data pipeline); y **habrás aprendido su enfoque para evaluar empresas utilizando su metodología**  (“growth accounting analysis framework”)
 
 ### En 3 meses...
 
