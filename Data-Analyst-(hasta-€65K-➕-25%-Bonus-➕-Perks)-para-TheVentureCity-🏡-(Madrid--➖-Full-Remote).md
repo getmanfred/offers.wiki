@@ -74,7 +74,7 @@ Sentidiño que decimos en Manfred :D
 
 ## Dónde lo harás 
 
-**Podrás trabajar 100% en remoto desde el inicio** Trabajarás desde donde más te guste 🌍, siempre y cuando tengas **una buena conexión a Internet, un perk que hoy en día cobra más valor que nunca**.
+**Podrás trabajar 100% en remoto desde el inicio** Trabajarás desde donde más te guste 🌍, siempre y cuando tengas **una buena conexión a Internet, que hoy en día cobra más valor que nunca**.
 
 Su equipo está compuesto de gente dinámica con un sentimiento de familia y piña que todos se esforzan por mantener. Es por ello que creen que tiene sentido trabajar que semanalmente el equipo se vea y trabaje junto, pero en este puesto podrás decidir y planificar con tu equipo cómo quieres trabajar. De hecho, tienen personas del equipo trabajando con ellos en remoto desde el sus inicios así que eso no es un inconveniente. 
 
