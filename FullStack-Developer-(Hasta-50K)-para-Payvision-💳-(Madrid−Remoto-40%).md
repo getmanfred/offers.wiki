@@ -60,12 +60,12 @@ The Night Watch será tu equipo :)
 
 Tienen la perfecta combinación de experiencia, expertise, conocimiento de negocio, ambición e innovación.
 
-* [Kate](https://www.linkedin.com/in/rkatejones/), Product Owner and Business Analysis: Experiencia en equipos de desarrollo y más de 10 años trabajando en medios de pago, el combo perfecto para entender a todas las partes del equipo e ir de la mano definiendo requisitos de negocio y nuevas features.
-* [Miguel](https://www.linkedin.com/in/miguelvelar/), Team Lead, full-stack, el liderazgo y la mentorización son parte de su ADN.
-* [Javier](https://www.linkedin.com/in/javierdiazmartin/), Staff Engineer, Gurú de .NET. Fuerte en diseño de arquitecturas con microservicios, live application y sistemas de monitorización!
-* [Maribel](https://www.linkedin.com/in/maribel-d%C3%ADaz-5457ba11b/), Junior Frontend Developer: Un diamante en bruto. Recién llegada a Payvision dispuesta a enfrentarse a todo Vue, Angular, Node, Javascript, Typescript... 💪
-* [Juanjo](https://www.linkedin.com/in/juan-jos%C3%A9-gallardo-calvo-690726122/), Senior Backend Developer: El concepto desarrollador 4x4 se inventó para él. Experto en OOP, .NET y microservicios. 
-* [Juliana](https://www.linkedin.com/in/julimpaiva/), Experta el UX: El último ingrediente para el éxito del equipo. Siempre buscando las mejores prácticas para potenciar la optimización del Frontend.
+* **[Kate](https://www.linkedin.com/in/rkatejones/), Product Owner and Business Analysis**: Experiencia en equipos de desarrollo y más de 10 años trabajando en medios de pago, el combo perfecto para entender a todas las partes del equipo e ir de la mano definiendo requisitos de negocio y nuevas features.
+* **[Miguel](https://www.linkedin.com/in/miguelvelar/), Team Lead, full-stack**: el liderazgo y la mentorización son parte de su ADN.
+* **[Javier](https://www.linkedin.com/in/javierdiazmartin/), Staff Engineer**: Gurú de .NET. Fuerte en diseño de arquitecturas con microservicios, live application y sistemas de monitorización!
+* **[Maribel](https://www.linkedin.com/in/maribel-d%C3%ADaz-5457ba11b/), Junior Frontend Developer**: Un diamante en bruto. Recién llegada a Payvision dispuesta a enfrentarse a todo Vue, Angular, Node, Javascript, Typescript... 💪
+* **[Juanjo](https://www.linkedin.com/in/juan-jos%C3%A9-gallardo-calvo-690726122/), Senior Backend Developer**: El concepto desarrollador 4x4 se inventó para él. Experto en OOP, .NET y microservicios. 
+* **[Juliana](https://www.linkedin.com/in/julimpaiva/), Experta el UX**: El último ingrediente para el éxito del equipo. Siempre buscando las mejores prácticas para potenciar la optimización del Frontend.
 
 ## Cuándo lo harás
 
@@ -73,7 +73,7 @@ Tienen **horario flexible** de 7.30-10:00 a 16:30-19:00 y los viernes hasta las 
  
 ## Dónde lo harás
 
-Están en el [Parque empresarial Las Mercedes](https://www.google.es/maps/place/Payvision+Spain+S+L/@40.4491928,-3.5825677,17z/data=!3m1!4b1!4m5!3m4!1s0xd4230290c20a08d:0x1135068e5b723520!8m2!3d40.4491887!4d-3.580379), al este de Madrid. A 4 minutos desde Avenida de América, no lo decimos nosotros, lo dice Google :).
+Están en el [Parque empresarial Las Mercedes](https://www.google.es/maps/place/Payvision+Spain+S+L/@40.4491928,-3.5825677,17z/data=!3m1!4b1!4m5!3m4!1s0xd4230290c20a08d:0x1135068e5b723520!8m2!3d40.4491887!4d-3.580379), al este de Madrid. **A 4 minutos desde Avenida de América**, no lo decimos nosotros, lo dice Google :).
 
 El _killer combo_ de **horario flexible + plaza de garaje** o abono transporte pagados por la empresa te facilitará enormemente llegar y salir del trabajo. Ah, y recuerda que podrás trabajar hasta dos días a la semana desde casa.
 Además, si vives por Avenida de America, Hortaleza o Nuevos ministerios tienen autobuses lanzadera y estarás ahí en un Pis-Pas.
