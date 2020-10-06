@@ -35,6 +35,7 @@
 
 # Full-Stack
 
+* [FullStack Developer (Hasta 50K) para Payvision 💳 (Madrid−Remoto 40%)](https://github.com/getmanfred/offers/wiki/FullStack-Developer-(Hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid%E2%88%92Remoto-40%25))
 * [Fullstack developer (€35 − 45K) para EI Energía Independiente en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Fullstack-developer-(€35-%E2%88%92-45K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
 * [Fullstack Engineer 💻 (€45 − 60K Fijo ➕ €5 − 10K Stock Options) para OriGenAI en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Fullstack-Engineer-💻-(€45-%E2%88%92-60K-Fijo-➕-€5-%E2%88%92-10K-Stock-Options)-para-OriGenAI-en-Madrid-con-Remoto)
 
