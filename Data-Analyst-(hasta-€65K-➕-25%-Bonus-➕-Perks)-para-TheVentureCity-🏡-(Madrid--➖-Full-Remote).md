@@ -106,11 +106,11 @@ Ante la duda, te animarán siempre a preguntar :)
 * Visión para los negocios aka “business acumen”.
 * Alta capacidad comunicativa (¡en todos los sentidos!).
 * Comunicación en forma de visualizaciones de datos: 
-> * Presentaciones oraleS;
-> * Presentaciones tipo power point;
-> * Consultas menos formales estilo 1:1;
-> * Instrumentación de productos digitales para rastrear los canales de marketing y el uso del producto, preferiblemente utilizando Segment / Amplitud.
-* Es importante que domines el idioma de Shakespeare, ya que tendrás comunicación diaria en inglés. Pero si no hablas muy bien el español, te lo podemos perdonar 😉.
+> * Presentaciones orales.
+> * Presentaciones tipo power point.
+> * Consultas menos formales estilo 1:1.
+> * Instrumentación de productos digitales para rastrear los canales de marketing y el uso del producto, preferiblemente utilizando Segment / Amplitude.
+* Es importante que domines el idioma de Shakespeare, ya que tendrás comunicación diaria en inglés. Pero si no hablas muy bien el español, te lo podemos perdonar 😉
 * Les gustaría que dispongas de un Portafolio de experiencia laboral representativa en proyectos, con visualizaciones de datos, disponible para compartir, ya sea a través de un enlace o en una conversación por videoconferencia.
 
 #### Para ir a por el 10 (Opcional) 
