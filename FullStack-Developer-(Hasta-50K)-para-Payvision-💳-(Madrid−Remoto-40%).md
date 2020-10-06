@@ -8,7 +8,7 @@ Si eres un amante del .NET [también te buscan](https://github.com/getmanfred/of
 
 Payvision es una compañía de producto. En concreto, hacen una pasarela de pago online lo bastante buena como para operar con 150 divisas, proporcionar servicios de análisis de riesgo de cobro en más de 40 países y llamar la atención de ING que [compró la compañía la pasada primavera](https://www.ing.com/Newsroom/All-news/Press-releases/ING-completes-acquisition-of-majority-stake-in-Payvision.htm).
 
-Llevan 17 años creciendo. Son pioneros en simplificar pagos ayudando a comercios de todo el mundo, desde EEUU al Pacífico. Tienen una plataforma de pagos segura y basada en datos.
+¡Llevan 17 años creciendo!. Son **pioneros en simplificar pagos** ayudando a comercios de todo el mundo, desde EEUU al Pacífico. Tienen una plataforma de pagos segura y basada en datos.
 
 ¿Y qué significa a nivel técnico una "pasarela de pago"? Casi nada. Construir APIs escalables, capaces de procesar MILLONES de transacciones al día, o actualizar el motor de detección de fraude analizando eventos en tiempo real... Vamos, que no te vas a aburrir.
 
@@ -44,13 +44,13 @@ También tendrás una idea más clara de nuestro negocio y gestionarás tus tare
 Estarás más que capacitado para realizar todo lo anterior por tí mismo, siempre en colaboración y con total apoyo del equipo. A estas alturas, tu visión global y al detalle del producto te permitirá encontrar nichos de mejora, no seas tímido/a, somos todo oídos.
 ¿Propones el uso de una nueva tecnología? Estúdiala, aprende y haz una prueba de concepto. Planificamos, ejecutamos, ... ¿Estamos todos satisfechos con ello? Compartamos este conocimiento con otros equipos, una charla, un taller... ¿Ha gustado/sido útil para otros equipos? Quizá queramos compartirlo también con otras compañías...🥰
 
-[Happy gif](https://github.com/getmanfred/offers/blob/master/images/Payvision_Fullstack.gif)
+![Happy gif](https://github.com/getmanfred/offers/blob/master/images/Payvision_Fullstack.gif)
 
 ## Cómo lo harás
 
 Payvision es una multinacional con oficinas por todo el mundo y el equipo de desarrollo dividido entre Amsterdam y Madrid, así que, aunque con tus compañeros más cercanos hablarás en castellano, también usarás el inglés en tu día a día. Nadie espera que seas Shakespeare, carallo, pero sí que tengas un mínimo nivel para comprender y hacerte comprender y ganas para mejorar poco a poco.
 
-El desarrollo se gestiona con metodologías ágiles, así que, tendrás daily stand-ups y retrospectivas, pero más allá de los ritos, lo importante es el objetivo: calidad en el código. ¿Por qué? Porque es una compañía de producto y los marrones no se los come cliente alguno sino el propio equipo de desarrollo. Para evitar esos marrones, te vas a encontrar Integración Continua y Testing como si no hubiera mañana.
+El desarrollo se gestiona con **metodologías ágiles**, así que, tendrás daily stand-ups y retrospectivas, pero más allá de los ritos, lo importante es el objetivo: calidad en el código. ¿Por qué? Porque es una compañía de producto y los marrones no se los come cliente alguno sino el propio equipo de desarrollo. Para evitar esos marrones, te **vas a encontrar Integración Continua y Testing como si no hubiera mañana**.
 
 Por cierto, el **core de negocio está desarrollado en .NET y JavaScript** con NodeJS, Angular y Vue 😍.
 
@@ -91,16 +91,17 @@ Eso sí, tienes que disfrutar del té de las 5 como si estuvieras en Inglaterra 
 
 ## Qué ofrecen
 * Salario: entre €30 y 40K a los mediors, y €40-50K a los más seniors.
+* **Horario flexible y 2 días de teletrabajo** a la semana. Ahora mismo solo va a la oficina el que quiere cambiar de aires y así va a ser hasta enero. Desde la aparición del Covid se han adaptado a las necesidades del momento pero siempre con previsión y visión a medio plazo. Según evolucione todo, planificarán el Q1 de 2021 :)
 * Clases de inglés gratuitas.
-* Plaza de parking o abono transporte desde el primer día.
-* Ayuda económica para obtener certificaciones.
+* **Plaza de parking o abono transporte** desde el primer día.
+* **Ayuda económica para obtener certificaciones**.
 * Permisos para asistir a eventos técnicos.
 * Presupuesto para comprar libros técnicos o registrarte en sitios de formación online.
 * Tarjeta de comida.
 * Seguro Médico.
 * Retribución flexible con cheque guardería 👶.
 * Oficina chula (lo hemos comprobado, porque la hemos visitado) con café/te/fruta a cascoporro.
-* 2 Eventos de Team Building 😍.
+* 2 Eventos de Team Building cuando se pueda 😍.
 * 25 días de Vacaciones.
 
 ¿Cómo aplico?
