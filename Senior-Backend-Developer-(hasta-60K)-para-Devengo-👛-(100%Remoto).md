@@ -84,7 +84,7 @@ Creen en la autogestión del tiempo, por lo que son **totalmente flexibles en cu
 
 Desde donde tú quieras.
 
-Tienen la oficina en Madrid, en el Cink de Nuñez de Balboa pero probablemente los veas poco ¡porque es una posicion **100% Remoto**! o quizas no... ¡los hay que prefieren la oficina! ;) 
+Desde donde tú quieras **¡porque es una posición 100% Remoto!** 
 
 Eso si, no hay que perder el gusto por verse, asi que **cada 3 meses hacen reuniones** para poder hablar de los siguientes pasos, planificar el trabajo todos juntos y por qué no.. tomarse unas cervezas en vivo y en directo 🍻
 
