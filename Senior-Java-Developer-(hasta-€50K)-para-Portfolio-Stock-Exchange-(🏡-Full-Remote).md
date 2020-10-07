@@ -64,7 +64,7 @@ Ellos se están dejando la piel, llevan mucho tiempo preparando todo esto y tien
 
 ## Con quién lo harás
 
-El equipo de Portfolio Stock Exchange no para de crecer y ya ronda las 20 personas. No tenemos ninguna foto del equipo, pero hemos reunido a varios con los que tendrás mucho contacto:
+No tenemos ninguna foto del equipo, pero hemos reunido a varios con los que tendrás mucho contacto:
 
 *   [Mariano Torrecilla](https://www.linkedin.com/in/marianotorrecilla/) (Fundador) – Tiene más de 10 años de experiencia ayudando a startups a crecer y consolidarse, impartiendo formación en Marketing, Productos financieros y Blockchain en las mejores escuelas de negocios. Tiene un perfil dual de negocio y técnico, que te ayudará a aterrizar la solución. Y como le gusta la aventura, en sus ratos libres se escapa a perderse por el monte.
 
