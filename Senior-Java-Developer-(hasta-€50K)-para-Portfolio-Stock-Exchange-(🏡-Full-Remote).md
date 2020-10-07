@@ -1,15 +1,15 @@
-Estamos gestionando en exclusiva para nuestros amigos de Portfolio Stock Exchange un proceso de selección para encontrar UN FIERA🦁: **un desarrollador de Backend** que acelere la salida a producción de la Bolsa de valores más innovadora y digitalizada que exista.
+Estamos gestionando en exclusiva para nuestros amigos de Portfolio Stock Exchange un proceso de selección para encontrar UN/A FIERA 🦁: **un/a desarrollador/a de Backend** que acelere la salida a producción de la Bolsa de valores más innovadora y digitalizada que existe.
 
 [Portfolio Stock Exchange](https://portfolio.exchange/) es una **Fintech que espera pronto liderar los mercados de capitales europeos**. No tiene nada que ver con las apps de inversión que quizás conozcas, ellos **quieren crear una bolsa europea completamente digital para dar acceso real a todas las empresas a los Mercados de Capitales**. Ahora son procesos infumables, largos, carísimos y muy artesanales. Quieren cambiar todo eso, hacerlos más ágiles, más eficientes en tiempo y coste y, sobre todo, quieren dar acceso a cualquier persona a invertir en las empresas que le gustan y formar parte de su crecimiento sin tener que pagar comisiones a mil intermediarios.  
 
-Ya disponen de dos empresas que están colaborando en el desarrollo y, por ello, **quiere integrar en sus equipos un perfil senior que se convierta en el líder del backend y que trabaje con ellos para alinear los desarrollos, obtener el know-how del desarrollo que se está desarrollando y acelerar la velocidad del mismo con sus propias líneas de código**. 
+Ya disponen de dos empresas que están colaborando en el desarrollo y, por ello, **quieren integrar en sus equipos un perfil senior que se convierta en líder del backend y que trabaje con ellos para alinear los desarrollos, obtener el know-how del desarrollo que se está creando y acelerar la velocidad del mismo con sus propias líneas de código**. 
 
 Así que, si os interesan los retos, sin duda éste es uno de mil pares de… narices. Nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
 
 ## Qué harás
 
-Actualmente son un puñado de compañeros que tienen entre 10 y 30 años de experiencia en mercados de capitales, inversión, legal y hasta ciberseguridad,  **no creas que son una startup convencional** 🦄. Serás parte fundamental de un equipo de primer nivel que está dispuesto a dejarse la piel para conseguir el éxito. Llevan más de dos años trabajando en la estructura legal, tecnológica y preparando el pipeline de ventas para facturar desde el día 1.
+Actualmente son un puñado de compañeros que tienen entre 10 y 30 años de experiencia en mercados de capitales, inversión, legal y hasta ciberseguridad, **no creas que son una startup convencional** 🦄. Serás parte fundamental de un equipo de primer nivel que está dispuesto a dejarse la piel para conseguir el éxito. Llevan más de dos años trabajando en la estructura legal, tecnológica y preparando el pipeline de ventas para facturar desde el día 1.
 
 Trabajarás en tu día a día con los fundadores, directivos de la compañía y las empresas de desarrollo, para alinear la tecnología a los requisitos de negocio, aportando tu experiencia y tus ganas para definir y construir la solución de IT que soportará el mercado de valores que están creando.
 
@@ -21,7 +21,7 @@ Aunque son una compañía española, harán toda la documentación en inglés, y
 
 La solución está en fase de diseño y aunque ya han empezado a construir parte del backend, ¡les importa tu opinión! Por lo que **valorarán tu crítica y reconducción desde el primer minuto**. 🤓  El equipo de Portfolio Stock Exchange buscan que te conviertas en el máximo conocedor de los vericuetos de la solución.
 
-Para ello tendrás dailies, reuniones con proveedores de servicio, con las empresas de desarrollo,  y con el resto del equipo, pero lo importante es que seas capaz de liderar la tecnología y discutir todo lo que haga falta para sacarla adelante, ya que serás el último responsable de backend. 
+Para ello tendrás dailies, reuniones con proveedores de servicio, con las empresas de desarrollo,  y con el resto del equipo, pero lo importante es que seas capaz de liderar la tecnología y discutir todo lo que haga falta para sacarla adelante, ya que serás el/la último/a responsable de backend. 
 
 ![Superman](https://github.com/getmanfred/offers/blob/master/images/Marketgoo_Gif_Superheroes_Frontend.gif)
 
@@ -38,7 +38,7 @@ Te dará incluso tiempo para ir metiendo tus cuñitas de experiencia y aportar a
 
 Orientarás a los proveedores de desarrollo y **tendrás un papel determinante en las decisiones técnicas que se tomen, tanto del producto final como sus integraciones**. 
 
-**Habrás hecho crecer el equipo de desarrollo**, y por supuesto parte del repositorio de código llevará tu estilo y pasión por la tecnología.
+**Habrás hecho crecer el equipo de desarrollo** y, por supuesto, parte del repositorio de código llevará tu estilo y pasión por la tecnología.
 
 
 ### En 6 meses...
@@ -58,19 +58,19 @@ Tendrás un conocimiento detallado, se habrán desplegado los diferentes entorno
 
 **Trabajarás mano a mano con los cofundadores**: Mariano (Marketing y Desarrollo de Producto), Santiago (Legal y Regulación de Mercados) y todo su equipo directivo, especialmente con José Carlos (Ciberseguridad y tecnología). 
 
-Son un equipo personal y profesional bastante top🔝, **les gusta opinar en abierto y tienen una ilusión y pasión arrolladora por el proyecto**. Los tendrás disponible siempre y para lo que necesites. 🤜🤛
+Son un equipo personal y profesional bastante top 🔝, **les gusta opinar en abierto y tienen una ilusión y pasión arrolladora por el proyecto**. Los tendrás disponible siempre y para lo que necesites. 🤜🤛
 
 Ellos se están dejando la piel, llevan mucho tiempo preparando todo esto y tienen unos inversores espectaculares que dan soporte a todo lo que sea necesario.
 
 ## Con quién lo harás
 
-No tenemos ninguna foto del equipo, pero hemos reunido a varios con los que tendrás mucho contacto:
+El equipo de Portfolio Stock Exchange no para de crecer y ya ronda las 20 personas. No tenemos ninguna foto del equipo, pero hemos reunido a varios con los que tendrás mucho contacto:
 
 *   [Mariano Torrecilla](https://www.linkedin.com/in/marianotorrecilla/) (Fundador) – Tiene más de 10 años de experiencia ayudando a startups a crecer y consolidarse, impartiendo formación en Marketing, Productos financieros y Blockchain en las mejores escuelas de negocios. Tiene un perfil dual de negocio y técnico, que te ayudará a aterrizar la solución. Y como le gusta la aventura, en sus ratos libres se escapa a perderse por el monte.
 
 *   [Santiago Navarro](https://www.linkedin.com/in/snavarrodeandres/) (Fundador) – Tiene un conocimiento espectacular de los mercados de capitales, asesorando a grandes firmas en sus salidas a bolsa desde el ámbito legal en bufetes internacionales como Ashurst. Es el embajador de la compañía en la CNMV y le inquietan las posibilidades que las nuevas regulaciones de mercados habilitan. Es un abogado raro porque también le encanta la tecnología.
 
-*   [José Carlos Aguilar](https://www.linkedin.com/in/JoseCarlosA/) (CTO & CSO) – Tiene más de 10 años de experiencia en Cyberseguridad, 5 como CISO de Abengoa, y ha liderado equipos de más de un centenar de personas para prestar servicios de IT críticos en 24x7. La pasión por la Seguridad y tecnología la acompaña siempre de buena música
+*   [José Carlos Aguilar](https://www.linkedin.com/in/JoseCarlosA/) a.k.a. Charli  (CTO & CSO) – Tiene más de 10 años de experiencia en Ciberseguridad, 5 como CISO de Abengoa y ha liderado equipos de más de un centenar de personas para prestar servicios de IT críticos en 24x7. La pasión por la Seguridad y tecnología la acompaña siempre de buena música.
 
 *   [Gonzalo Navarro](https://www.linkedin.com/in/gonzalo-navarro-ruiz-78258427/)  (Director de Compliance)–  Le acompañan 10 años de experiencia trabajando en BME (Bolsa española) e Iberclear, el depositario central de valores español, con un conocimiento profundo de la regulación y normativa aplicable (RGPD, LSSI, etc). Como buen abogado, es detallista, pero además entusiasta. Es otro abogado raro porque le apasiona la IA.
 
