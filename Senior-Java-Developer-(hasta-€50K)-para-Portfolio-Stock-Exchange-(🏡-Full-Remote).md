@@ -2,7 +2,7 @@ Estamos gestionando en exclusiva para nuestros amigos de Portfolio Stock Exchang
 
 [Portfolio Stock Exchange](https://portfolio.exchange/) es una **Fintech que espera pronto liderar los mercados de capitales europeos**. No tiene nada que ver con las apps de inversión que quizás conozcas, ellos **quieren crear una bolsa europea completamente digital para dar acceso real a todas las empresas a los Mercados de Capitales**. Ahora son procesos infumables, largos, carísimos y muy artesanales. Quieren cambiar todo eso, hacerlos más ágiles, más eficientes en tiempo y coste y, sobre todo, quieren dar acceso a cualquier persona a invertir en las empresas que le gustan y formar parte de su crecimiento sin tener que pagar comisiones a mil intermediarios.  
 
-Ya disponen de dos empresas que están colaborando en el desarrollo y, por ello, **quieren integrar en sus equipos un perfil senior que se convierta en líder del backend y que trabaje con ellos para alinear los desarrollos, obtener el know-how del desarrollo que se está creando y acelerar la velocidad del mismo con sus propias líneas de código**. 
+Ya disponen de dos empresas que están colaborando en el desarrollo y, por ello, **quieren integrar en sus equipos un perfil senior que se convierta en líder del backend y que trabaje con ellos para alinear los desarrollos, obtener el know-how del desarrollo y acelerar la velocidad del mismo con tus propias líneas de código**. 
 
 Así que, si os interesan los retos, sin duda éste es uno de mil pares de… narices. Nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
@@ -70,7 +70,7 @@ No tenemos ninguna foto del equipo, pero hemos reunido a varios con los que tend
 
 *   [Santiago Navarro](https://www.linkedin.com/in/snavarrodeandres/) (Fundador) – Tiene un conocimiento espectacular de los mercados de capitales, asesorando a grandes firmas en sus salidas a bolsa desde el ámbito legal en bufetes internacionales como Ashurst. Es el embajador de la compañía en la CNMV y le inquietan las posibilidades que las nuevas regulaciones de mercados habilitan. Es un abogado raro porque también le encanta la tecnología.
 
-*   [José Carlos Aguilar](https://www.linkedin.com/in/JoseCarlosA/) a.k.a. Charli  (CTO & CSO) – Tiene más de 10 años de experiencia en Ciberseguridad, 5 como CISO de Abengoa y ha liderado equipos de más de un centenar de personas para prestar servicios de IT críticos en 24x7. La pasión por la Seguridad y tecnología la acompaña siempre de buena música.
+*   [José Carlos Aguilar](https://www.linkedin.com/in/JoseCarlosA/)  (CTO & CSO) – Tiene más de 10 años de experiencia en Ciberseguridad, 5 como CISO de Abengoa y ha liderado equipos de más de un centenar de personas para prestar servicios de IT críticos en 24x7. La pasión por la Seguridad y tecnología la acompaña siempre de buena música.
 
 *   [Gonzalo Navarro](https://www.linkedin.com/in/gonzalo-navarro-ruiz-78258427/)  (Director de Compliance)–  Le acompañan 10 años de experiencia trabajando en BME (Bolsa española) e Iberclear, el depositario central de valores español, con un conocimiento profundo de la regulación y normativa aplicable (RGPD, LSSI, etc). Como buen abogado, es detallista, pero además entusiasta. Es otro abogado raro porque le apasiona la IA.
 
@@ -97,7 +97,7 @@ Ante la virtud de pedir… ¡Está la de marcar la diferencia! En Portfolio Stoc
 * Experiencia en **sistemas de almacenamiento de datos SQL y NO-SQL**.
 * **Experiencia en proyectos web** con patrón MVC y proyectos web con front/back desacoplado
 * Experiencia en **desarrollos escalables en AWS** (Balanceo de carga, CDN, caché).
-* Por último, pero no menos importante, el maldito inglés. Por la internacionalización a la que estará sometido el producto, ¡no te quedará otra que tener que mejorarlo! 
+* Por último, pero no menos importante, el maldito inglés. Por la internacionalización a la que estará sometido el producto, ¡no te quedará otra que tener que dominarlo! 
 
 
 ### Para ir a por el 10 (❤️‍🔥 valorarán muy positivamente que conozcas algunas de las cosas que mencionamos):
