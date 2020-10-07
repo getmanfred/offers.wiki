@@ -64,13 +64,14 @@ Ellos se están dejando la piel, llevan mucho tiempo preparando todo esto y tien
 
 ## Con quién lo harás
 
-El equipo de Orquest no para de crecer y ya ronda las 20 personas. No tenemos ninguna foto del equipo, pero hemos reunido a varios con los que tendrás mucho contacto:
+No tenemos ninguna foto del equipo, pero hemos reunido a varios con los que tendrás mucho contacto:
 
 *   [Mariano Torrecilla](https://www.linkedin.com/in/marianotorrecilla/) (Fundador) – Tiene más de 10 años de experiencia ayudando a startups a crecer y consolidarse, impartiendo formación en Marketing, Productos financieros y Blockchain en las mejores escuelas de negocios. Tiene un perfil dual de negocio y técnico, que te ayudará a aterrizar la solución. Y como le gusta la aventura, en sus ratos libres se escapa a perderse por el monte.
 
 *   [Santiago Navarro](https://www.linkedin.com/in/snavarrodeandres/) (Fundador) – Tiene un conocimiento espectacular de los mercados de capitales, asesorando a grandes firmas en sus salidas a bolsa desde el ámbito legal en bufetes internacionales como Ashurst. Es el embajador de la compañía en la CNMV y le inquietan las posibilidades que las nuevas regulaciones de mercados habilitan. Es un abogado raro porque también le encanta la tecnología.
 
-*   [José Carlos Aguilar](https://www.linkedin.com/in/JoseCarlosA/) aka Charli  (CTO & CSO) – Tiene más de 10 años de experiencia en Cyberseguridad, 5 como CISO de Abengoa, y ha liderado equipos de más de un centenar de personas para prestar servicios de IT críticos en 24x7. La pasión por la Seguridad y tecnología la acompaña siempre de buena música
+*   [José Carlos Aguilar](https://www.linkedin.com/in/JoseCarlosA/) (CTO & CSO) – Tiene más de 10 años de experiencia en Cyberseguridad, 5 como CISO de Abengoa, y ha liderado equipos de más de un centenar de personas para prestar servicios de IT críticos en 24x7. La pasión por la Seguridad y tecnología la acompaña siempre de buena música
+
 *   [Gonzalo Navarro](https://www.linkedin.com/in/gonzalo-navarro-ruiz-78258427/)  (Director de Compliance)–  Le acompañan 10 años de experiencia trabajando en BME (Bolsa española) e Iberclear, el depositario central de valores español, con un conocimiento profundo de la regulación y normativa aplicable (RGPD, LSSI, etc). Como buen abogado, es detallista, pero además entusiasta. Es otro abogado raro porque le apasiona la IA.
 
 
