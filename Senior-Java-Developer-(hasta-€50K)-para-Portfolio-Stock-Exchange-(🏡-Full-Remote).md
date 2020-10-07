@@ -77,51 +77,50 @@ El equipo de Portfolio Stock Exchange no para de crecer y ya ronda las 20 person
 
 ## Cuándo lo harás
 
-Si un trabajo está bien hecho en equipo ¿qué más da cuando se haga? 
+Si un trabajo está bien hecho en equipo, ¿qué más da cuando se haga? 
 
-En Portfolio Stock Exchange, no creen en los horarios ni en el control! ⏰ Las necesidades y urgencias no siempre tienen un horario, igual que ocurre con la vida personal. Entienden las necesidades de la gente y les encanta trabajar bajo ese compromiso recíproco. Como decimos siempre en Manfred, recuerda que “_Un gran poder implica una gran responsabilidad_.”
+En Portfolio Stock Exchange, ¡no creen en los horarios ni en el control! ⏰ Las necesidades y urgencias no siempre tienen un horario, igual que ocurre con la vida personal. Entienden las necesidades de la gente y les encanta trabajar bajo ese compromiso recíproco. Como decimos siempre en Manfred, recuerda que “_Un gran poder implica una gran responsabilidad_.”
 
 
 ## Dónde lo harás
 
 ¡Pues donde el Covid nos deje! 🏖️🚞
 Actualmente están distribuidos en España, unos en Madrid, otros en Zaragoza, Sevilla y donde tú estés. No les preocupa la ubicación sino las ganas de crecer, responsabilizarse y conseguir el éxito entre todos. 
-Para los temas importantes que surjan y que conozcas a todo el equipo, haréis encuentros puntuales, probablemente en Madrid.🍻
+Para los temas importantes que surjan y que conozcas a todo el equipo, haréis encuentros puntuales, probablemente en Madrid 🍻.
 
 ## Qué piden
 
 Ante la virtud de pedir… ¡Está la de marcar la diferencia! En Portfolio Stock Exchange creen que un buen técnico no debería tener problemas para adoptar nuevas tecnologías. Necesitan una persona que pueda sumar y aportar desde el principio, por ello creen que la base central de la posición será la siguiente:
 
 * **Conocimiento muy profundo de JAVA** con Spring Boot.
-* Experiencia en integraciones y desarrollo de **APIs REST/SOAP**
-* Experiencia en **sistemas de almacenamiento de datos SQL y NO-SQL**
+* Experiencia en integraciones y desarrollo de **APIs REST/SOAP**.
+* Experiencia en **sistemas de almacenamiento de datos SQL y NO-SQL**.
 * **Experiencia en proyectos web** con patrón MVC y proyectos web con front/back desacoplado
-* Experiencia en **desarrollos escalables en AWS** (Balanceo de carga, CDN, caché)
-* Por último, pero no menos importante, el maldito inglés. Por la internacionalización a la que estará sometido el producto, no te quedará otra que tener que mejorarlo! 
+* Experiencia en **desarrollos escalables en AWS** (Balanceo de carga, CDN, caché).
+* Por último, pero no menos importante, el maldito inglés. Por la internacionalización a la que estará sometido el producto, ¡no te quedará otra que tener que mejorarlo! 
 
 
-### Para ir a por el 10 (❤️‍🔥 Valorarán muy positivamente que conozcas algunas de las cosas que mencionamos:)
+### Para ir a por el 10 (❤️‍🔥 valorarán muy positivamente que conozcas algunas de las cosas que mencionamos):
 
-* Experiencia de Diseño de Arquitecturas Web e Infraestructura
-* Deseable conocimientos en lenguajes/frameworks Javascript, HTML, Vue, Angular
-* Deseable experiencia con sistemas de pagos electrónicos
-* Experiencia en Seguridad en el desarrollo (DevSecOps)
-* Conocimiento de OWASP y hacking ético de aplicaciones web
-* Experiencia en proyectos con arquitectura de microservicios
-* Experiencia en proyectos de desarrollo de sistemas de gestión empresarial (ERPs, CRMs...)
-* Conocimientos en sistemas de autenticación basados en OAuth/JWT
-* Conocimientos en sistemas orquestadores e integraciones de sistemas
+* Experiencia de Diseño de Arquitecturas Web e Infraestructura.
+* Deseable conocimientos en lenguajes/frameworks Javascript, HTML, Vue, Angular.
+* Deseable experiencia con sistemas de pagos electrónicos.
+* Experiencia en Seguridad en el desarrollo (DevSecOps).
+* Conocimiento de OWASP y hacking ético de aplicaciones web.
+* Experiencia en proyectos con arquitectura de microservicios.
+* Experiencia en proyectos de desarrollo de sistemas de gestión empresarial (ERPs, CRMs...).
+* Conocimientos en sistemas de autenticación basados en OAuth/JWT.
+* Conocimientos en sistemas orquestadores e integraciones de sistemas.
 
 En resumen, quieren a alguien que sienta pasión por el proyecto, pero eso no significa trabajar mil horas cada día, en absoluto, se trata de conseguir los objetivos que os propongáis y poner los recursos que hagan falta para conseguirlo. Su objetivo era revolucionar los Mercados de Capitales y ya lo están consiguiendo...
 
 
 ## Qué ofrecen
 
-*  💰 **Salario máximo de 50K bruto anual y la posibilidad totalmente real de seguir creciendo con el equipo tal y como crezca la empresa**
+*  💰 **Salario máximo de 50K bruto anual y la posibilidad totalmente real de seguir creciendo con el equipo tal y como crezca la empresa**.
 *  👩‍🏫 Acceso a la formación que necesites para alcanzar tus metas.
-*  👨‍💻 **Trabajo completamente remoto**
-*  ⏰ **Horario flexible**
-
+*  👨‍💻 **Trabajo completamente remoto**.
+*  ⏰ **Horario flexible**.
 
 
 
