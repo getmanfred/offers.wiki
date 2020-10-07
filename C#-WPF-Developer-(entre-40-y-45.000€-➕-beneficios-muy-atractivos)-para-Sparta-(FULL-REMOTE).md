@@ -1,5 +1,3 @@
-> PROCESO FINALIZADO.
-***
 
 Nuestros amigos de [Sparta](https://spartacommodities.com) nos han pedido que les ayudemos a completar el Dream Team que necesitan para construir la plataforma que tienen entre manos: un **B2B SaaS de trading de commodities**.
 
@@ -31,7 +29,7 @@ Ahora, a Sparta sólo le queda montar el producto, y para eso contarían contigo
 
 No creen en la separación de _analistas_ y _programadores_, y no definen qué es un senior por el número de años que hayas trabajado. Quieren que les ayudes en todas las dimensiones del proyecto, tu _feedback_ será bienvenido en todos los aspectos del producto, desde el diseño de _features_ hasta el desarrollo, ellos confiarán en tu experiencia para decidir la mejor forma de implementar o resolver cierta tarea.
 
-**Liderarás el equipo de frontend**. Quieren que tenga el mismo peso en el equipo que el resto de componentes, que ayude a buscar soluciones proactivamente, con ideas creativas y que no tenga miedo de hacer algo que no haya hecho antes.
+**Liderarás el equipo de desktop*. Quieren que tenga el mismo peso en el equipo que el resto de componentes, que ayude a buscar soluciones proactivamente, con ideas creativas y que no tenga miedo de hacer algo que no haya hecho antes.
 
 
 *   Serás responsable de elegir cómo se va a construir la herramienta, qué librerías usar y cómo llevarlo a cabo.
@@ -41,12 +39,12 @@ No creen en la separación de _analistas_ y _programadores_, y no definen qué e
 
 ### En 1 mes…
 
-Este mes es para aterrizar en el equipo, conocer a la gente y acostumbrarte a la manera de trabajar 100% remoto (si no tenías experiencia previa). Quieren que tengas voz y esperan que entregues tu _feedback_ sobre la manera que hacen las cosas desde el día cero, y les ayudes a iterar en todos los aspectos de la organización. Participarás con el CTO en sesiones de definición del producto para ir aterrizando lo que necesitan que haga.
+Este mes es para aterrizar en el equipo, conocer a la gente y acostumbrarte a la manera de trabajar 100% remoto (si no tenías experiencia previa). Quieren que tengas voz y esperan que entregues tu _feedback_ sobre la manera que hacen las cosas desde el día cero, y les ayudes a iterar en todos los aspectos de la organización. Participarás con el CTO y el diseñador en sesiones de definición del producto para ir aterrizando lo que necesitan que haga.
 
 
 ### En 3 meses…
 
-Junto con el diseñador y el jefe de producto, **decidirás la implementación de la UI para los clientes y junto al less de backend la interfaz de la API**. Habrás colaborado en varias reuniones para definir el core del producto y ya habrás contribuido a tener algunos bloques funcionando. El desarrollo irá viento en popa, todos los engranajes estarán funcionando, y estarás ayudando a mejorar las partes que aún queden por ajustar.
+Junto con el diseñador y el jefe de producto, **decidirás la implementación de la UI para los clientes y junto al equipo de backend la interfaz de la API**. Habrás colaborado en varias reuniones para definir el core del producto y ya habrás contribuido a tener algunos bloques funcionando. El desarrollo irá viento en popa, todos los engranajes estarán funcionando, y estarás ayudando a mejorar las partes que aún queden por ajustar.
 
 
 ### En 6 meses…
@@ -59,14 +57,14 @@ Habrás ayudado en el proceso de selección, a asentar el equipo y a hacer el _o
 
 ## Cómo lo harás
 
-Durante la primera fase el equipo técnico estará formado por el CTO, dos programadores de backend y uno de frontend. Todos tienen voz y poder de decisión, así que cuando  el equipo decide algo, se lleva a cabo.
+El equipo técnico está formado por el CTO, un tech lead, un programador de backend y uno de frontend en web. Todos tienen voz y poder de decisión, así que cuando  el equipo decide algo, se lleva a cabo.
 
 El CEO y el COO son los que tienen la experiencia sobre el mercado y lo que los usuarios esperan. La mayoría de los requisitos de la aplicación vendrán a través de ellos, pero saben que la mayoría de las veces, las _features_ estrellas e _ideas felices_ llegan desde el equipo técnico por lo que estarán siempre disponibles para recibir nuevas ideas y discutirlas contigo.
 
 
 ## Con quién lo harás
 
-Trabajar en una startup en una etapa temprana, muy temprana… eso significa que todo **tu esfuerzo  va a tener mucho más impacto y vas a aprender mucho más**. Con lo que vas a disfrutar de **más libertad en tu día a día, pero también más responsabilidad**. Además, al ser remoto te podrás beneficiar de una mejor calidad de vida.  Vas a estar rodeado de desarrolladores con muchísima experiencia y justo en un momento que va a marcar el futuro de la compañía en negocio, producto e ingeniería.
+Ahora mismo son 5 personas en el equipo de desarrollo. Trabajar en una startup en una etapa temprana, muy temprana… eso significa que todo **tu esfuerzo  va a tener mucho más impacto y vas a aprender mucho más**. Con lo que vas a disfrutar de **más libertad en tu día a día, pero también más responsabilidad**. Además, al ser remoto te podrás beneficiar de una mejor calidad de vida.  Vas a estar rodeado de desarrolladores con muchísima experiencia y justo en un momento que va a marcar el futuro de la compañía en negocio, producto e ingeniería.
 
 
 <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/sparta_a_team.gif" /></p>
@@ -76,7 +74,7 @@ De momento, ya forman parte del equipo:
 
 *   [Felipe Elink](https://www.linkedin.com/in/felipe-elink-schuurman/) (CEO) - Más de 15 años de experiencia en trading de petróleo, particularmente en gasolinas y biocarburantes en **_BP_** y **_Gunvor_** (**el cuarto mayor trading de petróleo del mundo)**. Español, casado y con 3 hijos.
 *   [Miles Moseley](https://www.linkedin.com/in/miles-moseley-58a64b13/) (COO) - 20 años de experiencia en trading de gasolina en **BP**. Inglés, casado y con 2 hijos
-*   [Luis Ibáñez](https://www.linkedin.com/in/libanez/) (CTO) - 10 años como programador y otros 5 gestionando equipos de desarrollo. Ha trabajado en España, Londres y Suiza. Su última aventura ha sido en la farmaceútica Roche. Ha montado dos veces equipos desde cero y su idea de mantener al equipo feliz es hacer todo lo que él esperaba que se hiciera cuando era programador.
+*   [Luis Ibáñez](https://www.linkedin.com/in/libanez/) (CTO) - 10 años como programador y otros 5 gestionando equipos de desarrollo. Ha trabajado en España, Londres y Suiza. Su última aventura ha sido en la farmacéutica Roche. Ha montado dos veces equipos desde cero y su idea de mantener al equipo feliz es hacer todo lo que él esperaba que se hiciera cuando era programador.
 
 
 ## Cuándo lo harás
@@ -86,9 +84,9 @@ En Sparta disfrutan de **flexibilidad horaria DE VERDAD**, y es que lo único qu
 
 ## Dónde lo harás
 
-La empresa es **100% remota**. Felipe está basado en Ginebra, Miles en Londres y Luis en Basilea. Quieren que su equipo de desarrollo esté en España. Creen firmemente en las ventajas de trabajar en remoto y en el equilibrio entre la vida laboral y familiar. 
+Han montado un **equipazo con base en Valencia pero la empresa es 100% remota**. Felipe está basado en Ginebra, Miles en Londres y Luis en Basilea. Quieren que su equipo de desarrollo esté en España. Creen firmemente en las ventajas de trabajar en remoto y en el equilibrio entre la vida laboral y familiar.
 
-No obstante, tendrás un presupuesto para que puedas trabajar desde un co-working si así lo consideras.
+No obstante, tendrás un presupuesto para que puedas trabajar desde un co-working si así lo consideras o ir con tus compañeros si estás en Valencia
 
 Y por si fuera poco, tienen intención de reunirse físicamente cada 3 meses en algún lugar, para que no sea todo virtual.
 
@@ -108,7 +106,7 @@ El stack de Sparta es principalmente Java y C#, haciendo fuerte hincapié en la 
 
 Y sería todo un plus si:
 
-*   Experiencia en WPF
+*   Experiencia en WPF o Windows Forms
 *   Experiencia en alguna librería de gráficas como WPF char, SciChart, etc.
 *   Conocimientos de diseño y UX.
 *   Experiencia en otro tipo de desarrollo de frontend web o móvil.
@@ -118,7 +116,7 @@ Y sería todo un plus si:
 
 *   **Salario €40-45K.**
 *   Posibilidad de obtener algún tipo de participación de la compañía.
-*   Presupuesto para co-working / oficina.
+*   Presupuesto para coworking / oficina.
 *   **Horario flexible**, aunque deberás coincidir con el resto del equipo al menos cuatro horas de trabajo.
 *   22 días de vacaciones.
 *   Presupuesto para formación.
