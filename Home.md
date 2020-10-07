@@ -87,7 +87,7 @@
 
 # Team Lead / Engineer Manager
 
-[Data Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Tech-Lead-(entre-€60-y-70K)-para-Smart-Protection-🌎-(Madrid-o-FULL-REMOTE))
+* [Data Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Tech-Lead-(entre-€60-y-70K)-para-Smart-Protection-🌎-(Madrid-o-FULL-REMOTE))
 
 # Operations
 
