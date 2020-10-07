@@ -21,6 +21,8 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
+Trabajarás en el desarrollo de aplicaciones nativas para iOS con Swift y, además, aprenderás muchísimo durante el proceso. Buscan un perfil junior dispuesto a absorber como una esponja todos los días de sus compañeros.
+
 En Inqbarna se realiza todo el proceso de creación de apps in-house: Diseño, desarrollo y marketing. Ese proceso siempre se lleva a cabo con **tecnologías nativas**, creen que es una apuesta por la calidad de sus aplicaciones y parece que los resultados avalan la decisión.
 
 Si hay un pequeño líder dentro de ti potenciarán esa faceta y podrás hablar con el cliente y gestionar proyectos más allá de programar, podrás convertirte en chef, teniendo el control total a nivel técnico sobre alguno de los proyectos de la empresa.
