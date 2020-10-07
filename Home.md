@@ -4,6 +4,7 @@
 # Mobile
 
 * [Tech Lead iOS (entre €30 y 35K) para Develapps (Valencia ➕ Remote 60%)](https://github.com/getmanfred/offers/wiki/Tech-Lead-iOS-(entre-%E2%82%AC30-y-35K)-para-Develapps-(Valencia-%E2%9E%95--Remote-60%25))
+* [Junior iOS Developer 🤳 (€25 − 30K) para Inqbarna en Barcelona o Remoto 100% 🌏](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-🤳-(€25-%E2%88%92-30K)-para-Inqbarna-en-Barcelona-o-Remoto-100%25-🌏)
 
 # Backend
 
