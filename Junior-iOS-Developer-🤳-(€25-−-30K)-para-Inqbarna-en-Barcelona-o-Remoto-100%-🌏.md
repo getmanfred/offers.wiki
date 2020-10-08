@@ -1,7 +1,7 @@
 
-Estamos gestionando en exclusiva para nuestros amigos de [Inqbarna](http://inqbarna.com) un proceso de selección para encontrar un unicornio, pero Junior: un iOS Developer para seguir haciendo crecer **un proyecto que lleva 11 años montando algunas de las apps nativas más AWESOMICAS que puedes encontrar.**
+Estamos gestionando en exclusiva para nuestros amigos de [Inqbarna](http://inqbarna.com) un proceso de selección para encontrar un unicornio, pero Junior: un/a iOS Developer para seguir haciendo crecer **un proyecto que lleva 11 años montando algunas de las apps nativas más AWESÓMICAS que puedes encontrar.**
 
-Inqbarna, constituida en 2009 fue LA PRIMERA empresa española dedicada al desarrollo de apps. 😯
+Inqbarna, constituida en 2009, fue LA PRIMERA empresa española dedicada al desarrollo de apps. 😯
 
 Desde entonces han ido creciendo pero de forma totalmente comedida, primando la calidad por encima de la cantidad y el bienestar de sus empleados, que son como una familia.
 
@@ -13,7 +13,7 @@ Durante estos años el esfuerzo de Inqbarna se ha visto recompensado en numerosa
 
 🏆 Mobile Premiere Awards del Mobile World Congress
 
-Están en Barcelona, al lado de la playa, en Palo Alto, uno de los lugares más especiales de la ciudad
+Están en Barcelona, al lado de la playa, en Palo Alto, uno de los lugares más especiales de la ciudad.
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
@@ -25,13 +25,13 @@ Trabajarás en el desarrollo de aplicaciones nativas para iOS con Swift y, adem�
 
 En Inqbarna se realiza todo el proceso de creación de apps in-house: Diseño, desarrollo y marketing. Ese proceso siempre se lleva a cabo con **tecnologías nativas**, creen que es una apuesta por la calidad de sus aplicaciones y parece que los resultados avalan la decisión.
 
-Si hay un pequeño líder dentro de ti potenciarán esa faceta y podrás hablar con el cliente y gestionar proyectos más allá de programar, podrás convertirte en chef, teniendo el control total a nivel técnico sobre alguno de los proyectos de la empresa.
+Si hay un/a pequeño/a líder dentro de ti potenciarán esa faceta y podrás hablar con el cliente y gestionar proyectos más allá de programar, podrás convertirte en chef, teniendo el control total a nivel técnico sobre alguno de los proyectos de la empresa.
 
 Esto puede suceder tanto para los proyectos B2B como B2C de Inqbarna.
 
-En el **B2C**, Inqbarna tiene una serie de aplicaciones musicales como Splcye (Best of Music 2013 by Apple), deej, etc.
+En el **B2C**, Inqbarna tiene una serie de aplicaciones musicales como Splcye (Best of Music 2013 by Apple), deej,...
 
-En el **B2B** Inqbarna trabaja para algunas de las empresas con millones de usuarios mobile: Mango, Christie’s, Grupo Godó, Edenred... 
+En el **B2B** Inqbarna trabaja para algunas de las empresas con millones de usuarios mobile: Mango, Christie’s, Grupo Godó, Edenred,... 
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Inqbarna1.png)
 
@@ -41,7 +41,7 @@ Te van a recibir con los brazos abiertos 🎉
 
 Empezarás como pinche de la cocina iOS de Inqbarna. Entrarás en proyectos que ya estén rodados, añadiendo nuevas funcionalidades y entendiendo la forma de trabajar del equipo.
 
-Conocerás su forma de afrontar los proyectos, la arquitectura técnica que usa el equipo iOS, las herramientas del día a día, cómo funciona la cafetera superautomática del despacho y verás que hay un Palo Alto en Barcelona igual de interesante que el de California. (Esto último solo si decides hacerlo desde la oficina)
+Conocerás su forma de afrontar los proyectos, la arquitectura técnica que usa el equipo iOS, las herramientas del día a día, cómo funciona la cafetera superautomática del despacho y verás que hay un Palo Alto en Barcelona igual de interesante que el de California (esto último solo si decides hacerlo desde la oficina).
 
 
 ### En 3 meses...
@@ -53,14 +53,14 @@ Tus primeras aportaciones ya estarán en la App Store y empezarás a sudar sabie
 
 ### En 6 meses...
 
-Estás totalmente integrado en la compañía, no solo a nivel técnico y de trabajo sino también personal, ya entiendes todas las bromas y eres uno más de la familia Inqbarna 👨‍👩‍👧‍👦
+Estás totalmente integrado/a en la compañía, no solo a nivel técnico y de trabajo sino también personal, ya entiendes todas las bromas y eres uno/a más de la familia Inqbarna 👨‍👩‍👧‍👦
 
 Habrás ayudado a cambiar alguno de los procesos con tus aportaciones y tu visión crítica del funcionamiento del equipo. En este punto empezarás a pedir más responsabilidad y te la darán encantados para que puedas dejar tu sello en alguno de los nuevos proyectos.
 
 
 ## Cómo lo harás
 
-Con el apoyo de todo el equipazo de técnicos de Inqbarna en general y tu equipazo de iOS en particular.
+Con el apoyo de todo el equipazo de técnicos de Inqbarna en general y de tu equipazo de iOS en particular.
 
 Estarás dentro del equipo multi proyecto. ¿Esto que quiere decir? Pues nada más y nada menos que tendrás la oportunidad de ver las entrañas de muchos proyectos de muy distinta índole. 
 
@@ -91,7 +91,7 @@ Si hay una palabra que define Inqbarna a nivel de horarios es flexibilidad. Podr
 
 La sede de la empresa está en Palo Alto, el mejor rincón de Barcelona. Cerca del mar, rodeados de jardines, con aparcamiento para bicicletas y duchas para poder integrar tu rutina deportiva con tu horario de trabajo.
 
-Pero claro, con la que está cayendo, solo se puede disfrutar de este maravilloso espacio con cuentagotas, por lo que en Inqbarna están en modo full remote. Si te apetece ver a tus compañeros puedes ir sin problema, pero si prefieres trabajar desde casa ponen a tu disposición el equipo de trabajo necesario para que trabajar en remoto sea igual de gratificante que hacerlo en persona. 
+Pero claro, con la que está cayendo, solo se puede disfrutar de este maravilloso espacio con cuentagotas, por lo que en Inqbarna están en modo full remote. Si te apetece ver a tus compañeros puedes ir sin problema, pero si prefieres trabajar desde casa ponen a tu disposición el equipo necesario para que trabajar en remoto sea igual de gratificante que hacerlo en persona. 
 
 ![](https://github.com/getmanfred/offers/blob/master/images/InqbarnaOffice.png)
 
@@ -103,7 +103,7 @@ A nivel profesional:
 
 *   **Has trabajado con Swift antes**. Idealmente en un entorno laboral y en su defecto has montado proyectos por tu cuenta, en tus ratos libres o a través de alguna formación específica en ello.
 *   Sabes usar algunas de las herramientas habituales de development: git, fastlane, etc.
-*   Estás acostumbrado a trabajar en equipo y en remoto, con herramientas como Slack, Jira, Trello, etc.
+*   Estás acostumbrado/a a trabajar en equipo y en remoto, con herramientas como Slack, Jira, Trello, etc.
 
 A nivel personal:
 
@@ -114,12 +114,12 @@ A nivel personal:
 ## Qué ofrecen
 
 *   **Salario fijo mínimo de 25K bruto anual**. Además reparten un variable anual que está en torno a **3.000€ extra.**
-*   **Salario extra de 1.000€ en beneficios sociales** para comida, transporte, seguro médico y guardería
-*   **Subvención anual para la renovación de dispositivos personales** que se usen en el entorno de trabajo (smartphone, tablet, etc.)
-*   **Subvención para la asistencia a eventos** del sector como NSSpain
-*   **Flexibilidad** de horario de entrada/salida y en la elección de tus vacaciones
-*   Posibilidad de t**rabajo remoto parcial o total**
-*   Equipo de running propio, con duchas en la oficina y entrenando al mediodía. Merchandising del running team incluido!
+*   **Salario extra de 1.000€ en beneficios sociales** para comida, transporte, seguro médico y guardería.
+*   **Subvención anual para la renovación de dispositivos personales** que se usen en el entorno de trabajo (smartphone, tablet, etc.).
+*   **Subvención para la asistencia a eventos** del sector como NSSpain.
+*   **Flexibilidad** de horario de entrada/salida y en la elección de tus vacaciones.
+*   Posibilidad de t**rabajo remoto parcial o total**.
+*   Equipo de running propio, con duchas en la oficina y entrenando al mediodía. ¡Merchandising del running team incluido!
 
 ## ¿Cómo aplico?
 
