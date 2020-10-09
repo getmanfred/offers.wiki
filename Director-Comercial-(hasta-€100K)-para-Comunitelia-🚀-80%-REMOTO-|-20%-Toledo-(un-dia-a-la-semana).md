@@ -73,32 +73,30 @@ De ti esperan resultados, no presentismo.
 
 ## Dónde lo harás
 
-Comunitelia tiene su sede en Tomelloso, Ciudad Real y una oficina en Toledo.
+Comunitelia tiene su sede en Tomelloso (Ciudad Real) y una oficina en Toledo.
 
 Si estás cerca de cualquiera de estos dos sitios, mejor que mejor, pero podrás trabajar en un modelo semipresencial en el que vayas a alguna de las dos oficinas un par de días por semana.
 
 La fase inicial requerirá de más presencialidad para que puedas ponerte al día con todo, pero a partir de ahí la idea es buscar el modelo ideal tanto para ti como para Comunitelia. Son muy flexibles y quieren que te sientas cómodo.
 
-
 ## Qué piden
 
-La lista de los Reyes Magos de Comunitelia no es muy extensa ni muy compleja, creemos que tiene todo el sentido del mundo.
+La _lista de los Reyes Magos_ de Comunitelia no es muy extensa ni muy compleja, está diseñada con el mismo sentido común que están buscando en los candidatos:
 
-*   Esperan que tengas experiencia como director comercial, nada muy loco, ¿no?
-*   Conoces el sector de la tecnología y has trabajado antes en él, es decir, has trabajado en compañías de productos tech y las siglas "Iot" y las _smart cities_ no te suenan a chino.
-*   Tienes experiencia desarrollando estrategias comerciales y “profesionalizando” el proceso de venta.
-*   Formación universitaria en Económicas o Administración de Empresas, Informática, Telecomunicaciones o ingeniería Mecánica, Industrial… y Master en Dirección de Empresas sería lo ideal.
+* Esperan que tengas experiencia como director comercial, nada muy loco, ¿no?
+* Conoces el sector de la tecnología y has trabajado antes en él, es decir, has trabajado en compañías de productos tech y siglas xomo "IoT" y conceptos como _smart cities_ no te suenan a chino mandarino.
+* Tienes experiencia desarrollando estrategias comerciales y “profesionalizando” el proceso de venta.
+* Formación universitaria en Económicas o Administración de Empresas, Informática, Telecomunicaciones o ingeniería Mecánica, Industrial… y Master en Dirección de Empresas sería lo ideal, pero no te descartarán si en tu juventud te formaste como tornero fresador y después desarrollaste tu carrera en ventas.
 
 ## Qué ofrecen
 
-*   Salario hasta  **€100K** anuales en un modelo **fijo + variable** por objetivos que será negociable.
-*   Podrás elegir la modalidad contractual que prefieras, laboral o mercantil
-*   Dietas destinadas a formación para que sigas aprendiendo 
-*   Flexibilidad horaria y posibilidad de trabajar en remoto, no necesitan que calientes la silla 
-*   Entrar en el momento adecuado de un proyecto clave, con grandes posibilidades de crecimiento.
-*   Contrato indefinido desde el primer momento.
+* Salario hasta  **€100K** anuales en un modelo **fijo + variable** por objetivos que será negociable.
+* Podrás elegir la modalidad contractual que prefieras, laboral o mercantil
+* Dietas destinadas a formación para que sigas aprendiendo 
+* Flexibilidad horaria y posibilidad de trabajar en remoto, no necesitan que calientes la silla 
+* Entrar en el momento adecuado de un proyecto clave, con grandes posibilidades de crecimiento.
+* Contrato indefinido desde el primer momento.
 
 ## ¿Cómo aplico?
 
-
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Director comercial en Comunitelia ¡GraciñasC
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, **indica en tu "Dream Job" que aplicas para el puesto de Director Comercial en Comunitelia** ¡Graciñas!
