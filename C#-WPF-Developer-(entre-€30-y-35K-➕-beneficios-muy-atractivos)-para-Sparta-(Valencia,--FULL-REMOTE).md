@@ -114,7 +114,7 @@ Y sería todo un plus si:
 
 ## Qué ofrecen
 
-*   **Salario €40-45K.**
+*   **Salario €30-35K.**
 *   Posibilidad de obtener algún tipo de participación de la compañía.
 *   Presupuesto para coworking / oficina.
 *   **Horario flexible**, aunque deberás coincidir con el resto del equipo al menos cuatro horas de trabajo.
