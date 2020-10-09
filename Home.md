@@ -27,7 +27,7 @@
 
 # Frontend
 
-* FINALIZADO [C# WPF Developer (entre €30 y 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/C%23-WPF-Developer-(entre-%E2%82%AC30-y-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,--FULL-REMOTE))
+* [C# WPF Developer (entre €30 y 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/C%23-WPF-Developer-(entre-%E2%82%AC30-y-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,--FULL-REMOTE))
 * [Frontend Developer (entre €30 − 35k) en Soluble Studio (Barcelona   🏠 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC30-%E2%88%92-35k)-en-Soluble-Studio-(Barcelona---%F0%9F%8F%A0-Full-Remote))
 * [Maquetador ➖ a con base de React (entre €25 y 30K) para Soluble Studio (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Maquetador-%E2%9E%96-a-con-base-de-React-(entre-%E2%82%AC25-y-30K)-para-Soluble-Studio-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
