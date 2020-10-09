@@ -52,7 +52,7 @@ Gestionarás la captación de proyectos en medianas y grandes empresas y tambié
 
 ## Con quién lo harás
 
-*   Ángel Cantón (CEO) - Empresario de las telecomunicaciones con más de 25 años de experiencia, a la vanguardia de todas las tecnologías en materia de telecomunicaciones. El mejor líder para llevar a cabo negocios disruptivos.
+*   [Ángel Cantón (CEO)](https://www.linkedin.com/in/angel-canton-torres-a4117529/?originalSubdomain=es) - Empresario de las telecomunicaciones con más de 25 años de experiencia, a la vanguardia de todas las tecnologías en materia de telecomunicaciones. El mejor líder para llevar a cabo negocios disruptivos.
 *   Javier Cantón (CTO) - Ingeniero Superior de Telecomunicación con más de 8 años de experiencia en tecnologías de redes y comunicaciones. Encargado de llevar a cabo los proyectos más ambiciosos del sector.
 *   Cristina García, ADE,  Controller adjunta a dirección General.
 *   David Garcia, Grandes Cuentas Ciudad Real y Albacete.
@@ -60,7 +60,7 @@ Gestionarás la captación de proyectos en medianas y grandes empresas y tambié
 *   Francisco Olmedo, Técnico Comercial.
 *   Laura Santa Ursula, responsable de Marketing.
 *   Carlos Diaz, Ingeniero de Telecomunicaciones. Responsable de Smartingenieros.
-*   Sergio Lorente,  Responsable de desarrollo I+D.
+*   Sergio Lorente, Responsable de desarrollo I+D.
 
 ## Cuándo lo harás
 
@@ -75,9 +75,9 @@ De ti esperan resultados, no presentismo.
 
 Comunitelia tiene su sede en Tomelloso (Ciudad Real) y una oficina en Toledo.
 
-Si estás cerca de cualquiera de estos dos sitios, mejor que mejor, pero podrás trabajar en un modelo semipresencial en el que vayas a alguna de las dos oficinas un par de días por semana.
+Si estás cerca de cualquiera de estos dos sitios, mejor que mejor, pero podrás trabajar en un modelo semipresencial en el que vayas a alguna de las dos oficinas un par de días por semana, para estar en contacto con el equipo.
 
-La fase inicial requerirá de más presencialidad para que puedas ponerte al día con todo, pero a partir de ahí la idea es buscar el modelo ideal tanto para ti como para Comunitelia. Son muy flexibles y quieren que te sientas cómodo.
+Eso no quiere decir que tengas que quedarte a dormir (así que, puedes desplazarte desde Madrid o Sevilla y volver en el día), ni que tengas que ir dos días todas las semanas. En la fase inicial se requerirá más presencialidad para que puedas ponerte al día con todo, pero a partir de ahí **la idea es buscar el modelo ideal tanto para ti como para Comunitelia**. Son muy flexibles y quieren que te sientas cómodo.
 
 ## Qué piden
 
