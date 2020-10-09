@@ -52,15 +52,15 @@ Gestionarás la captación de proyectos en medianas y grandes empresas y tambié
 
 ## Con quién lo harás
 
-*   [Ángel Cantón (CEO)](https://www.linkedin.com/in/angel-canton-torres-a4117529/?originalSubdomain=es) - Empresario de las telecomunicaciones con más de 25 años de experiencia, a la vanguardia de todas las tecnologías en materia de telecomunicaciones. El mejor líder para llevar a cabo negocios disruptivos.
-*   Javier Cantón (CTO) - Ingeniero Superior de Telecomunicación con más de 8 años de experiencia en tecnologías de redes y comunicaciones. Encargado de llevar a cabo los proyectos más ambiciosos del sector.
-*   Cristina García, ADE,  Controller adjunta a dirección General.
-*   David Garcia, Grandes Cuentas Ciudad Real y Albacete.
-*   Jose Antonio Barroro, Gobierno regional, Consejerías, Grandes Cuentas Toledo y Madrid.
-*   Francisco Olmedo, Técnico Comercial.
-*   Laura Santa Ursula, responsable de Marketing.
-*   Carlos Diaz, Ingeniero de Telecomunicaciones. Responsable de Smartingenieros.
-*   Sergio Lorente, Responsable de desarrollo I+D.
+* [Ángel Cantón (CEO)](https://www.linkedin.com/in/angel-canton-torres-a4117529/?originalSubdomain=es) - Empresario de las telecomunicaciones con más de 25 años de experiencia, a la vanguardia de todas las tecnologías en materia de telecomunicaciones. El mejor líder para llevar a cabo negocios disruptivos.
+* [Javier Cantón (CTO)](https://www.linkedin.com/in/javiercantonllanos/?originalSubdomain=es) - Ingeniero Superior de Telecomunicación con más de 8 años de experiencia en tecnologías de redes y comunicaciones. Encargado de llevar a cabo los proyectos más ambiciosos del sector.
+* [Cristina García](https://www.linkedin.com/in/cristina-garc%C3%ADa-ginel-552590b5/?originalSubdomain=es), ADE, Controller adjunta a dirección General.
+* **David Garcia**, Grandes Cuentas Ciudad Real y Albacete.
+* [Jose Antonio Barroso](https://www.linkedin.com/in/jos%C3%A9-antonio-barroso-aguilera-53533189/?originalSubdomain=es), Gobierno regional, Consejerías, Grandes Cuentas Toledo y Madrid.
+* **Francisco Olmedo**, Técnico Comercial.
+* [Laura Santaúrsula](https://www.linkedin.com/in/laura-santa%C3%BArsula/?originalSubdomain=es), responsable de Marketing.
+* **Carlos Diaz**, Ingeniero de Telecomunicaciones. Responsable de Smartingenieros.
+* [Sergio Lorente](https://www.linkedin.com/in/slorente/?originalSubdomain=es), Responsable de desarrollo I+D.
 
 ## Cuándo lo harás
 
