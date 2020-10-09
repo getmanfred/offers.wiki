@@ -27,6 +27,7 @@
 
 # Frontend
 
+* FINALIZADO [C# WPF Developer (entre €30 y 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/C%23-WPF-Developer-(entre-%E2%82%AC30-y-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,--FULL-REMOTE))
 * [Frontend Developer (entre €30 − 35k) en Soluble Studio (Barcelona   🏠 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC30-%E2%88%92-35k)-en-Soluble-Studio-(Barcelona---%F0%9F%8F%A0-Full-Remote))
 * [Maquetador ➖ a con base de React (entre €25 y 30K) para Soluble Studio (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Maquetador-%E2%9E%96-a-con-base-de-React-(entre-%E2%82%AC25-y-30K)-para-Soluble-Studio-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
@@ -189,7 +190,6 @@
 * FINALIZADO [Frontend Developer (€30−38K) para Geoblink 🌐 (Madrid o 100% Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30%E2%88%9238K)-para-Geoblink-%F0%9F%8C%90-(Madrid-o-100%25-Remote))
 * FINALIZADO [Frontend Tech Lead (entre €45 y 55K) para Soluble Studio en Barcelona 🏡 Remote 90%](https://github.com/getmanfred/offers/wiki/Frontend-Tech-Lead-(entre-%E2%82%AC45-y-55K)-para-Soluble-Studio-en-Barcelona-%F0%9F%8F%A1-Remote-90%25)
 * FINALIZADO [Junior Frontend Developer (€25−30K) para Sparta (FULL REMOTE, Valencia)](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(%E2%82%AC25%E2%88%9230K)-para-Sparta-(FULL-REMOTE,-Valencia))
-* FINALIZADO [C# WPF Developer (entre 40 y 45.000€ ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/C%23-WPF-Developer-(entre-40-y-45.000%E2%82%AC-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * FINALIZADO [Medior Frontend Developer para Product Hackers 🚀 (hasta 30K) en Madrid (100% Remoto)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-para-Product-Hackers-%F0%9F%9A%80-(hasta-30K)-en-Madrid-(100%25-Remoto))
 * FINALIZADO [Junior Frontend Developer (€24−28K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(%E2%82%AC24%E2%88%9228K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
 * FINALIZADO [Medior Frontend Developer (entre €30K y 40K) para UrbanData Analytics (Madrid centro ➖ REMOTE)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-(entre-%E2%82%AC30K-y-40K)-para-UrbanData-Analytics-(Madrid-centro-%E2%9E%96-REMOTE))
