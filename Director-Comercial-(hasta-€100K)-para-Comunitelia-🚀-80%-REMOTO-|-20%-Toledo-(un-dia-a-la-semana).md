@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de Comunitelia un proceso de selección para encontrar un Director comercial para ayudar a expandir un proyecto de IoT que pretende modernizar la gestión de las ciudades a nivel nacional e internacional.
+Estamos gestionando en exclusiva para nuestros amigos de **Comunitelia** un proceso de selección para encontrar un Director Comercial que les ayude a expandir un proyecto de IoT con el que pretenden modernizar la gestión de las ciudades a nivel nacional e internacional.
 
 Comunitelia una empresa de telecomunicaciones regional con aspiraciones globales y una actitud innovadora, mirando siempre al futuro. Llevan desde 2013 acercando el internet de alta velocidad donde antes se consideraba imposible. Como les encanta la tecnología, también trabajan con empresas y administraciones, para ayudar con todo lo relacionado con telecomunicaciones, sistemas de videovigilancia, cloud computing, ciberseguridad, Internet de las Cosas (IoT) y otras muchas acciones. 
 
@@ -107,4 +107,4 @@ La lista de los Reyes Magos de Comunitelia no es muy extensa ni muy compleja, cr
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Director comercial en Comunitelia ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Director comercial en Comunitelia ¡GraciñasC
