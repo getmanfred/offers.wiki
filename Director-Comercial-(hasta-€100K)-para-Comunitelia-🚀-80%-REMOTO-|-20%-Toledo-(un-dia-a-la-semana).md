@@ -12,8 +12,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 **Seguramente ya conoces el concepto de Smart City:** la idea de utilizar dispositivos electrónicos y sensores para recoger información o digitalizar parte de una ciudad. Imagina, por ejemplo, que las farolas de tu ciudad estuvieran casi apagadas durante la madrugada, y se activasen cada vez que pasara un coche o alguien paseando. Se ahorraría muchísima luz, ¿verdad? O imagina que pudieras ir a la biblioteca a cualquier hora y coger un libro utilizando tu smartphone para identificarte con un código. Así no haría falta que nadie estuviera presente para darte acceso.
 
-¿Te parece que los ejemplos de arriba son el futuro? Pues te sorprenderá saber que todo esto está aplicándose ya en grandes capitales de todo el mundo. Pero, ¿qué pasa con las pequeñas ciudades y poblaciones? Pues, aunque el 60% de los españoles vive en poblaciones pequeñas, nadie les está prestando atención. Nadie excepto Comunitelia; no quieren que los pueblos se queden atrás. Para ello, están trabajando con ayuntamientos y administraciones públicas para aplicar el concepto Smart Town. Quieren aplicar la tecnología para modernizar los pueblos, y la vida de ese 60% de españoles. 
-
+¿Te parece que los ejemplos de arriba son el futuro? Pues te sorprenderá saber que todo esto está aplicándose ya en grandes capitales de todo el mundo. Pero, ¿qué pasa con las pequeñas ciudades y poblaciones? Pues, **aunque el 60% de los españoles vive en poblaciones pequeñas, nadie les está prestando atención**. Nadie excepto Comunitelia, que se ha empeñado en que los pueblos no se queden atrás tecnologicamente y, para ello, están colaborando con ayuntamientos y Administraciones públicas para aplicar el concepto _Smart Town_.
 
 ### En 1 mes...
 
@@ -24,24 +23,19 @@ Se esperará que puedas empezar a evaluar los objetivos realistas del equipo com
 
 ### En 3 meses…
 
-Ahora que conoces la compañía, el producto y el equipo, tendrás clara la estructura que quieres que tenga el equipo comercial.
+Ahora que conoces la compañía, el producto y el equipo, tendrás clara la estructura con la que quieres diseñar tu equipo comercial.
 
-Tendrás ocasión de formar a tu equipo y transmitir el conocimiento que has ido adquiriendo a lo largo de tu experiencia para que todos reméis en la misma dirección.
-
-Podrás aplicar metodologías innovadoras en la venta, como la modalidad Influencer Business.
-Configurarás un backoffice comercial, Controller, fidelización, Captación...
-
-Tendrás más o menos claro el _roadmap_ a 2 años y el plan de expansión.
-
+* Tendrás ocasión de formar a tu equipo y transmitirle el conocimiento que has ido adquiriendo a lo largo de tu experiencia para que todos reméis en la misma dirección.
+* Podrás aplicar metodologías innovadoras en la venta, como la modalidad Influencer Business.
+* Configurarás un backoffice comercial, Controller, fidelización, Captación...
+* Tendrás más o menos claro el _roadmap_ a 2 años y el plan de expansión.
 
 ### En 6 meses…
 
-En este punto tendrás todas las herramientas necesarias para empezar con los 1on1 con todos los miembros de tu equipo.
-
-Estarás elaborando el plan de inteligencia comercial.
-Abrirás un canal de distribución de las aplicaciones y soluciones que en el equipo I+D desarrolla.
-
-Tendrás capacidad para contratar nuevos refuerzos en función de las necesidades del equipo.
+* En este punto ya dispondrás de la información necesaria para empezar a celebrar 1-1 con todos los miembros de tu equipo.
+* Estarás elaborando el plan de inteligencia comercial.
+* Abrirás un canal de distribución de las aplicaciones y soluciones que en el equipo I+D desarrolla.
+* Tendrás capacidad para contratar nuevos refuerzos en función de las necesidades del equipo.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Comunitelia_Smartcity.gif)
 
