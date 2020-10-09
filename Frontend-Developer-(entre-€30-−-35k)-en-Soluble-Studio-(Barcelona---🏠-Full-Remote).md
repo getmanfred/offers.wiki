@@ -103,7 +103,11 @@ Sumar a una persona que será importante en el corto como en el largo plazo de S
 *   Relación cercana y sincera con los socios. Estarán ahí para ayudarte con cualquier tema personal a través de más flexibilidad, días libres, etc. Algo que en estos tiempos vale su peso en oro. 
     *   Tienen a personas dedicadas a mejorar la cultura y el bienestar del equipo. Lo hacen con distintas acciones, te damos dos: organizando actividades para todos y enviando repostería casera a casa 😋
 *   Welcome pack que incluye: 
-
+    *   MacBook Pro
+    *   Adaptador HDMI, USB
+    *   Taza Soluble
+    *   Libreta y boligrafo
+    *   Botella de agua
 
 ![Welcome pack](https://github.com/getmanfred/offers/blob/master/images/Soluble-Studio-Welcome-Pack.jpg)
 
