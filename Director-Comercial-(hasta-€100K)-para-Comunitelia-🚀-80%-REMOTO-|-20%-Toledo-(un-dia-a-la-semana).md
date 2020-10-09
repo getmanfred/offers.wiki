@@ -2,7 +2,7 @@ Estamos gestionando en exclusiva para nuestros amigos de **Comunitelia** un proc
 
 Comunitelia una empresa de telecomunicaciones regional con aspiraciones globales y una cultura innovadora, mirando siempre al futuro. Llevan desde 2013 acercando el Internet de alta velocidad a sitios donde antes se consideraba imposible. Como les encanta la tecnología, también colaboran con otras empresas y diferentes Administraciones, para ayudarles con todo lo relacionado con telecomunicaciones, sistemas de videovigilancia, cloud computing, ciberseguridad, Internet de las Cosas (IoT) y otras muchas acciones. 
 
-Ahora mismo están embarcándose en *u*n proyecto de Smart Cities que pretende cambiar (a mejor) la vida del 60% de la población de toda España** y, probablemente, expandirlo internacionalmente cuando esté funcionando.
+Ahora mismo están embarcándose en **un proyecto de Smart Cities que pretende cambiar (a mejor) la vida del 60% de la población de toda España** y, probablemente, expandirlo internacionalmente cuando esté funcionando.
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
