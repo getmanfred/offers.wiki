@@ -24,6 +24,7 @@
 * [Lead Software Engineer (€40−45K) para Smart IoT Labs 📟 (Sevilla)](https://github.com/getmanfred/offers/wiki/Lead-Software-Engineer-(%E2%82%AC40%E2%88%9245K)-para-Smart-IoT-Labs-%F0%9F%93%9F-(Sevilla))
 * [Software Architect (€45 − 50K) para EI Energía Independiente en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Software-Architect-(€45-%E2%88%92-50K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
 * [Mid .Net Developer (€20−30K) Para Aracnosoft en Coruña con Remoto 🌊](https://github.com/getmanfred/offers/wiki/Mid-.Net-Developer-(€20%E2%88%9230K)-Para-Aracnosoft-en-Coruña-con-Remoto-🌊)
+* [Senior Java Developer (hasta €50K) para Mango 👕 (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Senior-Java-Developer-(hasta-%E2%82%AC50K)-para-Mango-%F0%9F%91%95-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 
 # Frontend
 
