@@ -1,6 +1,6 @@
 Estamos gestionando en exclusiva para nuestros amigos de **MANGO** un proceso de selección para reforzar la plantilla de un tremendo equipo que quiere seguir creciendo y perfeccionando un producto que recibe una **bestialidad de visitas diarias**.
 
-Aunque ya los conocerás (y quizá nos lleves puesto ahora mismo), MANGO nació en 1984, está **presente en 118 países** y su actividad online se extiende a más de 80 países. Disponen de un **equipo multicultural** con personas de más de 100 nacionalidades y un **80% son mujeres** 👩. Solo durante el confinamiento la web de MANGO incrementó en [casi **UN MILLÓN** los nuevos clientes](https://www.modaes.es/empresa/mango-capitaliza-el-boom-del-online-durante-el-confinamiento-y-dispara-un-50-sus-ventas-en-la-red.html).
+Aunque ya los conocerás (y quizá los lleves puesto ahora mismo), MANGO nació en 1984, está **presente en 118 países** y su actividad online se extiende a más de 80 países. Disponen de un equipo multicultural con personas de más de 100 nacionalidades y un **80% son mujeres** 👩. Solo durante el confinamiento la web de MANGO incrementó en [casi **UN MILLÓN** los nuevos clientes](https://www.modaes.es/empresa/mango-capitaliza-el-boom-del-online-durante-el-confinamiento-y-dispara-un-50-sus-ventas-en-la-red.html).
 
 Actualmente, se encuentran transformando su plataforma de e-commerce en una nueva solución mantenible, escalable y capaz de responder rápido a los clientes. Para ello quieren incorporar a un/a **JAVA Developer** con muy buena base técnica y que quiera trabajar con un **stack tecnológico totalmente actualizado**.
 
@@ -8,7 +8,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-Te sumarás a uno de los diferentes squads, **equipos multidisciplinares** (frontend, backend, QA, UX Writer, UX designer, Analytics, Scrum Master, product owners) **orientados a producto**, con el objetivo de construir **el e-commerce de referencia en retail**.
+Te sumarás a uno de los diferentes squads, **equipos multidisciplinares** (frontend, backend, QA, UX Writer, UX designer, Analytics, Scrum Master, product owners) orientados a producto, con el objetivo de construir **el e-commerce de referencia en retail**.
 
 En tu día a día...
 
@@ -47,7 +47,7 @@ Como te hemos comentado, cada squad lo compone un **equipo independiente y multi
 
 También se organizan comunidades de práctica cada semana, espacios de interacción entre la comunidad de cada disciplina (también pueden venir de otras) para **reflexionar, apoyarse y aprender cosas nuevas** donde cada uno puede aportar y proponer.
 
-El año pasado [organizaron un hackaton](https://medium.com/mango-online/disruptive-ideas-in-our-first-hackathon-4e110f344019) del que salieron ideas muy interesantes, y algunas de ellas se llevaron a la práctica.
+El año pasado [organizaron un hackaton](https://medium.com/mango-online/disruptive-ideas-in-our-first-hackathon-4e110f344019) del que salieron ideas muy interesantes, y varias de ellas se llevaron a la práctica, porque para eso están estos eventos, para que toda la organización avance y mejore.
 
 ## Con quién lo harás
 
@@ -60,7 +60,6 @@ Trabajarás en un ambiente multicultural, cargado de energía positiva 😊, con
 ## Cuándo lo harás
 
 En MANGO tienen horario flexible (puedes entrar de 8 a 9.30 y salir de 17 a 18.30) con **jornada intensiva todos los viernes** y la mayoría de vigilias de festivos.
-
 
 ## Dónde lo harás
 
@@ -80,7 +79,7 @@ Por pedir que no quede. Hemos hecho la **lista de los Reyes Magos** pero, ¿cuá
 
 * Sólida **experiencia con JAVA**. No medimos a la gente por años de experiencia sino por capacidades, pero están buscando a verdaderos/as seniors.
 * Emplean **Spring Boot**, y la prueba técnica lo incluye. Así que tener conocimientos de Spring te ayudará.
-* Experiencia en **despliegues y en integración contínua**, especialmente con Jenkins.
+* Experiencia en **despliegues y en integración continua**, especialmente con Jenkins.
 * Interés por los principios de diseño de software, **clean code, testing**, etc.
 * Haber estado en contacto con **Docker**.
 * **Proactividad** en tu día a día. 
