@@ -15,7 +15,6 @@
 * [Senior Java Developer (€35-45k) en Darwinex (Madrid) 👨‍💻](https://github.com/getmanfred/offers/wiki/Senior-Java-Developer-(%E2%82%AC35-%E2%88%92-45k)-en-Darwinex-(Madrid)-%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB))
 * [.NET Developer (€33−37K) para Grupo 🔟 (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(%E2%82%AC33%E2%88%9237K)-para-Grupo-%F0%9F%94%9F--(Madrid))
 * [Senior Java Backend Developer (€30−40K) para Corunet (A Coruña 🌊 con Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9237K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A-con-Remoto))
-* [PHP Developer (entre €28 y 32k) para Innovative Hall (Barakaldo 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC28-y-32k)-para-Innovative-Hall-(Barakaldo-%F0%9F%8F%A1-Full-Remote))
 * [ERP .NET Developer (entre €37 y 45K) para Lucera en Valencia 🏡 80% Remote](https://github.com/getmanfred/offers/wiki/ERP-.NET-Developer-(entre-%E2%82%AC37-y-45K)-para-Lucera-en-Valencia-%F0%9F%8F%A1--80%25-Remote)
 * [Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
@@ -185,6 +184,7 @@
 
 ## Frontend
 
+* FINALIZADO [PHP Developer (entre €28 y 32k) para Innovative Hall (Barakaldo 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC28-y-32k)-para-Innovative-Hall-(Barakaldo-%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Senior Frontend Developer (entre €40 y 50K ➕ beneficios) para marketgoo 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40%E2%88%9250K-%E2%9E%95-beneficios)-para-marketgoo-%F0%9F%8F%A1-(FULL-REMOTE))
 * FINALIZADO [Senior Frontend Developer (€35−45K) para Innoveo (Valencia ☀️)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC35%E2%88%9245K)-para-Innoveo-(Valencia-%E2%98%80%EF%B8%8F))
 * FINALIZADO [Frontend Developer (€30−38K) para Geoblink 🌐 (Madrid o 100% Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30%E2%88%9238K)-para-Geoblink-%F0%9F%8C%90-(Madrid-o-100%25-Remote))
