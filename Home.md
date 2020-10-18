@@ -12,7 +12,7 @@
 * [Senior JAVA Developer (hasta €50K) para Portfolio Stock Exchange (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Senior-Java-Developer-(hasta-%E2%82%AC50K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote))
 * [PHP Developer (entre €30 y 35K) para Siguetuliga (A Coruña 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC30-y-35K)-para-Siguetuliga-(A-Coru%C3%B1a-%F0%9F%8F%A1-Full-Remote))
 * [Senior Backend Developer (hasta 60K) para Devengo 👛 (100%Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(hasta-60K)-para-Devengo-%F0%9F%91%9B-(100%25Remoto))
-* [Senior Java Developer (€35-45k) en Darwinex (Madrid) 👨‍💻](https://github.com/getmanfred/offers/wiki/Senior-Java-Developer-(%E2%82%AC35-%E2%88%92-45k)-en-Darwinex-(Madrid)-%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB))
+* [Medior Java Developer (€35-45k) en Darwinex (Madrid) 👨‍💻](https://github.com/getmanfred/offers/wiki/Medior-Java-Developer-(%E2%82%AC35-%E2%88%92-45k)-en-Darwinex-(Madrid)-%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB))
 * [.NET Developer (€33−37K) para Grupo 🔟 (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(%E2%82%AC33%E2%88%9237K)-para-Grupo-%F0%9F%94%9F--(Madrid))
 * [Senior Java Backend Developer (€30−40K) para Corunet (A Coruña 🌊 con Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9237K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A-con-Remoto))
 * [ERP .NET Developer (entre €37 y 45K) para Lucera en Valencia 🏡 80% Remote](https://github.com/getmanfred/offers/wiki/ERP-.NET-Developer-(entre-%E2%82%AC37-y-45K)-para-Lucera-en-Valencia-%F0%9F%8F%A1--80%25-Remote)
