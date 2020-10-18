@@ -1,4 +1,4 @@
-Estamos gestionando para nuestros amigos de [Darwinex](https://www.darwinex.com/es/) un proceso de selección para encontrar la pieza que les falta: un programador medior-senior con ganas de aprender trabajando en un entorno inmejorable.
+Estamos gestionando para nuestros amigos de [Darwinex](https://www.darwinex.com/es/) un proceso de selección para encontrar la pieza que les falta: un programador medior con ganas de aprender trabajando en un entorno inmejorable.
 
 Situada como una de las start-ups Fintech con más éxito en el ámbito nacional, Darwinex tiene mucho que aportarte a nivel profesional.
 
