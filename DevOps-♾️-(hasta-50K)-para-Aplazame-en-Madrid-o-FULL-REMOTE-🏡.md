@@ -4,8 +4,7 @@ Aplazame, startup que nace en 2014 y que ofrece financiación instantánea para 
 
 Tienen un equipo de cracks, que además trabajan muy cohesionados. Apuestan por un aprendizaje continuo ♾️ y buscan una nueva incorporación en el equipo DevOps que llegue con ganas de aportar desde el minuto uno. En Aplazame las ideas son siempre bienvenidas.  
 
-Como siempre, si te interesa el puesto, sabes que desde el equipo Manfred, te acompañaremos durante todo el proceso para ayudarte a superar todas las fases del mismo satisfactoriamente y por supuesto, para hacerte el camino más ameno. ^^
-
+Como siempre, si te interesa el puesto, sabes que desde el equipo Manfred, te acompañaremos durante todo el proceso para ayudarte a superar todas las fases del mismo satisfactoriamente y por supuesto, para hacerte el camino más ameno ^^.
 
 ## Qué harás
 
@@ -48,7 +47,7 @@ Además, tienen implantada una cultura de feedback y aprendizaje. Intentan no eq
 
 ## Con quién lo harás
 
-Como a todos nos gusta cotillear😝, os dejamos información sobre el equipo de Infraestructura con el que trabajarás mano a mano. Actualmente este equipo está formado por: 
+Como a todos nos gusta cotillear 😝, os dejamos información sobre el equipo de Infraestructura con el que trabajarás mano a mano. Actualmente este equipo está formado por: 
 
 * [Álvaro Castro](https://www.linkedin.com/in/alvaro-castro-al-farkh/) - Head of Infrastructure.
 
@@ -58,7 +57,7 @@ Como a todos nos gusta cotillear😝, os dejamos información sobre el equipo de
 
 ## Cuándo lo harás
 
-Los chicos de Aplázame lo tienen claro. Se fijan en los resultados, no en a qué hora llegas o te vas de la oficina. 🕒
+Los chicos de Aplázame lo tienen claro. Se fijan en los resultados, no en a qué hora llegas o te vas de la oficina 🕒.
 Sólo te pedirán que a las 10h estés disponible, ya que es cuando hacen sus dailies. Por lo demás, tendrás total flexibilidad para organizar tu día.   
 
 
