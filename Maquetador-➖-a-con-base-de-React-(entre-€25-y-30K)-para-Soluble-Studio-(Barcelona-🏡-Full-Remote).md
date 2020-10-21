@@ -1,4 +1,4 @@
-> PROCESO FINALIZADO CON ÉXITO. Soluble Studio ya tiene su Maquetador :)
+> PROCESO FINALIZADO CON ÉXITO. Soluble Studio ya tiene su Maquetadora :)
 
 ***
 
