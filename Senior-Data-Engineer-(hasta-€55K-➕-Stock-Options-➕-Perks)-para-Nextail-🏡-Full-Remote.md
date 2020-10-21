@@ -1,3 +1,8 @@
+> PROCESO FINALIZADO CON ÉXITO. Nextail ya tiene su Data Engineer :)
+
+***
+
+
 Meter tecnología a problemas complejos y de grandes dimensiones es siempre un enorme reto técnico. Nextail lleva un lustro construyendo un producto que sume datos y predicción al retail y toda su logística. Un sector que mueve miles de millones al año. 
 
 Constituida a finales de 2014 y habiendo crecido de cuatro a cien empleados en este tiempo, la naturaleza de los problemas relacionados con datos que afrontan en Nextail han evolucionado (y lo seguirán haciendo) a la misma velocidad. 
