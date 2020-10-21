@@ -1,3 +1,8 @@
+> PROCESO FINALIZADO CON ÉXITO. Soluble Studio ya tiene su Maquetador :)
+
+***
+
+
 En Soluble Studio están buscando un perfil fundamental para el equipo de desarrollo, que les permita seguir creciendo en su misión por ayudar a startups y empresas a crear marcas activas. **Un/a maquetador/a con un impecable gusto por el diseño y la maquetación y con pasión por el trabajo pixel perfect, seña de identidad de Soluble.**
 
 Soluble es ese personaje outsider de la peli que te atrapa precisamente porque hace las cosas a su manera y le funcionan. Arrancaron como empresa en 2016 después de que las trayectorias como freelances de sus dos socios fundadores se les fueran de las manos.
