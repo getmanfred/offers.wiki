@@ -18,8 +18,7 @@ Smart Protection es una máquina compleja donde trabajarás en el core que hace 
 ¿Cómo están organizados? Tienen un equipo del set-up automático de sus clientes y productos, otro a cargo de la búsqueda y captura de piratería, uno más para el análisis y clasificación de los contenidos detectados y otro, por supuesto, responsable de la aplicación de sus clientes y de toda la interacción e información que se les proporciona.
 
 Como **DevSecOps** de alguno de estos equipos podrás: 
-* Implementarás _**Shift Security Left**_, incluyendo la seguridad en el comienzo del desarrollo.
-* Promoverás las buenas prácticas de desarrollo seguro.
+* Implementarás _**Shift Security Left**_, incluyendo la seguridad en el comienzo del diseño e implementación.
 * Trabajarás con metodologías ágiles dotando a los squads de la mayor autonomía.
 * **Construirás una plataforma en cloud**, segura, disponible, escalable, fiable  automatizada, basándose en las buenas prácticas del _cloud well architected framework_
 * Implementarás **flujos end-to-end de despliegue continuo automatizados** y seguros de los productos de Smart Protection.
@@ -51,12 +50,11 @@ Serás parte de la solución, ya que un aspecto muy importante a señalar en Sma
 
 ### En 6 meses...
 
-Ya serás uno más, y te sentirás parte de este gran equipo que están formando.. Habréis puesto en marcha mejoras de las propuestas y estaréis empezando a abordar ese roadmap diseñado. Seguro que tendréis los primeros análisis de seguridad, vulnerabilidades y amenazas dentro de los pipelines de CI.
+Serás un referente dentro de la compañía a nivel de seguridad, colaborando en la realización y cumplimiento de las buenas prácticas de seguridad de la compañía.
 
+En este tiempo, habrás ido asentando tu conocimiento en prácticas seguras de desarrollo y otros aspectos del diseño de servicios: protocolos y comportamientos de mensajería, estrategias caching, prácticas de diseño de software...
 
-Con tu equipo, habrás logrado alcanzar varios de esos retos propuestos y los habréis celebrado como equipo. 🤜🤛 Aquí en Smart Protection, los objetivos los pelean como equipo y los celebran también juntos como equipo.
-
-Tendrás una visión más global de la compañía, pudiendo localizar áreas de mejora y proponiendo posibles soluciones que serán debatidas y consensuadas entre todo el equipo.
+Y por supuesto, ya serás uno más y te sentirás parte de este gran equipo que están formando.. Habréis puesto en marcha mejoras de las propuestas y estaréis empezando a abordar ese roadmap diseñado. Seguro que tendréis los primeros análisis de seguridad, vulnerabilidades y amenazas dentro de los pipelines de CI.
 
 
 ![Gif](https://github.com/getmanfred/offers/blob/master/images/Grupo%2010%20-%20Thats%20Awesome.gif)
@@ -113,8 +111,6 @@ Vamos a por las técnicas:
 * Te desenvuelves sin problemas en **AWS o GCP**
 * Experto en escaneo y explotación de vulnerabilidades en contenedores y arquitecturas serverless
 * **Shift Left Security y mindset centrado en la automatización**
-* Conocimientos avanzados en prácticas seguras de desarrollo
-* Tienes conocimientos asentados en varios aspectos del diseño de servicios: protocolos y comportamientos de mensajería, _estrategias caching_, prácticas de diseño de software.
 * Estás familiarizado con shell-scripting y con al menos un lenguaje de alto nivel (preferiblemente Python 😊) para resolver problemas reales. 
 * Experiencia desarrollando **end-to-end CI/CD pipelines** .
 
