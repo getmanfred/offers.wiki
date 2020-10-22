@@ -1,3 +1,6 @@
+>PROCESO FINALIZADO
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [OriGenAi](https://www.origen.ai) un proceso de selección para encontrar UN UNICORNIO: un/a Senior Fullstack Engineer para seguir haciendo crecer un proyecto que está **creando nuevas tecnologías para la simulación y optimización de modelos físicos complejos mediante inteligencia artificial** con aplicativos en muy diversos sectores e industrias.
 
 Constituida en 2018 y con sus oficinas centrales en Nueva York, EEUU, OriGenAI está experimentando un **crecimiento anual del 200%** y se está convirtiendo en una compañía líder en la digitalización de la industria energética. El objetivo de esta posición es que puedas, en el medio plazo, convertirte en el Lead de ingeniería de este _cohete_, capitaneando un equipo de primer nivel tanto en España como en EEUU. Por cierto... esperemos que no te asuste la idea de trabajar de vez en cuando desde la Gran Manzana ;)
