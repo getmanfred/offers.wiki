@@ -36,7 +36,7 @@
 
 * [FullStack Developer (Hasta 50K) para Payvision 💳 (Madrid−Remoto 40%)](https://github.com/getmanfred/offers/wiki/FullStack-Developer-(Hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid%E2%88%92Remoto-40%25))
 * [Fullstack developer (€35 − 45K) para EI Energía Independiente en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Fullstack-developer-(€35-%E2%88%92-45K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
-* [Fullstack Engineer 💻 (€45 − 60K Fijo ➕ €5 − 10K Stock Options) para OriGenAI en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Fullstack-Engineer-💻-(€45-%E2%88%92-60K-Fijo-➕-€5-%E2%88%92-10K-Stock-Options)-para-OriGenAI-en-Madrid-con-Remoto)
+
 
 # Data
 
@@ -233,6 +233,7 @@
 * FINALIZADO [Principal Full Stack Developer (€65K) en Factorial (Barcelona o FULL REMOTE 🏖️)](https://github.com/getmanfred/offers/wiki/Principal-Full-Stack-Developer-(%E2%82%AC65K)-en-Factorial-(Barcelona-o-FULL-REMOTE-%F0%9F%8F%96%EF%B8%8F))
 * FINALIZADO [Javascript Fullstack Engineer (CHF 60K) para Aragon One FULL REMOTE](https://github.com/getmanfred/offers/wiki/Javascript-Fullstack-Engineer-(CHF-60K)-para-Aragon-One-FULL-REMOTE)
 * FINALIZADO [JavaScript Developer (Node y React) para Badi en Barcelona ☀️ (entre €35 y 45K)](https://github.com/getmanfred/offers/wiki/JavaScript-Developer-(Node-y-React)-para-Badi-en-Barcelona-%E2%98%80%EF%B8%8F-(entre-%E2%82%AC35-y-45K))
+* FINALIZADO [Fullstack Engineer 💻 (€45 − 60K Fijo ➕ €5 − 10K Stock Options) para OriGenAI en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Fullstack-Engineer-💻-(€45-%E2%88%92-60K-Fijo-➕-€5-%E2%88%92-10K-Stock-Options)-para-OriGenAI-en-Madrid-con-Remoto)
 
 ## Data
 
