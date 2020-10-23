@@ -78,7 +78,7 @@ Tienen un buen ambiente de equipo y les gusta trabajar juntos (aunque han podido
 
 Más allá de tu actitud y calidad humana, que para Kronte es su primer criterio de selección, es necesario que cumplas con estos requisitos técnicos:
 
-* Amplia experiencia con PHP (Framework Laravel)
+* **Amplia experiencia con PHP** (Framework Laravel)
 * Experiencia con Javascript (ellos trabajan con Vue.js).
 * Experiencia con AWS
 * Experiencia en sistemas de almacenamiento de datos SQL
@@ -97,8 +97,8 @@ Más allá de tu actitud y calidad humana, que para Kronte es su primer criterio
 
 En Kronte quieren igualar el esfuerzo que hagas por ellos y buscan que todas las personas que lo forman puedan crecer a medida que lo haga la empresa. Así que, esta es su oferta:
 
-* Salario hasta 35K € bruto anual + paquete accionarial.
-* Revisiones salariales cada 6 meses.
+* Salario **hasta €35K** bruto anual + paquete accionarial.
+* Revisiones salariales **cada 6 meses**.
 * Acceso a formación.
 * Acceso ilimitado a todas las partidas que quieras jugar con nosotros.
 * Jornada intensiva los viernes.
