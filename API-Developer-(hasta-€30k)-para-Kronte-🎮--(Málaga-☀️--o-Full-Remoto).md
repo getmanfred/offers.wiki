@@ -41,7 +41,7 @@ Una vez pasado el rodaje es el momento de quitar los topes!! 🏍️ Ya tendrás
 
 ## Cómo lo harás
 
-Kronte es una familia... Y como en todas las familias, hay a quien le gustan los chistes malos (así que disfrutarás de buen humor, gifs, memes…) y con la ventaja que en esta familia no hay cuñados 🧞‍♂️.
+**Kronte** es una familia... Y como en todas las familias, hay a quien le gustan los chistes malos (así que disfrutarás de buen humor, gifs, memes…) y con la ventaja que en esta familia no hay cuñados 🧞‍♂️.
 
 Trabajarás mano a mano con uno de los fundadores y CTO de Kronte: Raúl y el resto del equipo técnico para resolver todos y cada uno de los retos que se te presenten. 
 
@@ -62,7 +62,7 @@ El equipo está compuesto de gente dinámica con un sentimiento de familia y pi�
 
 ## Cuándo lo harás
 
-Como buena startup, en Kronte han abrazado el modelo de **horario flexible y podrás trabajar en remoto con total libertad**. Lo normal en estos casos es que podáis cuadrar gran parte de la jornada juntos para facilitar la coordinación, especialmente cuando el equipo crezca.
+Como buena startup, en **Kronte** han abrazado el modelo de **horario flexible y podrás trabajar en remoto con total libertad**. Lo normal en estos casos es que podáis cuadrar gran parte de la jornada juntos para facilitar la coordinación, especialmente cuando el equipo crezca.
 
 Si vives en Málaga, cuando todo vuelva a “la normnalidad”, les gustaría verte en la oficina un par de días a la semana y echar unas partidas. Además, **¡los viernes por la tarde estarás libre para hacer lo que quieras!** 
 
@@ -70,7 +70,7 @@ Si vives en Málaga, cuando todo vuelva a “la normnalidad”, les gustaría ve
 
 🌏 ¡¡Desde donde te dé la gana!! 🌏
 
-La empresa cuenta con su sede fiscal en **Málaga**, pero claro, con la que está cayendo, **tod@s en Kronte están en modo full remote**. Aun así, quieren tener un cuartel general por si te apetece ver a tus compañeros, así que están en busqueda activa de una oficina que esté a la altura, por lo que si tienes alguna sugerencia es bienvenida :).
+La empresa cuenta con su sede fiscal en **Málaga**, pero claro, con la que está cayendo, **tod@s en Kronte están en modo full remote**. Aun así, quieren tener un cuartel general por si te apetece ver a tus compañeros, así que están en búsqueda activa de una oficina que esté a la altura, por lo que si tienes alguna sugerencia es bienvenida :).
 
 Tienen un buen ambiente de equipo y les gusta trabajar juntos (aunque han podido disfrutarlo poco), pero eso no quita que puedas trabajar en REMOTO si lo prefieres, o incluso si eres de fuera de Málaga, quedar con ellos de vez en cuando.
 
@@ -78,8 +78,8 @@ Tienen un buen ambiente de equipo y les gusta trabajar juntos (aunque han podido
 
 Más allá de tu actitud y calidad humana, que para Kronte es su primer criterio de selección, es necesario que cumplas con estos requisitos técnicos:
 
-* Experiencia de uso y desarrollo de APIs REST.
-* Experiencia con PHP (Framework Laravel a ser posible).
+* Experiencia de uso y desarrollo de **APIs REST**.
+* **Experiencia con PHP** (Framework Laravel a ser posible).
 * Experiencia con AWS y contenedores.
 * Experiencia en sistemas de almacenamiento de datos SQL.
 * Experiencia con Node.js.
@@ -102,7 +102,7 @@ Más allá de tu actitud y calidad humana, que para Kronte es su primer criterio
 
 En Kronte quieren igualar el esfuerzo que hagas por ellos y buscan que todas las personas que lo forman puedan crecer a medida que lo haga la empresa. Así que, esta es su oferta:
 
-* Salario hasta 30K € bruto anual + paquete accionarial.
+* Salario hasta **€30K** bruto anual + paquete accionarial.
 * Revisiones salariales cada 6 meses.
 * Acceso a formación.
 * Acceso ilimitado a todas las partidas que quieras jugar con nosotros.
