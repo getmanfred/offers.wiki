@@ -47,7 +47,7 @@
 # Product
 
 * [Product Manager (€36−45K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC36%E2%88%9245K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
-* [Senior Product Designer (€40−50K) en Factorial (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Product-Designer-(%E2%82%AC40%E2%88%9250K)-en-Factorial-(Barcelona))
+
 
 # UX/UI
 
@@ -249,6 +249,7 @@
 * FINALIZADO [Senior Product Manager (entre €45K y 60.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
 * FINALIZADO [Project Manager (Entre €33 y 38K) para Comunitelia en Tomelloso con Remoto Parcial](https://github.com/getmanfred/offers/wiki/Project-Manager-(Entre-€33-y-38K)-para-Comunitelia-en-Tomelloso-con-Remoto-Parcial)
 * FINALIZADO [Product Manager (€38−42K) para Grupo 🔟 (Madrid)](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC38%E2%88%9242K)-para-Grupo-%F0%9F%94%9F--(Madrid))
+* FINALIZADO [Senior Product Designer (€40−50K) en Factorial (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Product-Designer-(%E2%82%AC40%E2%88%9250K)-en-Factorial-(Barcelona))
 
 ## Marketing
 * FINALIZADO [SEM Performance Lead (desde 40 a 60.000€ ➕ Equity) para Alqua (Madrid)](https://github.com/getmanfred/offers/wiki/SEM-Performance-Lead-(desde-40-a-60.000%E2%82%AC-%E2%9E%95--Equity)-para-Alqua-(Madrid))
