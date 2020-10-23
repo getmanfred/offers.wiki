@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO 
+
+***
+
 ## Introducción
 
 Algunos ya conocías [Factorial](https://factorialhr.com/) como un _SaaS_ de recursos humanos, otros por una oferta anterior donde les ayudamos a buscar a un/a [Principal Full-Stack Developer](https://github.com/getmanfred/offers/wiki/Principal-Full-Stack-Developer-(%E2%82%AC65K)-en-Factorial-(Barcelona-o-FULL-REMOTE-%F0%9F%8F%96%EF%B8%8F)), y el resto, seguro que habéis oído la historia de la [startup de Barcelona que consigue una ronda de financiación de 15 millones](https://www.elconfidencial.com/tecnologia/2020-04-25/factorial-ronda-financiacion-coronavirus-startup_2562480/) en pleno COVID-19, ahora entrarías a coger la ola  🌊
