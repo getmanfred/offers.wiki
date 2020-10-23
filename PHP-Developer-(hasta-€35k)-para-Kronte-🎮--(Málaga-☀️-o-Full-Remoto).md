@@ -62,7 +62,7 @@ El equipo está compuesto de gente dinámica con un sentimiento de familia y pi�
 
 ## Cuándo lo harás
 
-Como buena startup, en Kronte han abrazado el modelo de **horario flexible y podrás trabajar en remoto con total libertad**. Lo normal en estos casos es que podáis cuadrar gran parte de la jornada juntos para facilitar la coordinación, especialmente cuando el equipo crezca.
+Como buena startup, en **Kronte** han abrazado el modelo de **horario flexible y podrás trabajar en remoto con total libertad**. Lo normal en estos casos es que podáis cuadrar gran parte de la jornada juntos para facilitar la coordinación, especialmente cuando el equipo crezca.
 
 Si vives en Málaga, cuando todo vuelva a “la normnalidad”, les gustaría verte en la oficina un par de días a la semana y echar unas partidas. Además, **¡los viernes por la tarde estarás libre para hacer lo que quieras!** 
 
