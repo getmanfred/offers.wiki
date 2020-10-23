@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO 
+
+***
 Nuestros amigos de [Aplazame](https://aplazame.com/), finTech que ha sido recientemente adquirida por el grupo WiZink, siguen creciendo como la espuma y nos han pedido que les ayudemos a encontrar un ser mitológico, un/a **DevOps** que les ayude a conseguir una alta disponibilidad, seguridad e integridad en su plataforma. 
 
 Aplazame, startup que nace en 2014 y que ofrece financiación instantánea para compras online, se ha posicionado en el **TopTen de las FinTech de este 2020** , de acuerdo al [Foro de Ecofin](https://aplazame.com/blog/foro-ecofin/). Su plataforma, desplegada sobre una infraestructura de microservicios de alta disponibilidad en AWS, da servicio a clientes tanto nacionales como internacionales. 
