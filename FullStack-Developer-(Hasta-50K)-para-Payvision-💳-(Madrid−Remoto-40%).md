@@ -106,4 +106,4 @@ Eso sí, tienes que disfrutar del té de las 5 como si estuvieras en Inglaterra 
 
 ¿Cómo aplico?
 Si ya eres manfredita, péganos un toque. Si aún no lo eres, puedes convertirte en un@ simplemente rellenando [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de FullStack Developer Payvision ¡Graciñas!
-Este proceso está gestionado por [Marina](https://twitter.com/MinaMRP), así que, si tienes cualquier pregunta, no dudes en contactarle :)
+Este proceso está gestionado por [Marina](https://twitter.com/MinaMRP), así que, si tienes cualquier pregunta, no dudes en contactarle en marina@getmanfred.com :)
