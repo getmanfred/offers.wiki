@@ -1,3 +1,6 @@
+> PROCESO PAUSADO. Ahora mismo no se están gestionando visados pero en cuanto esto cambie retomaremos el proceso. Si te interesa, ¡escríbenos! :)
+***
+
 ¿Te gustaría trabajar en EEUU como API Developer diseñando e implementando las APIs de [Sngular](https://sngular.com/)? Pues tienes varias posiciones abiertas que te permitirán hacerlo con todas las garantías, pero ¿Quién es Sngular?
 
 Sngular es una empresa de servicios informáticos con más de 600 empleado/as y filiales en España, México y Estados Unidos, que ha desarrollado con éxito **más de 500 proyectos para 60 clientes.**
