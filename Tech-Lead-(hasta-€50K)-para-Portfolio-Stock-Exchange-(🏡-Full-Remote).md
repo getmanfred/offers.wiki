@@ -1,27 +1,27 @@
-Estamos gestionando en exclusiva para nuestros amigos de Portfolio Stock Exchange un proceso de selección para encontrar UN/A FIERA 🦁: **un/a desarrollador/a de Backend** que acelere la salida a producción de la Bolsa de valores más innovadora y digitalizada que existe.
+Estamos gestionando en exclusiva para nuestros amigos de Portfolio Stock Exchange un proceso de selección para encontrar UN/A FIERA 🦁: **un Tech Lead** que acelere la salida a producción de la Bolsa de valores más innovadora y digitalizada que existe.
 
-[Portfolio Stock Exchange](https://portfolio.exchange/) es una **Fintech que espera pronto liderar los mercados de capitales europeos**. No tiene nada que ver con las apps de inversión que quizás conozcas, ellos **quieren crear una bolsa europea completamente digital para dar acceso real a todas las empresas a los Mercados de Capitales**. Ahora son procesos infumables, largos, carísimos y muy artesanales. Quieren cambiar todo eso, hacerlos más ágiles, más eficientes en tiempo y coste y, sobre todo, quieren dar acceso a cualquier persona a invertir en las empresas que le gustan y formar parte de su crecimiento sin tener que pagar comisiones a mil intermediarios.  
+[Portfolio Stock Exchange](https://portfolio.exchange/) es una **compañía que espera pronto liderar los mercados de capitales europeos**. No tiene nada que ver con las apps de inversión que quizás conozcas, ellos **están creando una bolsa europea completamente digital para dar acceso real a todas las empresas a los Mercados de Capitales**. Ahora son procesos infumables, largos, carísimos y muy artesanales. Están cambiando todo eso para hacerlos más ágiles, más eficientes en tiempo y coste y, sobre todo, quieren dar acceso a cualquier persona a invertir en las empresas que le gustan y formar parte de su crecimiento sin tener que pagar comisiones a mil intermediarios.  
 
-Ya disponen de dos empresas que están colaborando en el desarrollo y, por ello, **quieren integrar en sus equipos un perfil senior que se convierta en líder del backend y que trabaje con ellos para alinear los desarrollos, obtener el know-how del desarrollo y acelerar la velocidad del mismo con tus propias líneas de código**. 
+Quieren reforzar el equipo  interno que está liderando el desarrollo y, por ello, **quieren incorporar en sus equipos un Tech Lead que se convierta en líder del equipo de backend y que trabaje con ellos para alinear los desarrollos**, obtener el know-how del desarrollo y acelerar la velocidad del mismo con tus propias líneas de código. 
 
 Así que, si os interesan los retos, sin duda éste es uno de mil pares de… narices. Nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
 
 ## Qué harás
 
-Actualmente son un puñado de compañeros que tienen entre 10 y 30 años de experiencia en mercados de capitales, inversión, legal y hasta ciberseguridad, **no creas que son una startup convencional** 🦄. Serás parte fundamental de un equipo de primer nivel que está dispuesto a dejarse la piel para conseguir el éxito. Llevan más de dos años trabajando en la estructura legal, tecnológica y preparando el pipeline de ventas para facturar desde el día 1.
+Actualmente son un grupo de profesionales que tienen entre 10 y 30 años de experiencia en mercados de capitales, inversión, legal y hasta ciberseguridad. Serás un entusiasta más del  grupo que persigue el reto de hacer historia y trabajar con las últimas tecnologías y servicios cloud.  
 
-Trabajarás en tu día a día con los fundadores, directivos de la compañía y las empresas de desarrollo, para alinear la tecnología a los requisitos de negocio, aportando tu experiencia y tus ganas para definir y construir la solución de IT que soportará el mercado de valores que están creando.
+Trabajarás en tu día a día con los fundadores, directivos de la compañía y desarrolladores, para alinear la tecnología a los requisitos de negocio, aportando tu experiencia y tus ganas para definir y construir la solución de IT que soportará el mercado de valores que están creando.
 
-En Portfolio Stock Exchange, **quieren contar con tu opinión desde el primer momento**.  Como figura senior del equipo, te encargarás de definir la arquitectura, integraciones con terceros proveedores y cómo no, de desarrollar parte del backend. Entre el ecosistema de las dos empresas que desarrollan, tendrás la capacidad de orientar técnicamente la arquitectura, desarrollo funcional, integración y de supervisar la entrega. 
+**En Portfolio Stock Exchange, quieren contar con tu opinión desde el primer momento.  Como tech lead, te encargarás de definir la arquitectura, las integraciones con terceros proveedores, de desarrollar parte del backend y por último pero no menos importante, te encargarás de hacer crecer el departamento. Estiman que el equipo crezca entre 3 y 6 personas en 2021.**
 
-**Serías la primera persona de desarrollo en incorporarse al equipo, por lo que el resto de personas que se unan serán lideradas y contratadas por ti**. Estiman que el equipo crezca entre 3 y 6 personas en 2021.
+Tendrías a tu disposición el ecosistema de empresas que hasta ahora han estado encargándose de los desarrollos. Te encargarás de orientar técnicamente la arquitectura, el desarrollo funcional, la integración y de supervisar la entrega. 
 
-Aunque son una compañía española, harán toda la documentación en inglés, y tendrán muchas reuniones en inglés con los partners de servicio que integrarán en su solución, por ejemplo, el motor de trading que usarán. 
-
-La solución está en fase de diseño y aunque ya han empezado a construir parte del backend, ¡les importa tu opinión! Por lo que **valorarán tu crítica y reconducción desde el primer minuto**. 🤓  El equipo de Portfolio Stock Exchange buscan que te conviertas en el máximo conocedor de los vericuetos de la solución.
+La solución está en fase de construcción y algunas partes en diseño.  **Quieren contar con tu crítica y reconducción ya que ¡la solución del grupo siempre es mejor que la individual”, y quieren que la abanderes**. 🤓  El equipo de Portfolio Stock Exchange busca que te conviertas en el máximo conocedor de los vericuetos de la solución.
 
 Para ello tendrás dailies, reuniones con proveedores de servicio, con las empresas de desarrollo,  y con el resto del equipo, pero lo importante es que seas capaz de liderar la tecnología y discutir todo lo que haga falta para sacarla adelante, ya que serás el/la último/a responsable de backend. 
+
+Aunque son una compañía española, harán toda la documentación en inglés, y tendrán muchas **reuniones en inglés con los partners** de servicio que integrarán en su solución, por ejemplo, el motor de trading que usarán. 
 
 ![Superman](https://github.com/getmanfred/offers/blob/master/images/Marketgoo_Gif_Superheroes_Frontend.gif)
 
@@ -60,7 +60,7 @@ Tendrás un conocimiento detallado, se habrán desplegado los diferentes entorno
 
 Son un equipo personal y profesional bastante top 🔝, **les gusta opinar en abierto y tienen una ilusión y pasión arrolladora por el proyecto**. Los tendrás disponible siempre y para lo que necesites. 🤜🤛
 
-Ellos se están dejando la piel, llevan mucho tiempo preparando todo esto y tienen unos inversores espectaculares que dan soporte a todo lo que sea necesario.
+Llevan mucho tiempo preparando todo esto y se están dejando la piel en ello, ya que **tienen ya a clientes esperando el producto**. 
 
 ## Con quién lo harás
 
@@ -94,13 +94,12 @@ Ante la virtud de pedir… ¡Está la de marcar la diferencia! En Portfolio Stoc
 
 * **Conocimiento muy profundo de JAVA** con Spring Boot.
 * Experiencia en integraciones y desarrollo de **APIs REST/SOAP**.
-* Experiencia en **sistemas de almacenamiento de datos SQL y NO-SQL**.
-* **Experiencia en proyectos web** con patrón MVC y proyectos web con front/back desacoplado
+* **Experiencia en proyectos web** con front/back desacoplado
 * Experiencia en **desarrollos escalables en AWS** (Balanceo de carga, CDN, caché).
-* Por último, pero no menos importante, el maldito inglés. Por la internacionalización a la que estará sometido el producto, ¡no te quedará otra que tener que dominarlo! 
+* **Inglés alto** por la internacionalización a la que estará sometido el producto. 
 
 
-### Para ir a por el 10 (❤️‍🔥 valorarán muy positivamente que conozcas algunas de las cosas que mencionamos):
+### Para ir a por el 10 (❤️‍🔥 Lo importante  es lo anterior, pero... si además tuvieses experiencia en alguno de los siguientes puntos sería espectacular!!!):
 
 * Experiencia de Diseño de Arquitecturas Web e Infraestructura.
 * Deseable conocimientos en lenguajes/frameworks Javascript, HTML, Vue, Angular.
@@ -112,7 +111,7 @@ Ante la virtud de pedir… ¡Está la de marcar la diferencia! En Portfolio Stoc
 * Conocimientos en sistemas de autenticación basados en OAuth/JWT.
 * Conocimientos en sistemas orquestadores e integraciones de sistemas.
 
-En resumen, quieren a alguien que sienta pasión por el proyecto, pero eso no significa trabajar mil horas cada día, en absoluto, se trata de conseguir los objetivos que os propongáis y poner los recursos que hagan falta para conseguirlo. Su objetivo era revolucionar los Mercados de Capitales y ya lo están consiguiendo...
+**En resumen, quieren a alguien que sienta pasión por el proyecto, pero eso no significa trabajar mil horas cada día, en absoluto, se trata de conseguir los objetivos que os propongáis y poner los recursos que hagan falta para conseguirlo. Su objetivo era revolucionar los Mercados de Capitales y ya lo están consiguiendo...**
 
 
 ## Qué ofrecen
@@ -121,6 +120,8 @@ En resumen, quieren a alguien que sienta pasión por el proyecto, pero eso no si
 *  👩‍🏫 Acceso a la formación que necesites para alcanzar tus metas.
 *  👨‍💻 **Trabajo completamente remoto**.
 *  ⏰ **Horario flexible**.
+*  Ser parte de una empresa que está cambiando  por completo  los Mercados de Capitales, dar acceso a ellos a las empresas sin importar su tamaño e impactar de una forma muy importante en la economía  europea. Tu trabajo servirá para que las empresas crezcan  y eso tenga  un impacto positivo en la vida de muchas personas. 
+*  Un reto  tecnológico  como pocos, un equipo  excepcional  del que ser parte  y un crecimiento y plan de  carrera de los que  motivan de verdad.
 
 
 
