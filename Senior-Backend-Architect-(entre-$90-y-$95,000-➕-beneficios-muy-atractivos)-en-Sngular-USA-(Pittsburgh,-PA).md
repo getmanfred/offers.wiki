@@ -1,3 +1,6 @@
+> PROCESO PAUSADO. Ahora mismo no se están gestionando visados pero en cuanto esto cambie retomaremos el proceso. Si te interesa, ¡escríbenos! :)
+***
+
 ¿Te gustaría trabajar en EEUU como **Solutions Architect** definiendo y mejorando las arquitecturas de proyectos de [Sngular](https://sngular.com/)? Pues tienes varias posiciones abiertas que te permitirán hacerlo con todas las garantías, pero ¿quién es Sngular?
 
 **Sngular** es una empresa de servicios informáticos con más de 600 empleados y filiales en España, México y Estados Unidos, que ha desarrollado con éxito más de 500 proyectos para 60 clientes.
