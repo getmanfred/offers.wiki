@@ -1,10 +1,10 @@
 Estamos gestionando en exclusiva para nuestros amigos de [Kronte](https://kronte.pro/) un proceso de selección para encontrar un/a API Developer para seguir haciendo crecer un proyecto que está revolucionando el mundo amateur de los eSport.
 
-**Kronte** nace en Málaga en Enero de 2020, posicionándose como una de las Startups malagueñas (incubadas en Demium Startups) que mayor cantidad de capital han conseguido levantar en menor tiempo (€300K).
+**Kronte** nace en Málaga en enero de 2020, posicionándose como una de las startups malagueñas (incubadas en Demium Startups) que más capital ha conseguido levantar en menor tiempo (€300K).
 
-Representarán a España en la final de la **Startup World Cup** que tendrá lugar en Silicon Valley en Mayo de 2021. Y como no hay tiempo que perder, actualmente están participando en uno de los programas que mayor prestigio está cogiendo en los últimos meses en el ecosistema Startup a nivel mundial, [Growth Program](https://theventure.city/programa-de-growth-theventurecity-startups/) con TheVentureCity, 
+Representarán a España en la final de la **Startup World Cup** que tendrá lugar en Silicon Valley en Mayo de 2021. Y como no hay tiempo que perder, actualmente están participando en uno de los programas que mayor prestigio está adquiriendo en los últimos meses en el ecosistema Startup a nivel mundial, el [Growth Program](https://theventure.city/programa-de-growth-theventurecity-startups/) con TheVentureCity.
 
-El equipo está centrado en mantener a **Kronte** como uno de los referentes en el mundo del emprendimiento de nuestro país, y siempre con el foco puesto en seguir rompiendo barreras y retos. Tienen clara su visión, **Liderar un cambio en la Industria del Gaming 🎮 ylos eSports 🏆  hacia un futuro mejor**.
+El equipo está centrado en mantener a **Kronte** como uno de los referentes en el mundo del emprendimiento de nuestro país, siempre con el foco puesto en seguir rompiendo barreras y retos. Tienen clara su visión, **liderar un cambio en la Industria del Gaming 🎮 y los eSports 🏆  hacia un futuro mejor**.
 
 ![WTF Kronte](https://github.com/getmanfred/offers/blob/master/images/WTF%20Kronte%20.gif)
 
@@ -17,9 +17,9 @@ En tu día a día, tendrás que investigar diferentes **APIS de juegos** y crear
 Aparte de esto, tendrás un papel importante a la hora de automatizar flujos de información (**ETLs**) para aumentar el valor en los procesos de datos que usamos en **Kronte**.
 
 Los datos de los juegos que extraigamos los usaremos en:
-* Plataforma web
-* Bot en Discord
-* Equipo de Data
+* Plataforma web.
+* Bot en Discord.
+* Equipo de Data.
 
 Si quieres ir probando nuestro bot, no dudes en [añadirlo a tu server de Discord](https://discord.com/oauth2/authorize?client_id=694564888214896701&permissions=522304&scope=bot).
 
@@ -29,7 +29,7 @@ Conocerás a todos los trabajadores de la empresa, es más, no sólo sabrás sus
 
 ### En 3 meses...
 
-Estarás totalmente integrado/a en la compañía, no solo a nivel técnico y de trabajo sino también personal, ya entiendes todas las bromas y eres uno/a más de la familia **Kronte** 👨‍👩‍👧‍👦
+Estarás totalmente integrado/a en la compañía, no sólo a nivel técnico y de trabajo sino también personal, ya entenderás todas las bromas y serás uno/a más de la familia **Kronte** 👨‍👩‍👧‍👦.
 
 Ya serás **completamente autónomo a la hora de investigar nuevas APIS de juegos y añadirlos a nuestra lista**. Empezarás a automatizar algún que otro flujo de datos con ayuda y nos echaremos alguna partida para comprobar que todo va correcto.
 
@@ -41,11 +41,11 @@ Una vez pasado el rodaje es el momento de quitar los topes!! 🏍️ Ya tendrás
 
 ## Cómo lo harás
 
-Kronte es una familia... y como en todas las familias, hay a quien le gustan los chistes malos (así que disfrutarás de buen humor, gifs, memes…) y con la ventaja que en esta familia no hay cuñados 🧞‍♂️
+Kronte es una familia... Y como en todas las familias, hay a quien le gustan los chistes malos (así que disfrutarás de buen humor, gifs, memes…) y con la ventaja que en esta familia no hay cuñados 🧞‍♂️.
 
 Trabajarás mano a mano con uno de los fundadores y CTO de Kronte: Raúl y el resto del equipo técnico para resolver todos y cada uno de los retos que se te presenten. 
 
-Si a esto unimos alguna que otra partidita y sus piques correspondientes...se puede pedir algo más?
+Si a esto unimos alguna que otra partidita y sus piques correspondientes... ¿Se puede pedir algo más?
 
 
 ## Con quién lo harás
@@ -62,7 +62,7 @@ El equipo está compuesto de gente dinámica con un sentimiento de familia y pi�
 
 ## Cuándo lo harás
 
-Como buena startup, en Kronte ha abrazado el modelo de **horario flexible y podrás trabajar en remoto con total libertad**. Lo normal en estos casos es que podáis cuadrar gran parte de la jornada juntos para facilitar la coordinación, especialmente cuando el equipo crezca.
+Como buena startup, en Kronte han abrazado el modelo de **horario flexible y podrás trabajar en remoto con total libertad**. Lo normal en estos casos es que podáis cuadrar gran parte de la jornada juntos para facilitar la coordinación, especialmente cuando el equipo crezca.
 
 Si vives en Málaga, cuando todo vuelva a “la normnalidad”, les gustaría verte en la oficina un par de días a la semana y echar unas partidas. Además, **¡los viernes por la tarde estarás libre para hacer lo que quieras!** 
 
@@ -70,7 +70,7 @@ Si vives en Málaga, cuando todo vuelva a “la normnalidad”, les gustaría ve
 
 🌏 ¡¡Desde donde te dé la gana!! 🌏
 
-La empresa cuenta con su sede fiscal en **Málaga**, pero claro, con la que está cayendo, **tod@s en Kronte están en modo full remote**. Pero quieren tener un cuartel general por si te apetece ver a tus compañeros, así que estan en busqueda activa de una oficina que esté a la altura, por lo que si tienes alguna sugerencia es bienvenida :).
+La empresa cuenta con su sede fiscal en **Málaga**, pero claro, con la que está cayendo, **tod@s en Kronte están en modo full remote**. Aun así, quieren tener un cuartel general por si te apetece ver a tus compañeros, así que están en busqueda activa de una oficina que esté a la altura, por lo que si tienes alguna sugerencia es bienvenida :).
 
 Tienen un buen ambiente de equipo y les gusta trabajar juntos (aunque han podido disfrutarlo poco), pero eso no quita que puedas trabajar en REMOTO si lo prefieres, o incluso si eres de fuera de Málaga, quedar con ellos de vez en cuando.
 
@@ -78,34 +78,34 @@ Tienen un buen ambiente de equipo y les gusta trabajar juntos (aunque han podido
 
 Más allá de tu actitud y calidad humana, que para Kronte es su primer criterio de selección, es necesario que cumplas con estos requisitos técnicos:
 
-* Experiencia de uso y desarrollo de APIs REST
-* Experiencia con PHP (Framework Laravel a ser posible)
-* Experiencia con AWS y contenedores
-* Experiencia en sistemas de almacenamiento de datos SQL
-* Experiencia con Node.js
-* Conocimientos en sistemas de almacenamiento de datos NO-SQL
-* Conocimientos de ETLs
-* Deseable experiencia con TypeScript
-* Deseable experiencia con Python
+* Experiencia de uso y desarrollo de APIs REST.
+* Experiencia con PHP (Framework Laravel a ser posible).
+* Experiencia con AWS y contenedores.
+* Experiencia en sistemas de almacenamiento de datos SQL.
+* Experiencia con Node.js.
+* Conocimientos en sistemas de almacenamiento de datos NO-SQL.
+* Conocimientos de ETLs.
+* Deseable experiencia con TypeScript.
+* Deseable experiencia con Python.
 
 
 ### Respecto a las soft skills les gustaría una persona...
-* Con ganas de aprender y aportar cada día
-* Que le atraiga el mundo gaming
-* Con iniciativa, que no se venga abajo a la primera de cambio
-* Que le guste trabajar en equipo (no le importe pedir ayuda y siempre esté dispuesto a prestarla)
-* Comprometida y transparente
-* Que le guste compartir
+* Con ganas de aprender y aportar cada día.
+* Que le atraiga el mundo gaming.
+* Con iniciativa, que no se venga abajo a la primera de cambio.
+* Que le guste trabajar en equipo (no le importe pedir ayuda y siempre esté dispuesto a prestarla).
+* Comprometida y transparente.
+* Que le guste compartir.
 
 
 ## Qué ofrecen
 
 En Kronte quieren igualar el esfuerzo que hagas por ellos y buscan que todas las personas que lo forman puedan crecer a medida que lo haga la empresa. Así que, esta es su oferta:
 
-* Salario hasta 30K € bruto anual + paquete accionarial
+* Salario hasta 30K € bruto anual + paquete accionarial.
 * Revisiones salariales cada 6 meses.
-* Acceso a formación
-* Acceso ilimitado a todas las partidas que quieras jugar con nosotros
+* Acceso a formación.
+* Acceso ilimitado a todas las partidas que quieras jugar con nosotros.
 * Jornada intensiva los viernes.
 
 ## ¿Cómo aplico?
