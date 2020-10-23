@@ -34,7 +34,7 @@ Estarás totalmente integrado/a en la compañía, no solo a nivel técnico y de 
 
 ### En 6 meses...
 
-Tendrás un conocimiento avanzado de la plataforma, y tu día a día transcurrirá entre la mejora del backend y la creación de nuevos componentes en el frontend.
+Tendrás un conocimiento avanzado de la plataforma, y **tu día a día transcurrirá entre la mejora del backend y la creación de nuevos componentes en el frontend**.
 Conocerás toda la infraestructura que tienen en AWS y serás completamente autónomo para hacer cualquier cambio en ella.
 
 ![Give me five](https://github.com/getmanfred/offers/blob/master/images/IT%20Crowd%20Kronte%20II.gif)
