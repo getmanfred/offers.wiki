@@ -243,7 +243,7 @@
 * FINALIZADO [Marketing Data Specialist (entre 43 y 48.000€) para Eltiempo.es ➖ Grupo Pelmorex (Madrid)](https://github.com/getmanfred/offers/wiki/Marketing-Data-Specialist-(entre-43-y-48.000€)-para-Eltiempo.es-➖-Grupo-Pelmorex-(Madrid))
 
 ## Product
-* [Portuguese Product Manager (€45 − 50K) para Coches.com 🏎️💨 (Madrid | Portugal)](https://github.com/getmanfred/offers/wiki/Portuguese-Product-Manager-(%E2%82%AC45-%E2%88%92-50K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid-Portugal))
+* FINALIZADO [Portuguese Product Manager (€45 − 50K) para Coches.com 🏎️💨 (Madrid | Portugal)](https://github.com/getmanfred/offers/wiki/Portuguese-Product-Manager-(%E2%82%AC45-%E2%88%92-50K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid-Portugal))
 * FINALIZADO [Product Manager (€36−42K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC36%E2%88%9242K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
 * FINALIZADO [Product Manager (40.000€ ➕ 25% de variable ➕ equity) para OpenWebinars (Sevilla)](https://github.com/getmanfred/offers/wiki/Product-Manager-(40.000%E2%82%AC-%E2%9E%95-25%25-de-variable-%E2%9E%95-equity)-para-OpenWebinars-(Sevilla))
 * FINALIZADO [Senior Product Manager (entre €45K y 60.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
@@ -283,7 +283,7 @@
 
 ## DevOps, SRE, SysAd
 
-* [DevOps ♾️ (hasta 50K) para Aplazame en Madrid o FULL REMOTE 🏡](https://github.com/getmanfred/offers/wiki/DevOps-%E2%99%BE%EF%B8%8F-(hasta-50K)-para-Aplazame-en-Madrid-o-FULL-REMOTE-%F0%9F%8F%A1))
+* FINALIZADO [DevOps ♾️ (hasta 50K) para Aplazame en Madrid o FULL REMOTE 🏡](https://github.com/getmanfred/offers/wiki/DevOps-%E2%99%BE%EF%B8%8F-(hasta-50K)-para-Aplazame-en-Madrid-o-FULL-REMOTE-%F0%9F%8F%A1))
 * FINALIZADO [DevOps (€40 − 50K) para ClickDimensions (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/DevOps-(%E2%82%AC40-%E2%88%92-50K)-para-ClickDimensions-(FULL-REMOTE))
 * FINALIZADO [Cloud Solution Architect (€80 − 100 K ➕ stock) en Zscaler (Valencia 🌊)](https://github.com/getmanfred/offers/wiki/Cloud-Solution-Architect-(%E2%82%AC80%E2%88%92100K-%E2%9E%95--stock)-en-Zscaler-(Valencia-%F0%9F%8C%8A))
 * FINALIZADO [Head of DevOps (€70 − 90 K ➕ stock) en Zscaler (Valencia 🌊)](https://github.com/getmanfred/offers/wiki/Head-of-DevOps-(%E2%82%AC70%E2%88%9290K-%E2%9E%95--stock)-en-Zscaler-(Valencia-%F0%9F%8C%8A))
