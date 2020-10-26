@@ -72,9 +72,6 @@ La empresa cuenta con sedes por medio mundo, y empleados trabajando de manera re
 Podrás trabajar desde casa o acudir a las oficinas siempre que lo desees. Ahora, debido al COVID teletrabajarás al 100% desde casa, pero cuando la situación se normalice, de manera puntual es normal tener que ir a visitar a clientes, tanto dentro de España como a los diferentes países donde Mindcurv opera.
 
 
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/mindcurv_workfromgome.gif)
-
-
 ## Qué piden
 
 Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede saber de todo en esta vida 😀. En este caso es corta:
