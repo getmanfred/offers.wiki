@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. DeciData ya tiene su Business Developer :)
+
+***
+
 Nuestros amigos de [DeciData](https://www.decidata.es/) han decidido ver este Covidgedón como una oportunidad y tomar el toro por los cuernos. Están convencidos que favorece una tendencia que ya estaba presente: la importancia de los datos en la toma de decisiones empresariales. Por ello van a pasar a la ofensiva de la mano de un **Business Developer** muy enfocado a aportar en el equipo de ventas. 
 
 **Desde hace tres años DeciData utiliza la analítica avanzada y el tratamiento de datos para mejorar los resultados de las empresas.** A veces tan solo necesitan tratar la gran cantidad de datos que ni sus propios clientes saben que tienen y buscan desarrollar algoritmos y modelos predictivos que sigan aportando valor tras su marcha. Están asentados en Bilbao y uno de sus principales mercados es el la zona Norte, pero cada vez tienen más clientes de los ejes de Madrid, Barcelona y Valencia. 
