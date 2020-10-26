@@ -103,6 +103,8 @@ A nivel personal
 *   Les gusta pasarlo bien, así que periódicamente montan actividades: carreras, remo, etc.
 *   Jornada intensiva los viernes.
 
+[![Mindcurv Lisboa](https://github.com/getmanfred/offers/blob/master/images/Mindcurv_lisboa.png)](https://www.youtube.com/watch?v=R-GYktHAzzU&feature=emb_logo&ab_channel=Manfred)
+
 
 ## ¿Cómo aplico?
 
