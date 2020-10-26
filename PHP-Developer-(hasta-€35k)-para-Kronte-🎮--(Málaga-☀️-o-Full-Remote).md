@@ -12,19 +12,19 @@ El equipo está centrado en mantener a **Kronte** como uno de los referentes en 
 
 Serás la persona responsable del desarrollo Backend y el encargado de la integración de la parte de Front y Back en su plataforma web.
 
-El frontend está desarrollado por su equipo de frontend, por lo que en un principio solo tendrás que preocuparte por unir su trabajo con el backend (del cual si serás responsable), eso sí, con el tiempo empezarás a apoyar puntualmente al equipo de front en el desarrollo de nuevos componentes para esa parte (aunque el peso siempre estará en la parte de back).
+El frontend está desarrollado por su equipo de frontend, por lo que en un principio solo tendrás que preocuparte por unir su trabajo con el backend (del cual si serás responsable). Eso sí, con el tiempo empezarás a apoyar puntualmente al equipo de front en el desarrollo de nuevos componentes para esa parte (aunque el peso siempre estará en la parte de back).
 
-Pero esto es una Startup!! así que no se queda ahí tu responsabilidad, en determinadas ocasiones tendrás que encargarte de algunas tareas en los servidores que usan en AWS (tranquilo, no tienes que ser un experto en cloud, solo manejarte bien en estos entornos)
+¡¡Pero esto es una Startup!! Así que no se queda ahí tu responsabilidad, en determinadas ocasiones tendrás que encargarte de algunas tareas en los servidores que usan en AWS (tranquilo, no tienes que ser un experto en cloud, solo manejarte bien en estos entornos)
 
 Por supuesto, no trabajarás solo, lo hará codo con codo (nunca mejor dicho en la situación actual) con el CTO y con todos los miembros del equipo técnico.
 
 ![Salute Elbow Kronte](https://github.com/getmanfred/offers/blob/master/images/Salute%20Elbow%20Kronte.gif)
 
-Si quieres ir echándole un ojo a nuestra plataforma web, entra en [nuestra página](https://kronte.com/).
+Si quieres ir echándole un ojo a su plataforma web, entra en [su página](https://kronte.com/).
 
 ### En 1 mes...
 
-Conocerás a todos los trabajadores de la empresa, es más, no sólo conocerás sus nombres si no que sabrás muchos de sus gustos y aficiones. Igualmente tendrás claro lo que hace cada departamento, los retos técnicos y **empezarás a “hacer tus pinitos” en la integración entre la parte de front y de back**.
+Conocerás a todos los trabajadores de la empresa. Es más, no sólo conocerás sus nombres sino que sabrás muchos de sus gustos y aficiones. Igualmente, tendrás claro lo que hace cada departamento, los retos técnicos y **empezarás a “hacer tus pinitos” en la integración entre la parte de front y de back**.
 
 ### En 3 meses...
 
@@ -64,7 +64,7 @@ El equipo está compuesto de gente dinámica con un sentimiento de familia y pi�
 
 Como buena startup, en **Kronte** han abrazado el modelo de **horario flexible y podrás trabajar en remoto con total libertad**. Lo normal en estos casos es que podáis cuadrar gran parte de la jornada juntos para facilitar la coordinación, especialmente cuando el equipo crezca.
 
-Si vives en Málaga, cuando todo vuelva a “la normnalidad”, les gustaría verte en la oficina un par de días a la semana y echar unas partidas. Además, **¡los viernes por la tarde estarás libre para hacer lo que quieras!** 
+Si vives en Málaga, cuando todo vuelva a “la normalidad”, les gustaría verte en la oficina un par de días a la semana y echar unas partidas. Además, **¡los viernes por la tarde estarás libre para hacer lo que quieras!** 
 
 ## Dónde lo harás
 
@@ -78,19 +78,19 @@ Tienen un buen ambiente de equipo y les gusta trabajar juntos (aunque han podido
 
 Más allá de tu actitud y calidad humana, que para Kronte es su primer criterio de selección, es necesario que cumplas con estos requisitos técnicos:
 
-* **Amplia experiencia con PHP** (Framework Laravel)
+* **Amplia experiencia con PHP** (Framework Laravel).
 * Experiencia con Javascript (ellos trabajan con Vue.js).
-* Experiencia con AWS
-* Experiencia en sistemas de almacenamiento de datos SQL
-* Conocimientos en sistemas de almacenamiento de datos NO-SQL
-* Conocimientos en Node.js
+* Experiencia con AWS.
+* Experiencia en sistemas de almacenamiento de datos SQL.
+* Conocimientos en sistemas de almacenamiento de datos NO-SQL.
+* Conocimientos en Node.js.
 
 ### Respecto a las soft skills les gustaría una persona...
 * Con ganas de aprender y aportar cada día.
 * Que le atraiga el mundo gaming.
 * Con iniciativa, que no se venga abajo a la primera de cambio.
 * Que le guste trabajar en equipo (no le importe pedir ayuda y siempre esté dispuesto a prestarla).
-* Comprometida y transparente.
+* Comprometido/a y transparente.
 * Que le guste compartir.
 
 ## Qué ofrecen
