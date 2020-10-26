@@ -4,7 +4,6 @@
 # Mobile
 
 * [Tech Lead iOS (entre €30 y 35K) para Develapps (Valencia ➕ Remote 60%)](https://github.com/getmanfred/offers/wiki/Tech-Lead-iOS-(entre-%E2%82%AC30-y-35K)-para-Develapps-(Valencia-%E2%9E%95--Remote-60%25))
-* [Junior iOS Developer 🤳 (€25 − 30K) para Inqbarna en Barcelona o Remoto 100% 🌏](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-🤳-(€25-%E2%88%92-30K)-para-Inqbarna-en-Barcelona-o-Remoto-100%25-🌏)
 
 # Backend
 
@@ -107,6 +106,7 @@
 * FINALIZADO [Medior iOS Developer para Corporalabs en Madrid ➖Remote friendly➖ (€40 ➖ 45K)](https://github.com/getmanfred/offers/wiki/Medior-iOS-Developer-para-Corporalabs-en-Madrid-➖Remote-friendly➖-(€40-➖-45K))
 * FINALIZADO [FULL REMOTE iOS Developer (entre €35 y 37K) para Passporter App](https://github.com/getmanfred/offers/wiki/FULL-REMOTE-iOS-Developer-(entre-€35-y-37K)-para-Passporter-App)
 * FINALIZADO [Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Android-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
+* FINALIZADO [Junior iOS Developer 🤳 (€25 − 30K) para Inqbarna en Barcelona o Remoto 100% 🌏](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-🤳-(€25-%E2%88%92-30K)-para-Inqbarna-en-Barcelona-o-Remoto-100%25-🌏)
 
 ## Backend
 * FINALIZADO [.NET Developer (€33−37K) para Grupo 🔟 (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(%E2%82%AC33%E2%88%9237K)-para-Grupo-%F0%9F%94%9F--(Madrid))
