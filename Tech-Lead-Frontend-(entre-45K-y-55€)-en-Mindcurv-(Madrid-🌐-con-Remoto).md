@@ -97,7 +97,7 @@ A nivel personal
 
 *   Salario 45€ y 55k, dependiendo de la valía.
 *   Tickets restaurant.
-*   30 días laborables de vacaciones. Sí, has leído bien **LABORABLES.**
+*   30 días laborables de vacaciones. Sí, has leído bien, **LABORABLES.**
 *   Acceso a formación.
 *   Mindcurv se monta un EVENTACO todos los años. Ibiza, Lisboa y Atenas han sido los últimos.
 *   Les gusta pasarlo bien, así que periódicamente montan actividades: carreras, remo, etc.
