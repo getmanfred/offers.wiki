@@ -15,6 +15,8 @@ Trabajarás en el frontend para su **nueva herramienta B2B**. Esta nueva herrami
 
 Además de eso, también tendrás que mejorar otras herramientas internas que utilizan en Playtomic para seguir sirviendo las necesidades de sus clientes.
 
+ <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/playtomic_front.gif" /></p>
+
 
 ### En 1 mes...
 
@@ -36,7 +38,6 @@ Si el CovidGEDÓN lo permite, habrás jugado y GANADO algún partido contra tus 
 En estos seis meses ya habrás hecho algún lanzamiento importante, y las funcionalidades de la nueva herramienta estará funcionando :) Además, ya no eres el “nuevo” porque el equipo sigue creciendo, y con un poco de suerte, tu revés no es tan malo ya 🎾
 
 
-![Gif playtomic tenis](https://github.com/getmanfred/offers/blob/master/images/playtomic_front.gif)
 
 ## Cómo lo harás
 
