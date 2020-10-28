@@ -94,7 +94,7 @@ A nivel personal necesitan a una persona deportista, organizada y responsable. Q
 
 ## **Qué ofrecen**
 
-*   Salario bruto de **€45K **anuales.
+*   Salario bruto de **€45K** anuales.
 *   22 días de vacaciones + los días libres que necesites sin problema
 *   **Trabajo 100% en remoto.**
 *   **500 euros anuales** para formación.
