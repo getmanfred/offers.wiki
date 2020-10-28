@@ -34,7 +34,7 @@ Conocerás a todos tus compañeros, quién prefiere pádel al tenis y ya sabrás
 
 En este tiempo ya serás capaz de manejarte por el código con soltura, e incluso sacar una feature completa.
 
-En el ámbito deportivo, seguramente ya hayas jugado y ganado (siempre que el COVIDgedom nos lo permita) algún partido contra tus compañeros, pero si no ha sido así, no te preocupes, que tienes tiempo de seguir mejorando.
+En el ámbito deportivo, seguramente ya hayas jugado y ganado (siempre que el COVIDgedón nos lo permita) algún partido contra tus compañeros, pero si no ha sido así, no te preocupes, que tienes tiempo de seguir mejorando.
 
 ### En 6 meses...
 
@@ -44,7 +44,7 @@ Llegados a este punto, ya habrás desbloqueado el arma secreta y te manejarás p
 
 ## Cómo lo harás
 
-Te unirás a un nuevo equipo con **colegas en diferentes ubicaciones**, pero no te preocupes, cuando el Covidgedón pase, tendrás ocasión de jugar con todos ellos, porque hacen eventos y teambuildings de vez en cuando en Madrid.
+Te unirás a un nuevo equipo con **colegas en diferentes ubicaciones**, pero no te preocupes, cuando el COVIDgedón pase, tendrás ocasión de jugar con todos ellos, porque hacen eventos y teambuildings de vez en cuando en Madrid.
 
 Trabajarás **mano a mano con el resto del equipo mobile, producto y diseño**. Juntos deciden qué incluyen y qué dejan fuera de la siguiente release.
 
