@@ -65,7 +65,7 @@ Tendrás que interactuar con todos los miembros del equipo. Nueve personas confo
 
 Por el COVIDgedón, no tienen imágenes recientes de todo el equipo junto, pero aquí podéis ver algunos “robados” 😆.
 
-![](https://github.com/getmanfred/offers/blob/master/Mobivery-equipo.png)
+![](https://github.com/getmanfred/offers/blob/master/Mobivery-equipo-2.png)
 
 
 ## Cuándo lo harás
