@@ -3,7 +3,7 @@ Volvemos con nuestros amigos de [Playtomic](https://playtomic.io/) (rmmbr [Senio
 
 ¿Pero de verdad no os suenan todavía? Entonces es que no soléis reservar pistas de pádel, fútbol, tenis, squash… Es **la aplicación y plataforma SaaS de reservas de sedes deportivas más grande de Europa**: más de 100.000 usuarios activos, más de 3.000 pistas para reservar en 850 clubs. En España tienen el 80% del mercado del pádel, y llegan al 100% en Madrid… ¡OSOM!
 
-Son ya unas 50 personas, pero **siguen funcionando como una startup**: ambiente de trabajo dinámico, equipos ágiles y un enfoque muy pragmático en cuanto al uso de las tecnologías y un gran objetivo. Además, con la reciente adquisición de Playven ([noticia aquí](https://blog.playtomic.io/playtomic-acquires-playven-and-adds-per-roman-and-henrik-persson-to-board/)) han aumentado el equipo y el músculo para seguir haciendo cosas muy chulas.
+Son ya unas 50 personas, pero **siguen funcionando como una startup**: ambiente de trabajo dinámico, equipos ágiles y un enfoque muy pragmático en cuanto al uso de las tecnologías y un gran objetivo. Además, con la reciente adquisición de Playven [(noticia aquí)](https://www.marca.com/padel/2020/01/15/5e1f4f39268e3ea6208b45c1.html) han aumentado el equipo y el músculo para seguir haciendo cosas muy chulas.
 
 El objetivo actual de Playtomic es **socializar la práctica del deporte** a través de su app (la podéis ver y descargar tanto en Google Play como en la Apple Store), donde los jugadores no sólo reserven pistas, sino que puedan **encontrar otros jugadores para jugar con su mismo nivel, y unirse a la comunidad** :)
 
