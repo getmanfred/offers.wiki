@@ -16,7 +16,7 @@ Si crees que este es TU puesto, te vamos a acompañar durante todo el proceso. T
 
 ## **Qué harás**
 
-En Playtomic son ya 45 personas, tres en la parte de producto. Como **Product Manager** deberás demostrar tu experiencia y dedicarte a CREAR PRODUCTO. Para ello, **trabajarás junto a tu equipo ideando las estrategias que aseguren que la plataforma destaque frente a los productos de los competidores**. Así que lo primero que harás será entender a tu público objetivo: **los jugadores**.
+En Playtomic son más de 50 personas, tres en la parte de producto. Como **Product Manager** deberás demostrar tu experiencia y dedicarte a CREAR PRODUCTO. Para ello, **trabajarás junto a tu equipo ideando las estrategias que aseguren que la plataforma destaque frente a los productos de los competidores**. Así que lo primero que harás será entender a tu público objetivo: **los jugadores**.
 
 Tendrás que dominar y conocer el ecosistema de su modelo "SaaS enabled Marketplace", porque, al fin y al cabo, este marketplace tiene dos elementos:
 
