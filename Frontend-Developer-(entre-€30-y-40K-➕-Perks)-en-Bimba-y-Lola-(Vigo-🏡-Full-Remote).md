@@ -66,7 +66,7 @@ El equipo digital está formado por más de 20 compañeros/as, aunque en las ofi
 
 Entre otros, estos serán tus compañeros: 
 
-*   [Cibrán Vázquez](https://www.linkedin.com/in/cibran-vazquez-38916420), líder del equipo de digital. Licenciado en Ingeniería,y con experiencia en el ámbito audiovisual y de la comunicación, hasta que en 2013 fichó como director general de Sybilla. En 2015, el ejecutivo trabajó en el departamento de sostenibilidad de Zara hasta su incorporación a Bimba y Lola en 2016. La constancia y la capacidad de superación en el ADN. Si los días tuviesen 30 horas, como mínimo, ¡trabajaría 6 horas más que tú! 
+*   [Cibrán Vázquez](https://www.linkedin.com/in/cibran-vazquez-38916420), líder del equipo de digital. Licenciado en Ingeniería,y con experiencia en el ámbito audiovisual y de la comunicación, comenzó su carrera empresarial como emprendedor a finales de los 90 en el mundo del marketing y la comunicación en internet hasta que en 2013 fichó como director general de Sybilla. En 2015, el ejecutivo trabajó en el departamento de sostenibilidad de Zara hasta su incorporación a Bimba y Lola en 2016. La constancia y la capacidad de superación en el ADN. Si los días tuviesen 30 horas, como mínimo, trabajaría 6 horas más que tú!
 *   [Pablo Garrido](https://www.linkedin.com/in/pablo-garrido-42902b11),- Líder del área de tecnología digital- 13 años de experiencia en proyectos de IT, siete de ellos en el sector retail. Gurú digital en la planta -1 de nuestras oficinas centrales en Mos. Ya está viviendo en el año 2022 y testando tecnologías para aplicar en cuanto el resto del departamento llegue. Enemigo de lo obvio, siempre en busca del "double check" antes de ejecutar.
 *   [Noemi Gómez](https://www.linkedin.com/in/noemigomezmartin), - PO de la Web - Con una formación académica en Comunicación y PR, y de manera orgánica, comenzó a reorientar su carrera al mundo digital, concretamente, a la gestión de eCommerce. Un trayecto en el que lleva ya más de 8 años y que le ha permitido adquirir habilidades y amplio conocimiento en la gestión de proyectos y productos digitales. No diga Agile, diga Noemi. Facilitadora, intermediaria, organizadora. Resumiendo: el Xavi que todo Iniesta quiere a su lado.
 Apasionada de la Moda, su universo y su historia. Esta pasión, combinada con un conocimiento del negocio textil y de lo digital, se han convertido en una combinación ganadora.
@@ -74,6 +74,9 @@ Apasionada de la Moda, su universo y su historia. Esta pasión, combinada con un
 *   Carlos Hevia - Compañero de Front - 18 años de experiencia (9 de ellos como autónomo) en maquetación (primeros años) y desarrollo web (frontend), siempre ligado al mundo pyme hasta que aterrizó en Bimba y Lola hace casi 4 años. También colabora con el Departamento de Marketing en temas de SEO técnico. Jugador de equipo. Transversalidad desde Desarrollo a Comercial pasando por Marketing, pero siempre en la sombra modo ninja.
 * [Mauricio Mesa](https://www.linkedin.com/in/mauriciomesagarzon), área de Omnicanalidad y Apps, más de 10 años de experiencia sacando al mercado productos digitales. Ha trabajado en el sector de los videojuegos, retail y automoción, además de haber dirigido una startup. Apasionado de los podcast, los streaming y se mueve como pez en el agua con los dispositivos, así, en general.
 
+Estos son algunos de tus futuros compañeros :)
+
+![Bimba y Lola Foto de Equipo](https://github.com/getmanfred/offers/blob/master/images/Bimba%20y%20Lola-FotodeEquipo.jpg)
 
 ## Cuándo lo harás
 
