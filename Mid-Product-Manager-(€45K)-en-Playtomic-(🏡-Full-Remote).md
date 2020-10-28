@@ -100,8 +100,8 @@ A nivel personal necesitan a una persona deportista, organizada y responsable. Q
 *   **500 euros anuales** para formación.
 *   Ordenador, silla, mesa, en fin, todo lo necesario para que trabajes desde casa mejor que desde la oficina 🏠. Tendrás el **mejor hardware**, ¡pide lo que necesites!
 *   Todos los años organizamos varios **all-hands** donde nos pasamos un día entero jugando al padel, tenis, en la piscina o tomando cañas.
-*   Flexibilidad para **acudir a eventos.**
-*   Trabajar en un** ambiente internacional** con gente de distintos países.
+*   Flexibilidad para **acudir a eventos**.
+*   Trabajar en un **ambiente internacional** 🌎 con gente de distintos países.
 
 ## **¿Cómo aplico?**
 
