@@ -3,7 +3,7 @@
 
 # Mobile
 
-* [Tech Lead iOS (entre €30 y 35K) para Develapps (Valencia ➕ Remote 60%)](https://github.com/getmanfred/offers/wiki/Tech-Lead-iOS-(entre-%E2%82%AC30-y-35K)-para-Develapps-(Valencia-%E2%9E%95--Remote-60%25))
+* [Mobile Developer (€43 − 46K) para Playtomic 🎾  (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Mobile-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE--(Madrid-o-FULL-REMOTE))
 
 # Backend
 
@@ -96,6 +96,7 @@
 
 ## Mobile
 
+* FINALIZADO [Tech Lead iOS (entre €30 y 35K) para Develapps (Valencia ➕ Remote 60%)](https://github.com/getmanfred/offers/wiki/Tech-Lead-iOS-(entre-%E2%82%AC30-y-35K)-para-Develapps-(Valencia-%E2%9E%95--Remote-60%25))
 * FINALIZADO [Senior iOS Developer (hasta 45K) para Devengo 👛 (100%Remoto)](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-(hasta-45K)-para-Devengo-%F0%9F%91%9B-(100%25Remoto))
 * FINALIZADO [Medior React Native Developer (hasta 45K) para Emjoy (Barcelona)](https://github.com/getmanfred/offers/wiki/Medior-React-Native-Developer-(hasta-45K)-para-Emjoy-(Barcelona))
 * FINALIZADO [Junior Android Developer (hasta €30K) para Devengo 👛 (Madrid)](https://github.com/getmanfred/offers/wiki/Junior-Android-Developer-(hasta-%E2%82%AC30K)-para-Devengo-%F0%9F%91%9B-(Madrid))
