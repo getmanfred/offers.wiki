@@ -1,10 +1,5 @@
 
-# 
-**Mid Product Manager (€45K) en Playtomic (**🏡 Full Remote**)**
-
-
-## 
-**Introducción**
+## **Introducción**
 
 Esta vez buscamos a **un/a apasionado/a del pádel** 🎾. Alguien que sea (o quiera ser) un/a jugador/a habitual y se haya peleado con las webs o apps de reserva de pistas.
 
@@ -16,7 +11,8 @@ Además, ofrecen muchas otras facilidades para los jugadores, como **descubrir c
 
 Si crees que este es TU puesto, te vamos a acompañar durante todo el proceso. Te informaremos sobre las diferentes entrevistas y te ayudaremos a que lo consigas :)
 
-https://github.com/getmanfred/offers/blob/master/images/playtomic_padel1.gif
+
+![alt_text](https://github.com/getmanfred/offers/blob/master/images/playtomic_padel1.gif)
 
 ## **Qué harás**
 
