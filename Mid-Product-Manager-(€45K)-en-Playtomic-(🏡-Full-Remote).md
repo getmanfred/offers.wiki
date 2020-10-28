@@ -47,7 +47,7 @@ Te habrás adaptado al flujo de trabajo y adquirido el suficiente conocimiento p
 ![alt_text](https://github.com/getmanfred/offers/blob/master/images/Playtomic_golf_cat.gif)
 
 
-**Cómo lo harás**
+## **Cómo lo harás**
 
 Trabajarás mano a mano con el resto de departamentos de la empresa (tecnología, marketing, ventas, operaciones y diseño) para **configurar un roadmap que ponga al usuario y al club en el centro** de lo que se hace en Playtomic. Te van a dar total libertad para organizarte. No sólo eso, vas a tener todos los recursos que necesites para que llegues a tener un **conocimiento profundo del deporte, de los jugadores y de los gerentes de los clubs**. 
 
