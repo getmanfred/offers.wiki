@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO
+
+***
+
 ¿Eres de los que disfrutabas con Objective-C, pero llevas **Swift** en las venas? ¿Tienes experiencia dirigiendo equipos técnicos?
 
 Estamos gestionando en exclusiva para **Develapps**, un proceso de selección de un **Tech Leader** para su equipo de **desarrollo iOS**. Una persona capaz de liderar, ser autónomo y con alta capacidad de autoaprendizaje.  
