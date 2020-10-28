@@ -49,7 +49,9 @@
 
 # Product
 
+* [Mid Product Manager (€45K) en Playtomic (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Mid-Product-Manager-(%E2%82%AC45K)-en-Playtomic-(%F0%9F%8F%A1-Full-Remote))
 * [Product Manager (€36−45K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC36%E2%88%9245K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
+
 
 
 # UX/UI
