@@ -4,7 +4,7 @@ Si eres deportista seguro que los conoces, pero hay mucho más detrás. Son **la
 
 Son ya 60 personas, pero **siguen funcionando como una startup**: ambiente de trabajo dinámico, equipos ágiles, un enfoque muy pragmático en cuanto al uso de las tecnologías y un gran objetivo. Quieren **socializar la práctica del deporte** a través de su app (la podéis ver y descargar tanto en Google Play como en la Apple Store), donde los jugadores no sólo reserven pistas, sino que puedan **encontrar otros jugadores para jugar con su mismo nivel, y unirse a la comunidad** :)
 
-Siguen creciendo y también están buscando un [Backend developer](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-%F0%9F%8E%BE-Playtomic-%F0%9F%8F%80-en-REMOTO-100%25), un iOS developer y un [Product Manager](https://github.com/getmanfred/offers/wiki/Mid-Product-Manager-(%E2%82%AC45K)-en-Playtomic-(%F0%9F%8F%A1-Full-Remote)). 
+Siguen creciendo y también están buscando un _[Backend developer](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-%F0%9F%8E%BE-Playtomic-%F0%9F%8F%80-en-REMOTO-100%25)_, _un [Mobile Developer](https://github.com/getmanfred/offers/wiki/Mobile-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE--(Madrid-o-FULL-REMOTE))_ y un _[Product Manager](https://github.com/getmanfred/offers/wiki/Mid-Product-Manager-(%E2%82%AC45K)-en-Playtomic-(%F0%9F%8F%A1-Full-Remote))_. 
 
 Si te encanta construir productos que enamoran, usar la tecnología adecuada en cada situación, lanzar, iterar… esta es tu oportunidad, y te acompañaremos durante todo el proceso para asegurarnos de que BRILLES :)
 
