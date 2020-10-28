@@ -67,7 +67,7 @@ Tienen un [blog](https://dev.to/playtomic) donde hacen publicaciones acerca de t
 
 ## Cuándo lo harás
 
-No son amigos de calentar la silla. 🙅🏻🪑🔥
+No son amigos de calentar la silla. 🙅🏻🔥🪑
 
 **Tendrás flexibilidad horaria y capacidad para autogestionar tu tiempo de trabajo.** Tendrás que estar disponible para las reuniones de equipo y a partir de ahí, tú sabes cuándo y dónde eres más productivo :)
 
