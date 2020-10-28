@@ -1,4 +1,5 @@
-> PROCESO FINALIZADO
+> PROCESO FINALIZADO CON ÉXITO. Grupo10 ya tiene su Product Manager :)
+
 ***
 
 ## Introducción
