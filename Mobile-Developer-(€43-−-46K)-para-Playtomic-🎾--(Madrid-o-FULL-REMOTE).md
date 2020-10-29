@@ -1,25 +1,25 @@
-Estamos trabajando mano a mano con [Playtomic](https://playtomic.io/) para incorporar al equipo un nuevo fichaje que complemente un equipo de Champions; Un **Mid Mobile Developer** que sepa pegarle con las dos piernas (IOS y Android) 😉.
+Estamos trabajando mano a mano con [Playtomic](https://playtomic.io/) para incorporar a la empresa un nuevo fichaje que complete un equipo de Champions; Un/a **Mid Mobile Developer** que sepa pegarle con las dos piernas (iOS y Android) 😉.
 
-¿Pero de verdad no has escuchado hablar de ellos? Entonces es que no sueles reservar pistas de pádel, fútbol, tenis, squash… **Es la aplicación y plataforma SaaS de reservas de sedes deportivas más grande de Europa**: más de 100.000 usuarios activos, más de 3.000 pistas para reservar en 850 clubs. En España tienen el 80% del mercado del pádel, y llegan al 100% en Madrid… ¡OSOM!
+Pero, ¿de verdad no has escuchado hablar de ellos? Entonces es que no sueles reservar pistas de pádel, fútbol, tenis, squash… **Es la aplicación y plataforma SaaS de reservas de sedes deportivas más grande de Europa**: más de 100.000 usuarios activos, más de 3.000 pistas para reservar en 850 clubs. En España tienen el 80% del mercado del pádel, y llegan al 100% en Madrid… ¡OSOM!
 
-Son ya más de 50 personas, pero **siguen funcionando como una startup**: ambiente de trabajo dinámico, equipos ágiles y un enfoque muy pragmático en cuanto al uso de las tecnologías y un gran objetivo. Además, con la reciente adquisición de Playven ([noticia aquí](https://www.marca.com/padel/2020/01/15/5e1f4f39268e3ea6208b45c1.html)) han aumentado el equipo y el músculo para seguir haciendo cosas muy chulas.
+Son ya más de 50 personas, pero **siguen funcionando como una startup**: ambiente de trabajo dinámico, equipos ágiles, un enfoque muy pragmático en cuanto al uso de las tecnologías y un gran objetivo. Además, con la reciente adquisición de Playven ([noticia aquí](https://www.marca.com/padel/2020/01/15/5e1f4f39268e3ea6208b45c1.html)) han aumentado el equipo y el músculo para seguir haciendo cosas muy chulas.
 
-El objetivo actual de Playtomic es **socializar la práctica del deporte** a través de su app (la podéis ver y descargar tanto en Google Play como en la Apple Store), donde los jugadores no sólo reserven pistas, sino que puedan **encontrar otros jugadores para jugar con su mismo nivel, y unirse a la comunidad** :)
+El objetivo actual de Playtomic es **socializar la práctica del deporte** a través de su app (la podéis ver y descargar tanto en Google Play como en la Apple Store), donde los jugadores no sólo reserven pistas, sino que puedan **encontrar otros jugadores para jugar con su mismo nivel, y unirse a la comunidad** :).
 
 Siguen creciendo y también están buscando un [Backend developer](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-%F0%9F%8E%BE-Playtomic-%F0%9F%8F%80-en-REMOTO-100%25), [un Frontend](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE-(Madrid,-FULL-REMOTE))  y un [Product Manager](https://github.com/getmanfred/offers/wiki/Mid-Product-Manager-(%E2%82%AC45K)-en-Playtomic-(%F0%9F%8F%A1-Full-Remote)).
 
 Si además te gusta jugar al pádel, tenis, fútbol… ESTE ES EL TRABAJO DE TU VIDA porque animan y apoyan a todos los locos del deporte 🎾 
 
-Si te encanta construir productos que enamoran, usar la tecnología adecuada en cada situación, lanzar, iterar… esta es tu oportunidad, y te acompañaremos durante todo el proceso para asegurarnos de que es un HOME RUN en toda regla :)
+Si te encanta construir productos que enamoran, usar la tecnología adecuada en cada situación, lanzar, iterar… Esta es tu oportunidad, y te acompañaremos durante todo el proceso para asegurarnos de que es un HOME RUN en toda regla :)
 
 ![Home Run Playtomic](https://github.com/getmanfred/offers/blob/master/images/Home%20Run%20Playtomic.gif)
 
 
 ## Qué harás
 
-Trabajarás directamente en el desarrollo de la app nativa Playtomic tanto en **android como en iOS** (si, has leído bien, **EN AMBOS**). Esta app es la que usan todos sus usuarios, para reservar, jugar y relacionarse entre ellos. 
+Trabajarás directamente en el desarrollo de la app nativa Playtomic tanto en **android como en iOS** (si, has leído bien, **EN AMBOS**). Esta app es la que usan todos sus usuarios para reservar, jugar y relacionarse entre ellos. 
 
-**Son un equipo joven y cercano en el que hay muy buen ambiente**. Tu trabajo principal será ponerte de acuerdo con el resto del equipo (ahora mismo son 4) y con el equipo de producto, con el que trabajaréis mano a mano, para analizar cuales son las necesidades y cómo llevarlas a cabo. 
+**Son un equipo joven y cercano en el que hay muy buen ambiente**. Tu trabajo principal será ponerte de acuerdo con el resto del equipo (ahora mismo son 4) y con el equipo de producto, con el que trabajaréis mano a mano, para analizar cuáles son las necesidades y cómo llevarlas a cabo. 
 
 Son muy cuidadosos con el proyecto y por lo tanto con el código que entra en la app, así que **necesitan que apliques todos tus conocimientos SOLID en tu día a día**. Para ellos es un orgullo que tras 4 años de proyecto sea un placer seguir trabajando en el mismo y no se les haga cuesta arriba cualquier cambio o evolución. 
 
@@ -27,7 +27,7 @@ Son muy cuidadosos con el proyecto y por lo tanto con el código que entra en la
 
 Tendrás una visión más clara de la plataforma actual, las diferentes características y los retos técnicos para los siguientes meses.
 
-Conocerás a todos tus compañeros, quién prefiere pádel al tenis y ya sabrás quien quieres que sea tu pareja o rival en el próximo partido. Serás uno más del equipo, son gente maja así que no costará mucho. Y por supuesto, tu código ya estará en los binarios de sus usuarios, porque vas a empezar casi desde la primera semana a hacer pull requests. No te asustes, empezaremos con tareas pequeñas para que vayas cogiendo ritmo.
+Conocerás a todos tus compañeros, quién prefiere pádel al tenis y ya sabrás quién querrás que sea tu pareja o rival en el próximo partido. Serás uno/a más del equipo. Son gente maja, así que no costará mucho. Y por supuesto, tu código ya estará en los binarios de sus usuarios, porque vas a empezar casi desde la primera semana a hacer pull requests. No te asustes, empezaremos con tareas pequeñas para que vayas cogiendo ritmo.
 
 
 ### En 3 meses...
@@ -38,7 +38,7 @@ En el ámbito deportivo, seguramente ya hayas jugado y ganado (siempre que el CO
 
 ### En 6 meses...
 
-Llegados a este punto, ya habrás desbloqueado el arma secreta y te manejarás por el código como pez en el agua 🐠. Incluso habrás lanzado a producción alguna funcionalidad completa. Además, ya no eres el “nuevo” porque el equipo seguirá creciendo, y con un poco de suerte, tu revés no ya es tan malo 🎾 
+Llegados a este punto, ya habrás desbloqueado el arma secreta y te manejarás por el código como pez en el agua 🐠. Incluso habrás lanzado a producción alguna funcionalidad completa. Además, ya no eres "el/la nuevo/a” porque el equipo seguirá creciendo y, con un poco de suerte, tu revés no ya será tan malo 🎾 .
 
 ![Like a fish in water Playtomic](https://github.com/getmanfred/offers/blob/master/images/Like%20a%20fish%20in%20water.gif)
 
@@ -67,9 +67,9 @@ Tienen un [blog](https://dev.to/playtomic) donde hacen publicaciones acerca de t
 
 ## Cuándo lo harás
 
-No son amigos de calentar la silla. 🙅🏻🔥🪑
+No son amigos de calentar la silla 🙅🏻🔥🪑.
 
-**Tendrás flexibilidad horaria y capacidad para autogestionar tu tiempo de trabajo.** Tendrás que estar disponible para las reuniones de equipo y a partir de ahí, tú sabes cuándo y dónde eres más productivo :)
+**Tendrás flexibilidad horaria y capacidad para autogestionar tu tiempo de trabajo.** Tendrás que estar disponible para las reuniones de equipo y a partir de ahí, tú sabes cuándo y dónde eres más productivo/a :)
 
 
 ## Dónde lo harás
@@ -85,12 +85,12 @@ Eso sí, cuando termine todo esto, quieren verse de vez en cuando y compartir ri
 Por pedir que no quede. Hemos hecho la lista de los Reyes Magos, pero ¿Cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
 * Experiencia en desarrollo **android e iOS**. No importa que controles más una plataforma que la otra.
-* Experiencia con **Kotlin**
-* Experiencia con **Swift**
-* Conocimientos sobre los principios SOLID, CLEAN y patrones de diseño
-* Manejo de API REST
+* Experiencia con **Kotlin**.
+* Experiencia con **Swift**.
+* Conocimientos sobre los principios SOLID, CLEAN y patrones de diseño.
+* Manejo de API REST.
 
-Y para ganar por goleada...**que te apasione el deporte**
+Y para ganar por goleada...**¡¡que te apasione el deporte!!**
 
 ## Qué ofrecen
 
