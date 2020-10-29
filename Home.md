@@ -7,6 +7,8 @@
 
 # Backend
 
+
+* [Senior Backend Developer (€51 − 60k) para Genially (🏡 FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC51-%E2%88%92--60k)-para-Genially-(--%F0%9F%8F%A1-FULL-REMOTE))
 * [PHP Developer (hasta €35k) para Kronte 🎮 (Málaga ☀️ o Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-%E2%82%AC35k)-para-Kronte-%F0%9F%8E%AE--(M%C3%A1laga-%E2%98%80%EF%B8%8F-o-Full-Remote))
 * [API Developer (hasta €30k) para Kronte 🎮 (Málaga ☀️ o Full Remote)](https://github.com/getmanfred/offers/wiki/API-Developer-(hasta-%E2%82%AC30k)-para-Kronte-%F0%9F%8E%AE--(M%C3%A1laga-%E2%98%80%EF%B8%8F--o-Full-Remoto))
 * [Senior JAVA Developer (hasta €50K) para Mango 👕 (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Senior-Java-Developer-(hasta-%E2%82%AC50K)-para-Mango-%F0%9F%91%95-(Barcelona-%F0%9F%8F%A1-Full-Remote))
