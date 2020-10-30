@@ -1,6 +1,6 @@
 Estamos ayudando a nuestros amigos de [Avantio](https://www.avantio.es/) a encontrar un/a **Junior Backend Developer** que quiera seguir aprendiendo y aportando cada día más al equipo :)
 
-Si eres Front y quieres conocerlos, también te buscan [Link de la oferta de Front].
+Si eres Front y quieres conocerlos, [también te buscan](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(hasta-%E2%82%AC25K)-para-Avantio-%F0%9F%A7%B3-(Paterna,-Valencia))
 
 En Avantio ayudan a las empresas de alquiler vacacional a crecer y a ser más cada día más competitivas desde su sede en Valencia (y su filial en Miami) 🌴
 
@@ -17,16 +17,16 @@ Desarrollan **productos innovadores y únicos en el mercado**, con un fuerte com
 
 
 Te integrarás de uno de los equipos de Avantio para hacer cada día mejor el producto y adaptarlo a las nuevas necesidades de los clientes. 
+Para ello, desarrollarás funcionalidades innovadoras e identificarás problemas a los que les pondréis solución trabajando todos juntos. **¡Siempre tendrás un compañero al que recurrir ante un problema!**
 
-Para ello, desarrollarás **nuevas funcionalidades e identificarás problemas de rendimiento** a los que les pondréis solución trabajando todos juntos. ¡Siempre tendrás un compañero al que recurrir ante un problema!
+Haréis pruebas, mejorareis el código… todo para hacer un producto sólido :)
 
-En todo el proceso de desarrollo, **mantendréis, mejoraréis y testearéis el producto y las BBDD para asegurar la optimización**.
 
  <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Avantio.gif" /></p>
 
 ### En 1 mes...
 
-Habrás hecho un onboarding con todas las letras incluyendo un welcome pack muy completo para empezar los primeros días :)
+Habrás hecho un _onboarding_ con todas las letras incluyendo un _welcome pack_ muy completo para empezar los primeros días :)
 
 Conocerás a todos tus compañeros, el producto y los retos de las nuevas funcionalidades que iréis desarrollando todos juntos los siguientes meses.
 
@@ -63,9 +63,9 @@ En el departamento IT son 50 personas pero ahí no queda todo. Entre todos los d
 
 ## Cuándo lo harás
 
-Trabajan con un horario flexible de entrada y salida (de 8:00-10:00 y de 17:00-19:00) para adaptarse a madrugadores y búhos ;)
+Trabajan con un **horario flexible** de entrada y salida (de 8:00-10:00 y de 17:00-19:00) para adaptarse a madrugadores y búhos ;)
 
-Actualmente trabajan 3 días en remoto y 2 en la oficina sólo por las mañanas (quedarse por la tarde es opcional). Además, ¡¡los viernes salen una hora antes para que el fin de semana empiece antes!! 
+**Actualmente trabajan 3 días en remoto y 2 en la oficina sólo por las mañanas** (quedarse por la tarde es opcional). Además, ¡¡los viernes salen una hora antes para que el fin de semana empiece antes!! 
 
 
 ## Dónde lo harás
@@ -76,22 +76,24 @@ Tienen espacios amplios, puestos de trabajo cuidados y zonas de descanso con sof
 
 Además, tienen una cafetería completamente equipada (café, fruta fresca...) y una azotea con vistas.
 
-![Avantio Office](https://github.com/getmanfred/offers/blob/master/images/Avantio_office.jpg)
+ <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Avantio_Office3.jpg" /></p>
+ <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Avantio_Office2.JPG" /></p>
+
+
 
 ## Qué piden
 
 **A nivel personal**
 
 *   Buscan apasionados/as por la ingeniería del software y tecnologías web.
-*   Una persona motivada, creativa, con iniciativa y ganas de aprender.
+*   Una persona **motivada, creativa, con iniciativa y ganas de aprender**.
 *   Buenas aptitudes de comunicación y trabajo en equipo.
 *   Ser miembro activo de alguna comunidad técnica. 
 *   Actitud emprendedora.
 
 **A nivel profesional:**
-
 *   Haber trabajado con JavaScript y **experiencia en el stack MEAN** (MongoDB, Express, Angular, Node.js) o similar.
-*   Haber trabajado **integrando APIs de terceros**.
+*   Haber trabajado **integrando APIs de terceros**..
 *   Experiencia con GIT.
 *   Conocimientos en testing (TDD / BDD).
 *   Conocimientos en el uso de herramientas de integración continua (nivel usuario).
@@ -120,4 +122,6 @@ Sumarás puntos si:
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Backend en Avantio ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend en Avantio ¡Graciñas!
+
+Este proceso está gestionado por [Marina](https://twitter.com/MinaMRP), así que, si tienes cualquier pregunta, no dudes en contactarle en marina@getmanfred.com :)
