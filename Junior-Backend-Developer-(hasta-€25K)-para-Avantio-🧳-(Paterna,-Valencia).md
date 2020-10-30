@@ -98,7 +98,7 @@ Además, tienen una cafetería completamente equipada (café, fruta fresca...) y
 *   Conocimientos en testing (TDD / BDD).
 *   Conocimientos en el uso de herramientas de integración continua (nivel usuario).
 
-Sumarás puntos si:
+**_+ Sumarás puntos si:_**
 
 *   Conocimientos de herramientas JS como Grunt, Gulp, Webpack... etc.
 *   Conocimientos de gestores de paquetes como NPM, Yarn o Bower.
