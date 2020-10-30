@@ -1,6 +1,6 @@
 Estamos ayudando a nuestros amigos de [Avantio](https://www.avantio.es/) a encontrar un/a **Junior Backend Developer** que quiera seguir aprendiendo y aportando cada día más al equipo :)
 
-Si eres Front y quieres conocerlos, también te buscan [Link de la oferta de Front].
+Si eres Backend y quieres conocerlos, [también te buscan](https://github.com/getmanfred/offers/wiki/Junior-Backend-Developer-%28hasta-%E2%82%AC25K%29-para-Avantio-%F0%9F%A7%B3-%28Paterna%2C-Valencia%29/_edit).
 
 En Avantio ayudan a las empresas de alquiler vacacional a crecer y a ser más cada día más competitivas desde su sede en Valencia (y su filial en Miami) 🌴
 
