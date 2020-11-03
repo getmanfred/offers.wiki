@@ -68,8 +68,6 @@
 * [Director o Directora Comercial (hasta €100K) para Comunitelia 🚀 60% REMOTO | 40% Toledo (un par de días a la semana)](https://github.com/getmanfred/offers/wiki/Director-o-Directora-Comercial-(hasta-€100K)-para-Comunitelia-🚀-60%25-REMOTO-%7C-40%25-Toledo-(un-par-de-d%C3%ADas-a-la-semana))
 
 # C Level
-* [CTO (€90−115K) para Tangelo Games 🕹️ (Barcelona)](https://github.com/getmanfred/offers/wiki/CTO-(%E2%82%AC90%E2%88%92115K)-para-Tangelo-Games-%F0%9F%95%B9%EF%B8%8F-(Barcelona))
-
 
 # Advocate
 # Support
@@ -274,6 +272,7 @@
 * FINALIZADO [Account Executive (€35K ➕ 5K Gastos ➕ Bonus Ilimitado) para DeciData (Bilbao ➖ Madrid ➖ Barcelona)](https://github.com/getmanfred/offers/wiki/Account-Executive-(%E2%82%AC35K-%E2%9E%95-5K-Gastos-%E2%9E%95-Bonus-Ilimitado)-para-DeciData-(Bilbao-%E2%9E%96-Madrid-%E2%9E%96-Barcelona))
 
 ## C Level
+* FINALIZADO [CTO (€90−115K) para Tangelo Games 🕹️ (Barcelona)](https://github.com/getmanfred/offers/wiki/CTO-(%E2%82%AC90%E2%88%92115K)-para-Tangelo-Games-%F0%9F%95%B9%EF%B8%8F-(Barcelona))
 * FINALIZADO [CTO (60.000€ ➕ acciones) para Boatjump (Valencia)](https://github.com/getmanfred/offers/wiki/CTO-(60.000%E2%82%AC-%E2%9E%95-acciones)-para-Boatjump-(Valencia))
 * FINALIZADO [CTO (entre 40 y 60.000€) con trabajo en remoto para Palco4 (Las Rozas, Madrid)](https://github.com/getmanfred/offers/wiki/CTO-(entre-40-y-60.000%E2%82%AC)-con-trabajo-en-remoto-para-Palco4-(Las-Rozas,-Madrid))
 * FINALIZADO [COO (entre 65 y 80.000€) para Erasmusu (Murcia)](https://github.com/getmanfred/offers/wiki/COO-(entre-65-y-85.000%E2%82%AC)-para-Erasmusu-(Murcia))
