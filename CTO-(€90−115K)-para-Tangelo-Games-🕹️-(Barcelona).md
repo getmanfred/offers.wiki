@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO
+
+***
+
 ## Introducción
 
 En medio del **apocalipsis zombi** 🦠 en el que estamos, hay empresas que siguen remando en medio de la tormenta, decididos a completar su plan de dominación mundial. Os presentamos a una de esas compañías -nuestros amigos de [Tangelo Games](https://tangelogames.com/)- que están inmersos en la búsqueda de su **nuevo/a CTO**.
