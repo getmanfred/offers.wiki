@@ -89,6 +89,7 @@ Por pedir que no quede. Hemos hecho la lista de los Reyes Magos, pero ¿Cuántas
 * Experiencia con **Swift**.
 * Conocimientos sobre los principios SOLID, CLEAN y patrones de diseño.
 * Manejo de API REST.
+* Excelente capacidad comunicativa. **No tienes problemas con el inglés**. No necesitan ningún título, solamente que lo entiendas y te hagas entender :)
 
 Y para ganar por goleada...**¡¡que te apasione el deporte!!**
 
