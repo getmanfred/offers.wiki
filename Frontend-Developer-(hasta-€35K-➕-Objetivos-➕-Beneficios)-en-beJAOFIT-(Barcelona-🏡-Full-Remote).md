@@ -2,7 +2,7 @@ Estamos gestionando para nuestros amigos de [beJAOFIT](https://www.bejaofit.com/
 
 **beJAOFIT es una startup que busca mejorar los entrenamientos personalizados**, tanto desde la vista del usuario a través de una app, como del profesional que diseña los mismos, usando un CRM. Una solución que ayudará a muchos profesionales del deporte tanto en momentos del COVIDgedón como en el futuro. 
 
-Ya han publicado un MVP en iOS/Android con muy buen resultado, desarrollado en Ionic (Vue & React) y necesitan, como agua de mayo, apoyo en el frontend. Actualmente cuentan con cuatro personas en el equipo técnico y crecerán hasta los siete en cuestión de meses, para seguir evolucionando. Además dos personas más en el área de marketing y otras dos en el diseño de los entrenamientos, más Alberto, el CEO, completan a tus compañeros.
+Ya han publicado un MVP en iOS/Android con muy buen resultado, desarrollado en Ionic (Vue & React), y necesitan apoyo en el frontend como agua de mayo. Actualmente cuentan con cuatro personas en el equipo técnico y crecerán hasta los siete en cuestión de meses, para poder seguir evolucionando. Además, dos personas más en el área de marketing y otras dos en el diseño de los entrenamientos, más Alberto, el CEO, completan a tus compañeros.
 
 Tienen claro que para su cohete necesitan manos y tienen un plan para crecer de manera ordenada. 
 
@@ -10,28 +10,28 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-**Desde el primer momento bajarás a las trincheras de la programación para aportar a un producto con las bases asentadas pero que tiene todavía mucho recorrido por delante**. Muchos procesos están en proceso de estandarizarse y quieren llevar el MVP a un producto robusto haciendo código de calidad y siendo conscientes de la oportunidad de mercado que tienen entre manos. 
+**Desde el primer momento bajarás a las trincheras de la programación para aportar a un producto con las bases asentadas pero que tiene todavía mucho recorrido por delante**. Muchos procesos están en camino de estandarizarse y quieren llevar el MVP a un producto robusto haciendo código de calidad y siendo conscientes de la oportunidad de mercado que tienen entre manos. 
 
 El producto tiene dos grandes vertientes: 
 
 *   Una B2B, centrado en el motor de creación de entrenamientos personalizados y cómo servir la información a gimnasios y entrenadores. Es un producto muy dinámico, hecho en Vue, y donde el tiempo de carga de los vídeos de los ejercicios es importante.
     *   La API te sirve el entreno en la app, donde un compañero de UX está ya haciendo un gran trabajo de diseño. 
-*   Una B2C, la app propiamente dicha. Que aprovecha el mismo desarrollo que la vertiente B2B y que tiene un frontal completamente distinto. Para darte un ejemplo de lo diferente que será esta parte del producto, en este caso la estrategia de expansión y crecimiento se apoyará mucho en influencers. 
+*   Una B2C, la app propiamente dicha, que aprovecha el mismo desarrollo que la vertiente B2B y que tiene un frontal completamente distinto. Para darte un ejemplo de lo diferente que será esta parte del producto, en este caso la estrategia de expansión y crecimiento se apoyará mucho en influencers. 
 
-El equipo irá creciendo hasta dos equipos autónomos, idealmente con seis personas por equipo y vertiente divididos entre diseño, frontend y backend. Sí, en total unos 12, en el equipo técnico. 
+El equipo irá creciendo hasta dos equipos autónomos, idealmente con seis personas en cada uno, divididos entre diseño, frontend y backend. Sí, en total unos 12, en el equipo técnico. 
 
 ### En 1 mes…
 
-Les habrás ayudado a respirar mejor, estarás trabajando de manera autónoma y estarás tan implicado/a como quieras en mejorar poco a poco los procesos de todo el equipo. Todos tienen una base sólida con equipos de producto, pero hay mucho por montar. 
+Les habrás ayudado a respirar mejor, estarás trabajando de manera autónoma y estarás tan implicado/a como quieras en mejorar poco a poco los procesos de beJAOFIT. Todos tienen una base sólida con equipos de producto, pero hay mucho por montar. 
 
-Están deseando incorporar totalmente metodologías ágiles en este equipo y están abiertos a probar cosas nuevas. **No te encontrarás con reticencia por el cambio sino con un interés sincero por hacer las cosas mejor.**
+Están deseando incorporar totalmente metodologías ágiles en su funcionamiento y están abiertos a probar cosas nuevas. **No te encontrarás con reticencia por el cambio sino con un interés sincero por hacer las cosas mejor.**
 
 
 ### En 3 meses…
 
-Estarás tomando tus propias decisiones y les ayudarás, si quieres, a dimensionar el equipo según el plan que tienen. Una vez el producto esté estabilizado y creciendo, tocará pensar en los siguientes pasos de la empresa tras varios de contacto del producto con el mercado y algunos datos recogidos. 
+Estarás tomando tus propias decisiones y les ayudarás, si quieres, a dimensionar el equipo según el plan que tienen. Una vez el producto esté estabilizado y creciendo, tocará pensar en los siguientes pasos de la empresa tras este tiempo de contacto del producto con el mercado, tras el que contaréis ya con datos y métricas tangibles. 
 
-No han tenido tiempo de implementar un sistema de testing y creen firmemente en ello, en su utilidad y en su necesidad, por lo que les encantará empezar a trabajar en ello contigo.
+No han tenido tiempo de implementar un sistema de testing y es algo en lo que creen firmemente, en su utilidad y en su necesidad, por lo que les encantará empezar a trabajar en ello contigo.
 
 
 ### En 6 meses...
@@ -51,7 +51,7 @@ Con un producto que cada vez irá rodando mejor, te darán la oportunidad, si qu
 
 El equipo está formándose y a medida que crezca, cada persona nueva impactará en la cultura del mismo, por eso la cuidarán desde el primer minuto. La estructura será pequeña por definición, para dar libertad a todo el mundo, dentro de un orden. 
 
-**El remoto 100% será opcional para todo el mundo, así que harán hincapié en la comunicación y la coordinación.** Para ello, probarán distintas herramientas y métodos, siempre con la mente abierta y deseosos de escuchar tu opinión. 
+**El remoto 100% será opcional para todo el que lo quiera, así que harán hincapié en la comunicación y la coordinación.** Para ello, probarán distintas herramientas y métodos, siempre con la mente abierta y deseosos de escuchar tu opinión. 
 
 Tienen muy claro que todos los miembros de beJAOFIT deben tener presente los retos de la empresa y de cada uno de sus compañeros. Así podrán aportar de manera clave al crecimiento del proyecto y más allá de su trabajo más cercano.
 
@@ -61,31 +61,31 @@ Tienen muy claro que todos los miembros de beJAOFIT deben tener presente los ret
 Como te comentábamos, el equipo está creciendo mientras se prepara la siguiente iteración. Por ahora lo conforman en la parte técnica:
 
 *   Un CTO con +15 años de experiencia. 
-*   Un auténtico Unicornio Full-Stack con ganas de concentrarse por fin en el back
-*   Un Frontend 
-*   Un experto en UX/UI
-*   En los próximos 3 meses incorporarán otra persona en Front y otra en Back
+*   Un auténtico Unicornio Full-Stack con ganas de concentrarse por fin en el back.
+*   Un Frontend.
+*   Un experto en UX/UI.
+*   En los próximos 3 meses incorporarán otra persona en Front y otra en Back.
 
 Adicionalmente al equipo técnico trabajarás con dos personas en el área de marketing y dos licenciados en INEF que se encargan de la parte de los entrenos.
 
 Las tres personas con las que tendrás más contacto en los primeros días serán: 
 
 *   [Jordi Touza:](https://www.linkedin.com/in/jtouza/) CTO, más de 15 años de experiencia dirigiendo proyectos online. Ha trabajado en Atrápalo y los últimos ocho años mano a mano con el fundador de beJAOFIT en neventum, una plataforma líder en el sector de los eventos. Jordi es un Unicornio, un auténtico Full-Stack de los que pocos quedan.
-*   Dani: desarrollador con más de 15 años de experiencia en webs y 8 en desarrollo de apps. Dani probó suerte y lanzó su propia app hace ya cuatro años por lo que conoce de primera mano todas las dificultades con las que se encontrarán. Hace más de cinco años que el equipo trabaja con Dani así que la relación sigue consolidándose 
-*   [Alberto Sanz](https://www.linkedin.com/in/albertosanzalonso), CEO con más de 10 años en el sector online dirigiendo proyectos web. Sabe lo que es lanzar un proyecto de cero y acabar en 10 años prestando servicios en 72 países y gestionando la contratación de stands vía web con un GMV de más de 70M€ anuales. Le encanta navegar, la cocina y todo lo que sea aprender ;)
+*   Dani: desarrollador con más de 15 años de experiencia en webs y 8 en desarrollo de apps. Dani probó suerte y lanzó su propia app hace ya cuatro años por lo que conoce de primera mano todas las dificultades con las que se encontrarán. Hace más de cinco años que el equipo trabaja con Dani así que la relación sigue consolidándose.
+*   [Alberto Sanz](https://www.linkedin.com/in/albertosanzalonso), CEO con más de 10 años en el sector online dirigiendo proyectos web. Sabe lo que es lanzar un proyecto de cero y acabar en 10 años prestando servicios en 72 países y gestionando la contratación de stands vía web con un GMV de más de 70M€ anuales. Le encanta navegar, la cocina y todo lo que sea aprender ;).
 
 ## Cuándo lo harás
 
 **Como buena startup, en beJAOFIT tienen horario flexible y podrás trabajar presencialmente o en remoto, como prefieras.**
 
-Si eliges remoto, porque, por ejemplo, vives en Zamora, ¡no te librarás de una paellita cada 3 meses con el resto del equipo en Barcelona! ( si la pandemia lo permite, por supuesto ;) )
+Si eliges remoto porque, por ejemplo, vives en Zamora, ¡no te librarás de una paellita cada 3 meses con el resto del equipo en Barcelona! ( si la pandemia lo permite, por supuesto ;) )
 
 
 ## Dónde lo harás
 
 La empresa cuenta con su sede en Barcelona, en pleno barrio de Sants, concretamente en un antiguo teatro del siglo XIX de Carrer de Cros, 7. Trabajarás con el equipo de beJAOFIT junto a los empleados de la empresa matriz de neventum. 
 
-El equipo está compuesto de gente activa con un sentimiento de familia y piña que se esfuerzan por mantener. Por ello, creen que tiene sentido trabajar de manera habitual en la oficina, pero podrás tomar decisiones al respecto con libertad.
+El equipo está compuesto por gente activa con un sentimiento de familia y piña que se esfuerzan por mantener. Por ello, creen que tiene sentido trabajar de manera habitual en la oficina, pero podrás tomar decisiones al respecto con libertad.
 
 **Te dejamos un vídeo de las oficinas para que las conozcas :D**
 
@@ -96,10 +96,10 @@ El equipo está compuesto de gente activa con un sentimiento de familia y piña 
 
 Por pedir que no quede. Hemos hecho la lista de los Reyes Magos, pero ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
-*   **3 años o más de experiencia profesional con un framework moderno de JavaScript**
-    *   Especialmente Vue y React, en este orden
-*   Experiencia profesional con **maquetación** a un nivel autónomo
-*   Dominio de SASS
+*   **3 años o más de experiencia profesional con un framework moderno de JavaScript**.
+    *   Especialmente Vue y React, en este orden.
+*   Experiencia profesional con **maquetación** a un nivel autónomo.
+*   Dominio de SASS.
 
 ### Para ir por el 10 (Opcional)
 
@@ -116,10 +116,10 @@ Yago ([yago@getmanfred.com](mailto:yago@getmanfred.com)) estará encantado de ay
 
 ## Qué ofrecen
 
-* **Banda Salarial de hasta €35K fijos más un bonus por objetivos de 2K**
-*   Bolsa de formación de hasta 1000€
-*   Plan de entrenamiento personal y dietista. Ventajas de trabajar en el sector ;)
-*   Copago de iniciativas y beneficios a demanda
+* **Banda Salarial de hasta €35K fijos más un bonus por objetivos de €2K**.
+*   Bolsa de formación de hasta 1000€.
+*   Plan de entrenamiento personal y dietista. Ventajas de trabajar en el sector ;).
+*   Copago de iniciativas y beneficios a demanda.
 
 
 ## ¿Cómo aplico?
