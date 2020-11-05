@@ -26,13 +26,13 @@ Además de todo esto, también liderarás algunos desarrollos nuevos dentro de l
 
 ### En 1 mes…
 
-Realizarán un OnBoarding específico para ti. Los primeros días tendrás una inmersión con el equipo. Como creen en el “pair programming”, desde el primer día estará acompañado de un miembro del equipo de frontend.
+Realizarán un OnBoarding específico para ti. Los primeros días tendrás una inmersión con el equipo y, como creen en el “pair programming”, desde el primer día estará acompañado de un miembro del equipo de frontend.
 
 Poco a poco, irás conociendo la fórmula del Efecto Wow: lo que realmente les une, su plataforma "todo en uno", toda la versatilidad de su herramienta.
 
 También conocerás el día a día de la empresa y sus dinámicas.
 
-En el primer mes verás un poco el código y la arquitectura que tienen montada, que no es poco, e intentarás hacerte con todas las partes del proyecto, para ello siempre tendrás el apoyo de alguien del equipo ya que siempre trabajan con pair programming. La idea es que una vez veas y entiendas todas las partes del código, plantees una mejora sustancial que ya tienen en el road map y la lleves a cabo. 
+En el primer mes verás un poco el código y la arquitectura que tienen montada, que no es poco, e intentarás hacerte con todas las partes del proyecto. Para ello, siempre tendrás el apoyo de alguien del equipo, ya que siempre trabajan con pair programming. La idea es que una vez veas y entiendas todas las partes del código, plantees una mejora sustancial que ya tienen en el road map y la lleves a cabo. 
 
 
 ### En 3 meses…
@@ -44,9 +44,9 @@ Empezarás a entender un poco mejor la arquitectura y seguramente sea el momento
 
 ### En 6 meses…
 
-Ha llegado el momento de saltar de la rutina diaria, pararse un ratito y analizar cómo os sentís, qué objetivos hay por delante y cómo seguir mejorando vuestra relación, un poco de feedback para recargar las pilas.
+Habrá llegado el momento de saltarse la rutina diaria, pararse un ratito y analizar cómo os sentís, qué objetivos hay por delante y cómo seguir mejorando vuestra relación, un poco de feedback para recargar las pilas.
 
-Ya conoces bien la arquitectura, conoces el porqué de las cosas y seguramente has desarrollado tu primer gran módulo que está en producción. Ahora te toca dar un salto, y seguramente te toque coordinarte con su arquitecto de front para ver cuales son los siguientes pasos. Ya eres independiente y lideras algunos proyectos internos.    
+Ya conocerás bien la arquitectura, conocerás el porqué de las cosas y seguramente habrás desarrollado tu primer gran módulo, que estará en producción. Ahora te tocará dar un salto, y seguramente te toque coordinarte con su arquitecto de front para ver cuáles serán los siguientes pasos. Ya serás independiente y liderarás algunos proyectos internos.    
 
 
 ## Cómo lo harás
@@ -87,15 +87,15 @@ Si quieres tener cerca a algún compañero al que incordiar cuando tu concentrac
 
 ## Qué piden
 
-Hemos repasado lo que buscan en el candidato ideal y no nos parece nada muy loco. De cualquier forma, si crees que puedes aportar mucho al equipo, estamos seguros de que querrán conocerte.
+Hemos repasado lo que buscan en el/la candidato/a ideal y no nos parece nada muy loco. De cualquier forma, si crees que puedes aportar mucho al equipo, estamos seguros de que querrán conocerte.
 
 *   **Javascript** no tiene secretos para ti, llevas al menos **4 años trabajando en el front** y, por lo menos, 2 de ellos poniendo en producción aplicaciones que has montado con **React**.
-*   Estás más que acostumbrado a trabajar con **buenas prácticas** en general y con **CI/CD** en particular. 
+*   Estás más que acostumbrado/a a trabajar con **buenas prácticas** en general y con **CI/CD** en particular. 
 *   Has trabajado con Testing unitario, end-to-end testing, integration testing.
 
 Su stack se basa en React y Mobx State Tree en la parte del front, con Sass y Styled-Components
 
-**<span style="text-decoration:underline;">A nivel personal </span>** buscan a alguien a quien le apasione su trabajo. Obviamente hay que distinguir entre trabajo y ocio pero esperan que te lo pases como un enano currando.
+**<span style="text-decoration:underline;">A nivel personal </span>** buscan a alguien a quien le apasione su trabajo. Obviamente hay que distinguir entre trabajo y ocio, pero esperan que te lo pases como un enano currando.
 
 
 ## Qué ofrecen:
@@ -103,14 +103,14 @@ Su stack se basa en React y Mobx State Tree en la parte del front, con Sass y St
 También creemos que las condiciones que ofrecen no están naaaada mal 🥇  
 
 *   Salario bruto entre **€45 y 55K** según experiencia.
-*   Apuestan por el talento y las personas que quieran desarrollar su **carrera profesional** dentro de Genially y crecer junto a ellos
-*   Disponibilidad de **trabajo remoto 100%** y **flexibilidad horaria**, si quieres pasarte por alguna de las oficinas, encontrarás café y fruta a tu disposición. 
+*   Apuestan por el talento y las personas que quieran desarrollar su **carrera profesional** dentro de Genially y crecer junto a ellos.
+*   Disponibilidad de **trabajo remoto 100%** y **flexibilidad horaria**. Si quieres pasarte por alguna de las oficinas, encontrarás café y fruta a tu disposición. 
 *   **Equipo internacional y multicultural** 🌍
-*   23 + 3 días festivos de vacaciones, cada uno decide su descanso, el día de tu cumpleaños, quieren que lo celebres por todo lo alto, sumando un día más de vacaciones. 
+*   23 + 3 días festivos de vacaciones, cada uno decide su descanso. El día de tu cumpleaños quieren que lo celebres por todo lo alto, sumando un día más de vacaciones. 
 *   **Jornada intensiva** TODOS LOS JUEVES Y VIERNES DEL AÑO, además de en  verano y Navidad.
 *   Sistema de **desarrollo profesional** diseñado para tu perfil, acceso a formación.
 *   **El mejor hardware** para llevar a cabo tu trabajo (pide lo que necesites)
-*   No estás solo, durante toda tu carrera en Genially, tendrás compañer@s de viaje que te guiarán y ayudarán en tu trayectoria profesional.
+*   No estás solo/a, durante toda tu carrera en Genially, tendrás compañer@s de viaje que te guiarán y ayudarán en tu trayectoria profesional.
 *   Todo el equipo de Genially apuesta por valores como la libertad responsable bajo el compromiso consciente de cada compañero, talento y vocación, en un ambiente de trabajo sano donde la diversión está dentro de los valores corporativos. Porque ¿por qué no trabajar en el mejor entorno posible? 💪 Las personas son lo que realmente importa.
 
 ## ¿Cómo aplico?
