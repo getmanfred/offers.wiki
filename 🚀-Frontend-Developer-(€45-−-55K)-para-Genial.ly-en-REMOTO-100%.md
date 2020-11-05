@@ -3,7 +3,7 @@
 
 Estamos gestionando en exclusiva para nuestros amigos de [Genially](https://www.genial.ly/es) un proceso de selección para encontrar la pieza que les falta, alguien que lleve su parte front al siguiente nivel. 
 
-Por cierto, también buscan a alguien de backend.
+Por cierto, también buscan [a alguien de backend](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC51-%E2%88%92--60k)-para-Genially-(--%F0%9F%8F%A1-FULL-REMOTE)).
 
 Genially es una plataforma que permite crear contenidos digitales y experiencias comunicativas de forma rápida y sencilla. Su objetivo principal es ayudar a mejorar la manera de comunicar, presentar, difundir y enseñar. Parece que lo están consiguiendo porque ya han ayudado a **MÁS DE 7 MILLONES DE USUARIOS** repartidos entre 190 PAÍSES. GUAU. 
 
