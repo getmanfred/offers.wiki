@@ -1,4 +1,4 @@
->> CANDIDATURAS COMPLETAS
+> CANDIDATURAS COMPLETAS
 ***
 
 Estamos gestionando una vacante para buscar un/a desarrollador/a **amante de JavaScript** para [Payvision](https://www.payvision.com/). No tenemos exclusividad así que, si así lo preferís, podéis puentearnos y aplicar directamente en su página web, pero si nos permitís acompañaros durante todo el proceso de selección intentaremos que todo sea más cómodo y sencillo, sin que eso suponga ningún coste para vosotros, por supuesto. Nuestros servicios los paga Payvision.
