@@ -8,7 +8,7 @@ Tinybird ha creado **un SaaS que permite trabajar con datos -MUCHOS datos- en ti
 
 Con su producto, los **clientes pueden crear APIs de análisis sobre grandes cantidades de información sin que la dificultad de gestión crezca a la misma velocidad que el volumen de datos**. Algo tan sencillo como eso y, a la vez, tan complicado.
 
-Si os interesa el puesto, os acompañaremos durante todo el proceso. Os mantendremos informados de todos los pasos a dar -las diferentes entrevistas y pruebas técnicas- y os ayudaremos a afrontarlas con todas las mayores garantías de éxito posibles.
+Si os interesa el puesto, os acompañaremos durante todo el proceso. Os mantendremos informados de todos los pasos a dar y os ayudaremos a afrontarla con todas las mayores garantías de éxito posibles.
 
 ## Qué harás
 
@@ -44,12 +44,12 @@ Conocerás a todo el mundo, compañeros y clientes, y te habrás empapado de los
 
 ### En 3 meses...
 
-Habrás terminado todo el proceso de _onboarding_ (de 60 pasos) en la que hablarás con todo el equipo, seguramente hayas hecho ya unos decenas de subidas a producción y estarás ya viendo por donde optimizar ciertas cosas
+Habrás terminado todo el proceso de _onboarding_ (de 60 pasos) en la que hablarás con todo el equipo, seguramente hayas hecho ya unas decenas de subidas a producción y estarás ya viendo por dónde optimizar ciertas cosas
 
 
 ### En 6 meses...
 
-Seguramente hayas podido incluir algo en el producto que te haya quitado un dolor tremendo, entenderás perfectamente el porque la analítica en tiempo real es tan adictiva y no tendrás problema para discutir objetivos a medio plazo.
+Seguramente hayas podido incluir algo en el producto que te haya quitado un dolor tremendo, entenderás perfectamente el por qué la analítica en tiempo real es tan adictiva y no tendrás problema para discutir objetivos a medio plazo.
 
 
 
@@ -78,12 +78,12 @@ El equipo seguirá creciendo e integrando personas de diferentes nacionalidades 
 ## Cuándo lo harás
 
 
-Tinybird es una startup de de verdad: **remota, flexibles, asíncrona y con el foco puesto en la entrega**, no en el horario.
+Tinybird es una startup de verdad: **remota, flexibles, asíncrona y con el foco puesto en la entrega**, no en el horario.
 
 
 ## Dónde lo harás
 
-La respuesta es sencilla.. ¡Donde quieras estar! Si tienes una buena conexión, podrás estar en el Sáhara 🏜️ o en los Fiordos 🏞️.
+La respuesta es sencilla... ¡Donde quieras estar! Si tienes una buena conexión, podrás estar en el Sáhara 🏜️ o en los Fiordos 🏞️.
 
 
 
@@ -97,7 +97,7 @@ En Tiny buscan personas que resuelvan problemas en vez de crearlos, no mucho má
 *   **Experiencia en desarrollo backend**. Si es con Python o C++, mejor que mejor -tendrás parte del camino hecho- pero no te descartarán si programas en otros lenguajes con tal que lo hagas bien, da igual que uses COBOL o Rust.
 *   Interés por **compartir conocimiento** a través de blogs o escribir guías técnicas.
 *   Proactividad para resolver consultas de los clientes.
-*   **Buena comunicación en inglés**. No hace falta que seas capaz de entender Juego de Tronos sin subtítulos, pero si que puedas hacerte entender en una conversación.
+*   **Buena comunicación en inglés**. No hace falta que seas capaz de entender Juego de Tronos sin subtítulos, pero sí que puedas hacerte entender en una conversación.
 
 ## Qué ofrecen
 
