@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. 
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [ei](https://www.eienergia.com/es/) un proceso de selección para encontrar un/a Mid Software Architect que les ayude a construir un proyecto que pretende **revolucionar la forma en que consumimos energía**.
 
 Ei (Energía Independiente) es **un _spin-off_ de Galp** -la gran petrolera portuguesa- de la que surge como una **startup independiente** pero con el músculo de una gran empresa detrás con la misión de utilizar la tecnología y la digitalización para impulsar el autoconsumo energético, pero con el músculo de una gran empresa detrás. En una primera fase, acometerán un proyecto de autoconsumo mediante paneles solares donde el software será una pieza clave, pero este es sólo un primer paso.
