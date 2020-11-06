@@ -22,18 +22,19 @@ Ellos mismos **han compartido con nosotros un día cualquiera**. En inglés, com
 
 > _These days are a little bit different because of the COVID situation but you can get an idea of what's the typical day at Tinybird. I wake up early to read email and catch up with all the basecamp notifications, tickets and so on (other times I go for a run). After that I take care of my daughter during the mornings and after that I spend the afternoon doing all the work that requires focus. If you are in a similar situation, don't worry, we totally understand that.<br>_
 
-_We use Basecamp for daily coordination and planning, GitLab for issue tracking and milestones and Google Docs to discuss things like product decisions. There is always something to read and discuss.<br>_
+> _We use Basecamp for daily coordination and planning, GitLab for issue tracking and milestones and Google Docs to discuss things like product decisions. There is always something to read and discuss.<br>_
 
-_At this stage, what I like the most is to read emails from users who find problems using the platform. Yes, it sounds weird, but you only find real problems when you actually use the product. In general most of those emails are problems that can be solved with an option or a different way to do the same (but updating our docs to avoid other users hitting the same problem, of course), sometimes it needs a bug fix or add a small feature and others just write a guide. <br>_
+> _At this stage, what I like the most is to read emails from users who find problems using the platform. Yes, it sounds weird, but you only find real problems when you actually use the product. In general most of those emails are problems that can be solved with an option or a different way to do the same (but updating our docs to avoid other users hitting the same problem, of course), sometimes it needs a bug fix or add a small feature and others just write a guide. <br>_
 
-_I usually attend client meetings with Sancha. Before the technical meeting, Jorge has already introduced the product to them, so we just go to the point. We propose a technical solution (and yes, that'd be part of your job too) and send them a proposal.<br>_
-_We discuss the product every day. It needs to be a balance between today and tomorrow's problems so the vision of someone that is working with the product to fix real problems is crucial (that'd be you as well).<br>_
+> _I usually attend client meetings with Sancha. Before the technical meeting, Jorge has already introduced the product to them, so we just go to the point. We propose a technical solution (and yes, that'd be part of your job too) and send them a proposal.<br>_
 
-_Our product design approach is: someone proposes a solution to a problem, explains why it's important and describes how it would work. Then, everyone else asks questions and we decide if that makes sense or not. <br>_
+> _We discuss the product every day. It needs to be a balance between today and tomorrow's problems so the vision of someone that is working with the product to fix real problems is crucial (that'd be you as well).<br>_
 
-_I also write code, do some pull requests, my peers review them and when I merge it, the code goes to production. After a release, we publish a blog post and go and tell our users about what we’ve recently launched to gather feedback.<br>_
+> _Our product design approach is: someone proposes a solution to a problem, explains why it's important and describes how it would work. Then, everyone else asks questions and we decide if that makes sense or not. <br>_
 
-_We also take time to write blog posts about how to do things with our product. It's hard to keep up with the pace, especially if we have a problem or an unexpected client request, but writing those helps us a lot. <br>_
+> _I also write code, do some pull requests, my peers review them and when I merge it, the code goes to production. After a release, we publish a blog post and go and tell our users about what we’ve recently launched to gather feedback.<br>_
+
+> _We also take time to write blog posts about how to do things with our product. It's hard to keep up with the pace, especially if we have a problem or an unexpected client request, but writing those helps us a lot. <br>_
 
 
 
