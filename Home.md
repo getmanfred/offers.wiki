@@ -7,6 +7,7 @@
 
 # Backend
 
+* [Backend developer (hasta 51K) para Tinybird 🐦 (Full Remote)](https://github.com/getmanfred/offers/wiki/Backend-developer-(hasta-51K)-para-Tinybird-%F0%9F%90%A6-(Full-Remote))
 * [Junior Backend Developer (hasta €25K) para Avantio 🧳 (Paterna, Valencia)](https://github.com/getmanfred/offers/wiki/Junior-Backend-Developer-(hasta-%E2%82%AC25K)-para-Avantio-%F0%9F%A7%B3-(Paterna,-Valencia))
 * [Senior Backend Developer (€51 − 60k) para Genially (🏡 FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC51-%E2%88%92--60k)-para-Genially-(--%F0%9F%8F%A1-FULL-REMOTE))
 * [PHP Developer (hasta €35k) para Kronte 🎮 (Málaga ☀️ o Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-%E2%82%AC35k)-para-Kronte-%F0%9F%8E%AE--(M%C3%A1laga-%E2%98%80%EF%B8%8F-o-Full-Remote))
