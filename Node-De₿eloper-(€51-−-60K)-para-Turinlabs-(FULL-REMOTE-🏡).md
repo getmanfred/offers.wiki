@@ -89,7 +89,7 @@ Tienen oficina en [Cryptoplaza](http://cryptoplaza.es) por si te apetece trabaja
 
 ## Qué piden
 
-Ordenado de mayor a menor importancia, este es el stack que manejan. Será imprescindible que hayas machacado las primeras, otras siempre están en la base y las que tengas más oxidadas, ¡podrás ponerte al día en menos que canta un gallo! 
+Ordenado de mayor a menor importancia, este es el stack que manejan. Será imprescindible que tengas experiencia con las primeras, conozcas las siguientes y te puedas/quieras poner al día con las últimas.
 
 - Node.js 
 
@@ -117,13 +117,12 @@ Ordenado de mayor a menor importancia, este es el stack que manejan. Será impre
 
 - Docker / K8s
 
-**No tienes problemas a la hora de comunicarte en inglés**. No necesitan un título ni nada parecido, lo entiendes y te haces entender :D
+Por último, **esperan que no tengas problemas a la hora de comunicarte en inglés**. No necesitan un título ni nada parecido, simplemente que lo entiendas y te hagas entender (aunque sea moviendo, mucho las manos :P)
 
 
 ## Qué ofrecen
 
 Aparte de trabajar con el equipo fundador de Tutellus y de Shatoshis.games, el resto de condiciones tampoco están nada mal:
-
 
 *   Salario bruto anual entre **€51 - 60K** con un paquete accionarial más que interesante teniendo en cuenta la acogida que están teniendo (hasta 0.5%).
 *   **Tú opinión cuenta**. Parece una chorrada pero en Manfred creemos que tener voz y voto en un proyecto de nueva creación y de esta envergadura no solo hará tus días mucho más emocionantes, sino que te hará crecer profesionalmente más que un geranio en verano.
@@ -132,6 +131,5 @@ Aparte de trabajar con el equipo fundador de Tutellus y de Shatoshis.games, el r
 *   Podrás trabajar **desde donde te apetezca.**
 
 ## ¿Cómo aplico?
-
 
 Si ya eres manfredita, simplemente escribe a jose@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Turinlabs ¡Graciñas!
