@@ -26,6 +26,7 @@
 * [Mid .Net Developer (€20−30K) Para Aracnosoft en Coruña con Remoto 🌊](https://github.com/getmanfred/offers/wiki/Mid-.Net-Developer-(€20%E2%88%9230K)-Para-Aracnosoft-en-Coruña-con-Remoto-🌊)
 * [Mid Backend Developer (€43 − 46K) para 🎾 Playtomic 🏀 en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-(€43-%E2%88%92-46K)-para-🎾-Playtomic-🏀-en-REMOTO-100%25)
 * [Backend Developer (hasta €35K) para Mobivery 📳 (Sevilla o 🏠 Full Remote)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-%E2%82%AC35K)-para-Mobivery-%F0%9F%93%B3-(Sevilla-o-%F0%9F%8F%A0-Full-Remote))
+* [Node De₿eloper (€51 − 60K) para Turinlabs (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Node-De₿eloper-(€51-%E2%88%92-60K)-para-Turinlabs-(FULL-REMOTE-🏡))
 
 # Frontend
 
