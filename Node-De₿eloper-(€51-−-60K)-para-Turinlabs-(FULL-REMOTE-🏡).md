@@ -1,5 +1,5 @@
 
-Nuestros amigos de [Turinlabs](https://turinlabs.com) nos han pedido que les echemos un cable para encontrar la pieza que les falta en el equipazo de producto que están montando: Un o una MASTERCHEF capaz de trabajar con **Node en el back y React en el front.**
+Nuestros amigos de [Turinlabs](https://turinlabs.com) nos han pedido ayuda para encontrar la pieza que les falta para completar el equipazo de producto que están montando: **Un o una developer que borde Node en el back y sea capaz de con lidiar con React en el front**. Lo ideal es que fuera un/a full-stack que dominara React de cabo a rabo, pero somos de los que piensan que un full-stack _de verdad_ es -practicamente- un unicornio 🦄, así que, si al menos eres capaz de trabajar con React SIN ROMPER NADA, sigue leyendo 👍
 
 TurinLabs es una empresa que crea productos crypto centrados en Bitcoin. Dicho así parece sencillo ¿no?.
 
