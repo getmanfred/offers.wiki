@@ -1,5 +1,5 @@
 
-Nuestros amigos de [Turinlabs](https://turinlabs.com) nos han pedido que les echemos un cable para encontrar la pieza que les falta en el equipazo de producto que están montando: Un MASTERCHEF capaz de trabajar con **Node en el back y React en el front.**
+Nuestros amigos de [Turinlabs](https://turinlabs.com) nos han pedido que les echemos un cable para encontrar la pieza que les falta en el equipazo de producto que están montando: Un o una MASTERCHEF capaz de trabajar con **Node en el back y React en el front.**
 
 TurinLabs es una empresa que crea productos crypto centrados en Bitcoin. Dicho así parece sencillo ¿no?.
 
@@ -31,14 +31,14 @@ Entenderás la relación de servicios web con la infraestructura crypto que desp
 
 Verás cómo se crean los productos crypto y con qué tipo de empresas interactuan a través del COO (Carlos Borlado), quien se encarga de las operaciones necesarias para construir los productos.
 
-Te congratularás cuando veas los productos en los que has contribuido funcionar en distintos tipos de clientes, trabajando junto al CEO Miguel Caballero ([@mcaballero](https://twitter.com/mcaballero)), quien se encarga de la parte de ventas y desarrollo de negocio.
+Te congratularás cuando veas los productos en los que has contribuido, funcionar en distintos tipos de clientes, trabajando junto al CEO Miguel Caballero ([@mcaballero](https://twitter.com/mcaballero)), quien se encarga de la parte de ventas y desarrollo de negocio.
 
 No solo te abrirán la plataforma Tutellus para que aprendas lo que quieras (+180.000 videocursos), sino que participarás en los [Bootcamps Cripto](http://tokenizacion.tutellus.com/) que hacen desde Tutellus, formándote en la materia junto a gente de fuera: 140h, 4h por semana, 100% remotos y un coste teórico de 3.900€.
 
 
 ### En 1 mes...
 
-Te han recibido con los brazos abiertos y has hecho el proceso de onboarding.
+Te han recibido con los brazos abiertos y has hecho el proceso de onboarding. Estás plenamente integrado/a en el equipo 🥳
 El mundo blockchain y Crypto no te sonaban a chino al entrar así que ya tienes todo el contexto necesario y conoces al equipo y los flujos de trabajo.
 
 
@@ -58,7 +58,7 @@ Es momento de echar una mirada atrás, ver lo que habéis conseguido juntos, ext
 
 ## Cómo lo harás
 
-Están buscando un **perfil senior**, entendiendo por senior lo mismo que entendemos nosotros en Manfred. Eres alguien con tiros pegados en las tecnologías que utilizan, pero sobre todo eres alguien capaz de resolver desde el minuto 1. Esto no significa que no vayas a tener un onboarding y un periodo de adaptación, significa que vienes de casa siendo un cohete y ese onboarding es solo la gasolina que hace falta para mandarte a la luna.
+Están buscando un **perfil senior**, entendiendo por senior lo mismo que entendemos nosotros en Manfred. Eres alguien con tiros pegados en las tecnologías que utilizan en web, pero sobre todo eres alguien capaz de resolver desde el minuto 1. Esto no significa que no vayas a tener un onboarding y un periodo de adaptación, significa que vienes de casa siendo un cohete y ese onboarding es solo la gasolina que hace falta para mandarte a la luna.
 
 
 ## Con quién lo harás
@@ -67,9 +67,9 @@ Son un equipo muy peculiar, y tendrás la oportunidad de conocer desde dentro c�
 
 
 *   [Miguel Caballero](https://miguelcaballero.eu), CEO. 20 años montando empresas. CEO Tutellus. Escritor, conferenciante y advisor en muchas startups. Ingeniero y MBA.
-*   [Javi Ortiz](https://www.linkedin.com/in/sokardys/), CTO. Otros 20 años haciendo lo mismo. CTO Tutellus. Ha pasado los últimos 25 años programando con todo tipo de lenguajes y frameworks. Ingeniero informático.
-*   [Carlos Roldán](https://www.linkedin.com/in/whiteyhat/), CSO. 6 años en la industria crypo, evangelizador de Lightning Network y CEO Satoshis.games. Ingeniero informático + IA.
-*   [Carlos Borlado](https://www.linkedin.com/in/carlos-borlado-5b833011/), COO. 20 años combinando emprendimientos + trabajo en áreas I+D e Innovación. COO Satoshis.games. Físico.
+*   [Javi Ortiz](https://www.linkedin.com/in/sokardys/), CTO. Ingeniero informático, otros 20 años haciendo lo mismo. CTO Tutellus. Ha pasado los últimos 25 años programando con todo tipo de lenguajes y frameworks. 
+*   [Carlos Roldán](https://www.linkedin.com/in/whiteyhat/), CSO. Ingeniero informático + IA. 6 años en la industria crypo, evangelizador de Lightning Network y CEO Satoshis.games. 
+*   [Carlos Borlado](https://www.linkedin.com/in/carlos-borlado-5b833011/), COO. Físico. 20 años combinando emprendimientos + trabajo en áreas I+D e Innovación. COO Satoshis.games. 
 *   Rodri Martínez. Junior frontend developer. 1 año programando, perfil interesante e híbrido creativo-teki.
 
 ## Cuándo lo harás
@@ -77,7 +77,7 @@ Son un equipo muy peculiar, y tendrás la oportunidad de conocer desde dentro c�
 
 “¿Horario?”
 
-Eso es lo que  nos respondieron. Quieren que seas completamente autónomo en la gestión de tu trabajo y, sobre todo, de tu tiempo. 
+Eso es lo que  nos respondieron. Quieren que seas completamente autónomo o autónoma en la gestión de tu trabajo y, sobre todo, de tu tiempo. 
 Se trata de una posición orientada 100% a objetivos, por lo que los horarios serás tú quien los marque.
 
 
@@ -85,7 +85,7 @@ Se trata de una posición orientada 100% a objetivos, por lo que los horarios se
 
 **Wherever you want.**
 
-Los chicos de Turinlabs trabajan _Full Remote _y creen en esta opción como la mejor a la hora de conciliar y ser productivo, por lo que al igual que en el apartado anterior serás tú quien decida si trabajas mejor en un _coworking_, en tu casa del pueblo o en una playa del Caribe.
+Los chicos de Turinlabs trabajan _Full Remote_ y creen en esta opción como la mejor a la hora de conciliar y ser productivo, por lo que al igual que en el apartado anterior, serás tú quien decida si trabajas mejor en un _coworking_, en tu casa del pueblo o en una playa del Caribe.
 
 Tienen oficina en [Cryptoplaza](http://cryptoplaza.es) por si te apetece trabajar desde allí y para, cuando todo vuelva a su cauce, juntarte con el equipo de vez en cuando a compartir algún que otro ratito.
 
@@ -120,7 +120,7 @@ Ordenado de mayor a menor importancia, este es el stack que manejan. Será impre
 
 - Docker / K8s
 
-No tienes problemas a la hora de comunicarte en inglés. No necesitan un título ni nada parecido, lo entiendes y te haces entender :D
+**No tienes problemas a la hora de comunicarte en inglés**. No necesitan un título ni nada parecido, lo entiendes y te haces entender :D
 
 
 ## Qué ofrecen
@@ -129,12 +129,12 @@ Aparte de trabajar con el equipo fundador de Tutellus y de Shatoshis.games, el r
 
 
 *   Salario bruto anual entre **€51 - 60K** con un paquete accionarial más que interesante teniendo en cuenta la acogida que están teniendo (hasta 0.5%).
-*   Tú opinión cuenta. Parece una chorrada pero en Manfred creemos que tener voz y voto en un proyecto de nueva creación y de esta envergadura no solo hará tus días mucho más emocionantes, sino que te hará crecer profesionalmente más que un geranio en verano.
+*   **Tú opinión cuenta**. Parece una chorrada pero en Manfred creemos que tener voz y voto en un proyecto de nueva creación y de esta envergadura no solo hará tus días mucho más emocionantes, sino que te hará crecer profesionalmente más que un geranio en verano.
 *   **Formación a saco** (Tutellus, Bootcamps)
-*   Serás dueño de tu tiempo.
-*   Podrás trabajar desde donde te apetezca.
+*   Serás dueño de **tu tiempo**.
+*   Podrás trabajar **desde donde te apetezca.**
 
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente escribe a jose@getmanfred. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Turinlabs ¡Graciñas!
+Si ya eres manfredita, simplemente escribe a jose@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Turinlabs ¡Graciñas!
