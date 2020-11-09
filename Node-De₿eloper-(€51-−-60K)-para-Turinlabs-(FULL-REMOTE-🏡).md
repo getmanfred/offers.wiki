@@ -15,7 +15,7 @@ Importante2: seguramente no les hayas visto activos en RRSS. Están trabajando e
 
 Importante3: la plataforma Tutellus estará totalmente abierta para ti. Para que sigas formándote, decidiendo en qué áreas quieres enfocarte y seguir aprendiendo.
 
-Como siempre, desde Manfred te acompañaremos y haremos todo lo posible para que tu candidatura vaya ¡como un cohete!
+Como siempre, desde Manfred te acompañaremos y haremos todo lo posible para que tu candidatura vaya ¡como un cohete de Albacete!
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Turinlabs%20Bitcoin%202.gif)
 
