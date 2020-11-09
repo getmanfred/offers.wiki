@@ -25,11 +25,11 @@ Reportarás al CTO (Javi Ortiz, [@sokardys](https://twitter.com/sokardys)) en un
 
 Trabajarás con un stack MERN (Mongo, Express, React y NodeJS). Les gustan los microservicios y componentizar al máximo para reutilizar código y servicios en distintos proyectos.
 
-Entenderás la relación de servicios web con la infraestructura crypto que despliegan, donde el CSO (Carlos Roldán, [@carlosroldanx](https://twitter.com/carlosroldanx)) **es una de las personas más reconocidas a nivel mundial en Lightning Network y Bitcoin**. También aprenderás mucho de él.
+Entenderás la relación de servicios web con la infraestructura crypto que despliegan, trabajando mano a mano con el CSO (Carlos Roldán, [@carlosroldanx](https://twitter.com/carlosroldanx)), **una de las personas más reconocidas a nivel mundial en Lightning Network y Bitcoin**.
 
 Verás cómo se crean los productos crypto y con qué tipo de empresas interactuan a través del COO (Carlos Borlado), quien se encarga de las operaciones necesarias para construir los productos.
 
-Te congratularás cuando veas los productos en los que has contribuido, funcionar en distintos tipos de clientes, trabajando junto al CEO Miguel Caballero ([@mcaballero](https://twitter.com/mcaballero)), quien se encarga de la parte de ventas y desarrollo de negocio.
+Yodo tendrá sentido cuando veas los productos en los que has contribuido funcionar en distintos tipos de clientes, en contacto directo con el CEO Miguel Caballero ([@mcaballero](https://twitter.com/mcaballero)), quien se encarga de la parte de ventas y desarrollo de negocio.
 
 No solo te abrirán la plataforma Tutellus para que aprendas lo que quieras (+180.000 videocursos), sino que participarás en los [Bootcamps Cripto](http://tokenizacion.tutellus.com/) que hacen desde Tutellus, formándote en la materia junto a gente de fuera: 140h, 4h por semana, 100% remotos y un coste teórico de 3.900€.
 
@@ -56,15 +56,14 @@ Es momento de echar una mirada atrás, ver lo que habéis conseguido juntos, ext
 
 ## Cómo lo harás
 
-Están buscando un **perfil senior**, entendiendo por senior lo mismo que entendemos nosotros en Manfred. Eres alguien con tiros pegados en las tecnologías que utilizan en web, pero sobre todo eres alguien capaz de resolver desde el minuto 1. Esto no significa que no vayas a tener un onboarding y un periodo de adaptación, significa que vienes de casa siendo un cohete y ese onboarding es solo la gasolina que hace falta para mandarte a la luna.
+Están buscando un **perfil senior**, entendiendo por "senior" lo mismo que entendemos nosotros en Manfred: alguien con tiros pegaos en las tecnologías que utilizan en web, pero sobre todo capaz de resolver desde el minuto 1. Esto no significa que no vayas a tener un onboarding y un periodo de adaptación, significa que vienes de casa con autonomía y proactividad; y ese onboarding es solo la gasolina que hace falta para mandarte a la luna.
 
 
 ## Con quién lo harás
 
 Son un equipo muy peculiar, y tendrás la oportunidad de conocer desde dentro cómo funciona la industria crypto y de Bitcoin, creando productos únicos.
 
-
-*   [Miguel Caballero](https://miguelcaballero.eu), CEO. 20 años montando empresas. CEO Tutellus. Escritor, conferenciante y advisor en muchas startups. Ingeniero y MBA.
+*   [Miguel Caballero](https://miguelcaballero.eu), CEO. 20 años montando empresas. CEO Tutellus. Escritor, conferenciante y advisor en muchas startups. Ingeniero y MBA. Miembro fundador del Turing Athletic Club.
 *   [Javi Ortiz](https://www.linkedin.com/in/sokardys/), CTO. Ingeniero informático, otros 20 años haciendo lo mismo. CTO Tutellus. Ha pasado los últimos 25 años programando con todo tipo de lenguajes y frameworks. 
 *   [Carlos Roldán](https://www.linkedin.com/in/whiteyhat/), CSO. Ingeniero informático + IA. 6 años en la industria crypo, evangelizador de Lightning Network y CEO Satoshis.games. 
 *   [Carlos Borlado](https://www.linkedin.com/in/carlos-borlado-5b833011/), COO. Físico. 20 años combinando emprendimientos + trabajo en áreas I+D e Innovación. COO Satoshis.games. 
