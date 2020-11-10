@@ -16,7 +16,7 @@ Serás el **máximo responsable técnico del área de Producto**, concretamente 
 
 **Es un puesto estratégico y de gestión**, por lo que no será necesario que programes de manera habitual, de hecho, tu misión será velar porque la calidad (a nivel de codificación) sea la que se espera. Tú bagaje técnico será un plus para conseguir que los productos desarrollados tengan el nivel de calidad que esperan sus clientes.
 
-Tendrás un presupuesto amplio para contratar talento y externalizar aquellos servicios que se decidan no abordar internamente. Igualmente dispondrás de la capacidad para diseñar la estructura departamental. En el corto plazo, se espera que la plantilla de personal de It se incremente a 60 empleados en 2020 y a 120 en 2021, duplicando prácticamente el número de integrantes de la tribu de producto.  
+Tendrás un presupuesto amplio para contratar talento y externalizar aquellos servicios que se decidan no abordar internamente. Igualmente dispondrás de la capacidad para diseñar la estructura departamental. En el corto plazo, se espera que la plantilla de personal de It se incremente a 60 empleados en 2020 y a 120 en 2021, **duplicando prácticamente el número de integrantes de la tribu de producto**.  
 
 Resumiendo, es un puesto que **conjuga técnica, estrategia y gestión**. Quieren incorporar una persona que comparta su visión y les ayude a hacer realidad su plan de crecimiento liderando la tribu de producto. 
 
@@ -32,38 +32,38 @@ Tu antecesor en el puesto ([Rafa Bernal](https://www.linkedin.com/in/rafabernals
 
 ### En 1 mes…
 
-Será un mes de onboarding en toda regla. Te enseñarán cómo funcionan y qué hace cada departamento. Conocerás los retos tecnológicos a los que se enfrenta la empresa y pondrás cara tanto con los responsables de cada una de las tribus como a los integrantes de tu equipo. 
+**Será un mes de onboarding en toda regla**. Te enseñarán cómo funcionan y qué hace cada departamento. Conocerás los retos tecnológicos a los que se enfrenta la empresa y pondrás cara, tanto con los responsables de cada una de las tribus como a los integrantes de tu equipo. 
 
-También te habrá dado tiempo de conocer el estado en el que se encuentra cada proyecto del área de producto y el roadmap esperado. Esto te servirá para definir cómo quieres atacar la estructura de este área y poder hacer una planificación a corto, medio y largo plazo.
+También te habrá dado tiempo de conocer el **estado en el que se encuentra cada proyecto del área de producto y el roadmap esperado**. Esto te servirá para definir cómo quieres atacar la estructura de este área y poder hacer una planificación a corto, medio y largo plazo.
 
 ### En 3 meses...
 
-Ya serás un cecotero más!!  Habrás montado tus primeros equipos de trabajo, definido metodologías y estarán empezando a rodar. Conocerás el día a día de los proyectos, de la empresa, sus dinámicas y te habrás enganchado al proyecto. Seguro que te invade una gran motivación y te sientes con una energía enorme, que se traduce en muchas ideas y ganas de hacer muchas cosas.
+**Ya serás un cecotero más!! Habrás montado tus primeros equipos de trabajo, definido metodologías y estarán empezando a rodar**. Conocerás el día a día de los proyectos, de la empresa, sus dinámicas y te habrás enganchado al proyecto. Seguro que te invade una gran motivación y te sientes con una energía enorme, que se traduce en muchas ideas y ganas de hacer muchas cosas.
 
 
 ### En 6 meses...
 
-Te sentirás como una verdadera conga, conocerás cada uno de los recovecos de CECOTEC, los puntos fuertes y las áreas de mejora. 
+Te sentirás como una verdadera [Conga](https://www.storececotec.com/es/29-robots-aspiradores?gclid=CjwKCAiAkan9BRAqEiwAP9X6UZHV7_8F-bW-jdYKYNipxJRamAXabx7IX18HNFobRI-JFK0hAPBoUxoCMNEQAvD_BwE), conocerás cada uno de los recovecos de CECOTEC, los puntos fuertes y las áreas de mejora. 
 
-El equipo técnico estará ya conformado y funcionando. Como capitán Cecotero estarás inmerso en la estrategia de tu tribu, analizando necesidades futuras, co-definiendo presupuestos y planificando para llevarlo todo a cabo. Lo mejor de todo es que empezarás a recoger los frutos de lo sembrado y empezarás a ver los primeros resultados de tu trabajo, esfuerzo y decisiones tomadas.
+El equipo técnico estará ya conformado y funcionando. **Como capitán Cecotero estarás inmerso en la estrategia de tu tribu, analizando necesidades futuras, co-definiendo presupuestos y planificando para llevarlo todo a cabo**. Lo mejor de todo es que empezarás a recoger los frutos de lo sembrado y empezarás a ver los primeros resultados de tu trabajo, esfuerzo y decisiones tomadas.
 
 ![Vacuum cleaner CECOTEC](https://github.com/getmanfred/offers/blob/master/images/Vaccum%20CECOTEC.gif)
 
 ## Cómo lo harás
 
-Trabajarás mano a mano con los el resto de CTOs del Departamento y directamente con el Director de Producto y el Director de I+D. 
+**Trabajarás mano a mano con los el resto de CTOs del Departamento y directamente con el Director de Producto y el Director de I+D**. 
 
 En CECOTEC hay una gran relación personal entre todos ellos y mucho respeto profesional por las decisiones que cada uno toma en su área, así que no sólo serás prácticamente autónomo, sino que además tendrás el apoyo de todos ellos en todo momento. 
 
-Para ellos es muy importante la cultura de empresa, así que es una parte que tendrán muy en cuenta. En el día a día tendrás mucha rtelación con cada uno de los directores y con los fundadores, por tanto será fundamental que afrontes cada reto con un talante abierto y colaborativo. 
+Para ellos es muy importante la cultura de empresa, así que es una parte que tendrán muy en cuenta. En el día a día tendrás mucha relación con cada uno de los directores y con los fundadores, por tanto será fundamental que afrontes cada reto con mentalidad abierta y colaborativa. 
 
 ## Con quién lo harías
 
 Francisco Mico, Director del Departamento de IT, creador de este Departamento tecnológico de Cecotec, el cuál con su enorme esfuerzo pasó de gestionar 3 personas hace cuatro años a gestionar un equipo actual de más de 45 profesionales tech. 
 
-Resto de CTOs de las distintas tribus, Jose Maria (IA), Pablo Martinez (Firmware), Sergio (Ecommerce), Vicente (Operaciones)
-
 Trabajarás también con el resto de CTOs de las distintas tribus, Jose Maria (IA), Pablo Martinez (Firmware), Sergio (Ecommerce), Vicente (Operaciones) en un ambiente colaborativo, dinámico y con buen humor.
+
+![IT Team CECOTEC](https://github.com/getmanfred/offers/blob/master/images/Team%20CECOTEC.jpg)
 
 ## Cuándo lo harás
 
@@ -80,30 +80,30 @@ Dado el carácter estratégico del puesto, tiene sentido que puedas trabajar en 
 
 ## Qué piden
 
-Pues...un todo terreno. Como buen perfil híbrido tendrás que tener competencias técnicas y de gestión que las complementen: 
+Pues...un todo terreno híbrido , tendrás que tener competencias técnicas y de gestión que las complementen: 
 
-* Amplia experiencia en proyectos desarrollados sobre React Native. 
-* Experiencia en uso y desarrollo de APIs REST
-* Experiencia en uso y desarrollo de GraphQL
-* Experiencia con el SDK iOS
-* Experiencia con el SDK de Android
-* Experiencia en proyectos con arquitectura de microservicios
-* Experiencia en gestión de equipos.
-* Buenas dotes comunicativas y de liderazgo.
-* Capacidad estratégica y de alineamiento con producto y negocio.
+* Amplia experiencia en proyectos desarrollados sobre **React Native**. 
+* Experiencia en uso y desarrollo de APIs REST.
+* Experiencia en uso y desarrollo de GraphQL.
+* Experiencia con el SDK iOS.
+* Experiencia con el SDK de Android.
+* Experiencia en proyectos con arquitectura de microservicios.
+* Experiencia en **gestión de equipos**.
+* Buenas **dotes comunicativas y de liderazgo**.
+* Capacidad **estratégica** y de alineamiento con producto y negocio.
  
  
 Y por pedir que no quede, así que si aportas algunas de las siguientes competencias estarás partiendo con ventaja 🏃:
-* Experiencia en Asistentes Virtuales
-* Experiencia en OpenGL/Vulkan/Metal 
-* Experiencia en entorno cloud principalmente AWS
+* Experiencia en Asistentes Virtuales.
+* Experiencia en OpenGL/Vulkan/Metal.
+* Experiencia en entorno cloud principalmente AWS.
 
 ## Qué ofrecen
 
-* Salario hasta 60k€ según valía del candidato.
+* Salario **hasta 60k€** según valía del candidato.
 * Acceso a formación
-* Jornada intensiva todos los viernes y durante los meses de Julio y Agosto
-* Acceso a seguro médico a un bajo coste, parcialmente subvencionado por la empresa
+* **Jornada intensiva** todos los viernes y durante los meses de Julio y Agosto
+* Acceso a **seguro médico a un bajo coste**, parcialmente subvencionado por la empresa
 * Detalle navideño
 * Actividades de Team Building 
 * Macbook personalizado
