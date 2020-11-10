@@ -73,7 +73,7 @@ Si miras al decálogo de Genially, podrás hacerte a la idea de la filosofía qu
 
 **En Genially no son amigos de calentar la silla** y esperan que tú tampoco lo seas. Necesitan que seas capaz de autogestionar tu tiempo de trabajo y decidir cuándo, dónde y cómo eres más productivo.
 
-Necesitan que estés disponible a las 13:30, hora a la que hacen la daily.
+Necesitan que estés disponible a las 9:30, hora a la que hacen la daily.
 
 Tienen **jornada intensiva todos los jueves y viernes del año**, además de en **verano y en navidad.**
 
