@@ -14,7 +14,7 @@ El área IT de CECOTEC (casi 50 personas) está dividida en varias “tribus” 
 
 Serás el **máximo responsable técnico del área de Producto**, concretamente serás el líder tecnológico en todos los productos que cuelgan de este área. Tu misión será velar en la consecución de las mejores aplicaciones para el funcionamiento de sus productos, a través de las cuáles, se pretende alcanzar la mayor satisfacción de sus clientes, haciéndoles la vida más cómoda y fácil en la gestión de sus hogares. 
 
-**Es un puesto estratégico y de gestión**, por lo que no será necesario que programes de manera habitual, de hecho, tu misión será velar porque la calidad (a nivel de codificación) sea la que se espera. Tú bagaje técnico será un plus para conseguir que los productos desarrollados tengan el nivel de calidad que esperan sus clientes.
+**Es un puesto estratégico y de gestión**, por lo que no será necesario que programes de manera habitual, de hecho, tu misión será velar porque la calidad (a nivel de codificación) sea la que se espera. Tu bagaje técnico será un plus para conseguir que los productos desarrollados tengan el nivel de calidad que esperan sus clientes.
 
 Tendrás un presupuesto amplio para contratar talento y externalizar aquellos servicios que se decidan no abordar internamente. Igualmente dispondrás de la capacidad para diseñar la estructura departamental. En el corto plazo, se espera que la plantilla de personal de It se incremente a 60 empleados en 2020 y a 120 en 2021, **duplicando prácticamente el número de integrantes de la tribu de producto**.  
 
