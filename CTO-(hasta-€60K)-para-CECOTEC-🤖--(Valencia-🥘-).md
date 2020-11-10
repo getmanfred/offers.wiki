@@ -1,8 +1,8 @@
 Estamos gestionando en exclusiva para nuestros amigos de CECOTEC un proceso de selección para encontrar **un híbrido entre Tech Lead y CTO**, para seguir haciendo crecer un proyecto que está revolucionando el sector del pequeño electrodoméstico.
 
-Supongo que no hace falta que te cuente mucho sobre [CECOTEC](https://www.storececotec.com/en/) y la que están liando llenando de cacharritos nuestras casas 😂 …eso sí, nos hacen la vida muuuucho más sencilla.
+Supongo que no hace falta que te cuente mucho sobre [CECOTEC](https://www.storececotec.com/en/) y la que están liando llenando de cacharritos nuestras casas 😂… Eso sí, nos hacen la vida muuuucho más sencilla.
 
-En los últimos años CECOTEC ha experimentado un crecimiento exponencial, **contando hoy en día con más de 650 personas, 45 de ellas en el departamento de IT**, el cual busca incrementar su equipo técnico y fichar a un CTO, que contará con un presupuesto propio para crear varios equipos de trabajo y moldear el departamento. 
+En los últimos años CECOTEC ha experimentado un crecimiento exponencial, **contando hoy en día con más de 650 personas, 45 de ellas en el departamento de IT**. Ahora buscan incrementar su equipo técnico y fichar a un/a CTO, que contará con un presupuesto propio para crear varios equipos de trabajo y moldear el departamento. 
 
 Si te interesa el puesto, nosotros te acompañaremos durante todo el proceso. No sólo te informaremos sobre las diferentes entrevistas y pruebas técnicas sino que te ayudaremos a afrontarlas con todas las garantías posibles. Brillarás con luz propia.
 
@@ -10,22 +10,22 @@ Si te interesa el puesto, nosotros te acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-El área IT de CECOTEC (casi 50 personas) está dividida en varias “tribus” y cada una de ellas está centrada en un área diferente (eCommerce, Operaciones e integración con sistemas de terceros, IA, Firmware, Infra, Producto -Apps móviles y backend-). **La tribu de producto está compuesta por 12 personas y será el área de aplicación para este puesto**.
+El área IT de CECOTEC (casi 50 personas) está dividida en varias “tribus” y cada una de ellas está centrada en un campo diferente (eCommerce, Operaciones e integración con sistemas de terceros, IA, Firmware, Infra, Producto - apps móviles y backend -). **La tribu de producto está compuesta por 12 personas y será el área de aplicación para este puesto**.
 
-Serás el **máximo responsable técnico del área de Producto**, concretamente serás el líder tecnológico en todos los productos que cuelgan de este área. Tu misión será velar en la consecución de las mejores aplicaciones para el funcionamiento de sus productos, a través de las cuáles, se pretende alcanzar la mayor satisfacción de sus clientes, haciéndoles la vida más cómoda y fácil en la gestión de sus hogares. 
+Serás el/la **máxim@ responsable técnic@ del área de Producto**, concretamente serás el/la líder tecnológic@ en todos los productos que cuelgan de este área. Tu misión será velar por la consecución de las mejores aplicaciones para el funcionamiento de sus productos, a través de las cuales se pretende alcanzar la mayor satisfacción de sus clientes, haciéndoles la vida más cómoda y fácil en la gestión de sus hogares. 
 
 **Es un puesto estratégico y de gestión**, por lo que no será necesario que programes de manera habitual, de hecho, tu misión será velar porque la calidad (a nivel de codificación) sea la que se espera. Tu bagaje técnico será un plus para conseguir que los productos desarrollados tengan el nivel de calidad que esperan sus clientes.
 
-Tendrás un presupuesto amplio para contratar talento y externalizar aquellos servicios que se decidan no abordar internamente. Igualmente dispondrás de la capacidad para diseñar la estructura departamental. En el corto plazo, se espera que la plantilla de personal de It se incremente a 60 empleados en 2020 y a 120 en 2021, **duplicando prácticamente el número de integrantes de la tribu de producto**.  
+Tendrás un presupuesto amplio para contratar talento y externalizar aquellos servicios que se decidan no abordar internamente. Igualmente, dispondrás de la capacidad para diseñar la estructura departamental. En el corto plazo, se espera que la plantilla de personal de IT se incremente a 60 empleados en 2020 y a 120 en 2021, **duplicando prácticamente el número de integrantes de la tribu de producto**.  
 
-Resumiendo, es un puesto que **conjuga técnica, estrategia y gestión**. Quieren incorporar una persona que comparta su visión y les ayude a hacer realidad su plan de crecimiento liderando la tribu de producto. 
+Resumiendo, es un puesto que **conjuga la parte técnica, estrategia y gestión**. Quieren incorporar una persona que comparta su visión y les ayude a hacer realidad su plan de crecimiento liderando la tribu de producto. 
 
 Para ello tendrás que:
 
 *   Crear y liderar el equipo técnico.
 *   Gestionar el portfolio tecnológico.
 *   Supervisar el desarrollo técnico y velar por la calidad del código.
-*   Participar en la definición de la estrategia de la compañía...y evidentemente en su ejecución ;-)
+*   Participar en la definición de la estrategia de la compañía...y evidentemente en su ejecución ;-).
 *   Asistir en la co-definición de presupuestos.
 
 Tu antecesor en el puesto ([Rafa Bernal](https://www.linkedin.com/in/rafabernalsanz/?originalSubdomain=es)) ha pasado a ser el director de arquitectura. **Te podrás apoyar en él para cualquier cuestión técnica de alto nivel**.
@@ -38,14 +38,14 @@ También te habrá dado tiempo de conocer el **estado en el que se encuentra cad
 
 ### En 3 meses...
 
-**Ya serás un cecotero más!! Habrás montado tus primeros equipos de trabajo, definido metodologías y estarán empezando a rodar**. Conocerás el día a día de los proyectos, de la empresa, sus dinámicas y te habrás enganchado al proyecto. Seguro que te invade una gran motivación y te sientes con una energía enorme, que se traduce en muchas ideas y ganas de hacer muchas cosas.
+**¡¡Ya serás un/a cecoter@ más!! Habrás montado tus primeros equipos de trabajo, definido metodologías y estarán empezando a rodar**. Conocerás el día a día de los proyectos, de la empresa, sus dinámicas y te habrás enganchado a su ambiente. Seguro que te invade una gran motivación y te sientes con una energía enorme, que se traduce en muchas ideas y ganas de hacer muchas cosas.
 
 
 ### En 6 meses...
 
 Te sentirás como una verdadera [Conga](https://www.storececotec.com/es/29-robots-aspiradores?gclid=CjwKCAiAkan9BRAqEiwAP9X6UZHV7_8F-bW-jdYKYNipxJRamAXabx7IX18HNFobRI-JFK0hAPBoUxoCMNEQAvD_BwE), conocerás cada uno de los recovecos de CECOTEC, los puntos fuertes y las áreas de mejora. 
 
-El equipo técnico estará ya conformado y funcionando. **Como capitán Cecotero estarás inmerso en la estrategia de tu tribu, analizando necesidades futuras, co-definiendo presupuestos y planificando para llevarlo todo a cabo**. Lo mejor de todo es que empezarás a recoger los frutos de lo sembrado y empezarás a ver los primeros resultados de tu trabajo, esfuerzo y decisiones tomadas.
+El equipo técnico estará ya conformado y funcionando. **Como capitán/a Cecoter@ estarás inmerso en la estrategia de tu tribu, analizando necesidades futuras, co-definiendo presupuestos y planificando para llevarlo todo a cabo**. Lo mejor de todo es que empezarás a recoger los frutos de lo sembrado y empezarás a ver los primeros resultados de tu trabajo, esfuerzo y decisiones tomadas.
 
 ![Vacuum cleaner CECOTEC](https://github.com/getmanfred/offers/blob/master/images/Vaccum%20CECOTEC.gif)
 
@@ -67,12 +67,12 @@ Trabajarás también con el resto de CTOs de las distintas tribus, Jose Maria (I
 
 ## Cuándo lo harás
 
-El horario estándar presencial de CECOTEC es de 8.30 a 18.30 de lunes a jueves y viernes hasta las 15.00. Pero **este departamento goza de flexibilidad en la hora de entrada y salida, por lo tanto, podrás gestionarte la jornada semanal junto con el Director de IT**
+El horario estándar presencial de CECOTEC es de 8.30 a 18.30 de lunes a jueves y viernes hasta las 15.00. Pero **este departamento goza de flexibilidad en la hora de entrada y salida, por lo tanto, podrás gestionarte la jornada semanal junto con el Director de IT**.
 
 
 ## Dónde lo harás
 
-La instalaciones principales de Cecotec se encuentran en Quart de Poblet, y sus 5 almacenes distribuidos por varias poblaciones de Valencia (Picassent, Sollana, Silla, Ribarroja, Lliria) y Canarias. A esto hay que añadir que gracias a su expansión internacional, están abriendo almacenes en Francia, Alemania e Italia.
+La instalaciones principales de Cecotec se encuentran en Quart de Poblet, y sus 5 almacenes están distribuidos por varias poblaciones de Valencia (Picassent, Sollana, Silla, Ribarroja, Lliria) y Canarias. A esto hay que añadir que, gracias a su expansión internacional, están abriendo almacenes en Francia, Alemania e Italia.
 
 Pero **tu puesto de trabajo, estará situado en la oficina de Valencia, junto al Corte Ingles de Pintor Sorolla**, aunque de vez en cuando tendrás que pasarte de visita a las instalaciones del Edificio de Producto de Quart de Poblet.
 
@@ -80,7 +80,7 @@ Dado el carácter estratégico del puesto, tiene sentido que puedas trabajar en 
 
 ## Qué piden
 
-Pues...un todo terreno híbrido , tendrás que tener competencias técnicas y de gestión que las complementen: 
+Pues... Un todo-terreno híbrido, tendrás que tener competencias técnicas y de gestión que las complementen: 
 
 * Amplia experiencia en proyectos desarrollados sobre **React Native**. 
 * Experiencia en uso y desarrollo de APIs REST.
