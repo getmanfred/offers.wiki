@@ -28,8 +28,6 @@ Para ello tendrás que:
 *   Participar en la definición de la estrategia de la compañía...y evidentemente en su ejecución ;-).
 *   Asistir en la co-definición de presupuestos.
 
-Tu antecesor en el puesto ([Rafa Bernal](https://www.linkedin.com/in/rafabernalsanz/?originalSubdomain=es)) ha pasado a ser el director de arquitectura. **Te podrás apoyar en él para cualquier cuestión técnica de alto nivel**.
-
 ### En 1 mes…
 
 **Será un mes de onboarding en toda regla**. Te enseñarán cómo funcionan y qué hace cada departamento. Conocerás los retos tecnológicos a los que se enfrenta la empresa y pondrás cara, tanto con los responsables de cada una de las tribus como a los integrantes de tu equipo. 
