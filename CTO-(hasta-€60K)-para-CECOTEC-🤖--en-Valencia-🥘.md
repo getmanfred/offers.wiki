@@ -2,7 +2,7 @@ Estamos gestionando en exclusiva para nuestros amigos de CECOTEC un proceso de s
 
 Supongo que no hace falta que te cuente mucho sobre [CECOTEC](https://www.storececotec.com/en/) y la que están liando llenando de cacharritos nuestras casas 😂 …eso sí, nos hacen la vida muuuucho más sencilla.
 
-En los últimos años CECOTEC ha experimentado un crecimiento exponencial,** contando hoy en día con más de 650 personas, 45 de ellas en el departamento de IT**, el cual busca incrementar su equipo técnico y fichar a un CTO, que contará con un presupuesto propio para crear varios equipos de trabajo y moldear el departamento. 
+En los últimos años CECOTEC ha experimentado un crecimiento exponencial, **contando hoy en día con más de 650 personas, 45 de ellas en el departamento de IT**, el cual busca incrementar su equipo técnico y fichar a un CTO, que contará con un presupuesto propio para crear varios equipos de trabajo y moldear el departamento. 
 
 Si te interesa el puesto, nosotros te acompañaremos durante todo el proceso. No sólo te informaremos sobre las diferentes entrevistas y pruebas técnicas sino que te ayudaremos a afrontarlas con todas las garantías posibles. Brillarás con luz propia.
 
