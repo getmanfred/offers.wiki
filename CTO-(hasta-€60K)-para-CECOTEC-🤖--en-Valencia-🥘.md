@@ -2,7 +2,7 @@ Estamos gestionando en exclusiva para nuestros amigos de CECOTEC un proceso de s
 
 Supongo que no hace falta que te cuente mucho sobre [CECOTEC](https://www.storececotec.com/en/) y la que están liando llenando de cacharritos nuestras casas 😂 …eso sí, nos hacen la vida muuuucho más sencilla.
 
-En los últimos años CECOTEC ha experimentado un enorme crecimiento exponencial, contando hoy en día con más de 650 personas, 45 de ellas en el departamento de IT, el cual busca incrementar su equipo técnico y fichar a un CTO, que contará con un presupuesto propio para crear varios equipos de trabajo y moldear el departamento. 
+En los últimos años CECOTEC ha experimentado un crecimiento exponencial,** contando hoy en día con más de 650 personas, 45 de ellas en el departamento de IT**, el cual busca incrementar su equipo técnico y fichar a un CTO, que contará con un presupuesto propio para crear varios equipos de trabajo y moldear el departamento. 
 
 Si te interesa el puesto, nosotros te acompañaremos durante todo el proceso. No sólo te informaremos sobre las diferentes entrevistas y pruebas técnicas sino que te ayudaremos a afrontarlas con todas las garantías posibles. Brillarás con luz propia.
 
@@ -10,11 +10,11 @@ Si te interesa el puesto, nosotros te acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-El área IT de CECOTEC (casi 50 personas) está dividida en varias “tribus” y cada una de ellas está centrada en un área diferente (eCommerce, Operaciones e integración con sistemas de terceros, IA, Firmware, Infra, Producto -Apps móviles y backend-). La tribu de producto está compuesta por 12 personas y será el área de aplicación para este puesto.
+El área IT de CECOTEC (casi 50 personas) está dividida en varias “tribus” y cada una de ellas está centrada en un área diferente (eCommerce, Operaciones e integración con sistemas de terceros, IA, Firmware, Infra, Producto -Apps móviles y backend-). **La tribu de producto está compuesta por 12 personas y será el área de aplicación para este puesto**.
 
-Serás el máximo responsable técnico del área de Producto, concretamente serás el líder tecnológico en todos los productos que cuelgan de este área. Tu misión será velar en la consecución de las mejores aplicaciones para el funcionamiento de sus productos, a través de las cuáles, se pretende alcanzar la mayor satisfacción de sus clientes, haciéndoles la vida más cómoda y fácil en la gestión de sus hogares. 
+Serás el **máximo responsable técnico del área de Producto**, concretamente serás el líder tecnológico en todos los productos que cuelgan de este área. Tu misión será velar en la consecución de las mejores aplicaciones para el funcionamiento de sus productos, a través de las cuáles, se pretende alcanzar la mayor satisfacción de sus clientes, haciéndoles la vida más cómoda y fácil en la gestión de sus hogares. 
 
-Es un puesto estratégico y de gestión, por lo que no será necesario que programes de manera habitual, de hecho, tu misión será velar porque la calidad (a nivel de codificación) sea la que se espera. Tú bagaje técnico será un plus para conseguir que los productos desarrollados tengan el nivel de calidad que esperan sus clientes.
+**Es un puesto estratégico y de gestión**, por lo que no será necesario que programes de manera habitual, de hecho, tu misión será velar porque la calidad (a nivel de codificación) sea la que se espera. Tú bagaje técnico será un plus para conseguir que los productos desarrollados tengan el nivel de calidad que esperan sus clientes.
 
 Tendrás un presupuesto amplio para contratar talento y externalizar aquellos servicios que se decidan no abordar internamente. Igualmente dispondrás de la capacidad para diseñar la estructura departamental. En el corto plazo, se espera que la plantilla de personal de It se incremente a 60 empleados en 2020 y a 120 en 2021, duplicando prácticamente el número de integrantes de la tribu de producto.  
 
@@ -28,7 +28,7 @@ Para ello tendrás que:
 *   Participar en la definición de la estrategia de la compañía...y evidentemente en su ejecución ;-)
 *   Asistir en la co-definición de presupuestos.
 
-Tu antecesor en el puesto ([Rafa Bernal](https://www.linkedin.com/in/rafabernalsanz/?originalSubdomain=es)) ha pasado a ser el director de arquitectura. Te podrás apoyar en él para cualquier cuestión técnica de alto nivel.
+Tu antecesor en el puesto ([Rafa Bernal](https://www.linkedin.com/in/rafabernalsanz/?originalSubdomain=es)) ha pasado a ser el director de arquitectura. **Te podrás apoyar en él para cualquier cuestión técnica de alto nivel**.
 
 ### En 1 mes…
 
