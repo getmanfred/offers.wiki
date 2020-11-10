@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. STR ya tiene a su nuevo SysAdmin :D
 
+***
 Volvemos a gestionar en exclusiva para nuestros amigos de STR Sistemas un proceso de selección para encontrar a un **Administrador de Sistemas Junior preparado para aprender DE TODO**. Que tenga una muy buena base de Linux con la que seguir sumando a un equipo pequeño, compenetrado y remote-friendy. Suena bien ¿verdad?
 
 En 2007 txetxu y Sebastián, dos amigos de la universidad, se lanzaron a constituir STR Sistemas, un proyecto de dos amigos que 12 años después ha crecido sin inversión ni nuevos socios. Todo a base de trabajo duro. 
