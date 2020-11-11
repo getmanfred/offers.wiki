@@ -1,3 +1,5 @@
+> PROCESO FINALIZADO CON ÉXITO. Mindcurv ya tiene a su nuevo Tech Lead :)
+
 ## Introducción
 
 Estamos gestionando en exclusiva para nuestros amigos de [Mindcurv](https://mindcurv.com/) un proceso de selección para encontrar una pieza clave dentro de su equipo: un/a Frontend Tech Lead para seguir haciendo crecer la compañía y ayudar a hacer magia en sus proyectos.
