@@ -99,7 +99,7 @@ Por pedir que no quede. Hemos hecho la lista de los Reyes Magos, pero ¿cuántas
 *   **3 años o más de experiencia profesional con un framework moderno de JavaScript**.
     *   Especialmente Vue y React, en este orden.
 *   Experiencia profesional con **maquetación** a un nivel autónomo.
-*   Dominio de SASS.
+*   Dominio de CSS3 y SASS.
 
 ### Para ir por el 10 (Opcional)
 
