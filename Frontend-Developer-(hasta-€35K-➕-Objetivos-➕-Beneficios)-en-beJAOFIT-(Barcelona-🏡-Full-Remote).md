@@ -103,13 +103,9 @@ Por pedir que no quede. Hemos hecho la lista de los Reyes Magos, pero ¿cuántas
 
 ### Para ir por el 10 (Opcional)
 
-*   Experiencia con desarrollo mobile, con Ionic preferiblemente.
-*   Dominio de las llamadas a API e integraciones.
-*   Experiencia profesional trabajando con Git en grandes equipos.
-*   Experiencia profesional con Node.
-*   Que te guste el deporte ya que te ayudará en tu día a día con el producto.
-*   Nivel alto de inglés.
-    *   Siempre es útil :D
+* Manejo de Bootstrap 4, siendo capaz de extenderlo y no sobrescribir las declaraciones en el min.css
+* Experiencia compilando assets con webpack o vue-mix
+* Crear HTML Semántico y SEO-friendly
 
 Yago ([yago@getmanfred.com](mailto:yago@getmanfred.com)) estará encantado de ayudaros con cualquier duda que podáis tener al respecto de vuestra candidatura. 
 
