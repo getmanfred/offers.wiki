@@ -1,12 +1,13 @@
 > **Página de procesos de selección de Manfred**. Somos *recruiters* técnicos, pero hacemos las cosas a nuestra manera:
 >* **Somos MUY transparentes**. Mientras que los recruiters normalmente juegan con información asimétrica y opacidad, nosotros publicamos clientes finales, rango salarial, condiciones, proceso de selección...
->* **Somos técnicos**. La mayoría del equipo de Manfred está compuesto por ingenieros. Entendemos 
-Si no encuentras lo que buscas ¡PREGÚNTANOS! La mayoría de los procesos los cubrimos sin llegar a publicar la oferta. 
+>* **Somos técnicos**. La mayoría del equipo de Manfred está compuesto por ingenieros.
 >* **Nos centramos en los candidatos**. No buscamos simplemente hacer tic a una interminable lista de siglas y tecnologías requeridas, sino aportar valor y cuidar a nuestra comunidad. Por eso, siempre estamos abiertos a hablar con vosotros de cualquier inquietud profesional que tengáis.
 >
 > Esta es **nuestra página de ofertas**, un WIP hasta que desarrollemos *Asgard*, nuestra propia plataforma. Aquí encontrarás un *cerraco* de procesos que tenemos abiertos organizados por categorías, así como aquellos que ya se han cerrado al final de la página, por si te apetece curiosear.
 >
-> Cualquier duda, no dudes en escribirnos a [team@getmanfred.com](mailto:team@getmanfred.com). Si no eres manfredita, apúntate ya [aquí](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Si ya nos conoces y te interesa una oferta, contáctanos directamente.
+> La mayoría de los procesos los cubrimos sin llegar a publicar la oferta. Si no encuentras lo que buscas o tienes alguna duda ¡PREGÚNTANOS! Desde [team@getmanfred.com](mailto:team@getmanfred.com) te echaremos una mano encantados. 
+>
+>Si no eres manfredita, apúntate ya [aquí](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Si ya nos conoces y te interesa una oferta, contáctanos directamente.
 ***
 
 # Mobile
