@@ -98,7 +98,7 @@ Y por pedir que no quede, así que si aportas algunas de las siguientes competen
 
 ## Qué ofrecen
 
-* Salario **hasta 60k€** según valía del candidato.
+* Salario **entre €40 y 55k** según valía del candidato.
 * Acceso a formación
 * **Jornada intensiva** todos los viernes y durante los meses de Julio y Agosto
 * Acceso a **seguro médico a un bajo coste**, parcialmente subvencionado por la empresa
