@@ -107,7 +107,7 @@ Por pedir que no quede. Hemos hecho la lista de los Reyes Magos, pero ¿cuántas
 * Experiencia compilando assets con webpack o vue-mix
 * Crear HTML Semántico y SEO-friendly
 
-Yago ([yago@getmanfred.com](mailto:yago@getmanfred.com)) estará encantado de ayudaros con cualquier duda que podáis tener al respecto de vuestra candidatura. 
+Raúl ([raul.cotrina@getmanfred.com](mailto:raul.cotrina@getmanfred.com)) estará encantado de ayudaros con cualquier duda que podáis tener al respecto de vuestra candidatura. 
 
 
 ## Qué ofrecen
