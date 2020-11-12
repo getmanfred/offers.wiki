@@ -7,7 +7,7 @@
 >
 > La mayoría de los procesos los cubrimos sin llegar a publicar la oferta. Si no encuentras lo que buscas o tienes alguna duda ¡PREGÚNTANOS! Desde [team@getmanfred.com](mailto:team@getmanfred.com) te echaremos una mano encantados 😊. 
 >
->Si no eres manfredita, apúntate ya [aquí](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Si ya nos conoces y te interesa una oferta, contáctanos directamente.
+>Si no eres manfredita, apúntate ya [aquí](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Si ya nos conoces y te interesa una oferta, contáctanos directamente, no hace falta que pases de nuevo por el Typeform.
 ***
 
 # Mobile
