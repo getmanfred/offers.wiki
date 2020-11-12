@@ -5,7 +5,7 @@
 >
 > Esta es **nuestra página de ofertas**, un WIP hasta que desarrollemos *Asgard*, nuestra propia plataforma. Aquí encontrarás un *cerraco* de procesos que tenemos abiertos organizados por categorías, así como aquellos que ya se han cerrado al final de la página, por si te apetece curiosear.
 >
-> La mayoría de los procesos los cubrimos sin llegar a publicar la oferta. Si no encuentras lo que buscas o tienes alguna duda ¡PREGÚNTANOS! Desde [team@getmanfred.com](mailto:team@getmanfred.com) te echaremos una mano encantados. 
+> La mayoría de los procesos los cubrimos sin llegar a publicar la oferta. Si no encuentras lo que buscas o tienes alguna duda ¡PREGÚNTANOS! Desde [team@getmanfred.com](mailto:team@getmanfred.com) te echaremos una mano encantados 😊. 
 >
 >Si no eres manfredita, apúntate ya [aquí](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Si ya nos conoces y te interesa una oferta, contáctanos directamente.
 ***
