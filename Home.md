@@ -1,7 +1,7 @@
 > Bienvenido/a a la **página de ofertas de Manfred**. Hemos venido al recruiting técnico a arreglarlo y por eso hacemos las cosas a nuestra manera:
 >* **Somos MUY transparentes** 👽 Publicamos toda la información sobre la empresa que te contratará, el rango salarial, las condiciones y te contamos todo sobre el proceso de selección, para que vayas preparado/a y no te encuentres sorpresas.
->* **Somos técnicos** 💻 La mayoría del equipo de Manfred está compuesto por ingenieros, por lo que hablamos tu idioma, te entendemos.
->* **Nos centramos en los candidatos** 👩‍🚀 No buscamos simplemente hacer tic a una interminable lista de siglas y tecnologías requeridas, sino aportar valor y cuidar a nuestra comunidad. Por eso, siempre estamos abiertos a hablar con vosotros de cualquier inquietud profesional que tengáis.
+>* **Sabemos lo que es la trinchera de la programación** 💻 La mayoría del equipo de Manfred está compuesto por personas curtidas en mil batallas como programadores, por lo que hablamos tu idioma.
+>* **Los candidatos en el centro de todo** 👩‍🚀 No buscamos simplemente hacer tic a una interminable lista de siglas y tecnologías requeridas, sino aportar valor y cuidar a nuestra comunidad. Por eso, siempre estamos abiertos a hablar con vosotros de cualquier inquietud profesional que tengáis. 
 >
 > Esta es **nuestra página de ofertas**, un WIP hasta que desarrollemos *Asgard*, nuestra propia plataforma. Aquí encontrarás un *cerraco* de procesos que tenemos abiertos organizados por categorías, así como aquellos que ya se han cerrado al final de la página, por si te apetece curiosear.
 >
