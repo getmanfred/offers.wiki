@@ -91,7 +91,6 @@
 
 # Team Lead / Engineer Manager
 
-* [Tech Lead (hasta €50K) para Portfolio Stock Exchange (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC50K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote))
 * [Data Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Tech-Lead-(entre-€60-y-70K)-para-Smart-Protection-🌎-(Madrid-o-FULL-REMOTE))
 
 # Operations
@@ -328,6 +327,7 @@
 * FINALIZADO [Scrum Master (hasta 35K) para PcComponentes (Granada)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(hasta-35K)-para-PcComponentes-(Granada))
 
 ## Team Lead / Engineer Manager
+* FINALIZADO [Tech Lead (hasta €50K) para Portfolio Stock Exchange (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC50K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Engineer Manager (€65 − 75K) en Packlink 📦 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineer-Manager-(%E2%82%AC65-%E2%88%92-75K)-en-Packlink-%F0%9F%93%A6-(Madrid))
 * FINALIZADO [Engineer Manager (hasta €60K + hasta €15K) en Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Engineer-manager-(hasta-60K-y-hasta-15K-de-variable)-para-Addentra-(Guadalajara))
 
