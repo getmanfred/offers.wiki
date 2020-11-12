@@ -1,6 +1,6 @@
 Estamos gestionando para nuestros amigos de [beJAOFIT](https://www.bejaofit.com/) un proceso de selección para encontrar un/a auténtico/a NINJA. Un/a frontend sin miedo a los retos.
 
-**beJAOFIT es una startup que busca mejorar los entrenamientos personalizados**, tanto desde la vista del usuario a través de una app, como del profesional que diseña los mismos, usando un CRM. Una solución que ayudará a muchos profesionales del deporte tanto en momentos del COVIDgedón como en el futuro. 
+**beJAOFIT es una startup que busca mejorar los entrenamientos personalizados**, tanto la experiencia del usuario a través de una app, como del profesional que diseña los mismos, usando un CRM. Una solución que ayudará a muchos profesionales del deporte tanto en momentos del COVIDgedón como en el futuro. 
 
 Ya han publicado un MVP en iOS/Android con muy buen resultado, desarrollado en Ionic (Vue & React), y necesitan apoyo en el frontend como agua de mayo. Actualmente cuentan con cuatro personas en el equipo técnico y crecerán hasta los siete en cuestión de meses, para poder seguir evolucionando. Además, dos personas más en el área de marketing y otras dos en el diseño de los entrenamientos, más Alberto, el CEO, completan a tus compañeros.
 
@@ -18,7 +18,7 @@ El producto tiene dos grandes vertientes:
     *   La API te sirve el entreno en la app, donde un compañero de UX está ya haciendo un gran trabajo de diseño. 
 *   Una B2C, la app propiamente dicha, que aprovecha el mismo desarrollo que la vertiente B2B y que tiene un frontal completamente distinto. Para darte un ejemplo de lo diferente que será esta parte del producto, en este caso la estrategia de expansión y crecimiento se apoyará mucho en influencers. 
 
-El equipo irá creciendo hasta dos equipos autónomos, idealmente con seis personas en cada uno, divididos entre diseño, frontend y backend. Sí, en total unos 12, en el equipo técnico. 
+El equipo irá creciendo hasta dos equipos autónomos, idealmente con seis personas en cada uno, divididos entre diseño, frontend y backend. Sí, en total unos 12 en el equipo técnico. 
 
 ### En 1 mes…
 
@@ -53,7 +53,7 @@ El equipo está formándose y a medida que crezca, cada persona nueva impactará
 
 **El remoto 100% será opcional para todo el que lo quiera, así que harán hincapié en la comunicación y la coordinación.** Para ello, probarán distintas herramientas y métodos, siempre con la mente abierta y deseosos de escuchar tu opinión. 
 
-Tienen muy claro que todos los miembros de beJAOFIT deben tener presente los retos de la empresa y de cada uno de sus compañeros. Así podrán aportar de manera clave al crecimiento del proyecto y más allá de su trabajo más cercano.
+Tienen muy claro que todos los miembros de beJAOFIT deben tener presentes los retos de la empresa y de cada uno de sus compañeros. Así podrán aportar de manera clave al crecimiento del proyecto y más allá de su trabajo más cercano.
 
 
 ## Con quién lo harás
@@ -78,7 +78,7 @@ Las tres personas con las que tendrás más contacto en los primeros días será
 
 **Como buena startup, en beJAOFIT tienen horario flexible y podrás trabajar presencialmente o en remoto, como prefieras.**
 
-Si eliges remoto porque, por ejemplo, vives en Zamora, ¡no te librarás de una paellita cada 3 meses con el resto del equipo en Barcelona! ( si la pandemia lo permite, por supuesto ;) )
+Si eliges remoto porque, por ejemplo, vives en Zamora, ¡no te librarás de una paellita cada 3 meses con el resto del equipo en Barcelona! (si la pandemia lo permite, por supuesto ;) )
 
 
 ## Dónde lo harás
@@ -103,9 +103,9 @@ Por pedir que no quede. Hemos hecho la lista de los Reyes Magos, pero ¿cuántas
 
 ### Para ir por el 10 (Opcional)
 
-* Manejo de Bootstrap 4, siendo capaz de extenderlo y no sobrescribir las declaraciones en el min.css
-* Experiencia compilando assets con webpack o vue-mix
-* Crear HTML Semántico y SEO-friendly
+* Manejo de Bootstrap 4, siendo capaz de extenderlo y no sobrescribir las declaraciones en el min.css.
+* Experiencia compilando assets con webpack o vue-mix.
+* Crear HTML Semántico y SEO-friendly.
 
 Raúl ([raul.cotrina@getmanfred.com](mailto:raul.cotrina@getmanfred.com)) estará encantado de ayudaros con cualquier duda que podáis tener al respecto de vuestra candidatura. 
 
