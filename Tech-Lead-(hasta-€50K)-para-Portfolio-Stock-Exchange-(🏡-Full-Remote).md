@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Los chicos de Portfolio ya tienen a su nuevo Tech Lead :)
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de Portfolio Stock Exchange un proceso de selección para encontrar UN/A FIERA 🦁: **un/a Tech Lead** que acelere la salida a producción de la Bolsa de valores más innovadora y digitalizada que existe.
 
 [Portfolio Stock Exchange](https://portfolio.exchange/) es una **compañía que espera pronto liderar los mercados de capitales europeos**. No tiene nada que ver con las apps de inversión que quizás conozcas, ellos **están creando una bolsa europea completamente digital para dar acceso real a todas las empresas a los Mercados de Capitales**. Ahora son procesos infumables, largos, carísimos y muy artesanales. Están cambiando todo eso para hacerlos más ágiles, más eficientes en tiempo y coste y, sobre todo, quieren dar acceso a cualquier persona a invertir en las empresas que le gustan y formar parte de su crecimiento sin tener que pagar comisiones a mil intermediarios.  
