@@ -1,4 +1,4 @@
-> **Página de procesos de selección de [Manfred](https://www.getmanfred.com/)**. Somos *recruiters* técnicos, pero hacemos las cosas a nuestra manera:
+> **Página de procesos de selección de Manfred**. Somos *recruiters* técnicos, pero hacemos las cosas a nuestra manera:
 >* **Somos MUY transparentes**. Mientras que los recruiters normalmente juegan con información asimétrica y opacidad, nosotros publicamos clientes finales, rango salarial, condiciones, proceso de selección...
 >* **Somos técnicos**. La mayoría del equipo de Manfred está compuesto por ingenieros. Entendemos 
 Si no encuentras lo que buscas ¡PREGÚNTANOS! La mayoría de los procesos los cubrimos sin llegar a publicar la oferta. 
