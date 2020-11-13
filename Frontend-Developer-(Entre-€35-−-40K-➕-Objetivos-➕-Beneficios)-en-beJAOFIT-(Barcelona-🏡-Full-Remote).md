@@ -10,15 +10,19 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-**Desde el primer momento bajarás a las trincheras de la programación para aportar a un producto con las bases asentadas pero que tiene todavía mucho recorrido por delante**. Muchos procesos están en camino de estandarizarse y quieren llevar el MVP a un producto robusto haciendo código de calidad y siendo conscientes de la oportunidad de mercado que tienen entre manos. 
+**Desde el primer momento bajarás a las trincheras de la programación para aportar a un producto con las bases asentadas pero que tiene todavía mucho recorrido por delante.** 
 
-El producto tiene dos grandes vertientes: 
+Muchos procesos están en camino de estandarizarse y quieren llevar el MVP a un producto robusto haciendo código de calidad y siendo conscientes de la oportunidad de mercado que tienen entre manos.
 
-*   Una B2B, centrado en el motor de creación de entrenamientos personalizados y cómo servir la información a gimnasios y entrenadores. Es un producto muy dinámico, hecho en Vue, y donde el tiempo de carga de los vídeos de los ejercicios es importante.
-    *   La API te sirve el entreno en la app, donde un compañero de UX está ya haciendo un gran trabajo de diseño. 
-*   Una B2C, la app propiamente dicha, que aprovecha el mismo desarrollo que la vertiente B2B y que tiene un frontal completamente distinto. Para darte un ejemplo de lo diferente que será esta parte del producto, en este caso la estrategia de expansión y crecimiento se apoyará mucho en influencers. 
+Después de un primer contacto con el mercado, han decidido priorizar la vía B2C de su negocio, creando[ una app](https://apps.apple.com/us/app/bejaofit/id1524479208) con la que ayudan a deportistas a crear un plan personalizado de ejercicios para alcanzar tus objetivos. Con un motor de creación de entrenamientos personalizados adaptados tanto para el gimnasio como para ejercicios en casa, se hará un coaching personalizado de cada usuario supervisado por profesionales. 
 
-El equipo irá creciendo hasta dos equipos autónomos, idealmente con seis personas en cada uno, divididos entre diseño, frontend y backend. Sí, en total unos 12 en el equipo técnico. 
+**En unos pocos días tras haber lanzado un acuerdo con UN influencer de todos los que tienen preparados para publicar, han facturado en cinco cifras.** Y ni siquiera han tocado la vertiente B2B que le llevaría a adaptar su tecnología para servir contenido a gimnasios y entrenadores. CASI NADA. 
+
+**Toca ahora solucionar los primeros bugs y re-priorizar el roadmap después de medir el contacto con los usuarios.** Podrás tomar decisiones en la arquitectura de la app y empezar a implementar nuevas funcionalidades. Todo esto teniendo en mente que quieren abrir países nuevos y ya están pensando en la escalabilidad del producto. 
+
+Viviendo en una startup que está despegando es difícil predecir el futuro inmediato, en Manfred lo sabemos de primera mano, pero **tienen claro que el equipo irá creciendo hasta dos equipos independientes, idealmente con seis personas en cada uno, divididos entre diseño, frontend y backend. Sí, en total unos 12, en el equipo técnico.**
+
+De hecho, acaban de fichar a una persona que les refuerce en la parte de UX y que haga que la parte más visual del proyecto vaya como la seda. Así podrás centrarte en llevar mockups mucho más bajados a tierra a realidad y podrás coger velocidad de crucero mucho más rápido. 
 
 ### En 1 mes…
 
