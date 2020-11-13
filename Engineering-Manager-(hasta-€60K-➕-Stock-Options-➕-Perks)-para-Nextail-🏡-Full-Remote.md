@@ -1,8 +1,8 @@
 Solucionar mediante la tecnología problemas de grandes dimensiones y complejos es siempre un reto técnico interesante. [Nextail](https://nextail.co/) lleva un lustro construyendo un producto que sume datos y predicción al retail y toda su logística. Un sector que mueve miles de millones al año. 
 
-Constituida a finales de 2014 y habiendo crecido de cuatro a 100 empleados en este tiempo, la naturaleza de los problemas relacionados con datos que afrontan en Nextail han evolucionado (y lo seguirán haciendo) a la misma velocidad. 
+Constituida a finales de 2014 y habiendo crecido de cuatro a 100 empleados en este tiempo, la naturaleza de los problemas relacionados con datos que afrontan en Nextail ha evolucionado (y lo seguirá haciendo) a la misma velocidad. 
 
-**Después de reforzar su equipo con un [Data Engineer](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC55K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote), buscamos un Engineering manager que se asegure de que todo funcione como la seda.** Una persona con fuerte base técnica que se encargue de las personas detrás de nuestra plataforma, capaz de servir a clientes cada vez más grandes, a un número creciente de squads, y al resto de departamentos en la etapa de escalado en la que nos encontramos..   
+**Después de reforzar su equipo con un [Data Engineer](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC55K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote), buscamos un/a Engineering manager que se asegure de que todo funcione como la seda.** Una persona con fuerte base técnica que se encargue de las personas detrás de nuestra plataforma, capaz de servir a clientes cada vez más grandes, a un número creciente de squads, y al resto de departamentos en la etapa de escalado en la que nos encontramos..   
 
 En Manfred pondremos todo de nuestra parte para que el proceso sea lo más ágil y justo posible. Estaremos ahí para contarte los pasos del mismo, ayudarte con tus dudas y aportar consejos para que saques todo tu potencial.
 
@@ -18,14 +18,14 @@ Esta posición será por tanto de manager, centrada en decisiones de organizaci�
 
 Además, como Engineering Manager trabajarás con distintos departamentos relacionados, como producto, para conseguir que la colaboración sea siempre lo más fluida posible. También tendrás la oportunidad de influenciar la dirección técnica al mismo nivel que el resto de miembros del equipo, apoyando a los Tech Leads, quienes son los principales responsables de estas decisiones.
 
-**El objetivo del equipo en su conjunto seguirá siendo la** construcción de una infraestructura escalable, robusta, y _self-service_. Uno de los grandes pasos de la empresa en el corto plazo es trabajar este aspecto para acceder a clientes de cada vez más tamaño e implementar ideas innovadoras manteniendo un gran rendimiento. 
+**El objetivo del equipo en su conjunto seguirá siendo la construcción de una infraestructura escalable, robusta, y _self-service_**. Uno de los grandes pasos de la empresa en el corto plazo es trabajar este aspecto para acceder a clientes de cada vez más tamaño e implementar ideas innovadoras manteniendo un gran rendimiento. 
 
 
 ### En 1 mes...
 
 Conocerás a la mayoría de compañeros de la organización de producto, lo que hace cada departamento de la empresa, los retos técnicos y de negocio y empezarás a incorporar tu visión a la estrategia a largo plazo 
 
-**En Nextail un Engineering Manager debe conocer bien al equipo, la empresa, su misión, y haberse ganado el respeto de sus compañeros, por lo que inicialmente aportarás técnicamente al equipo de Data Platform.**
+**En Nextail un/a Engineering Manager debe conocer bien al equipo, la empresa, su misión, y haberse ganado el respeto de sus compañeros, por lo que inicialmente aportarás técnicamente al equipo de Data Platform.**
 
 
 ### En 3 meses...
@@ -37,7 +37,7 @@ Tendrás una mejor idea de cómo funciona la empresa y estarás dando vueltas a 
 
 ### En 6 meses...
 
-El equipo funcionará cada vez mejor, la dirección de la plataforma de datos estará definida y estarás creando y mejorando procesos para seguir dando pasos hacia adelante. Las tareas relacionadas con Engineering Manager ya serán lo central de tu día a día. 
+El equipo funcionará cada vez mejor, la dirección de la plataforma de datos estará definida y estarás creando y mejorando procesos para seguir dando pasos hacia adelante. Las tareas relacionadas como Engineering Manager ya serán lo central de tu día a día. 
 
 Además, te coordinarás cada vez mejor con otros Engineering Manager y Tech Leads para que todos avancéis en la misma dirección y al mismo ritmo.
 
@@ -49,15 +49,15 @@ Con medio año a tus espaldas, esperan que ésta sea tu respuesta cada vez que t
 
 ## Cómo lo harás
 
-**En Nextail se toman muy en serio la diferencia entre contribuidor individual, ya sea técnico o no, y el de manager.** Los buenos desarrolladores no tienen por qué crecer a un puesto de gestión de personas para seguir ascendiendo en la empresa y de ahí que haya Engineering Managers y Tech Leads en contacto constante pero con tareas bien diferenciadas. 
+**En Nextail se toman muy en serio la diferencia entre el rol de contribuidor individual, ya sea técnico o no, y el de manager.** Los buenos desarrolladores no tienen por qué crecer a un puesto de gestión de personas para seguir ascendiendo en la empresa y de ahí que haya Engineering Managers y Tech Leads en contacto constante pero con tareas bien diferenciadas. 
 
 La comunicación con los distintos miembros del squad de Data Platform, del resto de squads y sus líderes técnicos o personales, será importante en este puesto. Para la definición de los siguientes pasos trabajarás de cerca con los distintos equipos, entendiendo sus casos de uso y necesidades. 
 
-**En Nextail no valoran la cantidad de tareas acabadas, o las horas que calientes la silla, sino el impacto generado.**
+**En Nextail no valoran la cantidad de tareas acabadas o las horas que calientes la silla, sino el impacto generado.**
 
 En tus primeros pasos como técnico/a, y hasta que hagas esa transición a Engineering Manager la cual calculan que dure seis meses, harás mucho _pair programming_, apoyando el desarrollo con tests y dedicando tiempo a que toda la nueva infraestructura se siga definiendo como “Infrastructure as Code”. Es decir, una buena parte del trabajo del equipo técnico será asegurar la mantenibilidad de lo construido y que siga pudiendo desplegarse a producción hasta decenas de veces al día sin ningún impedimento. 
 
-El equipo de Nextail está repartido por todo el mundo, y el idioma oficial de la empresa es el inglés. Prácticamente toda la comunicación escrita será en este idioma, y buena parte de la hablada también. Por ahora todo el equipo técnico habla español, pero no es algo buscado por lo que podría cambiar en cualquier momento. 
+El equipo de Nextail está repartido por todo el mundo, y el idioma oficial de la empresa es el inglés. Prácticamente toda la comunicación escrita será en este idioma, y buena parte de la hablada también. Por ahora todo el equipo técnico habla español, pero no es algo buscado, por lo que podría cambiar en cualquier momento. 
 
 
 ## Con quién lo harás
@@ -74,7 +74,7 @@ Para que te hagas una idea de con quién trabajarías, aquí te dejamos una pequ
 Y en el propio equipo de tech: 
 
 *   [Fran G. Periáñez](https://www.linkedin.com/in/fgperianez/): se unió a Nextail hace ya más de 5 años, cuando prácticamente aún no había equipo ni market fit. Desde entonces ha trabajado en todas las piezas del producto y, como suele ser normal en las pequeñas startups, le ha tocado desempeñar casi todos los roles que existen, desde desarrollador a VP de ingeniería. Está muy enfocado en conseguir el mejor entorno de trabajo posible para todos los squads de Nextail, mientras iteran constantemente para conseguir un proceso de delivery lo más eficiente y escalable posible. Justamente es aquí donde tendrás que ayudarle. 
-*   [Julien Vantyghem](https://www.linkedin.com/in/julien-vantyghem-08584a16/): será tu compañero de equipo. Junto con Fran, fue una de las primeras personas en unirse a la empresa hace ya 4-5 años. Desde entonces ha estado ayudando a construir y mantener todos los componentes relacionados con datos. Actualmente está liderando los esfuerzos para migrar una de las partes que peor ha envejecido de sus sistemas, lo cual no solo les va a ahorrar una buena suma mensual en AWS si no que además reducirá la complejidad del sistema. 
+*   [Julien Vantyghem](https://www.linkedin.com/in/julien-vantyghem-08584a16/): será tu compañero de equipo. Junto con Fran, fue una de las primeras personas en unirse a la empresa hace ya 4-5 años. Desde entonces ha estado ayudando a construir y mantener todos los componentes relacionados con datos. Actualmente está liderando los esfuerzos para migrar una de las partes que peor ha envejecido de sus sistemas, lo cual no solo les va a ahorrar una buena suma mensual en AWS, sino que además reducirá la complejidad del sistema. 
 *   [Abel González](https://www.linkedin.com/in/abelgv/): cuenta ya con varios años en Nextail y ha ayudado a construir desde componentes de integración a la infraestructura de datos y hardware. Actualmente lidera el equipo de plataforma, quienes serán vuestro apoyo a la hora de crear todo lo que hemos mencionado. Hace tiempo alguien priorizó “hacer Kubernetes” y aún no han podido terminarlo. Por algún motivo Abel insiste en que también hay que mantenerlo. Le oirás mencionarlo.  
 
 
@@ -85,14 +85,14 @@ Y en el propio equipo de tech:
 
 **El horario es flexible**, aunque siempre intentando que el trabajo en equipo no sufra. Su franja de referencia es de 10:00 a 17:00, hora española, todo el equipo buscará estar disponible en esos momentos.
 
-Dicho esto, siempre aplica el sentido común para que la conciliación sea la mejor posible. Por ejemplo es habitual que muchos compañeros vayan al colegio a por sus hijos o que cada squad ajuste un poco el horario si a todos les viene bien. 
+Dicho esto, siempre aplica el sentido común para que la conciliación sea la mejor posible. Por ejemplo, es habitual que muchos compañeros vayan al colegio a por sus hijos o que cada squad ajuste un poco el horario si a todos les viene bien. 
 
 Sentidiño que decimos en Manfred :D
 
 
 ## Dónde lo harás
 
-**Trabajan 100% en remoto desde los inicios de la empresa.** Trabajarás desde donde más te guste, siempre y cuando tengas una buena conexión a Internet, un perk que hoy en día cobra más valor que nunca. 
+**Trabajan 100% en remoto desde los inicios de la empresa.** Lo harás desde donde más te guste, siempre y cuando tengas una buena conexión a Internet, un perk que hoy en día cobra más valor que nunca. 
 
 En Nextail tienen una oficina en Madrid, al lado de Nuevos Ministerios, a la que se puede acudir siempre que se quiera. Actualmente está cerrada por seguridad pero esperan reabrirla en los próximos meses, siempre y cuando las condiciones lo permitan.
 
@@ -135,7 +135,7 @@ Para ir a por el 10:
 
 Un puesto de esta magnitud tendrá una remuneración acorde: 
 
-*   **Salario máximo de €60K bruto anual.**
+*   **Salario de hasta €60K bruto anual.**
 *   **Stock Options.**
 *   Guardias suaves rotatorias pagadas aparte.
 *   Posibilidad de trabajar desde donde quieras.
