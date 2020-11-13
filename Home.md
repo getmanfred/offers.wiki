@@ -99,6 +99,7 @@
 
 # Team Lead / Engineer Manager
 
+* [Engineering Manager (hasta €60K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(hasta-%E2%82%AC60K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * [Data Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Tech-Lead-(entre-€60-y-70K)-para-Smart-Protection-🌎-(Madrid-o-FULL-REMOTE))
 
 # Operations
