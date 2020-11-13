@@ -78,6 +78,7 @@
 * [Director o Directora Comercial (hasta €100K) para Comunitelia 🚀 60% REMOTO | 40% Toledo (un par de días a la semana)](https://github.com/getmanfred/offers/wiki/Director-o-Directora-Comercial-(hasta-€100K)-para-Comunitelia-🚀-60%25-REMOTO-%7C-40%25-Toledo-(un-par-de-d%C3%ADas-a-la-semana))
 
 # C Level
+* [CTO (€40 − 55K) para CECOTEC 🤖  (Valencia 🥘 )](https://github.com/getmanfred/offers/wiki/CTO-(%E2%82%AC40-%E2%88%92-55K)-para-CECOTEC-%F0%9F%A4%96--(Valencia-%F0%9F%A5%98-))
 
 # Advocate
 # Support
