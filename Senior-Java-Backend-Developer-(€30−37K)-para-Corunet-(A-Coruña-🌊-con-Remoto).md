@@ -79,7 +79,7 @@ En Corunet hay flexibilidad horaria DE VERDAD, la entrada es **de 08:00 a 10:00 
 
 ## Dónde lo harás
 
-Hasta que pase la pandemia todos los integrantes del equipo trabajan desde casa. Esperan poder volver a la normalidad el año que viene. Les gustaría que vayas a la oficina de manera regular para no poder el contacto con el equipo y hacer team-building. Si estás lejos de Coruña, no te preocupes, simplemente con ir un par de días al mes será suficiente.
+Hasta que pase la pandemia todos los integrantes del equipo trabajan desde casa. Esperan poder volver a la normalidad a lo largo del año que viene. Les gustaría que vayas a la oficina de manera regular para no poder el contacto con el equipo y hacer team-building. Si estás lejos de Coruña, no te preocupes, simplemente con ir un par de días al mes será suficiente.
 
 Tienen la oficina en Sor Joaquina 6 Zona de San Roque de Afuera (A Coruña), con vistas a la Torre de Hércules. Con lo que es muy **fácil llegar a la oficina** en transporte público, caminando por el paseo marítimo o aparcar cerca. Y podemos confirmar™, porque hemos estado allí, que el ambiente en la oficina es GENIAL (y huele a Atlántico).
 
