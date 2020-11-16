@@ -13,15 +13,15 @@ Si te interesa esta oportunidad, ¡haznos un ping! Te guiaremos a través de tod
 
 Junto con el resto del equipo, te encargarás de **seguir desarrollando y mejorando su producto**. 
 
-**Son políglotas en lenguajes de programación **(Laravel PHP y Node.js), en bases de datos (SQL y NoSQL) y en patrones de arquitectura (CQRS, EventSourcing, Microservicios, APIs, colas...). **La infra la tienen montada en Azure con todos los servicios a nivel PaaS, y desarrollan con los repos de GitHub y Azure DevOps para las orquestaciones. Intentan sacar el máximo partido a cada tecnología.**
+**Son políglotas en lenguajes de programación** (Laravel PHP y Node.js), en bases de datos (SQL y NoSQL) y en patrones de arquitectura (CQRS, EventSourcing, Microservicios, APIs, colas...). **La infra la tienen montada en Azure con todos los servicios a nivel PaaS, y desarrollan con los repos de GitHub y Azure DevOps ♾️ para las orquestaciones. Intentan sacar el máximo partido a cada tecnología.**
 
  
 Aquí tienes algunas de las funciones que harás en tu día a día ;)
-* Crearás servicios web basados en APIs REST que serán la pieza central que conectará diversas aplicaciones front-end entre sí.
-* **Desarrollarás código de back-end teniendo en cuenta las particularidades de concurrencia y escalabilidad horizontal en un entorno cloud**.
-* **Definirás el modelo de datos que se usará en la plataforma**.
-* Trabajarás buscando siempre el buen rendimiento y optimización que garantice el mayor número de peticiones concurrentes a los servicios.
-* Realizarás las operaciones necesarias del día a día que hacen que el servicio se mantenga _up_ .
+* ✔️ Crearás servicios web basados en APIs REST que serán la pieza central que conectará diversas aplicaciones front-end entre sí.
+* ✔️ **Desarrollarás código de back-end teniendo en cuenta las particularidades de concurrencia y escalabilidad horizontal en un entorno cloud**.
+* ✔️ **Definirás el modelo de datos que se usará en la plataforma**.
+* ✔️ Trabajarás buscando siempre el buen rendimiento y optimización que garantice el mayor número de peticiones concurrentes a los servicios.
+* ✔️ Realizarás las operaciones necesarias del día a día que hacen que el servicio se mantenga _up_ .
 
 **En cuanto a buenas prácticas, intentan no ser dogmáticos**. Van refactorizando cuando lo demanda el equipo y juegan con el concepto de deuda técnica. Hay que entender que hay veces que hay que tener en cuenta la calidad y mantenibilidad del código y otras el time-to-market. Entre todo el equipo intentan encontrar el equilibrio que triunfe :).
 
