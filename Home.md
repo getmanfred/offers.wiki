@@ -12,6 +12,7 @@
 
 # Mobile
 
+* [Mobile Developer (€42 − 50k ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Mobile-Developer-(%E2%82%AC42-%E2%88%92-50k-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * [Mobile Developer (€43 − 46K) para Playtomic 🎾  (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Mobile-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE--(Madrid-o-FULL-REMOTE))
 
 # Backend
