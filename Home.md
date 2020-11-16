@@ -4,6 +4,7 @@
 >* **Los candidatos en el centro de todo** 👩‍🚀 No buscamos simplemente hacer tic a una interminable lista de siglas y tecnologías requeridas, sino aportar valor y cuidar a nuestra comunidad. Por eso, siempre estamos abiertos a hablar con vosotros de cualquier inquietud profesional que tengáis. 
 >
 > Esta es **nuestra página de ofertas**, un WIP hasta que desarrollemos *Asgard*, nuestra propia plataforma. Aquí encontrarás un *cerraco* de procesos que tenemos abiertos organizados por categorías, así como aquellos que ya se han cerrado al final de la página, por si te apetece curiosear.
+>
 >Si ya eres manfredita y te interesa una oferta, contáctanos directamente, no hace falta que pases de nuevo por el Typeform. Nosotros contactaremos contigo igualmente si vemos que tu encaje con la oferta va más allá del stack.
 >
 >Si aún no eres manfredita apúntate [aquí](https://getmanfred.typeform.com/to/GDvgX5?source=manfred).
