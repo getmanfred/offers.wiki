@@ -89,7 +89,8 @@ Si quieres tener cerca a algún compañero al que incordiar cuando tu concentrac
 
 Hemos repasado lo que buscan en el/la candidato/a ideal y no nos parece nada muy loco. De cualquier forma, si crees que puedes aportar mucho al equipo, estamos seguros de que querrán conocerte.
 
-*   **Javascript** no tiene secretos para ti, llevas al menos **4 años trabajando en el front** y, por lo menos, 2 de ellos poniendo en producción aplicaciones que has montado con **React**.
+*   **Javascript** no tiene secretos para ti. ¿A qué nos referimos con esto? Te has peleado con lo que hay por debajo de la "magia" del framework, llevas años con esto y te has peleado con los Vanilla y Angular.js de la vieja escuela.
+Además, ya que trabajan con **React**, llevas un par de años con este framework. (Vue también mola)
 *   Estás más que acostumbrado/a a trabajar con **buenas prácticas** en general y con **CI/CD** en particular. 
 *   Has trabajado con Testing unitario, end-to-end testing, integration testing.
 
