@@ -59,6 +59,7 @@ El equipo de isEazy está compuesto actualmente por unas 9 personas. Tanto los p
 * [Diego Moreno](https://www.linkedin.com/in/diegomoreno1/) (lead de Backend): Apasionado de la tecnología y las empresas. En el cloud de una startup está en su salsa.
 * [Joseda Alba](https://www.linkedin.com/in/jos%C3%A9-daniel-alba-0a2038107/) (Senior de Backend): Entre APIs, bases de datos y microservicios hace que isEazy siga volando.  
 
+![IsEazy team](https://github.com/getmanfred/offers/blob/master/images/isEazy_team_image_informal.png)
 
 ## Cuando lo harás
 
