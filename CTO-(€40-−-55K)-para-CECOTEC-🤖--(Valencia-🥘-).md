@@ -70,9 +70,7 @@ El horario estándar presencial de CECOTEC es de 8.30 a 18.30 de lunes a jueves 
 
 ## Dónde lo harás
 
-La instalaciones principales de Cecotec se encuentran en Quart de Poblet, y sus 5 almacenes están distribuidos por varias poblaciones de Valencia (Picassent, Sollana, Silla, Ribarroja, Lliria) y Canarias. A esto hay que añadir que, gracias a su expansión internacional, están abriendo almacenes en Francia, Alemania e Italia.
-
-Pero **tu puesto de trabajo, estará situado en la oficina de Valencia, junto al Corte Ingles de Pintor Sorolla**, aunque de vez en cuando tendrás que pasarte de visita a las instalaciones del Edificio de Producto de Quart de Poblet.
+**Tu puesto de trabajo, estará situado en la oficina de Valencia, junto al Corte Ingles de Pintor Sorolla**, aunque de vez en cuando tendrás que pasarte de visita a las instalaciones del Edificio de Producto de Quart de Poblet.
 
 Dado el carácter estratégico del puesto, tiene sentido que puedas trabajar en tu día a día codo con codo con el resto de departamentos y que por tanto vayas de manera habitual a la oficina, pero podrás decidir trabajar durante la pandemia en remoto durante 3 días a la semana (Eso sí, durante el onboarding y hasta tu plena incorporación, tu desarrollo será presencial).
 
