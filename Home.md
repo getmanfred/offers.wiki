@@ -19,6 +19,7 @@
 
 # Backend
 
+* [PHP DEVELOPER (€35−42K) para isEazy 🌐🎓 (100% Remote)](https://github.com/getmanfred/offers/wiki/PHP-DEVELOPER-(%E2%82%AC35%E2%88%9242K)-para-isEazy-%F0%9F%8C%90%F0%9F%8E%93-(100%25-Remote))
 * [PHP Developer (entre €35 − 40K ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC35-%E2%88%92-40K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * [Backend developer (hasta 51K) para Tinybird 🐦 (Full Remote)](https://github.com/getmanfred/offers/wiki/Backend-developer-(hasta-51K)-para-Tinybird-%F0%9F%90%A6-(Full-Remote))
 * [Junior Backend Developer (hasta €25K) para Avantio 🧳 (Paterna, Valencia)](https://github.com/getmanfred/offers/wiki/Junior-Backend-Developer-(hasta-%E2%82%AC25K)-para-Avantio-%F0%9F%A7%B3-(Paterna,-Valencia))
