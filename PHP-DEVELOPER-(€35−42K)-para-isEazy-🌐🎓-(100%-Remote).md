@@ -2,7 +2,7 @@
 
 ![isEazy](https://github.com/getmanfred/offers/blob/master/images/hache2i%20rocket.gif)
 
-Dentro del Grupo Bizpills, referentes en desarrollo de cursos e-learning a medida , nace la idea de **[isEazy](https://iseazy.com/es/about-us)** como un spin-off del grupo. **El concepto de la creación de isEazy se basaba en facilitar la elaboración de estos cursos e-learning para que se llevarán a cabo de manera rápida y sencilla... ¡Y vaya si lo consiguieron! 
+Dentro del Grupo Bizpills, referentes en desarrollo de cursos e-learning a medida , nace la idea de **[isEazy](https://iseazy.com/es/about-us)** como un spin-off del grupo. **El concepto de la creación de isEazy se basaba en facilitar la elaboración de estos cursos e-learning para que se llevarán a cabo de manera rápida y sencilla... ¡Y vaya si lo consiguieron!**
 
 **El hecho de que no hubiera ninguna herramienta similar en el mercado ha empujado a isEazy a dejar huella ya en sus primeros años de vida**, trabajando con empresas como Amazon, Vodafone, Carrefour, McGraw-Hill, BBVA... 
 
