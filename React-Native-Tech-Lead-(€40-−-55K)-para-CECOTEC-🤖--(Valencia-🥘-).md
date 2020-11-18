@@ -6,7 +6,7 @@ En los últimos años CECOTEC ha experimentado un crecimiento exponencial, **con
 
 Si te interesa el puesto, nosotros te acompañaremos durante todo el proceso. No sólo te informaremos sobre las diferentes entrevistas y pruebas técnicas sino que te ayudaremos a afrontarlas con todas las garantías posibles. Brillarás con luz propia.
 
-![Light CECOTEC](https://github.com/getmanfred/offers/blob/master/images/Light%20CECOTEC.gif)
+![Shiny CECOTEC](https://github.com/getmanfred/offers/blob/master/images/Shiny%20Cecotec.gif)
 
 ## Qué harás
 
