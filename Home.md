@@ -43,6 +43,7 @@
 * [Backend Developer (hasta €35K) para Mobivery 📳 (Sevilla o 🏠 Full Remote)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-%E2%82%AC35K)-para-Mobivery-%F0%9F%93%B3-(Sevilla-o-%F0%9F%8F%A0-Full-Remote))
 * [Node De₿eloper (€51 − 60K) para Turinlabs (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Node-De₿eloper-(€51-%E2%88%92-60K)-para-Turinlabs-(FULL-REMOTE-🏡))
 * [Senior CMS Developer (€30 − 35K) para ICTI en Remoto 100%](https://github.com/getmanfred/offers/wiki/Senior-CMS-Developer-(€30-%E2%88%92-35K)-para-ICTI-en-Remoto-100%25)
+* [https://github.com/getmanfred/offers/wiki/🌱-Java-Backend-Developer-(€40-%E2%88%92-45K-➕-Perks)-para-Energ%C3%ADa-Independiente-🔋-Madrid-con-remoto-parcial](🌱 Java Backend Developer (€40 − 45K ➕ Perks) para Energía Independiente 🔋 Madrid con remoto parcial)
 
 # Frontend
 
