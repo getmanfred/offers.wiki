@@ -2,7 +2,7 @@ Estamos gestionando en exclusiva para nuestros amigos de CECOTEC un proceso de s
 
 Supongo que no hace falta que te cuente mucho sobre [CECOTEC](https://www.storececotec.com/en/) y la que están liando llenando de cacharritos nuestras casas 😂… Eso sí, nos hacen la vida muuuucho más sencilla.
 
-En los últimos años CECOTEC ha experimentado un crecimiento exponencial, **contando hoy en día con más de 650 personas, 45 de ellas en el departamento de IT**. Ahora buscan incrementar su equipo técnico y fichar a un/a CTO, que contará con un presupuesto propio para crear varios equipos de trabajo y moldear el departamento. 
+En los últimos años CECOTEC ha experimentado un crecimiento exponencial, **contando hoy en día con más de 650 personas, 45 de ellas en el departamento de IT**. Ahora buscan incrementar su equipo técnico y fichar a un/a Tech Lead, que contará con un presupuesto propio para crear varios equipos de trabajo y moldear el departamento. 
 
 Si te interesa el puesto, nosotros te acompañaremos durante todo el proceso. No sólo te informaremos sobre las diferentes entrevistas y pruebas técnicas sino que te ayudaremos a afrontarlas con todas las garantías posibles. Brillarás con luz propia.
 
@@ -49,7 +49,7 @@ El equipo técnico estará ya conformado y funcionando. **Como capitán/a Cecote
 
 ## Cómo lo harás
 
-**Trabajarás mano a mano con los el resto de CTOs del Departamento y directamente con el Director de Producto y el Director de I+D**. 
+**Trabajarás mano a mano con los el resto de Tech Leads del Departamento y directamente con el Director de Producto y el Director de I+D**. 
 
 En CECOTEC hay una gran relación personal entre todos ellos y mucho respeto profesional por las decisiones que cada uno toma en su área, así que no sólo serás prácticamente autónomo, sino que además tendrás el apoyo de todos ellos en todo momento. 
 
@@ -59,7 +59,7 @@ Para ellos es muy importante la cultura de empresa, así que es una parte que te
 
 Francisco Mico, Director del Departamento de IT, creador de este Departamento tecnológico de Cecotec, el cuál con su enorme esfuerzo pasó de gestionar 3 personas hace cuatro años a gestionar un equipo actual de más de 45 profesionales tech. 
 
-Trabajarás también con el resto de CTOs de las distintas tribus, Jose Maria (IA), Pablo Martinez (Firmware), Sergio (Ecommerce), Vicente (Operaciones) en un ambiente colaborativo, dinámico y con buen humor.
+Trabajarás también con el resto de Leads de las distintas tribus, Jose Maria (IA), Pablo Martinez (Firmware), Sergio (Ecommerce), Vicente (Operaciones) en un ambiente colaborativo, dinámico y con buen humor.
 
 ![IT Team CECOTEC](https://github.com/getmanfred/offers/blob/master/images/Team%20CECOTEC.jpg)
 
@@ -96,17 +96,17 @@ Y por pedir que no quede, así que si aportas algunas de las siguientes competen
 
 ## Qué ofrecen
 
-* Salario **entre €40 y 55k** según valía del candidato.
-* Acceso a formación
-* **Jornada intensiva** todos los viernes y durante los meses de Julio y Agosto
-* Acceso a **seguro médico a un bajo coste**, parcialmente subvencionado por la empresa
-* Detalle navideño
-* Actividades de Team Building 
-* Macbook personalizado
-* Descuento empleado en la compra de productos de la empresa
-* Descuentos en grandes empresas de varios sectores, moda, viajes, actividades, ..
+* Salario **entre €40 y 55k** en función de tu trayectoria, experiencia con su stack, etc.
+* Acceso a **formación**.
+* **Jornada intensiva** todos los viernes y durante los meses de Julio y Agosto.
+* Acceso a **seguro médico**, co financiado por la empresa.
+* Un detallito navideño, que no te cambiará la vida, pero si te alegrará un poco más la Navidad ;)
+* Actividades de Team Building. 
+* Macbook personalizado.
+* Descuento empleado en la compra de productos de la empresa.
+* Descuentos en grandes empresas de varios sectores, moda, viajes, actividades...
 
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, este proceso lo lleva Juanan, así que si quieres aplicar o tienes cualquier duda escríbele a juanan@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar este [sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de CTO en CECOTEC ¡Gracias!
+Si ya eres manfredita, este proceso lo lleva Juanan, así que si quieres aplicar o tienes cualquier duda escríbele a juanan@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar este [sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de TECH LEAD en CECOTEC ¡Gracias!
