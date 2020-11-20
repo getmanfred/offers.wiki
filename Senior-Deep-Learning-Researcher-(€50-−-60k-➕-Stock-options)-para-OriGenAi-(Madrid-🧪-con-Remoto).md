@@ -1,3 +1,5 @@
+> PROCESO FINALIZADO
+
 ## Introducción
 
 Estamos gestionando en exclusiva para nuestros amigos de [OriGenAi](https://www.origen.ai) un proceso de selección para encontrar UN UNICORNIO: Deep Learning Researcher para seguir haciendo crecer su proyecto.
