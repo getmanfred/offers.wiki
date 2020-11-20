@@ -47,7 +47,6 @@
 
 # Frontend
 
-* [Frontend Developer (entre €35 - 40k ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(Entre-%E2%82%AC35-%E2%88%92-40K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * [Frontend Developer (entre €30 y 40K ➕ Perks) en Bimba y Lola (Vigo 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC30-y-40K-%E2%9E%95-Perks)-en-Bimba-y-Lola-(Vigo-%F0%9F%8F%A1-Full-Remote))
 * [Junior Frontend Developer (hasta €25K) para Avantio 🧳 (Paterna, Valencia)](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(hasta-%E2%82%AC25K)-para-Avantio-%F0%9F%A7%B3-(Paterna,-Valencia))
 * [Frontend Developer (€43 − 46K) para Playtomic 🎾 (Madrid, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE-(Madrid,-FULL-REMOTE))
@@ -206,6 +205,7 @@
 
 ## Frontend
 
+* FINALIZADO [Frontend Developer (entre €35 - 40k ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(Entre-%E2%82%AC35-%E2%88%92-40K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Tech Lead Frontend (entre 45K y 55€) en Mindcurv (Madrid 🌐 con Remoto)](https://github.com/getmanfred/offers/wiki/Tech-Lead-Frontend-(entre-45K-y-55%E2%82%AC)-en-Mindcurv-(Madrid-%F0%9F%8C%90-con-Remoto)))
 * FINALIZADO [C# WPF Developer (entre €30 y 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/C%23-WPF-Developer-(entre-%E2%82%AC30-y-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,--FULL-REMOTE))
 * FINALIZADO [Frontend Developer (entre €30 − 35k) en Soluble Studio (Barcelona   🏠 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC30-%E2%88%92-35k)-en-Soluble-Studio-(Barcelona---%F0%9F%8F%A0-Full-Remote))
