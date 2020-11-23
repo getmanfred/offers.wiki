@@ -96,7 +96,7 @@ Y por pedir que no quede, así que si aportas algunas de las siguientes competen
 
 ## Qué ofrecen
 
-* Salario **hasta 60k€** en función de tu trayectoria, experiencia con su stack, etc.
+* Salario **hasta €60k** en función de tu trayectoria, experiencia con su stack, etc.
 * Acceso a **formación**.
 * **Jornada intensiva** todos los viernes y durante los meses de Julio y Agosto.
 * Acceso a **seguro médico**, co financiado por la empresa.
