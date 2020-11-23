@@ -2,18 +2,18 @@ Nuestros amigos de [Sparta](https://spartacommodities.com) nos han pedido que le
 
 Su empeño está en automatizar, optimizar y aumentar la productividad de los traders de materias primas. Su aventura comienza en 2019 cuando **Felipe** (CEO) y **Miles** (COO) deciden dejar el mundo del trading de petróleo, con más de 35 años de experiencia a sus espaldas, cuando se dieron cuenta de que la ola de digitalización y nuevas tecnologías aún no había llegado al mercado del trading de materias primas. Con la colaboración de **Luis** (CTO) se lanzaron a la piscina y decidieron montar **Sparta**.
 
-Como ha pasado con muchas otras industrias lo primero es resolver un problema, y con el tiempo se pasa a automatizar y digitalizar tareas. Cuando uno se imagina el mundo del trading, uno piensa en múltiples pantallas con todo tipo de gráficos y tecnología punta… pero la realidad es muy distinta. La gestión de datos se hace con hojas de cálculo tradicionales (excel), la información es intercambiada mediante correos electrónicos, con pdf o texto sin formato, no existiendo ningún tipo de automatización de procesos…
+Como ha pasado con muchas otras industrias lo primero es resolver un problema, y con el tiempo se pasa a automatizar y digitalizar tareas. Cuando uno se imagina el mundo del trading, suele pensar en múltiples pantallas con todo tipo de gráficos y tecnología punta… pero la realidad es muy distinta. La gestión de datos se hace con hojas de cálculo tradicionales (Excel), la información es intercambiada mediante correos electrónicos, con pdf o texto sin formato, no existiendo ningún tipo de automatización de procesos…
 
 
 <p align="center">
 <img src="https://github.com/getmanfred/offers/blob/master/images/Sparta_Back3.gif" />
 </p>
 
-Para ser **un buen trader hay que saber tomar decisiones y para ello los traders tienen que tener toda la información relevante en sus manos para poder capturar oportunidades de mercado y ser más rápido que la competencia.**
+Para ser **buen trader hay que saber tomar decisiones y para ello debes contar con toda la información relevante en sus manos para poder capturar oportunidades de mercado y ser más rápido que la competencia.**
 
 Y ahí es donde Sparta aporta el valor diferencial, agregando sólo la información más relevante, procesando esa información y permitiendo en el cloud que los traders se comuniquen con sus equipos de forma rápida y eficaz. De paso, permiten a las empresas de trading crear sus propias bases de datos con la información más relevante para poder aprender de experiencias pasadas. Sin olvidarse de permitirles trabajar en remoto, algo impensable hoy en día.
 
-Y esto es solo el principio. **En el pipeline tienen varios productos que quieren desarrollar**, y aunque todo está por explorar en este mercado, mantienen bien el foco: primero un producto y luego los demás (commoditytech es un poco como la fintech hace 10 años).
+Y esto es sólo el principio. **En el pipeline tienen varios productos que quieren desarrollar**, y aunque todo está por explorar en este mercado, mantienen bien el foco: primero un producto y luego los demás (commoditytech es un poco como la fintech hace 10 años).
 A estas alturas, ya han contrastado un prototipo de lo que quieren construir con veinte potenciales clientes (para resolver sus painpoints y necesidades), recibiendo un feedback inmejorable, por lo que tienen garantías de éxito. No contentos con esto, ya han garantizado el capital inicial para la fase Seed para intentar convertirse en uno de los líderes de la transformación digital de un mercado de 70 mil millones de dólares ([según la consultora BCG](https://www.bcg.com/en-ch/publications/2017/commodity-trading-risk-management-energy-environment-capturing-commodity-trading-billion-prize.aspx)).
 
 Nosotros os acompañaremos durante todo el proceso. Os mantendremos informados sobre las diferentes entrevistas y os ayudaremos a TRIUNFAR en todas ellas.
@@ -26,9 +26,9 @@ Nosotros os acompañaremos durante todo el proceso. Os mantendremos informados s
 
 ## Qué harás
 
-Ahora, **Sparta acaba de lanzar su MVP y desde ahora su foco es iterar la herramienta y empezar a lanzar todas esas features que sus clientes están pidiendo**. Si estás preparado para afrontar el reto de trabajar en una startup que quiere cambiar el statu quo, y ser responsable de crear una herramienta de forma ágil, quieren que formes parte del equipo de figuras que están contratando.
+Ahora, **Sparta acaba de lanzar su MVP y desde ahora su foco es iterar la herramienta y empezar a lanzar todas esas features que sus clientes están pidiendo**. Si estás preparado/a para afrontar el reto de trabajar en una startup que quiere cambiar el *status quo*, y ser el/la responsable de crear una herramienta de forma ágil, quieren que formes parte del equipo de figuras que están contratando.
 
-No creen en la separación de analistas y programadores, y no definen qué es un senior por el número de años que hayas trabajado. Quieren que les ayudes en todas las dimensiones del proyecto, **tu _feedback_ será bienvenido en todos los aspectos del producto, desde el diseño de features hasta el desarrollo**, ellos confiarán en tu experiencia para decidir la mejor forma de implementar o resolver cierta tarea.
+No creen en la separación de analistas y programadores, y no definen qué es un senior por el número de años que hayas trabajado. Quieren que les ayudes en todas las dimensiones del proyecto, **tu _feedback_ será bienvenido en todos los aspectos del producto, desde el diseño de features hasta el desarrollo**, ellos confiarán en tu experiencia para decidir la mejor forma de implementar o resolver tareas.
 
 El perfil que buscan, es de **una persona que ponga su experiencia en la mesa, que tenga hambre y les ayude a no cometer tantos errores porque ya los ha vivido en el pasado**. Quieren que tenga el mismo peso en el equipo que el resto de componentes, que ayude a buscar soluciones proactivamente, con ideas creativas y que no tenga miedo de hacer algo que no haya hecho antes.
 
@@ -40,7 +40,7 @@ El perfil que buscan, es de **una persona que ponga su experiencia en la mesa, q
 
 ### En 1 mes…
 
-Este mes es para aterrizar en el equipo, conocer a la gente y acostumbrarte a la manera de trabajar 100% remoto (si no tenías experiencia previa). Quieren que tengas voz y esperan que entregues tu _feedback_ sobre la manera que hacen las cosas desde el día cero, y les ayudes a iterar en todos los aspectos de la organización. Participarás con el CTO y el diseñador en sesiones de definición del producto para ir aterrizando lo que necesitan que haga.
+Este mes será para aterrizar en el equipo, conocer a la gente y acostumbrarte a la manera de trabajar 100% remoto (si no tenías experiencia previa). Quieren que tengas voz y esperan que entregues tu _feedback_ sobre la manera que hacen las cosas desde el día cero, y les ayudes a iterar en todos los aspectos de la organización. Participarás con el CTO y el diseñador en sesiones de definición del producto para ir aterrizando lo que necesitan que hagas.
 
 
 ### En 3 meses…
@@ -66,18 +66,18 @@ El CEO y el COO son los que tienen la experiencia sobre el mercado y lo que los 
 
 ## Con quién lo harás
 
-Trabajar en una startup en una etapa temprana, muy temprana… eso significa que todo tu esfuerzo va a tener mucho más impacto y vas a aprender mucho más. Con lo que vas a disfrutar de más libertad en tu día a día, pero también más responsabilidad. Además, al ser remoto te podrás beneficiar de una mejor calidad de vida. Vas a estar rodeado de desarrolladores con muchísima experiencia y justo en un momento que va a marcar el futuro de la compañía en negocio, producto e ingeniería.
+Trabajar en una startup en una etapa temprana, muy temprana… Significa que todo tu esfuerzo va a tener mucho más impacto y vas a aprender mucho más. Con lo que vas a disfrutar de más libertad en tu día a día, pero también más responsabilidad. Además, al ser remoto te podrás beneficiar de una mejor calidad de vida. Vas a estar rodeado de desarrolladores con muchísima experiencia y justo en un momento que va a marcar el futuro de la compañía en negocio, producto e ingeniería.
 
 
 Siguen sumando, pero, ya forman parte del equipo:
 
 *   [Felipe Elink](https://www.linkedin.com/in/felipe-elink-schuurman/) (CEO) - Más de 15 años de experiencia en trading de petróleo, particularmente en gasolinas y biocarburantes en **_BP_** y **_Gunvor_** **(el cuarto mayor trading de petróleo del mundo)**. Español, casado y con 3 hijos.
-*   [Miles Moseley](https://www.linkedin.com/in/miles-moseley-58a64b13/) (COO) - 20 años de experiencia en trading de gasolina en **BP**. Inglés, casado y con 2 hijos
+*   [Miles Moseley](https://www.linkedin.com/in/miles-moseley-58a64b13/) (COO) - 20 años de experiencia en trading de gasolina en **BP**. Inglés, casado y con 2 hijos.
 *   [Luis Ibáñez](https://www.linkedin.com/in/libanez/) (CTO) - 10 años como programador y otros 5 gestionando equipos de desarrollo. Ha trabajado en España, Londres y Suiza. Su última aventura ha sido en la farmacéutica Roche. Ha montado dos veces equipos desde cero y su idea de mantener al equipo feliz es hacer todo lo que él esperaba que se hiciera cuando era programador.
 *   [Toni López](https://www.linkedin.com/in/tonilopezmr/) (Tech lead) - Ex-software engineer en Karumi, Toni es un todoterreno como desarrollador y arquitecto en distintas plataformas, aparte de un gran mentor. Tras su experiencia en Karumi trabajando para clientes como IBM, es su brújula de tecnología.
 *   [Pablo Gómez](https://www.linkedin.com/in/pablogomezgomez/) (PM) - Más de 15 años de experiencia en puestos técnicos y de gestión de proyectos, Pablo es el gestor del tiempo en Sparta. Hace de Scrum master, de director de orquesta y de product manager al mismo tiempo, facilitando el trabajo al resto y manteniendo fija la dirección del barco de producto.
 *   [Kevin Zarzycki](https://www.linkedin.com/in/kevin-zarzycki-szymanski-577731140/) (Software engineer) - Kevin es uno de los componentes del equipo de backend. Con 4 años de experiencia como programador, ha sido clave en el desarrollo de la parte más algorítmica del producto de Sparta. 
-*   [Lidia Cambón](https://www.linkedin.com/in/msshanh/) (Designer) - Con más de 10 años de experiencia como ilustradora y diseñadora, Lidia es la responsable de que sus aplicaciones luzcan perfectas mientras sigue las guidelines de cada plataforma para mantener a los programadores contentos :)
+*   [Lidia Cambón](https://www.linkedin.com/in/msshanh/) (Designer) - Con más de 10 años de experiencia como ilustradora y diseñadora, Lidia es la responsable de que sus aplicaciones luzcan perfectas mientras sigue las guidelines de cada plataforma para mantener a los programadores contentos :).
 
 ## Cuándo lo harás
 
@@ -99,17 +99,17 @@ Y, por si fuera poco, tienen intención de reunirse físicamente cada 3 meses en
 
 El stack de Sparta va a girar entorno a Kotlin y alguna pieza de Python, haciendo fuerte hincapié en la optimización de las comunicaciones y tratamiento de datos. Y por eso, ¿qué están buscando?:
 
-* Experiencia en desarrollo Backend
+* Experiencia en desarrollo Backend.
 * Experiencia profesional diseñando e implementando API Rest y uso de JSON.
-* Conocimiento de comunicación con websockets
-* TDD
+* Conocimiento de comunicación con websockets.
+* TDD.
 * Inglés hablado y escrito de forma fluida.
 
 Y sería todo un plus si:
-* Experiencia en AWS, Elasticsearch, Kubernetes y Microservicios.
-* Spring Boot
-* Conocimientos de Kotlin ( pero que si eres de JAVA con ganas de meterte con Kotlin 😍)
-* Kafka
+* Tuvieras experiencia en AWS, Elasticsearch, Kubernetes y Microservicios.
+* Spring Boot.
+* Conocimientos de Kotlin ( pero que si eres de JAVA con ganas de meterte con Kotlin 😍).
+* Kafka.
 * Gestión y configuración de CI.
 
 
