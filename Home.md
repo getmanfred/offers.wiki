@@ -88,6 +88,7 @@
 
 # QA
 
+* [Quality Assurance Engineer (€32 − 36k) en Biocryptology 🖐️ (FULL REMOTE 🌍)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-Engineer-(%E2%82%AC32-%E2%88%92-36k)-en-Biocryptology-%F0%9F%96%90%EF%B8%8F-(FULL-REMOTE-%F0%9F%8C%8D))
 * [QA Team Lead Engineering (€55 − 65K) en Packlink (Madrid  🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/QA-Team-Lead-Engineering-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(Madrid--%F0%9F%8F%A1-Full-Remote))
 
 # DevOps, SRE, SysAd
