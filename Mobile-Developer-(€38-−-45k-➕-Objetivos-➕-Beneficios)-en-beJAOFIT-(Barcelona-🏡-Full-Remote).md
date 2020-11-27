@@ -119,7 +119,7 @@ Raúl (raul.cotrina@getmanfred.com) estará encantado de ayudaros con cualquier 
 
 ## Qué ofrecen
 
-*   **Banda Salarial de €42-50K fijos más un bonus por objetivos de €2K.**
+*   **Banda Salarial de €38-45K fijos más un bonus por objetivos de €2K.**
 *   Bolsa de formación de hasta 1000€.
 *   Plan de entrenamiento personal y dietista. Ventajas de trabajar en el sector ;).
 *   Copago de iniciativas y beneficios a demanda.
