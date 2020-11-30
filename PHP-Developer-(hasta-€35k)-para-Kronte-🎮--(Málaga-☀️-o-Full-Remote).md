@@ -1,3 +1,8 @@
+> PROCESO FINALIZADO CON ÉXITO. KRONTE tiene a nuevo PHP Developer, AHORA A SEGUIR CRECIENDO!! :)
+
+***
+
+
 **Gamers del Universo** 🕹️, estamos gestionando en exclusiva para nuestros amigos de [Kronte](https://kronte.pro/) un proceso de selección para encontrar **un/a PHP Backend Developer** (con conocimientos de Javascript) para seguir haciendo crecer un proyecto que está revolucionando el mundo amateur de los eSport.
 
 **Kronte** nace en Málaga en enero de 2020, posicionándose como una de las startups malagueñas (incubadas en Demium Startups) que más capital ha conseguido levantar en menor tiempo (€300K).
