@@ -1,4 +1,4 @@
-¿Alguien duda de la necesidad de incrementar la seguridad en los accesos físicos y virtuales? [Biocryptology](https://biocryptology.es/) aporta un haz de luz en este asunto y ofrece soluciones basadas en el uso de perfiles biométricos. La necesidad es tal que no dan abasto y nos han llamado para que les ayudemos a encontrar **un/a buen Quality Assurance Engineer** que ayude al equipo de QA a mantener la calidad en sus soluciones a la altura de sus clientes.
+¿Alguien duda de la necesidad de incrementar la seguridad en los accesos físicos y virtuales? [Biocryptology](https://biocryptology.es/) aporta un haz de luz en este asunto y ofrece soluciones basadas en el uso de perfiles biométricos. La necesidad es tal que no dan abasto y nos han llamado para que les ayudemos a encontrar **un/a buen/a Quality Assurance Engineer** que ayude al equipo de QA a mantener la calidad en sus soluciones a la altura de sus clientes.
 
 Actualmente Biocryptology cuenta con un pool de advisors internacionales de primer nivel y el objetivo es ser un servicio global en 2 años (lanzamiento internacional en Q3 de 2021). Este crecimiento, se reflejará en el tráfico de usuarios que harán uso de la solución software que ofrecen y en previsión de esas necesidades futuras a nivel de rendimiento, están buscando un perfil de QA especializado en pruebas de carga del sistema.
 
@@ -8,7 +8,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-**Serás el/la desarrollador de las pruebas de carga rendimiento del sistema**. Tienen un sistema escalable que se ha diseñado para dar cobertura al incremento de las transacciones que están experimentando. Así pues, tu misión será realizar las **pruebas previas a la subida de nuevas actualizaciones del sistema** de cara a garantizar dicha escalabilidad. Con esto se generarán los informes  del sistema que permita identificar puntos débiles del sistema para que el equipo de desarrollo realice las mejoras necesarias.
+**Serás el/la desarrollador/a de las pruebas de carga rendimiento del sistema**. Tienen un sistema escalable que se ha diseñado para dar cobertura al incremento de las transacciones que están experimentando. Así pues, tu misión será realizar las **pruebas previas a la subida de nuevas actualizaciones del sistema** de cara a garantizar dicha escalabilidad. Con esto se generarán los informes  del sistema que permita identificar puntos débiles del sistema para que el equipo de desarrollo realice las mejoras necesarias.
 
 El equipo técnico con el que cuentan actualmente en España, está compuesto por desarrolladores especializados en distintas áreas (back, front, mobile, etc) y son los encargados del proceso total de creación del producto que ofrece Biocryptology. 
 
