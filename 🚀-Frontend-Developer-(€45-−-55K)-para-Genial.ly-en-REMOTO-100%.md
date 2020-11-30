@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO.
 
+***
 
 
 Estamos gestionando en exclusiva para nuestros amigos de [Genially](https://www.genial.ly/es) un proceso de selección para encontrar la pieza que les falta, alguien que lleve su parte front al siguiente nivel. 
