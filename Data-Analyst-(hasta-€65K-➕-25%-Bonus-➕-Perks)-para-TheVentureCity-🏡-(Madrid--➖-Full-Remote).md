@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON UN EXITAZO TREMENDO. TheVentureCity ya tiene a su nuevo PRODUCT DATA ANALYST, repatriamos talento español!! :)
+
+***
+
 Ayudar a emprendedores a crecer y conseguir un impacto global es un objetivo más que interesante y, si a esto sumamos que el 100% de estas *startups* son tecnológicas, lo hace más atractivo si cabe. En TheVentureCity están confiando en nosotros para buscar de un/a **Data Analyst** cuya principal virtud, más allá de que se sepa mover como pez en el agua en el mundo de los datos, sea **la versatilidad y capacidad de adaptación a diferentes registros**... ¿Estás preparado/a? vamos a detallarte entonces todos los aspectos que te harán enamorarte del proyecto.
 
 [TheVentureCity](https://theventure.city/) es un nuevo modelo de inversión y aceleración que ayuda a *startups* a crecer y escalar. Tienen sede en Miami y Madrid y han invertido **desde su creación, en 2017, más €40M en más de 70 *startups* de 12 países** 🤯. Su equipo está formado por profesionales que vienen de empresas líderes a nivel mundial (Facebook, Whatsapp, Ebay, Milicom, Google, Pinterest y Vodafone, entre otras).
