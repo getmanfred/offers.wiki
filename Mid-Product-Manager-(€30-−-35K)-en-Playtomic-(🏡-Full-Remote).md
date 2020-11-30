@@ -78,7 +78,7 @@ Playtomic se ha dado cuenta de que el trabajo en remoto ha llegado para quedarse
 
 Necesitan una persona con tiros pegados y experiencia gestionando producto:
 
-*   Tener **experiencia de al menos cuatro años como product manager** en productos digitales.
+*   Tener **experiencia de al menos dos años como product manager** en productos digitales.
 *   **Ser jugador/a de pádel,** en su defecto, ser deportista y **estar dispuesto/a a ser** jugador/a  o amante del pádel :).
 *   Tener una mentalidad analítica basando la toma de decisiones sobre el producto en los datos.
 *   Acostumbrado/a a hacer Test A/B y análisis de resultados.
