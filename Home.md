@@ -126,8 +126,8 @@
 * FINALIZADO [Junior iOS Developer 🤳 (€25 − 30K) para Inqbarna en Barcelona o Remoto 100% 🌏](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-🤳-(€25-%E2%88%92-30K)-para-Inqbarna-en-Barcelona-o-Remoto-100%25-🌏)
 
 ## Backend
-* FINALIZADO [PHP Developer (hasta €35k) para Kronte 🎮 (Málaga ☀️ o Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-%E2%82%AC35k)-para-Kronte-%F0%9F%8E%AE--(M%C3%A1laga-%E2%98%80%EF%B8%8F-o-Full-Remote))
 * FINALIZADO [API Developer (hasta €30k) para Kronte 🎮 (Málaga ☀️ o Full Remote)](https://github.com/getmanfred/offers/wiki/API-Developer-(hasta-%E2%82%AC30k)-para-Kronte-%F0%9F%8E%AE--(M%C3%A1laga-%E2%98%80%EF%B8%8F--o-Full-Remoto))
+* FINALIZADO [PHP Developer (hasta €35k) para Kronte 🎮 (Málaga ☀️ o Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-%E2%82%AC35k)-para-Kronte-%F0%9F%8E%AE--(M%C3%A1laga-%E2%98%80%EF%B8%8F-o-Full-Remote))
 * FINALIZADO [.NET Developer (€33−37K) para Grupo 🔟 (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(%E2%82%AC33%E2%88%9237K)-para-Grupo-%F0%9F%94%9F--(Madrid))
 * FINALIZADO [.NET Developer (hasta 50K) para Payvision (Madrid-Remoto 40%)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25))
 * FINALIZADO [Senior Dev (€45 − 60K) para ClickDimensions (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Dev-(%E2%82%AC45-%E2%88%92-60K)-para-ClickDimensions-(FULL-REMOTE))
