@@ -51,7 +51,6 @@
 * [Frontend Developer (€43 − 46K) para Playtomic 🎾 (Madrid, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE-(Madrid,-FULL-REMOTE))
 * [Senior Frontend Developer (€32K ➕ Equity) pata Fundeen 💚 (Ávila)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC32K-%E2%9E%95-Equity)-para-Fundeen-%F0%9F%92%9A-(%C3%81vila))
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
-* [🚀 Frontend Developer (€45 − 55K) para Genial.ly en REMOTO 100%](https://github.com/getmanfred/offers/wiki/🚀-Frontend-Developer-(€45-%E2%88%92-55K)-para-Genial.ly-en-REMOTO-100%25)
 
 
 # Full-Stack
@@ -243,6 +242,7 @@
 * FINALIZADO [Senior Frontend Developer (a partir de €45K) en Playtomic 🎾 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(a-partir-de-%E2%82%AC45K)-en-Playtomic-%F0%9F%8E%BE-(Madrid-o-FULL-REMOTE))
 * FINALIZADO [Frontend Developer para ICTI (Remoto 100%) entre €30 ➖ 35K fijo ➕ Variable](https://github.com/getmanfred/offers/wiki/Frontend-Developer-para-ICTI-(Remoto-100%25)-entre-€30-➖-35K-fijo-➕-Variable)
 * FINALIZADO [Mid Frontender React (€30 ➖ 33K Fijos ➕ Perks) para ThepowerMBA en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Mid-Frontender-React-(€30-➖-33K-Fijos-➕-Perks)-para-ThepowerMBA-en-Madrid-con-Remoto)
+* FINALIZADO [🚀 Frontend Developer (€45 − 55K) para Genial.ly en REMOTO 100%](https://github.com/getmanfred/offers/wiki/🚀-Frontend-Developer-(€45-%E2%88%92-55K)-para-Genial.ly-en-REMOTO-100%25)
 
 ## Full-Stack
 * FINALIZADO [Fullstack TDD Developer (€30−40K) para G Games 🎮 (Bilbao | Remoto💻)](https://github.com/getmanfred/offers/wiki/Fullstack-TDD-Developer-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%8E%AE-(Bilbao-%7C-Remoto%F0%9F%92%BB))
