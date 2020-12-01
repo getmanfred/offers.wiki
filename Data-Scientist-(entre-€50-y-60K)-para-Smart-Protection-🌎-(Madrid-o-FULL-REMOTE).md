@@ -1,3 +1,7 @@
+> PROCESO ON HOLD POR LA INCORPORACION DEL NUEVO HEAD OF DATA DE SMART PROTECTION. Esperamos tener noticias las próximas semanas.
+
+***
+
 Estamos buscando en exclusiva para nuestros amigos de [Smart Protection](https://smartprotection.com/es/) un/a **Data Scientist** entusiasta, que evalúe y mejore los productos de Smart Protection, aportando rigor científico y métodos estadísticos a los desafíos que se presenten durante la creación, el desarrollo y la mejora de sus productos poniendo siempre el foco en el usuario final. Tus responsabilidades abarcarán muchas áreas, incluidos sus algoritmos de personalización, clasificación de contenido y optimización de búsqueda, entre otros.
 
 Creemos que las personas son uno de los activos más importantes de Smart Protection y, por eso, fomentan un entorno que da la bienvenida a diferentes puntos de vista, un entorno de flexibilidad y trabajo en equipo. 
