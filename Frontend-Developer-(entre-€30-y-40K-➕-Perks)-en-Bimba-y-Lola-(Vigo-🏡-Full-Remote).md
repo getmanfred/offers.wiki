@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Bimba y Lola ya tiene su Frontend Developer :)
+
+***
+
 Nuestros amigos de [Bimba y Lola](https://www.bimbaylola.com/es_es/) siguen creciendo en medio del COVIDgedón y estamos ayudándoles en exclusiva a reforzar su equipo de Frontend del área Digital. **La empresa viguesa ya tiene más de 300 tiendas en 14 países** y ha puesto la tecnología en el centro de su estrategia a corto, medio y largo plazo. El cohete que están montando va tomando forma, y lo que le queda. 
 
 15 años rompiendo esquemas en el sector de la moda dan para mucho; para experimentar, para crecer y para aprender haciendo. Sin embargo, **no han cambiado nada de su espíritu fresco**, que quieren seguir extendiendo con un producto al que están dedicando muchos recursos y que es un fiel reflejo de ellos. 
