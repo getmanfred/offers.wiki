@@ -1,3 +1,5 @@
+> Proceso abierto de forma recurrente, seguro que tenemos una nueva vacante esperando para ti :) 
+
 Estamos gestionando en exclusiva para nuestros amigos de **MANGO** un proceso de selección para reforzar la plantilla de un tremendo equipo que quiere seguir creciendo y perfeccionando un producto que recibe una **bestialidad de visitas diarias**.
 
 Aunque ya los conocerás (y quizá los lleves puesto ahora mismo), MANGO nació en 1984, está **presente en 118 países** y su actividad online se extiende a más de 80 países. Disponen de un equipo multicultural con personas de más de 100 nacionalidades y un **80% son mujeres** 👩. Solo durante el confinamiento la web de MANGO incrementó en [casi **UN MILLÓN** los nuevos clientes](https://www.modaes.es/empresa/mango-capitaliza-el-boom-del-online-durante-el-confinamiento-y-dispara-un-50-sus-ventas-en-la-red.html).
