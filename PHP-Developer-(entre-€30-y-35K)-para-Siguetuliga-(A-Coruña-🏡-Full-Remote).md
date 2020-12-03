@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [Siguetuliga](https://www.siguetuliga.com/) un proceso de selección para encontrar **un/a desarrollador/a PHP que les haga seguir dando pasos adelante con el backend de [Cluber](https://www.cluber.es/)**, la gran marca paralela que lanzaron a finales de 2019.
 
 **Siguetuliga, surgida en 2011, es ya firmemente la mayor comunidad de deporte amateur de España con casi 3 millones de usuarios por temporada.** Han querido dar un paso más ayudando a clubes deportivos potenciando sus ingresos y optimizando sus tiempos de gestión.
