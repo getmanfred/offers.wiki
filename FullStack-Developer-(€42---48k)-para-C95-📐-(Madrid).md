@@ -1,4 +1,4 @@
-AVISO A NAVEGANTES, Esta oferta únicamente está dirigida a técnicos aventureros y amantes de participar en proyectos desde sus primeras fases. C95creative nos ha pedido que les ayudemos a encontrar con exclusividad **un/a FullStack Developer** con numerosas muescas en su revólver y muchos tiros pegados. 
+**AVISO A NAVEGANTES**, Esta oferta únicamente está **dirigida a técnicos aventureros y amantes de participar en proyectos desde sus primeras fases**. C95creative nos ha pedido que les ayudemos a encontrar con exclusividad **un/a FullStack Developer** con numerosas muescas en su revólver y muchos tiros pegados. 
 
 C95 es una empresa que se dedica al diseño tanto de proyectos de arquitectura como de interiorismo. Realizan su trabajo con la metodología BIM. ¿No sabes qué es BIM?, No pasa nada, porque tampoco es obligatorio que lo sepas, pero como el conocimiento no ocupa lugar, te comentamos que consiste en una metodología de trabajo colaborativa para la creación y gestión de un proyecto de construcción.
 
