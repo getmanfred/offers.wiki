@@ -82,7 +82,8 @@ El aparcamiento no es un problema porque contamos con plazas para que puedas ven
 
 ## Qué piden
 
-En las fechas que estamos se han venido un poco arriba y sabiendo que Papá Noel está a la vuelta de la esquina han hecho una lista de sus deseos a la altura del desafío que tienen entre manos:
+Están buscando un todoterreno, una persona más generalista que especialista, pero lo importante es que sea aventurer@ y no le tema a enfrentarse a cualquier nuevo reto tecnológico. En las fechas que estamos se han venido un poco arriba y sabiendo que Papá Noel está a la vuelta de la esquina han hecho una lista de sus deseos a la altura del desafío que tienen entre manos:
+
 * Experiencia en **.NET (C#)**
 * Experiencia en **JavaScript (ES6)** 
 * Experiencia en el uso de webhooks, listeners, callbacks. 
