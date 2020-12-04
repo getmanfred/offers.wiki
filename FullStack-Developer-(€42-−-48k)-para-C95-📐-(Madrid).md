@@ -36,7 +36,7 @@ La confianza en tí va a ser plena y quieren que:
 
 ### En 1 mes...
 
-El primer mes será intenso, puro Rock&Roll 🎸, pero tranquilo que te van a acompañar en todo momento. Como en todos los comienzos habrá **mucho conocimiento por adquirir** (aprenderás que hay detrás de la metodología BIM y su funcionamiento, desarrollos basados en Forge de Autodesk,...) y **mucho por definir** (arrancará el proyecto, así que de la mano de Sngular desarrollaréis el roadmap, estableceréis el backlog de desarrollo,...) para establecer las bases de lo que será todo el desarrollo durante los próximos meses.
+**El primer mes será intenso, puro Rock&Roll** 🎸, pero tranquilo que te van a acompañar en todo momento. Como en todos los comienzos habrá **mucho conocimiento por adquirir** (aprenderás que hay detrás de la metodología BIM y su funcionamiento, desarrollos basados en Forge de Autodesk,...) y **mucho por definir** (arrancará el proyecto, así que de la mano de Sngular desarrollaréis el roadmap, estableceréis el backlog de desarrollo,...) para establecer las bases de lo que será todo el desarrollo durante los próximos meses.
 
 
 ### En 3 meses...
