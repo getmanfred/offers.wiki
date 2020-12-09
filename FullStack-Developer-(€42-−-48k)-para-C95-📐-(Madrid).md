@@ -82,7 +82,7 @@ El aparcamiento no es un problema porque contamos con plazas para que puedas ven
 
 ## Qué piden
 
-Están buscando un todoterreno, una persona más generalista que especialista, pero lo importante es que sea aventurer@ y no le tema a enfrentarse a cualquier nuevo reto tecnológico. En las fechas que estamos se han venido un poco arriba y sabiendo que Papá Noel está a la vuelta de la esquina han hecho una lista de sus deseos a la altura del desafío que tienen entre manos:
+Están buscando un todoterreno, una persona más generalista que especialista, pero lo importante es que sea aventurer@ y no le tema a enfrentarse a cualquier nuevo reto tecnológico. En las fechas que estamos se han venido un poco arriba y sabiendo que Papá Noel está a la vuelta de la esquina han hecho una lista de sus deseos a la altura del desafío que tienen entre manos y aunque el **Stack Tecnológico no es lo más importante**, este es el recomendable:
 
 * Experiencia en **.NET (C#)**.
 * Experiencia en **JavaScript (ES6)** .
@@ -92,8 +92,7 @@ Están buscando un todoterreno, una persona más generalista que especialista, p
 * Conocimientos oauth2: 2legged, 3legged, jwt.
 
 Para completar la lista de deseos hay unos cuantos adicionales que si tienes la posibilidad de ponerlos debajo del árbol te convertirás en el/la candidat@ perfect@:
-* Experiencia en NodeJS.
-* Conocimientos de Java.
+* Conocimientos en otros lenguajes de programación backend (NodeJS, Java,...)
 * conocimiento de modelado 3d. 
 * postman, uso de colecciones.
 * Conocimientos de forge.
