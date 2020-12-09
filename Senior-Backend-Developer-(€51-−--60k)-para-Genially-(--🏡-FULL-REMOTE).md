@@ -1,3 +1,5 @@
+> PROCESO FINALIZADO
+
 ## Introducción
 
 Estamos gestionando en exclusiva para nuestros amigos de [Genially](https://www.genial.ly/es) un proceso de selección para encontrar un/a líder técnico/a, alguien que nos ayude a seguir creciendo. Bueno, realmente necesitan dos, uno/a en el back y otro/a en el front, pero en esta oferta nos ocuparemos del/de la backender.
