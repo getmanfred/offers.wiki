@@ -1,3 +1,6 @@
+> CANDIDATURAS COMPLETAS
+***
+
 Estamos buscando para [Tinybird](https://www.tinybird.co/), una de las startups más prometedoras del panorama nacional, un/a **Backend Developer** que no quiera trabajar CON una base de datos sino trabajar HACIENDO una base de datos, que es algo muy diferente. Uno de esos proyectos que se te cruzan una vez en la vida durante tu carrera profesional. Como te lo cuento.
 
 Tinybird ha creado **un SaaS que permite trabajar con datos -MUCHOS datos- en tiempo real**. Sus consultas están tan optimizadas que, la primera vez que lo usas, el software te hace creer que algo ha fallado por la rapidez con la que devuelve datos. El párrafo anterior parece más marketing que una descripción de lo que hacen realmente, pero _it’s funny because it’s true_ :)
