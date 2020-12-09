@@ -1,3 +1,5 @@
+> CANDIDATURAS COMPLETAS
+***
 
 Estamos gestionando para nuestros amigos de [Devengo](https://www.devengo.com/) un proceso para encontrar la pieza que les falta: un/a **desarrollador/a de backend con tiros pegaos** que les ayude a crear un backend *fino pochettino* del que exponer APIs que puedan consumir todo tipo de aplicaciones y servicios. 💚
 
