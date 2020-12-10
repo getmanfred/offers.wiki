@@ -20,7 +20,7 @@ Analizarás los procesos actuales y **propondrás mejoras que permitan una gesti
  
 Esto lo harás mientras estás en **contacto con el cliente** y en la **gestión del correo de soporte de cara a los usuarios**. 
 
-En el contacto con el cliente te encargarás del proceso de integración de nuestra tecnología en la web del cliente y de su posterior verificación de satisfacción o solventación de dudas/problemas. Serás el receptor del feedback :)
+En el contacto con el cliente te encargarás del proceso de integración de nuestra tecnología en la web del cliente y de su posterior verificación de satisfacción o solventación de dudas/problemas. Serás el receptor del feedback ❤️
 
 Disponen de un proceso de integración sencillo y automatizado, siendo viable la instalación en una web del cliente en pocos minutos ( a través de plug-in en CMS). Como en todas las casas, en alguna instalación pueden surgir problemas por compatibilidad con otros módulos. Serás el encargado de hacer la primera evaluación para solventar el problema o para comunicarlo al equipo de desarrollo para una investigación del problema a nivel de código.
 
@@ -63,7 +63,7 @@ Tu día a día tendrá tres patas:
 * **Manuel Losada**- Product manager de Biocryptology- El encargado de darle forma a las necesidades del negocio y aterrizarlas para definir cada una de las funcionalidades presentes y futuras que compondrá el producto.
 * **Francisco Fernandez**- Desarrollador CMS- Encargado del desarrollo de los plug-in para los distintos CMS. Será la persona que analice los posibles problemas en las integraciones que no se realicen directamente con el proceso automático. 
 
-Además, el **equipo de desarrollo** compuesto por 11 personas a las que irás conociendo una vez te incorpores:
+Además, por supuesto, el **equipo de desarrollo**, compuesto por 11 personas a las que irás conociendo hasta saber detalles como quien es mas cafeinómano ☕ o a quien le conquista un perrete nada mas verlo 🐶.
 
 ## Cuándo lo harás
 
