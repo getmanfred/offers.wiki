@@ -78,7 +78,7 @@ Las personas del equipo que estarán en producto son:
 Trabajarás con todos ellos mano a mano, pero eso no te impedirá compartir ratitos con el resto de **nuestro equipazo**: [Candela](https://twitter.com/candelamd) (operaciones, la que paga las nóminas, vamos, la jefa), [Cris](https://www.getmanfred.com/presentacion-manfred-cristina-miquel/) (márketing, comunicaciones, y tantas otras cosas que necesitaríamos varios tomos) y el equipo de scouts de élite que forman, además de Yago y Marina, [Jose](https://www.getmanfred.com/jose-el-fichaje-del-mercado-de-verano/), [Marta](https://www.getmanfred.com/hola-soy-marta-lora/), [Juanan](https://www.getmanfred.com/bienvenida-manfred-juanan/), [Cotri](https://www.getmanfred.com/llego-raul-cotrina/) y [Leo](https://www.getmanfred.com/leo-se-une-a-manfred/). OJO porque muchos son también desarrolladores, y los que no lo son están en proceso 🤓.
 
 
-Aquí nos puedes poner caras a _casi_ todos durante una daily:
+Aquí nos puedes poner caras a casi todos durante una daily:
 
 FOTO
 
@@ -88,46 +88,35 @@ FOTO
 
 ## Dónde lo harás
 
-Manfred es una empresa diseñada desde el Día 1 para ser remota al 100%, aunque el grueso del equipo  vive en Madrid y aún mantenemos una oficina allí en el **Cink Emprende** del Paseo de la Castellana 194 de Madrid. Es una zona bien comunicada (metro Plaza de Castilla y Cuzco), con un montón de tiendas, supermercados y restaurantes.
+Manfred es una empresa diseñada desde el Día 1 para ser remota al 100%, por lo que mientras te asegures de tener buena conexión a internet, podrás trabajar desde [una aldea gallega](https://twitter.com/david_bonilla/status/1303207732464549889), o desde Honolulú 🏖️.
 
-El coworking cuenta con cafetería, una pequeña cocina, varias salas de reuniones y -sobre todo- mucha luz natural.
+Si estás en Madrid o pasas por allí, podrás ir al Hub de Sngular en Madrid, en la Calle Labastida, 1.
 
-![Coworking Cink](https://github.com/getmanfred/offers/blob/master/images/Cink%20Castellana.jpg)
-
-![Coworking Cink 2](https://github.com/getmanfred/offers/blob/master/images/Cink%20Castellana%20Cafeteria.jpg)
-
-Todavía preferimos trabajar juntos porque todavía no hemos dado con la tecnología que nos permita la interacción que se genera cuando se trabaja codo con codo, pero **no descartaremos a nadie por su lugar de residencia**. De hecho, desde el 10 de marzo de 2020, todos estamos trabajando 100% en remoto desde sitios tan exóticos como Sevilla, Vitoria, Salamanca, Vigo, A Coruña o Santiago de Chile y aún no tenemos una fecha para volver a la oficina.
+GIFs DE LA OFI
 
 ## Qué necesitamos
 
-Llevamos suficiente tiempo en esto como para no cometer la absurdez de intentar cubrir diferentes roles con un solo sueldo. Lo que buscamos es un [T-Shaped Engineer](https://ingenieriadesoftware.es/que-es-t-shaped-developer-y-como-serlo/). Lo que toda la vida se ha llamado "generalista", vamos. De esa "T" de habilidades, esperamos que el palo gordo sea el de programación.
+Lo más importante es **que te defiendas bien desarrollando en backend** y que de la experiencia que traigas, **al menos un par de años hayan sido con Node.js y Express.js**, ya que serán las tecnologías con las que trabajarás más.
 
-![Tipos de ingenieros](https://github.com/getmanfred/offers/blob/master/images/1_3jJEfx1B2xX86Uc1_e0r1Q.png)
-
-En nuestra _lista de los Reyes Magos_ nos hemos pedido a **un/a desarrollador/a _oldskool_**. Una persona capaz de implementar la lógica de negocio en el back, hacer lo que pueda en el front -aunque sólo sea modificar mínimamente HTML y CSS, sin destrozarlo), pueda hacer una JOIN en SQL sin que se le ponga el pelo verde y sea capaz de poner en producción su propio software.
+Creemos que las _code review_ son la **mejor forma de compartir conocimiento** con el resto del equipo y mejorar, así que estarás involucrado en todas las pull requests, sean de backend o de frontend. No quiere decir que tengas que programar en frontend, solo que con tu nivel de javascript puedas identificar incongruencias en las llamadas a las APIs que has desarrollado, o puedas sugerir mejoras desde tu perspectiva. Nuestro desarrollador/a front hará lo mismo con la parte back.
 
 ### MUST HAVEs
 
-* Buenas **capacidades de comunicación**, tanto oral como escrita.
-* Que puedas **trabajar en equipo**: pedir ayuda y saber prestarla cuando sea necesario. Es MUY probable que tengas que mentorizar a desarrolladores con menos experiencia en un futuro MUY cercano, así que, te tiene que gustar transmitir conocimiento.
-* Que sepas trabajar en una empresa orientada a objetivos no a horarios. Un gran poder implica una gran responsabilidad.
-* Que sepas **programar bien** en el lenguaje que sea, pero bien. Programación SOLIDa.
-* Que te guste el [pragmatismo y economía a la hora de desarrollar](https://www.tarugoconf.com/blog/programania-tarugo3-como-gastarte-bien-los-cuartos-desarrollando-software/). No nos gustan las deudas, como a nadie, pero somos una compañía pequeña que se financia con recursos propios, así que, a veces estaremos dispuestos a endeudarnos -también técnicamente- a cambio de solucionar un problema o aportar valor a nuestros usuarios lo antes posible. Las “catedrales de código” se las dejamos a los apóstoles, nosotros somos currantes. Si para ti KISS es algo más que un grupo de música, vamos bien.
-* Que te guste **desarrollar de forma iterativa e incremental**, DE VERDAD. Si en implementar un formulario en React tardamos 2 días y en HTML puro y duro 2 horas, construye un maldito formulario que Producto pueda validar y los usuarios disfrutar; y ya si eso luego lo alicatas hasta el techo. 
-* Que seas **capaz de desplegar tu propio software en una nube**. No necesitarás ser un/a experto/a, pero sí ser capaz de configurar la infraestructura necesaria para establecer un entorno de integración y producción. Ahora mismo, usamos **Heroku**.
+Al menos 4 años de experiencia como backend developer, de los que, al menos 2 hayas estado usando Node.js y Express.js.
+Para nosotros la seguridad y privacidad de los datos es crucial, así que, necesitamos que traigas experiencia relacionada con securización de APIs, y con servicios de autenticación como AWS Cognito, Auth0 o similares. Y si no tienes experiencia práctica, al menos interés y un profundo conocimiento teórico.
+Buenas prácticas: porque la forma más rápida de hacer algo, es hacerlo bien desde el principio, te deberían sonar cosas como clean code y code review.
+El puesto es 100% remoto, y sabemos que una de las habilidades fundamentales para que un equipo funcione bien en remoto es la comunicación. No buscamos a la nueva Sandra Sabatés, con que te sepas hacer entender bien tanto oral como por escrito nos sobra.
+
 
 ### NICE TO HAVEs
 
-* Usamos **Node** en el back y **React** o HTML/JS vanilla en el front, así que si estás familiarizado/a con ese stack mejor que mejor, pero si vienes de otro y tienes ganas de pegar el salto, sin problema.
-* Usamos Mongo como base de datos porque hacemos más updates a nuestro modelo que Elon Musk al autopilot de Tesla, así que si estás acostumbrado/a a trabajar con No-SQL pues mira que bien.
-* Si tienes algo de experiencia tocando WordPress sin romperlo, mejor que mejor.
-* Que tengas conocimientos mínimos de Administración de Sistemas, siempre orientados al desarrollo. Hasta que ampliemos plantilla serás la primera y última línea de defensa técnica y te puede tocar desde configurar el enrutado de aplicaciones web -con Nginx o Apache-, configurar una cuenta de correo o levantar el blog si se ha caído.
-* Experiencia trabajando con datos personales, especialmente sensibles, y bastionando software para asegurar la integridad y privacidad de los mismos. 
-* Experiencia gestionando pequeños equipos de 3-5 personas, tanto internos como externos. Vamos a ampliar plantilla técnica SÍ o SÍ y, mientras tanto, trabajaremos coordinados con equipos de Sngular y otras compañías de consultoría.
-* Experiencia trabajando con metodologías ágiles.
-* Saber gallego (es broma, el gallego siempre viene bien, pero para este puesto es opcional 😄)
-
-Probablemente el perfil que mejor encaje es el de alguien que haya tenido que desarrollar, desplegar y mantener una aplicación web de cabo a rabo, bien en su día a día profesional, bien como _side project_. Alguien que quiera ser el líder técnico de una compañía, pero que no busque llegar “a mesa puesta” sino en ese momento de una empresa en el que -para bien o para mal- “todo esto era campo”.
+Algún conocimiento en despliegues en cloud (AWS, Heroku,…) y trabajar/configurar entornos CI/CD.
+Experiencia con Mongo.
+Haber usado typescript, y si es con Node y Express lo bordas.
+Acostumbrado/a a trabajar con git y gitflow.
+Experiencia haciendo testing y TDD.
+Si alguna vez has desarrollado algo en frontend te vendrá genial para entender mejor el código del compañero/a, pero lo consideramos un plus, no una necesidad.
+Experiencia previa en desarrollo de producto.
 
 ## Cómo puedes aplicar
 
