@@ -2,7 +2,7 @@ Los MEGALODONES del software de [Satoshi’s Games](https://satoshis.games/) nos
 
 Satoshis Games es una startup fundada en 2018 con el objetivo de liderar la aplicación de tecnologías descentralizadas (fundamentalmente ₿lockchain) a la industria del gaming. 
 
-Buscan incorporar un un **lead developer con capacidad full stack, aunque con una mayor componente de Front end** que dirija todo el desarrollo de las aplicaciones con experiencia no solo en la magia del framework, sino también en la pelea de barro contra JS “a pelo” y productos medianos y grandes de nueva creación para trabajar sobre todo con React dentro de un stack MERN.
+Buscan incorporar un/a **lead developer con capacidad Full-stack, aunque con una mayor componente de Frontend** que dirija todo el desarrollo de las aplicaciones con experiencia no solo en la magia del framework, sino también en la pelea de barro contra JS “a pelo” y productos medianos y grandes de nueva creación para trabajar sobre todo con React dentro de un stack MERN.
 
 **Importante:** no buscan a gente con experiencia técnica en cripto. Esta parte ya la tienen cubierta, ¡que nadie se asuste!
 
@@ -13,11 +13,11 @@ Como siempre, si te interesa la posición y quieres que te acompañemos en el pr
 
 ## Historia de la compañía
 
-Tras desarrollar en 2019 la primera plataforma de gaming con micro pagos en bitcoin como prueba de concepto ([https://play.satoshis.games/](https://play.satoshis.games/)), la empresa empieza a ganar sus primeras hackathons internacionales y recibe su primera inversión de fondos de US y personalidades del mundo criptográfico para avanzar en la creación de producto.
+Tras desarrollar en 2019 la primera plataforma de gaming con micro-pagos en bitcoin como prueba de concepto ([https://play.satoshis.games/](https://play.satoshis.games/)), la empresa empieza a ganar sus primeros hackathons internacionales y recibe su primera inversión de fondos de US y personalidades del mundo criptográfico para avanzar en la creación de producto.
 
-Comienza entonces el desarrollo de Light Nite, **un Battle Royale estilo Fornite nativo en Bitcoin**, que permite el uso de in-game rewards, pagos y retiradas en bitcoin. Posteriormente sella una alianza con Blockstream, líder de desarrollo sobre esta blockchain, es invitado a formar parte de la Federación de Liquid (sidechain de Bitcoin) y co-desarrolla el primer sistema de tokenización de assets de juegos sobre Liquid. Light Nite ([https://lightnite.io](https://lightnite.io/)) lanza un prototipo en Abril de 2020 que incluye un store y un explorador de assets tokenizados, y continúa con su desarrollo vendiendo pre-orders y assets. Tiene previsto su lanzamiento en Mayo de 2020.
+Comienza entonces el desarrollo de Light Nite, **un Battle Royale estilo Fornite nativo en Bitcoin**, que permite el uso de in-game rewards, pagos y retiradas en bitcoin. Posteriormente sella una alianza con Blockstream, líder de desarrollo sobre esta blockchain, es invitado a formar parte de la Federación de Liquid (sidechain de Bitcoin) y co-desarrolla el primer sistema de tokenización de assets de juegos sobre Liquid. Light Nite ([https://lightnite.io](https://lightnite.io/)) lanza un prototipo en abril de 2020 que incluye una store y un explorador de activos tokenizados, y continúa con su desarrollo vendiendo pre-orders y activos. Tiene previsto su lanzamiento en mayo de 2020.
 
-En paralelo, la empresa comienza el desarrollo de Elixir ([https://elixir.app](https://elixir.app)), **el Steam de los videojuegos en Bitcoin**, que vuelve a ser reconocido con 1er premio en hackathon de devpost y se perfila como la primera plataforma en aportar SDK de integración de micropagos y tokenización, y poder dar capacidad de distribución a este tipo de juegos que son baneados en las Plataformas tradicionales. Elixir lanzará un primer prototipo en Diciembre y planea tener un centenar de juegos Tier3 a lo largo de 2021.
+En paralelo, la empresa comienza el desarrollo de Elixir ([https://elixir.app](https://elixir.app)), **el Steam de los videojuegos en Bitcoin**, que vuelve a ser reconocido con el 1er premio en el hackathon de devpost y se perfila como la primera plataforma en aportar SDK de integración de micropagos y tokenización, y poder dar capacidad de distribución a este tipo de juegos que son *baneados* en las Plataformas tradicionales. Elixir lanzará un primer prototipo en diciembre y planea tener un centenar de juegos Tier3 a lo largo de 2021.
 
 Satoshis Games está diseñando el **modelo de interacción gamer - developer del futuro**, con un nuevo concepto de ultra-movilidad que aporta libertad a los jugadores para vender o intercambiar sus assets con facilidad y gestionar todos sus juegos y assets sin la intervención de publishers o distribuidores. Al mismo tiempo, ofrece a developers y publishers importantes ventajas económicas y de seguridad contra mercados negros, además de contacto directo con sus usuarios.
 
@@ -39,7 +39,7 @@ Contarás con la opinión del board de advisors, que comprende a emprendedores d
 
 ### En 1 mes...
 
-**Te han recibido con los brazos abiertos.** Virtualmente hablando 🤜🤛
+**Te habrán recibido con los brazos abiertos.** Virtualmente hablando 🤜🤛
 
 Conocerás a todas las personas que conforman la empresa y los dos principales proyectos, [Elixir](https://elixir.app) y [LightNite](https://lightnite.io), lo que hace cada miembro del equipo, los retos técnicos y de negocio y tendrás una primera idea de tus responsabilidades. 
 
@@ -53,19 +53,19 @@ Habrás colaborado en la **publicación de la Plataforma Elixir** y tendrás una
 
 **Tendrás el mando del desarrollo Web de los proyectos de Satoshi’s**, empezarás a hacer crecer el equipo bajo tu coordinación y tendrás una muy buena perspectiva de los productos más rompedores en tecnologías distribuidas para gaming e interacciones directas con figuras de primer nivel a nivel mundial.
 
-Toca mirar hacia delante y dibujar un roadmap técnico a medio y largo plazo.
+Tocará mirar hacia delante y dibujar un roadmap técnico a medio y largo plazo.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Satoshis_6month.gif)
 
 
 ## Con quién lo harás
 
-*   [Carlos Roldán](https://www.linkedin.com/in/whiteyhat/), CEO. Emprendedor y referente internacional en desarrollo sobre Lightning y Bitcoin. 6 años en la industria cripto, evangelizador de Lightning Network y . Ingeniero informático + IA.
+*   [Carlos Roldán](https://www.linkedin.com/in/whiteyhat/), CEO. Emprendedor y referente internacional en desarrollo sobre Lightning y Bitcoin. 6 años en la industria cripto, evangelizador de Lightning Network e Ingeniero informático + IA.
 *   [Alfredo Bárcena](https://www.linkedin.com/in/alfredo-barcena-23a9b415/), CMO. 20 años en la industria IT y 15 en gaming. Fundador y CEO de IDC Games, publisher lider en Europa. Licenciado en Marketing y Desarrollador
 *   [Carlos Borlado](https://www.linkedin.com/in/carlos-borlado-5b833011/), COO. 20 años combinando emprendimientos + trabajo en áreas I+D e Innovación sobre empresas desde startups hasta multinacionales. COO Satoshis Games. Físico.
 *   [Daniel Brinca](https://www.linkedin.com/in/danielbrinca/), Game lead developer. 18 años desarrollando videojuegos de alta calidad, con enorme visión tecnológica y empresario del sector estudios de videojuegos. Ingeniero informático
-*   Enrique Jiménez, Javi Ortiz y Jorge Rega son magníficos desarrolladores Full stack que han puesto los cimientos de nuestra Plataforma Elixir y llegado hasta la beta que lanzamos en breve
-*   El equipo de artistas y modeladores formado por Diego Velázquez y Ahmed Alnoamany, responsables de los diseños y videos que están enamorando a clientes y colaboradores
+*   Enrique Jiménez, Javi Ortiz y Jorge Rega son magníficos desarrolladores Full-stack que han puesto los cimientos de su Plataforma Elixir y llegado hasta la beta que lanzarán en breve.
+*   El equipo de artistas y modeladores formado por Diego Velázquez y Ahmed Alnoamany, responsables de los diseños y videos que están enamorando a clientes y colaboradores.
 
 
 ## Cuándo y dónde lo harás
@@ -80,7 +80,7 @@ Tienen oficina en SPACES Rio (Madrid), donde podréis hacer quedadas y veros de 
 
 ## Qué piden
 
-Necesitan un frontender con más tiros pegados que la diana de una comisaría. Si además has tocado el back o lo has visto muy de cerca, estupendo.
+Necesitan un/a frontender con más tiros pegados que la diana de una comisaría. Si además has tocado el back o lo has visto muy de cerca, estupendo.
 
 Por orden de importancia:
 
@@ -105,7 +105,7 @@ Gran parte de las comunicaciones tanto internas como externas en la compañía *
 *   Salario **€50 - 60K** bruto anual y **paquete accionarial**.
 *   Trabajo **100% remoto.**
 *   **Flexibilidad horaria total** para que trabajes cuando seas más productivo.
-*   **Participarás en las principales decisiones de la empresa a nivel de producto**. Tu opinión cuenta. Puede parecer algo obvio pero no lo es. en Manfred creemos que tener voz y voto en un proyecto de nueva creación y de esta envergadura no solo hará tus días mucho más emocionantes, sino que te hará crecer profesionalmente más que un geranio en verano.
+*   **Participarás en las principales decisiones de la empresa con respecto al producto**. Tu opinión cuenta. Puede parecer algo obvio, pero no lo es. En Manfred creemos que tener voz y voto en un proyecto de nueva creación y de esta envergadura no solo hará tus días mucho más emocionantes, sino que te hará crecer profesionalmente más que un geranio en verano.
 *   **Acceso a conocimiento de primer nivel** en las tecnologías más rompedoras que están haciendo a Bitcoin escalable e hiperflexible (Lighning Network, Liquid, RGB, L-sat,...)
 
 
