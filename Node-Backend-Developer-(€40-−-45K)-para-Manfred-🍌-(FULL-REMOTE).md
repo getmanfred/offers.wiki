@@ -102,35 +102,31 @@ Creemos que las _code review_ son la **mejor forma de compartir conocimiento** c
 
 ### MUST HAVEs
 
-Al menos 4 años de experiencia como backend developer, de los que, al menos 2 hayas estado usando Node.js y Express.js.
-Para nosotros la seguridad y privacidad de los datos es crucial, así que, necesitamos que traigas experiencia relacionada con securización de APIs, y con servicios de autenticación como AWS Cognito, Auth0 o similares. Y si no tienes experiencia práctica, al menos interés y un profundo conocimiento teórico.
-Buenas prácticas: porque la forma más rápida de hacer algo, es hacerlo bien desde el principio, te deberían sonar cosas como clean code y code review.
-El puesto es 100% remoto, y sabemos que una de las habilidades fundamentales para que un equipo funcione bien en remoto es la comunicación. No buscamos a la nueva Sandra Sabatés, con que te sepas hacer entender bien tanto oral como por escrito nos sobra.
+* Al menos 4 años de experiencia como **backend developer**, de los que, al menos 2 hayas estado usando **Node.js y Express.js**.
+* Para nosotros **la seguridad y privacidad de los datos es crucial**, así que, necesitamos que traigas experiencia relacionada con securización de APIs, y con servicios de autenticación como AWS Cognito, Auth0 o similares. Y si no tienes experiencia práctica, al menos interés y un profundo conocimiento teórico.
+* **Buenas prácticas**: porque la forma más rápida de hacer algo, es hacerlo bien desde el principio, te deberían sonar cosas como clean code y haber hecho code reviews.
+* El puesto es 100% remoto, y sabemos que una de las habilidades fundamentales para que un equipo funcione bien en remoto es la **comunicación**. No buscamos a la nueva Sandra Sabatés, con que te sepas hacer entender bien tanto oral como por escrito nos sobra.
 
 
 ### NICE TO HAVEs
 
-Algún conocimiento en despliegues en cloud (AWS, Heroku,…) y trabajar/configurar entornos CI/CD.
-Experiencia con Mongo.
-Haber usado typescript, y si es con Node y Express lo bordas.
-Acostumbrado/a a trabajar con git y gitflow.
-Experiencia haciendo testing y TDD.
-Si alguna vez has desarrollado algo en frontend te vendrá genial para entender mejor el código del compañero/a, pero lo consideramos un plus, no una necesidad.
-Experiencia previa en desarrollo de producto.
+* Algún conocimiento en despliegues en **cloud** (AWS, Heroku,…) y trabajar/configurar entornos CI/CD.
+* Experiencia con **Mongo**.
+* Haber usado **typescript**, y si es con Node y Express lo bordas.
+* Acostumbrado/a a trabajar con **git** y **gitflow**.
+* Experiencia haciendo **testing** y **TDD**.
+* Si alguna vez has desarrollado algo en **frontend** te vendrá genial para entender mejor el código del compañero/a, pero lo consideramos un plus, no una necesidad.
+* Experiencia previa en **desarrollo de producto**.
 
 ## Cómo puedes aplicar
 
-Sabemos perfectamente que buscamos un _unicornio_, un hombre/mujer orquesta, así que nos gustaría que nos mandaras no solo tu CV, sino **una carta o un video de presentación** en la que nos expliques tu motivación para el puesto y cómo te ves en cada uno de los puntos que mencionamos como MUST HAVE y NICE TO HAVE.
+Antes de nada, te contamos **cómo hemos planificado nuestro proceso de selección y las fechas estimadas de cada una de las fases del mismo**, para que puedas gestionar expectativas y evaluar si te interesa participar en el mismo:
+1. **Primera comprobación de idoneidad** de tu candidatura; seguramente te pidamos algunos datos extra, o que respondas algunas preguntas por email (Candela y Reca). Idealmente nos gustaría tener toda la información antes del 21 de diciembre, para decidir quiénes pasan a la siguiente fase antes de que nos pille el turrón 😅.
+2. Reunión con el equipo para comprobar el **encaje cultural** (45 min con Yago y Marina). Esto debería ocurrir durante la semana de Reyes 👑.
+3. **Reunión técnica** donde haremos alguna revisión de código nuestro y/o pair programming compartiendo pantalla; la idea no es examinarte ni ir a pillar, sino compartir en una sesión relajada y distendida impresiones sobre situaciones del día a día del desarrollo (60-90 min con Raúl Recacha). Probablemente estemos en la semana del 11 de enero.
+4. **Entrevista final** para aclarar dudas y gestionar expectativas (30 min con David), durante la segunda quincena de enero.
 
-Nuestro proceso de selección tendrá la siguiente estructura:
-
-1. Primera comprobación de idoneidad con la carta/video de presentación y tu CV (Candela)
-2. Cuestionario de 3 preguntas abiertas que podrás contestar desde casa (Marina)
-3. Reunión con el equipo para comprobar el encaje cultural (dos personas, a elegir entre Yago, Marina, Jose o Marta)
-4. _Pair Programming_ remoto, para evaluar cómo programas (y que tú evalúes cómo programamos) (Javi, [nuestro actual CTO](https://www.getmanfred.com/new-manfredite-javi-hello-world/), al cual sustituirás porque ha decidido fundar su propia empresa)
-5. Entrevista final de 30m, para aclarar dudas y gestionar expectativas (David)
-
-Por puras matemáticas, no todos podréis llegar hasta el final, pero os daremos feedback de cada una de las fases que vayáis atravesando con el objetivo de que, a cambio del tiempo y esfuerzo invertido en el proceso, al menos aprendáis y os divirtáis.
+La persona seleccionada probablemente se incorpore durante el mes de febrero 🚀. Os daremos feedback de cada una de las fases que vayáis atravesando con el objetivo de que, a cambio del tiempo y esfuerzo invertido en el proceso, al menos aprendáis sobre cómo evalúa candidatos una empresa (con menor o mayor acierto) y tengáis una buena experiencia.
 
 ![Solo puede quedar uno o una](https://github.com/getmanfred/offers/blob/master/images/inmortal.gif)
 
