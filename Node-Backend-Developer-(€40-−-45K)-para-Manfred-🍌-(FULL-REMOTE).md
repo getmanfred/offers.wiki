@@ -1,7 +1,7 @@
 En Manfred estamos convencidos de que **todo el mundo merece un trabajo que le guste** y nuestra misión es ayudarles a conseguirlo.
 Sinceramente, aún tenemos MUCHO campo de mejora, pero -después de 2 años y cientos de procesos de selección cerrados con éxito- creemos que hemos aprendido un par de cosas sobre cómo conseguirlo y **queremos construir una plataforma tecnológica que nos permita lograrlo con la mayor eficiencia y transparencia posible**. No un mero repositorio de curriculums, sino una verdadera Comunidad que aporte servicios y valor añadido a los manfreditas. Lo que hemos denominado internamente como “Proyecto Asgard”.
 
-IMAGEN
+![Asgard](https://github.com/getmanfred/offers/blob/master/images/manfred-asgard.png)
 
 Para conseguirlo, **buscamos un/a Node Backend Developer para construir los cimientos de la misma**, que sea capaz de convertir nuestro backlog en software eficiente y sencillo, fácil de mantener y usar.
 
@@ -43,7 +43,7 @@ Si tuviéramos que definir en una sola frase lo qué queremos hacer, sería algo
 
 En definitiva, una persona que controle de backend y no le asunten los retos.
 
-GIF
+![Me gustan los retos](https://github.com/getmanfred/offers/blob/master/images/manfred-challenge.gif)
 
 ### En 1 mes...
 Aprenderás. Habrás completado tu MAC (Manfred Awesomic CV), escribirás tu post de presentación, conocerás todos los procesos de Manfred y las herramientas que usamos para gestionarlos. También te habrás integrado en el equipo de producto y conocerás el roadmap.
@@ -77,10 +77,9 @@ Las personas del equipo que estarán en producto son:
 
 Trabajarás con todos ellos mano a mano, pero eso no te impedirá compartir ratitos con el resto de **nuestro equipazo**: [Candela](https://twitter.com/candelamd) (operaciones, la que paga las nóminas, vamos, la jefa), [Cris](https://www.getmanfred.com/presentacion-manfred-cristina-miquel/) (márketing, comunicaciones, y tantas otras cosas que necesitaríamos varios tomos) y el equipo de scouts de élite que forman, además de Yago y Marina, [Jose](https://www.getmanfred.com/jose-el-fichaje-del-mercado-de-verano/), [Marta](https://www.getmanfred.com/hola-soy-marta-lora/), [Juanan](https://www.getmanfred.com/bienvenida-manfred-juanan/), [Cotri](https://www.getmanfred.com/llego-raul-cotrina/) y [Leo](https://www.getmanfred.com/leo-se-une-a-manfred/). OJO porque muchos son también desarrolladores, y los que no lo son están en proceso 🤓.
 
-
 Aquí nos puedes poner caras a casi todos durante una daily:
 
-FOTO
+![Equipo Manfred](https://github.com/getmanfred/offers/blob/master/images/manfred-equipo.PNG)
 
 ## Cuándo lo harás
 
@@ -90,9 +89,9 @@ FOTO
 
 Manfred es una empresa diseñada desde el Día 1 para ser remota al 100%, por lo que mientras te asegures de tener buena conexión a internet, podrás trabajar desde [una aldea gallega](https://twitter.com/david_bonilla/status/1303207732464549889), o desde Honolulú 🏖️.
 
-Si estás en Madrid o pasas por allí, podrás ir al Hub de Sngular en Madrid, en la Calle Labastida, 1.
-
-GIFs DE LA OFI
+Si estás en Madrid o pasas por allí, podrás ir al Hub de Sngular en Madrid, en la Calle Labastida, 1, desde el que te saludamos:
+![Equipo en la oficina](https://github.com/getmanfred/offers/blob/master/images/manfred-office-small.gif)
+![Equipo en la grada de la oficina](https://github.com/getmanfred/offers/blob/master/images/manfred-office-grada.gif)
 
 ## Qué necesitamos
 
@@ -107,7 +106,6 @@ Creemos que las _code review_ son la **mejor forma de compartir conocimiento** c
 * **Buenas prácticas**: porque la forma más rápida de hacer algo, es hacerlo bien desde el principio, te deberían sonar cosas como clean code y haber hecho code reviews.
 * El puesto es 100% remoto, y sabemos que una de las habilidades fundamentales para que un equipo funcione bien en remoto es la **comunicación**. No buscamos a la nueva Sandra Sabatés, con que te sepas hacer entender bien tanto oral como por escrito nos sobra.
 
-
 ### NICE TO HAVEs
 
 * Algún conocimiento en despliegues en **cloud** (AWS, Heroku,…) y trabajar/configurar entornos CI/CD.
@@ -121,13 +119,13 @@ Creemos que las _code review_ son la **mejor forma de compartir conocimiento** c
 ## Cómo puedes aplicar
 
 Antes de nada, te contamos **cómo hemos planificado nuestro proceso de selección y las fechas estimadas de cada una de las fases del mismo**, para que puedas gestionar expectativas y evaluar si te interesa participar en el mismo:
-1. **Primera comprobación de idoneidad** de tu candidatura; seguramente te pidamos algunos datos extra, o que respondas algunas preguntas por email (Candela y Reca). Idealmente nos gustaría tener toda la información antes del 21 de diciembre, para decidir quiénes pasan a la siguiente fase antes de que nos pille el turrón 😅.
+1. **Primera comprobación de idoneidad** de tu candidatura; seguramente te pidamos algunos datos extra, o que respondas algunas preguntas por email (Candela y Raúl). Idealmente nos gustaría tener toda la información antes del 21 de diciembre, para decidir quiénes pasan a la siguiente fase antes de que nos pille el turrón 😅.
 2. Reunión con el equipo para comprobar el **encaje cultural** (45 min con Yago y Marina). Esto debería ocurrir durante la semana de Reyes 👑.
 3. **Reunión técnica** donde haremos alguna revisión de código nuestro y/o pair programming compartiendo pantalla; la idea no es examinarte ni ir a pillar, sino compartir en una sesión relajada y distendida impresiones sobre situaciones del día a día del desarrollo (60-90 min con Raúl Recacha). Probablemente estemos en la semana del 11 de enero.
 4. **Entrevista final** para aclarar dudas y gestionar expectativas (30 min con David), durante la segunda quincena de enero.
 
 La persona seleccionada probablemente se incorpore durante el mes de febrero 🚀. Os daremos feedback de cada una de las fases que vayáis atravesando con el objetivo de que, a cambio del tiempo y esfuerzo invertido en el proceso, al menos aprendáis sobre cómo evalúa candidatos una empresa (con menor o mayor acierto) y tengáis una buena experiencia.
 
-![Solo puede quedar uno o una](https://github.com/getmanfred/offers/blob/master/images/inmortal.gif)
+![Vamos](https://github.com/getmanfred/offers/blob/master/images/manfred-lets-go.gif)
 
-Si ya eres manfredita, simplemente péganos un toque, escribiendo directamente a Candela ([candela@getmanfred.com](mailto:candela@getmanfred.com)). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred_github). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Tech Lead en Manfred ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque, escribiendo directamente a Raúl Recacha ([raul.recacha@getmanfred.com](mailto:raul.recacha@getmanfred.com)). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred_github). Por favor, indica en tu "Dream Job" que aplicas para el puesto de "Backend Developer en Manfred" y si te es posible, **intenta hacerlo antes del 20 de diciembre**. ¡Graciñas!
