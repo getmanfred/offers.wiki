@@ -136,7 +136,7 @@ Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿Cuá
 *   Ticket Restaurant y transporte (Cobee).
 *   Están introduciendo el seguro médico.
 *   Cuentan con diferentes beneficios corporativos en primeras marcas de todo tipo (transporte, electrónica, ropa, ocio, turismo…).
-*   Durante los meses de Julio y Agosto tendrás horario de verano para poder disfrutar del buen tiempo.
+*   Durante los meses de julio y agosto tendrás horario de verano para poder disfrutar del buen tiempo.
 
 
 ## ¿Cómo aplico?
