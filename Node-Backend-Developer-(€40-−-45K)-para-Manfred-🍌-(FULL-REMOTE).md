@@ -87,11 +87,14 @@ Aquí nos puedes poner caras a casi todos durante una daily:
 
 ## Dónde lo harás
 
-Manfred es una empresa diseñada desde el Día 1 para ser remota al 100%, por lo que mientras te asegures de tener buena conexión a internet, podrás trabajar desde [una aldea gallega](https://twitter.com/david_bonilla/status/1303207732464549889), o desde Honolulú 🏖️.
+Manfred es una empresa diseñada desde el Día 1 para ser **remota al 100%**, por lo que mientras te asegures de tener buena conexión a internet, podrás trabajar desde [una aldea gallega](https://twitter.com/david_bonilla/status/1303207732464549889), o desde Honolulú 🏖️.
 
 Si estás en Madrid o pasas por allí, podrás ir al Hub de Sngular en Madrid, en la Calle Labastida, 1, desde el que te saludamos:
-![Equipo en la oficina](https://github.com/getmanfred/offers/blob/master/images/manfred-office-small.gif)
+
+![Equipo en la oficina](https://github.com/getmanfred/offers/blob/master/images/manfred-office-big.gif)
+
 ![Equipo en la grada de la oficina](https://github.com/getmanfred/offers/blob/master/images/manfred-office-grada.gif)
+
 
 ## Qué necesitamos
 
