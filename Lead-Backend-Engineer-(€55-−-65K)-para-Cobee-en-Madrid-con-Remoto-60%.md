@@ -92,7 +92,7 @@ Serás el/la Lead de Backend, es decir, tendrás que _Leadear_ y _backendear_ ;)
 
 **Llevas al menos 4 - 5 años trabajando en el backend** de productos que se han montado con criterio, ¿a qué nos referimos con esto?:
 
-Estás más que acostumbrado/a a trabajar utilizando **buenas prácticas de código, **dominas el testing automatizado, valoras mucho cosas como el código bien escrito, la integración continua, etc.
+Estás más que acostumbrado/a a trabajar utilizando **buenas prácticas de código,** dominas el testing automatizado, valoras mucho cosas como el código bien escrito, la integración continua, etc.
 
 **Eres capaz de resolver problemas complejos desde arquitectura a implementación**, con independencia, aunque siempre busques feedback constructivo sobre tus planteamientos.
 
