@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. IsEazy ya tiene a su PHP Developer :)
+
+***
+
 ¿Cuántas veces has visto startups que han despegado, se han asentado en el mercado y son de lo más top? ¿Cuántas de esas veces has pensado que te hubiera encantado formar parte de un proyecto similar desde sus inicios? Esta es tu oportunidad para formar parte de una startup que lleva desde 2017 en el mercado y trabaja ya con la crème de la crème. 🍦
 
 ![isEazy](https://github.com/getmanfred/offers/blob/master/images/hache2i%20rocket.gif)
