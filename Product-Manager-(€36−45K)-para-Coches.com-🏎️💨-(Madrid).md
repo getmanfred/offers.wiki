@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO 
+***
+
 Volvemos a la carga con nuestros amigos de [Coches.com](https://www.coches.com/) para ayudarlos a encontrar un nuevo **Product Manager** que quiera unirse a este gran equipo que han conformado en Coches.com. ¿Quieres saber más sobre este proyecto?
 
 Han estado trabajando durante más de 10 años en este proyecto llamado Coches.com 🏎️💨 Lo bueno que tienen y que los diferencia de otras compañías es que en Coches.com: **son “Product Centric”**, así que los Product Managers se encargan de evolucionar los servicios de la compañía, conectando a todas las piezas del engranaje para lograr sus objetivos. Por esto mismo no les gusta confundir _Product Managers_ con _Project Managers_.
