@@ -3,9 +3,9 @@ Después de que los chicos de JFrog hayan hecho su aparición estelar en [la Tar
 **[Jfrog](https://jfrog.com/)**, esponsor de la CNFC (Cloud Native Computing Foundation) nace en el 2008 con la misión de permitir actualizaciones continuas de software a través de Liquid Software, que permita a los desarrolladores codificar aplicaciones de alta calidad que fluyan de forma segura a los usuarios finales sin interrupciones.
 
 **Desarrollan Artifactory, el corazón de la plataforma JFrog, una solución DevOps end-to-end, híbrida y universal, que está disponible como código abierto, autohospedado y como suscripción SaaS**. 
-Sus productos, que son compatibles con cualquier cloud, engloban soluciones de: seguridad (SecOps), CI/CD pipelines, contenedores, repositorios… y todo en la misma plataforma. ¿Aún no te suena JFrog? 🚀 Pues más de  5.800 clientes, incluido el 75% de Fortune 100, confían en JFrog para administrar sus binarios de software y acelerar la entrega segura de software desde el código hasta la producción.🚀
+Sus productos, que son compatibles con cualquier cloud, engloban soluciones de: seguridad (SecOps), CI/CD pipelines, contenedores, repositorios… y todo en la misma plataforma. ¿Aún no te suena JFrog? 🚀 Pues más de  5.800 clientes, incluido el 75% de Fortune 100, confían en ellos para administrar sus binarios de software y acelerar la entrega segura de software desde el código hasta la producción.🚀
 
-Si te interesa el puesto, ya sabes que desde el equipo Manfred, te acompañaremos durante todo el proceso para ayudarte a superar todas las fases del mismo satisfactoriamente y por supuesto, para hacerte el camino más ameno ^^
+Si te interesa el puesto, ya sabes que desde el equipo Manfred, te acompañaremos durante todo el proceso para ayudarte a superar todas las fases del mismo satisfactoriamente y por supuesto, para hacerte el camino más ameno ^^.
 
 
 ## Qué harás
@@ -14,7 +14,7 @@ Si te interesa el puesto, ya sabes que desde el equipo Manfred, te acompañaremo
 
 El equipo “core” de maintainers son actualmente 7 personas. Entre ellos realizan un montón de actividades: desde el desarrollo, testing, soporte y documentación hasta participación en congresos y escritura de blogs. Necesitan incorporar una persona con fuertes conocimientos técnicos que participe y ayude a organizar las actividades de un equipo que actualmente está y seguirá creciendo. 
 
-**Como nuevo Development Manager de [Conan](https://conan.io/), trabajarás en tu día a día con código Python que construye y maneja proyectos de C y C++**. Pero tranqui, ¡no esperan que seas el nuevo Bjarne Stroustrup! **El 40% de tu tiempo lo pasarás haciendo ingeniería**, ya que los managers del equipo siguen siempre hands-on. **El 60% restante lo pasarás gestionando un equipo y el desarrollo de los mismos**. 
+**Como nuevo/a Development Manager de [Conan](https://conan.io/), trabajarás en tu día a día con código Python que construye y maneja proyectos de C y C++**. Pero tranqui, ¡no esperan que seas el nuevo Bjarne Stroustrup! **El 40% de tu tiempo lo pasarás haciendo ingeniería**, ya que los managers del equipo siguen siempre hands-on. **El 60% restante lo pasarás gestionando un equipo y el desarrollo de los mismos**. 
 
 Te contamos algunas de las funciones principales de las que te encargarás: 
 
@@ -34,13 +34,13 @@ Te contamos algunas de las funciones principales de las que te encargarás:
 
 ### En 1 mes...
 
-Habrás conocido a todo el equipo, la forma que tienen de funcionar, las herramientas con las que trabajan… Además de tomar tu primer pulso con Conan como usuario y aprender a manejarlo.
+Habrás conocido a todo el equipo, la forma que tienen de funcionar, las herramientas con las que trabajan… Además de tomar tu primer pulso con Conan como usuario/a y aprender a manejarlo.
 
 Te habrás iniciado en el código fuente de Conan, empezarás a conocer donde están las cosas, el testing, el CI y la arquitectura.
 
 ### En 3 meses...
 
-Estarás ya empezando a organizar y seguir las tareas del equipo. Tendrás un conocimiento más completo de Conan y conocerás su código fuente, arquitectura, puntos fuertes y débiles...de forma más profunda. Participarás activamente en revisiones, discusiones, planificación… y todo esto lo harás siempre con la ayuda de tus compañeros.  🤜🤛 
+Estarás ya empezando a organizar y seguir las tareas del equipo. Tendrás un conocimiento más completo de Conan y conocerás su código fuente, arquitectura, puntos fuertes y débiles... de forma más profunda. Participarás activamente en revisiones, discusiones, planificación… y todo esto lo harás siempre con la ayuda de tus compañeros.  🤜🤛 
 
 
 ### En 6 meses...
@@ -59,7 +59,7 @@ Dada la naturaleza de JFrog, **participan en las principales conferencias intern
 
 Además, como era de esperar, a los chicos de JFrog les gusta cuidar el código, el testing,  y ponen mucho cuidado y esfuerzo en intentar hacer las cosas bien, con calidad e ir siempre mejorando. 
 
-Intentan no romper a sus usuarios, pero no se quedan atascados en el legacy, siempre van hacia adelante, aunque eso implica a veces errores. Eso sí, el que se carga una release ¡invita a hamburguesas al equipo!
+Intentan no romper a sus usuarios, pero no se quedan atascados en el legacy, siempre van hacia adelante, aunque eso implica a veces errores. Eso sí, el que se carga una release... ¡invita a hamburguesas al equipo!
 
 
 ## Con quién lo harás
@@ -74,11 +74,11 @@ Actualmente el equipo de Conan está conformado por 7 personas. Cuatro ubicados 
 
 ## Cuándo lo harás
 
-En JFrog son **bastante flexibles con el horario** 🕒. Como el equipo está trabajando en diferentes zonas horarias, sólo te pedirán que estés disponible para coincidir en algún momento con el equipo. Por ejemplo, para reuniones como  el daily, que hacen todos los días a las 10.00 a.m. 
+En JFrog son **bastante flexibles con el horario** 🕒. Como el equipo está trabajando en diferentes zonas horarias, solo te pedirán que estés disponible para coincidir en algún momento con el equipo. Por ejemplo, para reuniones como la daily, que hacen todos los días a las 10.00 a.m. 
 
 ## Dónde lo harás
 
-Tienen [oficina en Madrid](https://www.google.com/maps/place/Calle+del+Pr%C3%ADncipe+de+Vergara,+132,+28002+Madrid/@40.4432892,-3.6800068,17z/data=!3m1!4b1!4m5!3m4!1s0xd4228c34520300d:0x6440c470903e1c8b!8m2!3d40.4432851!4d-3.6778181) aunque el equipo está distribuido en todo el mundo: Brasil, USA, Rusia… 
+Tienen [oficina en Madrid](https://www.google.com/maps/place/Calle+del+Pr%C3%ADncipe+de+Vergara,+132,+28002+Madrid/@40.4432892,-3.6800068,17z/data=!3m1!4b1!4m5!3m4!1s0xd4228c34520300d:0x6440c470903e1c8b!8m2!3d40.4432851!4d-3.6778181) aunque el equipo está distribuido en todo el mundo: Brasil, EEUU, Rusia… 
 
 Actualmente todos están trabajando 100% en remoto, pero **el desarrollo de la herramienta se hace principalmente en Madrid**, por ello, esperan algún día poder volver a sus bonitas oficinas para reunirse al menos un día por semana. 
  
@@ -90,7 +90,7 @@ Los chicos de JFrog, no nos han pedido la Luna. Aquí os dejamos los requisitos 
 * Comprensión profunda de los **principios de la ingeniería de software** a todos los niveles: arquitectura, desarrollo, pruebas y Agile / lean. 
 * Mínimo dos años de experiencia en la creación, crecimiento y **liderazgo de equipos de desarrollo** con 4 personas o más. 
 * Tener grandes habilidades organizativas y experiencia en la implementación, gestión y lanzamiento de funciones complejas, apoyando y manteniendo software a largo plazo.
-* & por último, pero no menos importante, **inglés alto** 💂‍♀️.
+* Y por último, pero no menos importante, **inglés alto** 💂‍♀️.
 
 Van a valorar, y mucho 💯, si además tienes:
 
@@ -99,9 +99,9 @@ Van a valorar, y mucho 💯, si además tienes:
 ## Qué ofrecen
 
 * 💰 Salario entre **€65 y 70K** fijos con contrato indefinido.
-* 💲  Stock options ( en concreto RSUs, Restricted stock units (RSUs) 
+* 💲  Stock options ( en concreto RSUs, Restricted stock units (RSUs) .
 * 🩺🤓  Perks y otros benificios que recibirás por formar parte de JFrog (horario flexibles, formaciones, ambiente multicultural, pero sobre todo... 
-* La posibilidad de formar parte de un proyecto con una plataforma opensource que se ha convertido en referente mundial 🌎
+* La posibilidad de formar parte de un proyecto con una plataforma opensource que se ha convertido en referente mundial 🌎.
 
 ## ¿Cómo aplico?
 
