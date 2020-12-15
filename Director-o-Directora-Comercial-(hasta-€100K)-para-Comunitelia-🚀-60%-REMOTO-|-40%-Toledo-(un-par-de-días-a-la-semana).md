@@ -1,3 +1,5 @@
+> PROCESO CERRADO
+***
 Estamos gestionando en exclusiva para nuestros amigos de **Comunitelia** un proceso de selección para encontrar un/a Director/a Comercial que les ayude a expandir **un proyecto de IoT con el que pretenden modernizar la gestión de las ciudades a nivel nacional e internacional**.
 
 Comunitelia una empresa de telecomunicaciones regional con aspiraciones globales y una cultura innovadora, mirando siempre al futuro. Llevan desde 2013 acercando el Internet de alta velocidad a sitios donde antes se consideraba imposible. Como les encanta la tecnología, también colaboran con otras empresas y diferentes Administraciones, para ayudarles con todo lo relacionado con telecomunicaciones, sistemas de videovigilancia, cloud computing, ciberseguridad, Internet de las Cosas (IoT) y otras muchas acciones. 
