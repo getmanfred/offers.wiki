@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Lucera ya tiene su .NET Developer :)
+
+***
+
 Estamos buscando en exclusiva para nuestros amigos de [Lucera](https://lucera.es/) una persona que refuerce el equipo técnico y que les permita seguir acelerando la transición energética inspirando a las personas a tomar el control de su consumo y a proteger nuestro entorno. 
 
 Les gusta ir un paso por delante, y si para eso tienen que ser únicos, no tienen miedo a ello. Tienen un fuerte compromiso con la sociedad y con el planeta y lo demuestran día a día. Una compañía eléctrica pensada para ayudar a los clientes a base de tecnología y producto :O 
