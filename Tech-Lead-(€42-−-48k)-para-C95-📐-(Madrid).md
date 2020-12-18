@@ -1,4 +1,4 @@
-**AVISO A NAVEGANTES**, Esta oferta únicamente está **dirigida a técnicos aventureros y amantes de participar en proyectos desde sus primeras fases**. [C95Creative](https://c95creative.com/) nos ha pedido que les ayudemos a encontrar con exclusividad **un/a FullStack Developer** con numerosas muescas en su revólver y muchos tiros pegados. 
+**AVISO A NAVEGANTES**, Esta oferta únicamente está **dirigida a técnicos aventureros y amantes de participar en proyectos desde sus primeras fases**. [C95Creative](https://c95creative.com/) nos ha pedido que les ayudemos a encontrar con exclusividad **un/a Tech Lead** con numerosas muescas en su revólver y muchos tiros pegados. 
 
 C95 es una empresa que se dedica al diseño tanto de proyectos de arquitectura como de interiorismo. Realizan su trabajo con la metodología BIM. ¿No sabes qué es BIM? No pasa nada, porque tampoco es obligatorio que lo sepas, pero como el conocimiento no ocupa lugar, te comentamos que consiste en una metodología de trabajo colaborativa para la creación y gestión de un proyecto de construcción.
 
@@ -88,17 +88,22 @@ Están buscando un todoterreno, una persona más generalista que especialista, p
 * Experiencia en **JavaScript (ES6)** .
 * Experiencia en el uso de webhooks, listeners, callbacks. 
 * Experiencia en API REST, gobierno de APIS, buenas prácticas en cuanto construcción, mantenimiento, monitorización, etc...
-* Experiencia en desarrollo de producto.
 * Conocimientos oauth2: 2legged, 3legged, jwt.
+* Experiencia en **desarrollo de producto**.
+* > Capacidad para definir un roadmap.
+* > Experiencia aterrizando las funcionalidades de un roadmap en un backlog.
+* > Capacidad para crear un equipo desde cero y liderarlo técnicamente.
+
 
 Para completar la lista de deseos hay unos cuantos adicionales que si tienes la posibilidad de ponerlos debajo del árbol te convertirás en el/la candidat@ perfect@:
 * Conocimientos en otros lenguajes de programación backend (NodeJS, Java,...)
 * conocimiento de modelado 3d. 
-* postman, uso de colecciones.
 * Conocimientos de forge.
+* postman, uso de colecciones.
+
 
 ### A nivel personal, buscan una persona:
-* Trabajadora, perseverante y con capacidad de comunicación.
+* Trabajadora, perseverante y con **capacidad de comunicación**.
 * Generadora de buen ambiente, con **capacidad para crear un equipo dinámico y positivo**. Debe saber escuchar, pedir ayuda y prestarla.
 * **Comprometida y sincera**.
 * Capacidad de **liderazgo**.
@@ -106,7 +111,7 @@ Para completar la lista de deseos hay unos cuantos adicionales que si tienes la 
 
 ## Qué ofrecen
 
-* Salario máximo de **€42-48K** bruto anual.
+* Salario entre **€42-48K** bruto anual.
 * **Jornada intensiva** los viernes y en verano los meses de julio y agosto.
 * Acceso a formación tanto en BIM como en Forge y todos los productos de Autodesk.
 
