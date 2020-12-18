@@ -25,7 +25,6 @@
 * [Senior Backend Developer (hasta 60K) para Devengo 👛 (100%Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(hasta-60K)-para-Devengo-%F0%9F%91%9B-(100%25Remoto))
 * [Medior Java Developer (€35-45k) en Darwinex (Madrid) 👨‍💻](https://github.com/getmanfred/offers/wiki/Medior-Java-Developer-(%E2%82%AC35-%E2%88%92-45k)-en-Darwinex-(Madrid)-%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB)
 * [Senior Java Backend Developer (€30−37K) para Corunet (A Coruña 🌊 con Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9237K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A-con-Remoto))
-* [ERP .NET Developer (entre €37 y 45K) para Lucera en Valencia 🏡 80% Remote](https://github.com/getmanfred/offers/wiki/ERP-.NET-Developer-(entre-%E2%82%AC37-y-45K)-para-Lucera-en-Valencia-%F0%9F%8F%A1--80%25-Remote)
 * [Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
@@ -122,6 +121,7 @@
 * FINALIZADO [Junior iOS Developer 🤳 (€25 − 30K) para Inqbarna en Barcelona o Remoto 100% 🌏](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-🤳-(€25-%E2%88%92-30K)-para-Inqbarna-en-Barcelona-o-Remoto-100%25-🌏)
 
 ## Backend
+* FINALIZADO [ERP .NET Developer (entre €37 y 45K) para Lucera en Valencia 🏡 80% Remote](https://github.com/getmanfred/offers/wiki/ERP-.NET-Developer-(entre-%E2%82%AC37-y-45K)-para-Lucera-en-Valencia-%F0%9F%8F%A1--80%25-Remote)
 * FINALIZADO [PHP Developer (entre €35 − 40K ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC35-%E2%88%92-40K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [PHP DEVELOPER (€35−42K) para isEazy 🌐🎓 (100% Remote)](https://github.com/getmanfred/offers/wiki/PHP-DEVELOPER-(%E2%82%AC35%E2%88%9242K)-para-isEazy-%F0%9F%8C%90%F0%9F%8E%93-(100%25-Remote))
 * FINALIZADO [PHP Developer (entre €30 y 35K) para Siguetuliga (A Coruña 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC30-y-35K)-para-Siguetuliga-(A-Coru%C3%B1a-%F0%9F%8F%A1-Full-Remote))
