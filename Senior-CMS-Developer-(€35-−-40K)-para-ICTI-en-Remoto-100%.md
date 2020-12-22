@@ -151,7 +151,7 @@ Están buscando a alguien que asuma el reto de dirigir la parte de desarrollo, q
 
 ## Qué ofrecen
 
-*   Salario de 30.000 - 35.000 € brutos + variable en función de resultados.
+*   Salario de 35.000 - 40.000€ brutos + variable en función de resultados.
 *   Contratación indefinida desde el primer momento.
 *   Trabajo 100% remoto.
 *   Amplia flexibilidad horaria.
