@@ -47,7 +47,7 @@
 
 # Full-Stack
 
-* [FullStack Developer (€42 − 48k) para C95 📐 (Madrid)](https://github.com/getmanfred/offers/wiki/FullStack-Developer-(%E2%82%AC42-%E2%88%92-48k)-para-C95-%F0%9F%93%90-(Madrid))
+* [Tech Lead (€42 − 48k) para C95 📐 (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC42-%E2%88%92-48k)-para-C95-%F0%9F%93%90-(Madrid))
 
 # Data
 
