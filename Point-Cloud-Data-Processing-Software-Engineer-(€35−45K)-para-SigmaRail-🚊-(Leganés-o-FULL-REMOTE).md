@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO.
+
+***
 Ok Manfred ¿por qué un título taaaan largo? Pues porque creemos que define perfectamente el rol de la persona que estamos buscando, esta vez, para nuestros amigos de [SigmaRail](https://sigma-rail.com/es) **un/a Point Cloud Data-Processing Software Engineer**. Entraremos en detalle más abajo, pero básicamente es un/a ingeniero/a que haya trabajado en el reconocimiento de objetos en nubes de puntos.
 
 SigmaRail es una startup que utiliza la visión por computador en aplicaciones para la, inicialmente industria ferroviaria, donde para dar soluciones a clientes como Alstom, Bombardier, Thales o CAF, utilizan drones, cámaras embarcadas o técnicas de [Mobile Mapping](https://en.wikipedia.org/wiki/Mobile_mapping).
