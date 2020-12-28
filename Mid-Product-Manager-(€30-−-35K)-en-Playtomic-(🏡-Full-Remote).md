@@ -3,7 +3,7 @@
 
 Esta vez buscamos a **un/a apasionado/a del pádel** 🎾. Alguien que sea (o quiera ser) un/a jugador/a habitual y se haya peleado con las webs o apps de reserva de pistas.
 
-Playtomic es la **mayor plataforma social que hay en España e Italia y con expansión al resto de Europa **alrededor del pádel. Los jugadores usan Playtomic para organizar sus partidos o para apuntarse a partidos organizados con jugadores de su nivel, también pueden competir en los distintos torneos o aprender a jugar en las clases que se ofertan. Siempre de la forma más sencilla, cómoda y rápida para los jugadores.
+Playtomic es la **mayor plataforma social que hay en España e Italia y con expansión al resto de Europa** alrededor del pádel. Los jugadores usan Playtomic para organizar sus partidos o para apuntarse a partidos organizados con jugadores de su nivel, también pueden competir en los distintos torneos o aprender a jugar en las clases que se ofertan. Siempre de la forma más sencilla, cómoda y rápida para los jugadores.
 
 **El pádel es el ⭐ deporte estrella ⭐ con un crecimiento exponencial en Europa**. Son partners oficiales de la Federación Madrileña de Pádel, tienen el mercado Español e Italiano conquistado. Se están expandiendo por Europa, donde uno de los países con principal presencia en los Países Nórdicos, donde el pádel se encuentra en su máximo auge y hay una gran oportunidad de negocio.
 
