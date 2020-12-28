@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO.
+
+***
 Volvemos a la carga buscando un/a nuevo/a compañero de viaje para [Smart IoT Labs](https://www.smartiotlabs.com/). Esta startup **sevillana** está transformando el concepto de **_Smart Home_** o **casas conectadas** (aquellas que disponen de dispositivos interconectados para proporcionar servicios de domótica) a **Intelligent Homes** o **casas inteligentes.**
 
 Y os preguntaréis cuál es la diferencia :) Pues las casas inteligentes son aquellas que mediante IA (inteligencia artificial DE VERDAD) detectan y aprenden, de forma transparente para las personas, a partir de sus hábitos. Este aprendizaje lo aprovechan de **forma proactiva y sin intervención humana**, para centrarse en resolver problemas reales para el **cuidado de personas mayores, seguridad o ahorro de energía**.
