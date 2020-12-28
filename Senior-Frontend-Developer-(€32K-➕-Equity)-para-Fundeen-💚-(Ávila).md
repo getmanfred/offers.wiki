@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO.
+
+***
 Estamos buscando para nuestros amigos de [Fundeen](https://www.fundeen.com/en) un trébol de cuatro hojas: un **Head of Frontend** para seguir evolucionando su proyecto 🍀 
 
 Fundeen, es una start-up que permite a **particulares invertir en proyectos de energías renovables**, está creciendo y ... busca al Head of Frontend que lidere esta revolución y lleve al siguiente nivel su frontend.
