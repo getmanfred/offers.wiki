@@ -30,10 +30,6 @@
 * [Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
-* [Point Cloud Data Processing Software Engineer (€35−45K) para SigmaRail 🚊 (Leganés o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Point-Cloud-Data-Processing-Software-Engineer-(%E2%82%AC35%E2%88%9245K)-para-SigmaRail-%F0%9F%9A%8A-(Legan%C3%A9s-o-FULL-REMOTE))
-* [Lead Software Engineer (€40−45K) para Smart IoT Labs 📟 (Sevilla)](https://github.com/getmanfred/offers/wiki/Lead-Software-Engineer-(%E2%82%AC40%E2%88%9245K)-para-Smart-IoT-Labs-%F0%9F%93%9F-(Sevilla))
-* [Mid .Net Developer (€20−30K) Para Aracnosoft en Coruña con Remoto 🌊](https://github.com/getmanfred/offers/wiki/Mid-.Net-Developer-(€20%E2%88%9230K)-Para-Aracnosoft-en-Coruña-con-Remoto-🌊)
-* [Mid Backend Developer (€43 − 46K) para 🎾 Playtomic 🏀 en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-(€43-%E2%88%92-46K)-para-🎾-Playtomic-🏀-en-REMOTO-100%25)
 * [Senior CMS Developer (€30 − 35K) para ICTI en Remoto 100%](https://github.com/getmanfred/offers/wiki/Senior-CMS-Developer-(€30-%E2%88%92-35K)-para-ICTI-en-Remoto-100%25)
 * [🌱 Java Backend Developer (€40 − 45K ➕ Perks) para Energía Independiente 🔋 Madrid con remoto parcial](https://github.com/getmanfred/offers/wiki/🌱-Java-Backend-Developer-(€40-%E2%88%92-45K-➕-Perks)-para-Energ%C3%ADa-Independiente-🔋-Madrid-con-remoto-parcial)
 *  [Lead Backend Engineer (€55 − 65K) para Cobee en Madrid con Remoto 60%](https://github.com/getmanfred/offers/wiki/Lead-Backend-Engineer-(€55-%E2%88%92-65K)-para-Cobee-en-Madrid-con-Remoto-60%25)
@@ -42,7 +38,6 @@
 
 * [Junior Frontend Developer (hasta €25K) para Avantio 🧳 (Paterna, Valencia)](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(hasta-%E2%82%AC25K)-para-Avantio-%F0%9F%A7%B3-(Paterna,-Valencia))
 * [Frontend Developer (€43 − 46K) para Playtomic 🎾 (Madrid, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE-(Madrid,-FULL-REMOTE))
-* [Senior Frontend Developer (€32K ➕ Equity) pata Fundeen 💚 (Ávila)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC32K-%E2%9E%95-Equity)-para-Fundeen-%F0%9F%92%9A-(%C3%81vila))
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 
 
@@ -66,7 +61,7 @@
 
 # Advocate
 # Support
-* [Técnico de Soporte ➖ Sysadmin para Aracnosoft en Bergondo (Entre 18k y 22k)](https://github.com/getmanfred/offers/wiki/Técnico-de-Soporte-➖-Sysadmin-para-Aracnosoft-en-Bergondo-(Entre-18k-y-22k))
+
 
 # QA
 
@@ -122,6 +117,7 @@
 
 ## Backend
 * FINALIZADO [ERP .NET Developer (entre €37 y 45K) para Lucera en Valencia 🏡 80% Remote](https://github.com/getmanfred/offers/wiki/ERP-.NET-Developer-(entre-%E2%82%AC37-y-45K)-para-Lucera-en-Valencia-%F0%9F%8F%A1--80%25-Remote)
+* FINALIZADO [Mid Backend Developer (€43 − 46K) para 🎾 Playtomic 🏀 en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-(€43-%E2%88%92-46K)-para-🎾-Playtomic-🏀-en-REMOTO-100%25)
 * FINALIZADO [PHP Developer (entre €35 − 40K ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC35-%E2%88%92-40K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [PHP DEVELOPER (€35−42K) para isEazy 🌐🎓 (100% Remote)](https://github.com/getmanfred/offers/wiki/PHP-DEVELOPER-(%E2%82%AC35%E2%88%9242K)-para-isEazy-%F0%9F%8C%90%F0%9F%8E%93-(100%25-Remote))
 * FINALIZADO [PHP Developer (entre €30 y 35K) para Siguetuliga (A Coruña 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC30-y-35K)-para-Siguetuliga-(A-Coru%C3%B1a-%F0%9F%8F%A1-Full-Remote))
@@ -129,12 +125,15 @@
 * FINALIZADO [PHP Developer (hasta €35k) para Kronte 🎮 (Málaga ☀️ o Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-%E2%82%AC35k)-para-Kronte-%F0%9F%8E%AE--(M%C3%A1laga-%E2%98%80%EF%B8%8F-o-Full-Remote))
 * FINALIZADO [.NET Developer (€33−37K) para Grupo 🔟 (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(%E2%82%AC33%E2%88%9237K)-para-Grupo-%F0%9F%94%9F--(Madrid))
 * FINALIZADO [.NET Developer (hasta 50K) para Payvision (Madrid-Remoto 40%)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-(Madrid%E2%88%92Remoto-40%25))
+* FINALIZADO [Lead Software Engineer (€40−45K) para Smart IoT Labs 📟 (Sevilla)](https://github.com/getmanfred/offers/wiki/Lead-Software-Engineer-(%E2%82%AC40%E2%88%9245K)-para-Smart-IoT-Labs-%F0%9F%93%9F-(Sevilla))
 * FINALIZADO [Senior Dev (€45 − 60K) para ClickDimensions (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Dev-(%E2%82%AC45-%E2%88%92-60K)-para-ClickDimensions-(FULL-REMOTE))
+* FINALIZADO [Mid .Net Developer (€20−30K) Para Aracnosoft en Coruña con Remoto 🌊](https://github.com/getmanfred/offers/wiki/Mid-.Net-Developer-(€20%E2%88%9230K)-Para-Aracnosoft-en-Coruña-con-Remoto-🌊)
 * FINALIZADO [Backend Developer (hasta 40K) para WideEyes (Barcelona−Remoto 80%)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40K)-para-WideEyes-(Barcelona%E2%88%92Remoto-80%25))
 * FINALIZADO [Tech Lead (entre €50 y 65K ➕ Stock Options) para Capchase en Madrid 🏡 Remote 100%](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC50-y-65K-%E2%9E%95--Stock-Options)-para-Capchase-en-Madrid-%F0%9F%8F%A1-Remote-100%25)
 * FINALIZADO [PHP Developer (€27-35K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27%E2%88%9235K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
 * FINALIZADO [PHP Developer (hasta 35K) en Fútbol Factory ⚽🤸‍♀️ (Madrid, Getafe)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-30K)-en-F%C3%BAtbol-Factory--%E2%9A%BD%F0%9F%A4%B8%E2%80%8D%E2%99%80%EF%B8%8F-(Madrid,-Getafe))
 * FINALIZADO [Senior Backend Engineer (€70K − 90K ➕ $80K stock) en Zscaler en Valencia 🌊](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-%E2%88%92-(%E2%82%AC70K-%E2%88%92-90K-%E2%9E%95-$80K-stock)-en-Zscaler-en-Valencia-%F0%9F%8C%8A)
+* FINALIZADO [Point Cloud Data Processing Software Engineer (€35−45K) para SigmaRail 🚊 (Leganés o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Point-Cloud-Data-Processing-Software-Engineer-(%E2%82%AC35%E2%88%9245K)-para-SigmaRail-%F0%9F%9A%8A-(Legan%C3%A9s-o-FULL-REMOTE))
 * FINALIZADO [Junior NodeJS Developer (€24−28K) para PAYMATICO (Bilbao 🥩)](https://github.com/getmanfred/offers/wiki/Junior-NodeJS-Developer-(%E2%82%AC24%E2%88%9228K)-para-PAYMATICO-(Bilbao-%F0%9F%A5%A9))
 * FINALIZADO [Fullstack developer (€35 − 45K) para EI Energía Independiente en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Fullstack-developer-(€35-%E2%88%92-45K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
 * FINALIZADO [Senior JAVA Developer (entre €35 y 50K ➕ Variable) para Orquest 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-JAVA-Developer-(entre-%E2%82%AC35-y-50K-%E2%9E%95-Variable)-para-Orquest-%F0%9F%8F%A1-Full-Remote)
@@ -211,6 +210,7 @@
 * FINALIZADO [Maquetador ➖ a con base de React (entre €25 y 30K) para Soluble Studio (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Maquetador-%E2%9E%96-a-con-base-de-React-(entre-%E2%82%AC25-y-30K)-para-Soluble-Studio-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
 * FINALIZADO [PHP Developer (entre €28 y 32k) para Innovative Hall (Barakaldo 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC28-y-32k)-para-Innovative-Hall-(Barakaldo-%F0%9F%8F%A1-Full-Remote))
+* FINALIZADO [Senior Frontend Developer (€32K ➕ Equity) pata Fundeen 💚 (Ávila)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC32K-%E2%9E%95-Equity)-para-Fundeen-%F0%9F%92%9A-(%C3%81vila))
 * FINALIZADO [Senior Frontend Developer (entre €40 y 50K ➕ beneficios) para marketgoo 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40%E2%88%9250K-%E2%9E%95-beneficios)-para-marketgoo-%F0%9F%8F%A1-(FULL-REMOTE))
 * FINALIZADO [Senior Frontend Developer (€35−45K) para Innoveo (Valencia ☀️)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC35%E2%88%9245K)-para-Innoveo-(Valencia-%E2%98%80%EF%B8%8F))
 * FINALIZADO [Frontend Developer (€30−38K) para Geoblink 🌐 (Madrid o 100% Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30%E2%88%9238K)-para-Geoblink-%F0%9F%8C%90-(Madrid-o-100%25-Remote))
@@ -311,6 +311,7 @@
 * FINALIZADO [Developer Advocate (entre 45 y 60.000€ ➕ mogollón de beneficios sociales) en Fluendo (Remoto o Barcelona)](https://github.com/getmanfred/offers/wiki/Developer-Advocate-(entre-45-y-60.000%E2%82%AC-%E2%9E%95-mogoll%C3%B3n-de-beneficios-sociales)-en-Fluendo-(Remoto-o-Barcelona))
 
 ## Support
+* FINALIZADO [Técnico de Soporte ➖ Sysadmin para Aracnosoft en Bergondo (Entre 18k y 22k)](https://github.com/getmanfred/offers/wiki/Técnico-de-Soporte-➖-Sysadmin-para-Aracnosoft-en-Bergondo-(Entre-18k-y-22k))
 * FINALIZADO [Head of Technical Support (entre 45 y 50.000€ ➕ perks) en Fonetic (Madrid)](https://github.com/getmanfred/offers/wiki/Head-of-Technical-Support-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-en-Fonetic-(Madrid))
 
 ## QA
