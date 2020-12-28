@@ -1,5 +1,6 @@
+> PROCESO FINALIZADO. 
 
-
+***
 Estamos gestionando en exclusiva para nuestros amigos de [Aracnosoft](https://www.aracnosoft.es/) un proceso de selección para encontrar la pieza que les falta: un desarrollador Medior de .Net  con ganas de aportar y seguir aprendiendo dentro de un entorno inmejorable.
 
 Con 21 años de trayectoria, Aracnosoft aporta un valor añadido real y muy tangible a sus clientes, sobre todo a PYMES. **Desarrollan productos propios -principalmente ERP, CRM, Web y  e-commerce- ofreciendo un trato personalizado.** Pero esto es solo la punta del iceberg, cada vez apuntan más alto y asumen retos más grandes.
