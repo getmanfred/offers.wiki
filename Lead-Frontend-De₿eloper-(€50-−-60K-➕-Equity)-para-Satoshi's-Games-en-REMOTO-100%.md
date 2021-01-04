@@ -1,10 +1,12 @@
 Los MEGALODONES del software de [Satoshi’s Games](https://satoshis.games/) nos han pedido que les echemos una mano a hacer crecer el equipo y no nos puede hacer más ilusión arrancar un proceso con ellos 🎉
 
-Satoshis Games es una startup fundada en 2018 con el objetivo de liderar la aplicación de tecnologías descentralizadas (fundamentalmente ₿lockchain) a la industria del gaming. 
+Satoshis Games es una compañía que tiene el objetivo claro de liderar la aplicación de tecnologías descentralizadas (fundamentalmente ₿lockchain) a la industria del gaming. Tienen una plataforma de gaming sobre Bitcoin, su propio juego, capacidad para crecer y están en un momento ideal para entrar, ya que todavía queda mucho por construir.
+
+Satoshis está formado por algunos de los profesionales MÁS RECONOCIDOS A NIVEL MUNDIAL en _crypto_ y _gaming_. Los puedes encontrar más abajo 👇
 
 Buscan incorporar un/a **lead developer con capacidad Full-stack, aunque con una mayor componente de Frontend** que dirija todo el desarrollo de las aplicaciones con experiencia no solo en la magia del framework, sino también en la pelea de barro contra JS “a pelo” y productos medianos y grandes de nueva creación para trabajar sobre todo con React dentro de un stack MERN.
 
-**Importante:** no buscan a gente con experiencia técnica en cripto. Esta parte ya la tienen cubierta, ¡que nadie se asuste!
+**Importante:** no buscan a gente con experiencia técnica en crypto. Esta parte ya la tienen cubierta, ¡que nadie se asuste!.
 
 Como siempre, si te interesa la posición y quieres que te acompañemos en el proceso estaremos encantados de poder ayudarte a que les conozcas, resolver dudas, informarte de las distintas fases y darte SIEMPRE un feedback lo más fundamentado y constructivo posible 🤗
 
@@ -22,6 +24,8 @@ En paralelo, la empresa comienza el desarrollo de Elixir ([https://elixir.app](h
 Satoshis Games está diseñando el **modelo de interacción gamer - developer del futuro**, con un nuevo concepto de ultra-movilidad que aporta libertad a los jugadores para vender o intercambiar sus assets con facilidad y gestionar todos sus juegos y assets sin la intervención de publishers o distribuidores. Al mismo tiempo, ofrece a developers y publishers importantes ventajas económicas y de seguridad contra mercados negros, además de contacto directo con sus usuarios.
 
 Satoshis Games cuenta con la mayor parte de sus recursos en España, y con sociedades en nuestro país y en US para atender su principal mercado comercial y de inversión. En este momento cuenta con un equipo de 10 personas, entre ellos 5 desarrolladores que cubren las áreas de blockchain y parcialmente el área de desarrollo web.
+
+Tienen el equipo, tienen la capacidad económica y tienen las ganas de seguir creciendo. El futuro de Satoshis solo depende... ¡De ti!
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Satoshis_Historia.png)
 
@@ -80,7 +84,7 @@ Tienen oficina en SPACES Rio (Madrid), donde podréis hacer quedadas y veros de 
 
 ## Qué piden
 
-Necesitan un/a frontender con más tiros pegados que la diana de una comisaría. Si además has tocado el back o lo has visto muy de cerca, estupendo.
+Necesitan un/a **senior frontend developer**, capaz de liderar esta parte y **entender todo lo que pasa en el back**, ya que tendrás que tocarlo de vez en cuando o, al menos, estar muy cerca de él.
 
 Por orden de importancia:
 
