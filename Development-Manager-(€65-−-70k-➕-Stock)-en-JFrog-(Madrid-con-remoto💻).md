@@ -105,4 +105,4 @@ Van a valorar, y mucho 💯, si además tienes:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escríbeme a marta@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Development Manager de JFrog ¡Graciñas!**
+Si ya eres manfredita, simplemente escríbeme a marta@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](http://bit.ly/3oePAwk). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Development Manager de JFrog ¡Graciñas!**
