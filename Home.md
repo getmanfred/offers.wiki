@@ -78,8 +78,6 @@
 
 # Security 
 
-* [DevSecOps (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/DevSecOps-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
-
 # Scrum Master
 
 
@@ -344,6 +342,10 @@
 * FINALIZADO [Lead of Infrastructure (entre €55 y 75K) para Ninety Nine (Madrid)](https://github.com/getmanfred/offers/wiki/Lead-of-Infrastructure-(entre-€55-%E2%88%92-75K)-en-Ninety-Nine-(Madrid))
 * FINALIZADO [Senior DevOps para Oneclick (💰€40 ➖ 50K) en REMOTO 100% 🌎](https://github.com/getmanfred/offers/wiki/Senior-DevOps-para-Oneclick-(💰€40-➖-50K)-en-REMOTO-100%25-🌎)
 * FINALIZADO [☁️ Cloud Administrator ☁️ (€30K fijo ➕ 6K variable) para Sales Layer en Valencia ](https://github.com/getmanfred/offers/wiki/%E2%98%81%EF%B8%8F-Cloud-Administrator-%E2%98%81%EF%B8%8F-(%E2%82%AC30K-fijo-%E2%9E%95-6K-variable)-para-Sales-Layer-en-Valencia)
+
+## Security 
+
+*FINALIZADO [DevSecOps (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/DevSecOps-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
 
 ## Scrum Master
 
