@@ -115,4 +115,4 @@ Gran parte de las comunicaciones tanto internas como externas en la compañía *
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escribe a [jose@getmanfred.com](mailto:jose@getmanfred.com) que es quien está llevando este proceso. Si aún no lo eres, sólo tienes que rellenar[ este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=satoshis_dic20_leadfront). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Satoshi’s Games ¡Graciñas!
+Si ya eres manfredita, simplemente escribe a [jose@getmanfred.com](mailto:jose@getmanfred.com) que es quien está llevando este proceso. Si aún no lo eres, sólo tienes que rellenar[ este sencillo formulario](http://bit.ly/2Xe4KGd). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Satoshi’s Games ¡Graciñas!
