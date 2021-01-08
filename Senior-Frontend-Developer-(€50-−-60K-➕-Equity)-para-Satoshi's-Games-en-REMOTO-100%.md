@@ -1,10 +1,10 @@
 Los MEGALODONES del software de [Satoshi’s Games](https://satoshis.games/) nos han pedido que les echemos una mano a hacer crecer el equipo y no nos puede hacer más ilusión arrancar un proceso con ellos 🎉
 
-Satoshis Games es una compañía que tiene el objetivo claro de liderar la aplicación de tecnologías descentralizadas (fundamentalmente ₿lockchain) a la industria del gaming. Tienen una plataforma de gaming sobre Bitcoin, su propio juego, capacidad para crecer y están en un momento ideal para entrar, ya que todavía queda mucho por construir.
+Satoshis Games es una compañía que tiene el objetivo claro de liderar la aplicación de tecnologías descentralizadas (fundamentalmente ₿lockchain) a la industria del gaming. Tienen una plataforma de gaming sobre Bitcoin, su propio juego, capacidad para crecer y están en un **momento ideal para entrar**, ya que todavía queda mucho por construir.
 
 Satoshis está formado por algunos de los profesionales MÁS RECONOCIDOS A NIVEL MUNDIAL en _crypto_ y _gaming_. Los puedes encontrar más abajo 👇
 
-Buscan incorporar un/a **lead developer con capacidad Full-stack, aunque con una mayor componente de Frontend** que dirija todo el desarrollo de las aplicaciones con experiencia no solo en la magia del framework, sino también en la pelea de barro contra JS “a pelo” y productos medianos y grandes de nueva creación para trabajar sobre todo con React dentro de un stack MERN.
+Buscan incorporar un/a **Senior Frontender** que asuma esa parte del desarrollo de las aplicaciones con experiencia, no solo en la magia del framework, sino también en la pelea de barro contra JS “a pelo” y productos medianos y grandes de nueva creación para trabajar sobre todo con React dentro de un stack MERN.
 
 **Importante:** no buscan a gente con experiencia técnica en crypto. Esta parte ya la tienen cubierta, ¡que nadie se asuste!.
 
@@ -25,7 +25,7 @@ Satoshis Games está diseñando el **modelo de interacción gamer - developer de
 
 Satoshis Games cuenta con la mayor parte de sus recursos en España, y con sociedades en nuestro país y en US para atender su principal mercado comercial y de inversión. En este momento cuenta con un equipo de 10 personas, entre ellos 5 desarrolladores que cubren las áreas de blockchain y parcialmente el área de desarrollo web.
 
-Tienen el equipo, tienen la capacidad económica y tienen las ganas de seguir creciendo. El futuro de Satoshis solo depende... ¡De ti!
+**Tienen el equipo, tienen la capacidad económica y tienen las ganas de seguir creciendo**. El futuro de Satoshis solo depende... ¡De ti!
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Satoshis_Historia.png)
 
@@ -35,6 +35,7 @@ Tienen el equipo, tienen la capacidad económica y tienen las ganas de seguir cr
 Reportarás al CEO (Carlos Roldán, [@carlosroldanx](https://twitter.com/carlosroldanx)), una de las personas más reconocidas a nivel mundial en Lightning Network y Bitcoin y de quien podrás aprender mucho, en una estructura completamente plana y descentralizada, con acceso continuo y directo al resto del equipo.
 
 Trabajarás dentro de un stack MERN (Mongo, Express, React y NodeJS). Les gustan los microservicios y componentizar al máximo para reutilizar código y servicios en distintos proyectos.
+Además de darle mucha caña a React, **podrás trastear con el back en Node.js con el apoyo de auténticos cracks**, para que en adelante también tengas eso en tu caja de herramientas.
 
 Verás cómo se crean los **productos criptogaming** y con qué tipo de empresas interactúan a través del COO (Carlos Borlado), quien se encarga de las operaciones necesarias para construir los productos, y del equipo de marketing liderado por su CMO (Alfredo Bárcena), una de las personas con más conocimiento del sector gaming en Europa.
 
@@ -55,7 +56,7 @@ Habrás colaborado en la **publicación de la Plataforma Elixir** y tendrás una
 
 ### En 6 meses...
 
-**Tendrás el mando del desarrollo Web de los proyectos de Satoshi’s**, empezarás a hacer crecer el equipo bajo tu coordinación y tendrás una muy buena perspectiva de los productos más rompedores en tecnologías distribuidas para gaming e interacciones directas con figuras de primer nivel a nivel mundial.
+**Tendrás el mando del desarrollo front de los proyectos de Satoshi’s**, empezarás a hacer crecer el equipo bajo tu coordinación y tendrás una muy buena perspectiva de los productos más rompedores en tecnologías distribuidas para gaming e interacciones directas con figuras de primer nivel a nivel mundial.
 
 Tocará mirar hacia delante y dibujar un roadmap técnico a medio y largo plazo.
 
@@ -84,9 +85,11 @@ Tienen oficina en SPACES Rio (Madrid), donde podréis hacer quedadas y veros de 
 
 ## Qué piden
 
-Necesitan un/a **senior frontend developer**, capaz de liderar esta parte y **entender todo lo que pasa en el back**, ya que tendrás que tocarlo de vez en cuando o, al menos, estar muy cerca de él.
+Necesitan un/a **Senior Frontend Developer**, capaz de liderar esta parte y **entender todo lo que pasa en el back**, ya que tendrás que tocarlo de vez en cuando o, al menos, estar muy cerca de él.
 
-Por orden de importancia:
+Además de conocer muy bien React, **has librado tus batallas con lo que hubo antes que eso (JS "a pelo", Jquery, Angular.js, Angular2...)**
+
+Este es el stack completo que utilizan ordenado por orden de importancia en relación a tu perfil y experiencia, **no significa que tengas que haber trabajado con todas ellas:**
 
 *   React
 *   Next.js
@@ -98,8 +101,6 @@ Por orden de importancia:
 *   Node.js
 *   MongoDB
 *   RabbitMQ / Kafka
-*   Redis
-*   Docker / K8s
 
 Gran parte de las comunicaciones tanto internas como externas en la compañía **se hacen en inglés**, por lo que deberás defenderte con la lengua de Shakespeare.
 
@@ -115,4 +116,4 @@ Gran parte de las comunicaciones tanto internas como externas en la compañía *
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escribe a [jose@getmanfred.com](mailto:jose@getmanfred.com) que es quien está llevando este proceso. Si aún no lo eres, sólo tienes que rellenar[ este sencillo formulario](http://bit.ly/2Xe4KGd). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Satoshi’s Games ¡Graciñas!
+Si ya eres manfredita, simplemente escribe a [jose@getmanfred.com](mailto:jose@getmanfred.com) que es quien está llevando este proceso. Si aún no lo eres, sólo tienes que rellenar[ este sencillo formulario](http://bit.ly/2Xe4KGd). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontender para Satoshi’s Games ¡Graciñas!
