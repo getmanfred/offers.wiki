@@ -36,7 +36,7 @@
 
 # Frontend
 
-* [Lead Frontend De₿eloper (€50 − 60K ➕ Equity) para Satoshi's Games en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Lead-Frontend-De%E2%82%BFeloper-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-Equity)-para-Satoshi's-Games-en-REMOTO-100%25)
+* [Senior Frontend Developer (€50 − 60K ➕ Equity) para Satoshi's Games en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(€50-%E2%88%92-60K-➕-Equity)-para-Satoshi's-Games-en-REMOTO-100%25)
 * [Junior Frontend Developer (hasta €25K) para Avantio 🧳 (Paterna, Valencia)](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(hasta-%E2%82%AC25K)-para-Avantio-%F0%9F%A7%B3-(Paterna,-Valencia))
 * [Frontend Developer (€43 − 46K) para Playtomic 🎾 (Madrid, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE-(Madrid,-FULL-REMOTE))
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
