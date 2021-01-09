@@ -1,14 +1,10 @@
-Los MEGALODONES del software de [Satoshi’s Games](https://satoshis.games/) nos han pedido que les echemos una mano a hacer crecer el equipo y no nos puede hacer más ilusión arrancar un proceso con ellos 🎉
+Satoshis Games es una compañía que tiene el objetivo claro de **liderar la aplicación de tecnologías descentralizadas (fundamentalmente ₿lockchain) a la industria del gaming**. Tienen una plataforma de gaming sobre Bitcoin, su propio juego, presupuesto para crecer y están en un **momento ideal para entrar en la empresa**, ya que todavía queda mucho por construir.
 
-Satoshis Games es una compañía que tiene el objetivo claro de liderar la aplicación de tecnologías descentralizadas (fundamentalmente ₿lockchain) a la industria del gaming. Tienen una plataforma de gaming sobre Bitcoin, su propio juego, capacidad para crecer y están en un **momento ideal para entrar**, ya que todavía queda mucho por construir.
+No dan abasto con todo lo que tienen por hacer, así que, nos han pedido que les echemos una mano para encontrar un/a **Senior Frontender**  que les ayude a desarrollar proyectos/juegos medianos y grandes, trabajando -sobre todo- con React dentro de un stack MERN, pero que también sea capaz de ir más allá de _La Majia_ del framework y sepa pelearse también contra JS “a pelo”.
 
-Satoshis está formado por algunos de los profesionales MÁS RECONOCIDOS A NIVEL MUNDIAL en _crypto_ y _gaming_. Los puedes encontrar más abajo 👇
+**Importante:** NO buscan a gente con experiencia técnica en crypto. Esta parte ya la tienen cubierta ¡no preocuparse!
 
-Buscan incorporar un/a **Senior Frontender** que asuma esa parte del desarrollo de las aplicaciones con experiencia, no solo en la magia del framework, sino también en la pelea de barro contra JS “a pelo” y productos medianos y grandes de nueva creación para trabajar sobre todo con React dentro de un stack MERN.
-
-**Importante:** no buscan a gente con experiencia técnica en crypto. Esta parte ya la tienen cubierta, ¡que nadie se asuste!.
-
-Como siempre, si te interesa la posición y quieres que te acompañemos en el proceso estaremos encantados de poder ayudarte a que les conozcas, resolver dudas, informarte de las distintas fases y darte SIEMPRE un feedback lo más fundamentado y constructivo posible 🤗
+Como siempre, si te interesa la posición y quieres que te acompañemos en el proceso, estaremos encantados de poder ayudarte a que les conozcas, resolver dudas, informarte de las distintas fases y asegurarnos de darte SIEMPRE un feedback lo más fundamentado y constructivo posible 🤗
 
 [![](https://github.com/getmanfred/offers/blob/master/images/Satoshis_Video.png)](https://www.youtube.com/watch?v=Sem9l2f_SKg)
 
