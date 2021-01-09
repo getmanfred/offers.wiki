@@ -26,21 +26,17 @@ Satoshis Games cuenta en este momento con un equipo de 10 personas. **Tienen el 
 
 ## Qué harás
 
-Reportarás al CEO (Carlos Roldán, [@carlosroldanx](https://twitter.com/carlosroldanx)), una de las personas más reconocidas a nivel mundial en Lightning Network y Bitcoin y de quien podrás aprender mucho, en una estructura completamente plana y descentralizada, con acceso continuo y directo al resto del equipo.
+Reportarás directamente al CEO (Carlos Roldán, [@carlosroldanx](https://twitter.com/carlosroldanx)), una de las personas más reconocidas a nivel mundial en Lightning Network y Bitcoin y de quien podrás aprender mucho, en una estructura completamente plana y descentralizada, con acceso continuo y directo al resto del equipo.
 
-Trabajarás dentro de un stack MERN (Mongo, Express, React y NodeJS). Les gustan los microservicios y componentizar al máximo para reutilizar código y servicios en distintos proyectos.
-Además de darle mucha caña a React, **podrás trastear con el back en Node.js con el apoyo de auténticos cracks**, para que en adelante también tengas eso en tu caja de herramientas.
+Trabajarás con un **stack MERN** (Mongo, Express, React y NodeJS), dentro de un equipo al que le gustan los microservicios y componentizar al máximo código y servicios para reutilizarlos distintos proyectos. Además de darle mucha caña a React, **podrás trastear con el back en Node.js con el apoyo de tus compañeros**, así que, también podrás añadir ese nuevo superpoder a tu caja de herramientas.
 
-Verás cómo se crean los **productos criptogaming** y con qué tipo de empresas interactúan a través del COO (Carlos Borlado), quien se encarga de las operaciones necesarias para construir los productos, y del equipo de marketing liderado por su CMO (Alfredo Bárcena), una de las personas con más conocimiento del sector gaming en Europa.
-
-Contarás con la opinión del board de advisors, que comprende a emprendedores de éxito españoles y ejecutivos de compañías líderes mundiales del desarrollo Bitcoin en US. 
-
+Aprenderás cómo se diseñan y construyen **productos de criptogaming** y con qué tipo de empresas interactúan, a través del COO (Carlos Borlado) -quien se encarga de las operaciones necesarias para construir los productos- y del equipo de marketing liderado por su CMO (Alfredo Bárcena), una de las personas con más conocimiento del sector gaming en Europa.
 
 ### En 1 mes...
 
 **Te habrán recibido con los brazos abiertos.** Virtualmente hablando 🤜🤛
 
-Conocerás a todas las personas que conforman la empresa y los dos principales proyectos, [Elixir](https://elixir.app) y [LightNite](https://lightnite.io), lo que hace cada miembro del equipo, los retos técnicos y de negocio y tendrás una primera idea de tus responsabilidades. 
+Conocerás a todas las personas que conforman la empresa y los dos principales proyectos -[Elixir](https://elixir.app) y [LightNite](https://lightnite.io)-, lo que hace cada miembro del equipo, los retos técnicos y de negocio y tendrás una primera idea de tus responsabilidades. 
 
 
 ### En 3 meses...
@@ -50,7 +46,7 @@ Habrás colaborado en la **publicación de la Plataforma Elixir** y tendrás una
 
 ### En 6 meses...
 
-**Tendrás el mando del desarrollo front de los proyectos de Satoshi’s**, empezarás a hacer crecer el equipo bajo tu coordinación y tendrás una muy buena perspectiva de los productos más rompedores en tecnologías distribuidas para gaming e interacciones directas con figuras de primer nivel a nivel mundial.
+**Tendrás el mando del desarrollo front de los proyectos de Satoshi’s**, empezarás a hacer crecer el equipo bajo tu coordinación y dispondrás de una muy buena perspectiva de los productos más rompedores en tecnologías distribuidas para gaming e interacciones directas con figuras de primer nivel a nivel mundial.
 
 Tocará mirar hacia delante y dibujar un roadmap técnico a medio y largo plazo.
 
