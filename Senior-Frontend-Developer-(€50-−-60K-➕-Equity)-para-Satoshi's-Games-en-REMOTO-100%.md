@@ -1,4 +1,4 @@
-Satoshis Games es una compañía que tiene el objetivo claro de **liderar la aplicación de tecnologías descentralizadas (fundamentalmente ₿lockchain) a la industria del gaming**. Tienen una plataforma de gaming sobre Bitcoin, su propio juego, presupuesto para crecer y están en un **momento ideal para entrar en la empresa**, ya que todavía queda mucho por construir.
+Satoshi´s Games es una compañía que tiene el objetivo claro de **liderar la aplicación de tecnologías descentralizadas (fundamentalmente ₿lockchain) a la industria del gaming**. Tienen una plataforma de gaming sobre Bitcoin, su propio juego, presupuesto para crecer y están en un **momento ideal para entrar en la empresa**, ya que todavía queda mucho por construir.
 
 No dan abasto con todo lo que tienen por hacer, así que, nos han pedido que les echemos una mano para encontrar un/a **Senior Frontender**  que les ayude a desarrollar proyectos/juegos medianos y grandes, trabajando -sobre todo- con React dentro de un stack MERN, pero que también sea capaz de ir más allá de _La Majia_ del framework y sepa pelearse también contra JS “a pelo”.
 
