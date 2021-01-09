@@ -75,35 +75,35 @@ Tienen oficina en SPACES Rio (Madrid), donde podréis hacer quedadas y veros de 
 
 ## Qué piden
 
-Necesitan un/a **Senior Frontend Developer**, capaz de liderar esta parte y **entender todo lo que pasa en el back**, ya que tendrás que tocarlo de vez en cuando o, al menos, estar muy cerca de él.
+Necesitan un/a **Senior Frontend Developer**, capaz de liderar esta parte y **entender lo que pasa en el back**, ya que tendrás que tocarlo de vez en cuando; o, al menos, estar muy cerca de él.
 
-Además de conocer muy bien React, **has librado tus batallas con lo que hubo antes que eso (JS "a pelo", Jquery, Angular.js, Angular2...)**
+Esperan que conozcas muy bien React, pero sobre todo **que entiendas cómo funciona**. Tiene sentido que, si vas a trabajar en desarrollo web, entiendas cómo funciona la web.
 
-Este es el stack completo que utilizan ordenado por orden de importancia en relación a tu perfil y experiencia, **no significa que tengas que haber trabajado con todas ellas:**
+Este es el stack completo que utilizan ordenado por orden de importancia, pero no te pongas intenso/a... **ni esperan ni debes haber trabajado con todas ellas**. Te las indicamos para que sepas que experiencia valorarán más en tu perfil... y conozcas a lo que te vas a enfrentar :)
 
-*   React
-*   Next.js
-*   Electron
-*   Styled components
-*   HTML / CSS
-*   GraphQL
-*   PWA
-*   Node.js
-*   MongoDB
-*   RabbitMQ / Kafka
+* React
+* Next.js
+* Electron
+* Styled components
+* HTML / CSS
+* GraphQL
+* PWA
+* Node.js
+* MongoDB
+* RabbitMQ / Kafka
 
-Gran parte de las comunicaciones tanto internas como externas en la compañía **se hacen en inglés**, por lo que deberás defenderte con la lengua de Shakespeare.
+Gran parte de las comunicaciones tanto internas como externas en la compañía se hacen en inglés, por lo que **deberás defenderte con la lengua de Shakespeare**.
 
 
 ## Qué ofrecen
 
-*   Salario **€50 - 60K** bruto anual y **paquete accionarial**.
-*   Trabajo **100% remoto.**
-*   **Flexibilidad horaria total** para que trabajes cuando seas más productivo.
-*   **Participarás en las principales decisiones de la empresa con respecto al producto**. Tu opinión cuenta. Puede parecer algo obvio, pero no lo es. En Manfred creemos que tener voz y voto en un proyecto de nueva creación y de esta envergadura no solo hará tus días mucho más emocionantes, sino que te hará crecer profesionalmente más que un geranio en verano.
-*   **Acceso a conocimiento de primer nivel** en las tecnologías más rompedoras que están haciendo a Bitcoin escalable e hiperflexible (Lighning Network, Liquid, RGB, L-sat,...)
+* Salario **€50-60K** bruto anual + **paquete accionarial**.
+* Trabajo **100% remoto.**
+* **Flexibilidad horaria total** para que trabajes cuando seas más productivo.
+* **Participarás en las principales decisiones de la empresa con respecto al producto**. Tu opinión cuenta. Puede parecer algo obvio, pero no lo es. En Manfred creemos que tener voz y voto en un proyecto de nueva creación y de esta envergadura no solo hará tus días mucho más emocionantes, sino que te hará crecer profesionalmente más que un geranio en verano.
+* **Acceso a conocimiento de primer nivel** en las tecnologías más rompedoras que están haciendo a Bitcoin escalable e hiperflexible (Lighning Network, Liquid, RGB, L-sat,...). CERO HUMO.
 
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escribe a [jose@getmanfred.com](mailto:jose@getmanfred.com) que es quien está llevando este proceso. Si aún no lo eres, sólo tienes que rellenar[ este sencillo formulario](http://bit.ly/2Xe4KGd). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontender para Satoshi’s Games ¡Graciñas!
+Si ya eres manfredita, simplemente escribe a [jose@getmanfred.com](mailto:jose@getmanfred.com) que es quien está llevando este proceso. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](http://bit.ly/2Xe4KGd). Por favor, **indica en tu "Dream Job" que aplicas para el puesto de Frontender para Satoshi’s Games** ¡Graciñas!
