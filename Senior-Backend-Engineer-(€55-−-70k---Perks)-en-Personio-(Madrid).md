@@ -66,22 +66,22 @@ Además en el 5º mes habrás tenido tu end-probation feedback para hacer una ev
 
 ## Cómo lo harás
 
-Ante todo esperan que afrontes tus retos con muchas ganas para crecer y mejorar el producto y que tú puedas seguir creciendo profesionalmente - ya que uno de sus Operating principles es #SeekToImprove. En tu día a día tendrás 1:1 con tu manager y feedback continuo de tu equipo. Además, dos veces al año tendrás una performance review para evaluar los logros y metas para el siguiente ciclo. Para ir mejorando en tu carrera, cuentan con formaciones internas y un presupuesto de formación (1.500€ por año). Para ello tienen definido un Career Path que diferencia  una carrera más centrada en el liderazgo de personas o seguir como individual contributor participando o liderando proyectos más complejos a nivel técnico.
+Ante todo esperan que afrontes tus retos con muchas ganas para crecer y mejorar el producto y que tú puedas seguir creciendo profesionalmente - ya que uno de sus Operating principles es #SeekToImprove. En tu día a día tendrás 1:1 con tu manager y feedback continuo de tu equipo. Además, dos veces al año tendrás una performance review para evaluar los logros y metas para el siguiente ciclo. Para ir mejorando en tu carrera, cuentan con formaciones internas y un presupuesto de formación (1.500€ por año). Para ello tienen definido un **Career Path** que diferencia  una carrera más centrada en el liderazgo de personas o seguir como individual contributor participando o liderando proyectos más complejos a nivel técnico.
 
 Se organizan en equipos cross-funcionales. Trabajarás con otros backend, frontend engineers, diseñadores, product managers y engineering managers en un producto o funcionalidad de manera vertical. De esta manera tendrás la visión completa de las implicaciones de tu trabajo y podrás colaborar y aprender en todas las áreas del producto. 
 
-La comunicación para ellos es muy importante y fomentan que todo el mundo pueda dar siempre su opinión constructiva, ¡aquí no te encontrarás barreras!.
+La comunicación para ellos es muy importante y fomentan que todo el mundo pueda dar siempre su opinión constructiva, ¡aquí no te encontrarás barreras ❤️‍🔥!.
 
 Teniendo oficinas en varios países el idioma de la compañía es el inglés, tanto hablado como escrito. Tendrás la oportunidad de trabajar mano a mano con gente que viene de todos los lados del mundo - cuentan con 63 nacionalidades diferentes en el equipo hoy en día -. Google Workplace, Slack y Zoom formarán parte de tu día a día para una colaboración directa sin importar si estás en Madrid, Munich o Dublin.
 
-La cultura de ingeniería y producto está basada en los valores de la empresa: 
+La cultura de ingeniería y producto está basada en los **valores de la empresa**: 
 
-**#CustomerEmpathy **- Producto e ingeniería trabajan codo a codo para que todos sepan lo que realmente aporta valor a sus clientes poniendo el foco en ello.
-**#Ownership** - “You build it you run it” - cada uno del equipo asume la responsabilidad completa para cualquier tarea o proyecto. Nos hacemos responsables de buscar soluciones.  \
-**#Transparency - **Durante el All Team semanal toda la empresa informa de todas las novedades del producto, estrategia, resultados y cualquier tema relevante. Además,  tienen un comité de empleados - employee advisory board - para representar los intereses de los empleados y dar feedback a los líderes sobre cambios de estrategia y temas más operativos.
-**#Teamspirit -** Podrás hacer pair programming, la cultura de los equipos es trabajar conjuntamente en tareas y el programa de mentoring son solo algunos de los ejemplos para el trabajo en equipo.
-**#SocialResponsibility** - Tendrás un día al año para dedicarle tiempo a un proyecto con impacto social de tu elección.
-**#Fun** - el año pasado participaron en el WeCodeFest con todo el equipo de Payroll. No solo para seguir aprendiendo, sino también para disfrutar de unas cañas después de días intensos de conferencia 😀. \
+**CustomerEmpathy** - Producto e ingeniería trabajan codo a codo para que todos sepan lo que realmente aporta valor a sus clientes poniendo el foco en ello.\
+**Ownership** -“You build it you run it” - cada uno del equipo asume la responsabilidad completa para cualquier tarea o proyecto. Nos hacemos responsables de buscar soluciones.  \
+**Transparency** - Durante el All Team semanal toda la empresa informa de todas las novedades del producto, estrategia, resultados y cualquier tema relevante. Además,  tienen un comité de empleados - employee advisory board - para representar los intereses de los empleados y dar feedback a los líderes sobre cambios de estrategia y temas más operativos.\
+**Teamspirit** - Podrás hacer pair programming, la cultura de los equipos es trabajar conjuntamente en tareas y el programa de mentoring son solo algunos de los ejemplos para el trabajo en equipo.\
+**SocialResponsibility** - Tendrás un día al año para dedicarle tiempo a un proyecto con impacto social de tu elección.\
+**Fun** - El año pasado participaron en el WeCodeFest con todo el equipo de Payroll. No solo para seguir aprendiendo, sino también para disfrutar de unas cañas después de días intensos de conferencia 😀. \
 
 [![alt_text](https://github.com/getmanfred/offers/blob/master/images/personio3.png)](https://www.youtube.com/watch?v=1DmH9E4-k7c&feature=emb_logo&ab_channel=Personio)
 
@@ -91,7 +91,7 @@ Hoy en día son 136 Personios 🧑🏼‍🤝‍🧑🏼 en los equipos de Ingen
 
 Estos son algunos de los compis con los que trabajarás en tu día a día: 
 
-**Co-Founder & Senior Management **
+**Co-Founder & Senior Management**
 
 [Arseniy Vershinin](https://www.linkedin.com/in/arseniyvershinin/) (CTO & Co-Founder) - Fundó Personio en 2015 junto con Roman y Hanno. Creó la estructura y cultura de Ingeniería de Personio. Le apasiona cualquier reto técnico. Aporta sobre la parte de la estrategia técnica de la solución.
 
@@ -101,7 +101,7 @@ Estos son algunos de los compis con los que trabajarás en tu día a día:
 
 [Joan Fernando Saint](https://www.linkedin.com/in/fsaintjean/) (Director Engineering Payroll) - Un fichaje muy reciente con un mogollón de experiencia en el ámbito de banca (Goldman & Sachs) - lidera la parte técnica de toda la tribu de Payroll.
  
-[Rodrigo Gomez ](https://www.linkedin.com/in/rodrigo-g%C3%B3mez-bb6b8152/?originalSubdomain=es)(Engineering Manager) - Apasionado del mundo de start-ups ([Finizens](https://finizens.com/), Rollbox, [Dokify](https://dokify.net/en)) tecnología y obsesionado a ayudar a su equipo a crecer. También ayudó a crear el sistema de nóminas de Rollbox antes de la adquisición. En él no solo tendrás un buen manager, sino un gran profesional a nivel técnico al lado.
+[Rodrigo Gomez](https://www.linkedin.com/in/rodrigo-g%C3%B3mez-bb6b8152/?originalSubdomain=es)(Engineering Manager) - Apasionado del mundo de start-ups ([Finizens](https://finizens.com/), Rollbox, [Dokify](https://dokify.net/en)) tecnología y obsesionado a ayudar a su equipo a crecer. También ayudó a crear el sistema de nóminas de Rollbox antes de la adquisición. En él no solo tendrás un buen manager, sino un gran profesional a nivel técnico al lado.
 
 [Marco Sparagna](https://www.linkedin.com/in/marcosparagna) (Engineering Manager) - Ha ayudado a hacer crecer los equipos de [Eventbrite](https://www.eventbrite.com/). Ahora se asegura de que el producto y los equipos de Personio sigan creciendo. El que más risas crea en las reuniones y hace que el equipo no solo logre sus objetivos, sino que también se lo pase bien.
 
@@ -113,9 +113,8 @@ Estos son algunos de los compis con los que trabajarás en tu día a día:
 
 
 [Marta Reiz](https://www.linkedin.com/in/martareiz) (Senior Product Manager) - Aporta mucha pasión por el producto al equipo, siempre con una sonrisa y ganas de mejora. Ya lleva 1,5 años con el equipo de Payroll y su mayor aliado es el cliente. Te ayudará a entender muy rápido lo que nos pidan los usuarios de Payroll.
-
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/personio6.png "image_tooltip")
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/personio4.png "image_tooltip")
+<img src="https://github.com/getmanfred/offers/blob/master/images/personio6.png" alt="drawing" width="70%" height=70%/>
+<img src="https://github.com/getmanfred/offers/blob/master/images/personio4.png" alt="drawing" width="70%" height=70%/>
 
 **EPD**
 
