@@ -19,6 +19,7 @@
 
 # Backend
 
+* [Senior Backend Engineer (€55 − 70k Perks) en Personio 🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(%E2%82%AC55-%E2%88%92-70k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
 * [Senior Developer (entre €50 y 65K con Stock Options) para Capchase en Madrid 🏡 Remote 100%](https://github.com/getmanfred/offers/wiki/Senior-Developer-(entre-%E2%82%AC50-y-65K-con-Stock-Options)-para-Capchase-en-Madrid-%F0%9F%8F%A1-Remote-100%25)
 * [Node Backend Developer (€40 − 45K) para Manfred (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Node-Backend-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-Manfred-(%F0%9F%8F%A1-Full-Remote))
 * [Backend developer (hasta 51K) para Tinybird 🐦 (Full Remote)](https://github.com/getmanfred/offers/wiki/Backend-developer-(hasta-51K)-para-Tinybird-%F0%9F%90%A6-(Full-Remote))
