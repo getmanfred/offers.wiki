@@ -76,12 +76,17 @@ Teniendo oficinas en varios países el idioma de la compañía es el inglés, ta
 
 La cultura de ingeniería y producto está basada en los **valores de la empresa**: 
 
-> **CustomerEmpathy** - Producto e ingeniería trabajan codo a codo para que todos sepan lo que realmente aporta valor a sus clientes poniendo el foco en ello.\
-**Ownership** -“You build it you run it” - cada uno del equipo asume la responsabilidad completa para cualquier tarea o proyecto. Nos hacemos responsables de buscar soluciones.  \
-**Transparency** - Durante el All Team semanal toda la empresa informa de todas las novedades del producto, estrategia, resultados y cualquier tema relevante. Además,  tienen un comité de empleados - employee advisory board - para representar los intereses de los empleados y dar feedback a los líderes sobre cambios de estrategia y temas más operativos.\
-**Teamspirit** - Podrás hacer pair programming, la cultura de los equipos es trabajar conjuntamente en tareas y el programa de mentoring son solo algunos de los ejemplos para el trabajo en equipo.\
-**SocialResponsibility** - Tendrás un día al año para dedicarle tiempo a un proyecto con impacto social de tu elección.\
-**Fun** - El año pasado participaron en el WeCodeFest con todo el equipo de Payroll. No solo para seguir aprendiendo, sino también para disfrutar de unas cañas después de días intensos de conferencia 😀. \
+**CustomerEmpathy** - Producto e ingeniería trabajan codo a codo para que todos sepan lo que realmente aporta valor a sus clientes poniendo el foco en ello.
+
+**Ownership** -“You build it you run it” - cada uno del equipo asume la responsabilidad completa para cualquier tarea o proyecto. Nos hacemos responsables de buscar soluciones.  
+
+**Transparency** - Durante el All Team semanal toda la empresa informa de todas las novedades del producto, estrategia, resultados y cualquier tema relevante. Además,  tienen un comité de empleados - employee advisory board - para representar los intereses de los empleados y dar feedback a los líderes sobre cambios de estrategia y temas más operativos.
+
+**Teamspirit** - Podrás hacer pair programming, la cultura de los equipos es trabajar conjuntamente en tareas y el programa de mentoring son solo algunos de los ejemplos para el trabajo en equipo.
+
+**SocialResponsibility** - Tendrás un día al año para dedicarle tiempo a un proyecto con impacto social de tu elección.
+
+**Fun** - El año pasado participaron en el WeCodeFest con todo el equipo de Payroll. No solo para seguir aprendiendo, sino también para disfrutar de unas cañas después de días intensos de conferencia 😀.
 
 [![alt_text](https://github.com/getmanfred/offers/blob/master/images/personio3.png)](https://www.youtube.com/watch?v=1DmH9E4-k7c&feature=emb_logo&ab_channel=Personio)
 
@@ -185,4 +190,4 @@ Por encima de todo, valoran que cumplas con los valores del equipo:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escríbeme a raul.cotrina@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Backend Engineer en Personio  ¡Graciñas! 
+Si ya eres manfredita, simplemente escríbeme a raul.cotrina@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](http://bit.ly/2Xv8d3h). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Backend Engineer en Personio  ¡Graciñas! 
