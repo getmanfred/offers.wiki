@@ -121,4 +121,4 @@ Tienes bastantes tiros pegados con automatizaciones de despliegues y testing aut
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente escríbeme a jose@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Mobile en Cobee ¡Graciñas!
+Si ya eres manfredita, simplemente escríbeme a jose@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](http://bit.ly/3nAlKRJ). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Mobile en Cobee ¡Graciñas!
