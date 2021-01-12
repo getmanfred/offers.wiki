@@ -50,7 +50,7 @@ El primer mes tendrás todas las formaciones para obtener la mejor base posible 
 
 ### En 3 meses...
 
-Ya estarás colaborando con los equipos de tu tribu y gestionando desarrollos de forma autónoma. \
+Ya estarás colaborando con los equipos de tu tribu y gestionando desarrollos de forma autónoma.
  
 Cada vez entenderás más el producto y podrás afrontar desarrollos más ambiciosos. Además, te involucraras en proyectos dentro de la tribu para mejorar la calidad del código, procesos y prácticas de desarrollo en el día a día. Podrás aportar ideas y soluciones a cualquier problema, participando con el resto del equipo.
 
@@ -76,7 +76,7 @@ Teniendo oficinas en varios países el idioma de la compañía es el inglés, ta
 
 La cultura de ingeniería y producto está basada en los **valores de la empresa**: 
 
-**CustomerEmpathy** - Producto e ingeniería trabajan codo a codo para que todos sepan lo que realmente aporta valor a sus clientes poniendo el foco en ello.\
+> **CustomerEmpathy** - Producto e ingeniería trabajan codo a codo para que todos sepan lo que realmente aporta valor a sus clientes poniendo el foco en ello.\
 **Ownership** -“You build it you run it” - cada uno del equipo asume la responsabilidad completa para cualquier tarea o proyecto. Nos hacemos responsables de buscar soluciones.  \
 **Transparency** - Durante el All Team semanal toda la empresa informa de todas las novedades del producto, estrategia, resultados y cualquier tema relevante. Además,  tienen un comité de empleados - employee advisory board - para representar los intereses de los empleados y dar feedback a los líderes sobre cambios de estrategia y temas más operativos.\
 **Teamspirit** - Podrás hacer pair programming, la cultura de los equipos es trabajar conjuntamente en tareas y el programa de mentoring son solo algunos de los ejemplos para el trabajo en equipo.\
