@@ -23,7 +23,7 @@ Normalmente llegamos a proyectos ya muy avanzados. En este caso todo este cambio
 
 La filosofía de Personio es “you build it, you run it” y CI / CD tatuado en el brazo. Para llevarlo a cabo usan AWS, Docker, Kubernetes y GitLab. Esas serán tus armas ⚔️ ¿te apetece el reto?
 
-Te comentamos algunas de las funciones que harás en tu día a día 😊. ** No les importará tanto el stack, sino la base técnica con la que vengas y las ganas que tengas** por construir un gran producto.
+Te comentamos algunas de las funciones que harás en tu día a día 😊. **No les importará tanto el stack, sino la base técnica con la que vengas y las ganas que tengas** por construir un gran producto.
 
 *   Desarrollar código de back-end para crear nuevas features y seguir desarrollando y mejorando los productos de Payroll y Employee Performance & Development.
 *   Desplegar código en producción y mejorar la performance de los servicios actuales.
