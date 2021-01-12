@@ -112,8 +112,10 @@ Estos son algunos de los compis con los que trabajarás en tu día a día:
 [Sarvenaz Saberi](https://www.linkedin.com/in/sarvenaz7/) (Senior Product Manager) - Gran fan del fútbol, pero seguro que no ha sido el único motivo de mudarse a Madrid después de unos años en Alemania;). Viene de [Trivago](https://www.trivago.es/es?sLanguageLocale=ES) y aporta, no solo conocimiento de product management, sino también mucho conocimiento técnico al haber estudiado Computer Science. \
 
 
-[Marta Reiz](https://www.linkedin.com/in/martareiz) (Senior Product Manager) - Aporta mucha pasión por el producto al equipo, siempre con una sonrisa y ganas de mejora. Ya lleva 1,5 años con el equipo de Payroll y su mayor aliado es el cliente. Te ayudará a entender muy rápido lo que nos pidan los usuarios de Payroll.
+[Marta Reiz](https://www.linkedin.com/in/martareiz) (Senior Product Manager) - Aporta mucha pasión por el producto al equipo, siempre con una sonrisa y ganas de mejora. Ya lleva 1,5 años con el equipo de Payroll y su mayor aliado es el cliente. Te ayudará a entender muy rápido lo que nos pidan los usuarios de Payroll. /
+
 <img src="https://github.com/getmanfred/offers/blob/master/images/personio6.png" alt="drawing" width="70%" height=70%/>
+
 <img src="https://github.com/getmanfred/offers/blob/master/images/personio4.png" alt="drawing" width="70%" height=70%/>
 
 **EPD**
