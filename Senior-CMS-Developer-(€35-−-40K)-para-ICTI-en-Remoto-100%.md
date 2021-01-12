@@ -159,4 +159,4 @@ Están buscando a alguien que asuma el reto de dirigir la parte de desarrollo, q
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de ICTI ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](http://bit.ly/39iKVmI). Por favor, indica en tu "Dream Job" que aplicas para el puesto de ICTI ¡Graciñas!
