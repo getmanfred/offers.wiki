@@ -137,17 +137,12 @@ Están buscando a alguien que asuma el reto de dirigir la parte de desarrollo, q
 
 
 
-*   Alguien que disfrute liderando un pequeño equipo y contribuyendo al desarrollo de toda la agencia.
-*   Que además de liderar y gestionar, le guste meterse a fondo en el día a día de los proyectos.
+*   Alguien que disfrute desarrollando y ayudando a perfiles más junior a hacerlo cada vez mejor desde el punto de vista técnico.
 *   Nivel de inglés medio alto. Lo usarás para comunicarte con parte del equipo y con cliente final, redactar documentación y poder participar en la comunidad de TYPO3.
-*   Al menos 4 años de experiencia demostrable en puesto similar, o trabajando en proyectos con el mismo stack tecnológico. Idealmente, conoces TYPO3 y has trabajado con ello. Si vienes de trabajar con Drupal o similar, también estarán encantados de conocerte.
-*   Experiencia en metodología devops
-    *   Capacidad para manejarse en entornos unix
-    *   Capacidad para desarrollar tareas básicas de sysadmin y/o comunicarse con sysadmin
-*   Que esté habituado a tratar con cliente final.
+*   Al menos 4 años de experiencia, **idealmente conoces TYPO3** y has trabajado con ello. **Si vienes de trabajar con Drupal o similar**, también estarán encantados de conocerte.
+*   Experiencia en metodología DevOps y capacidad para manejarse en entornos unix.
 *   Competente en diferentes tecnologías, aportando el enfoque técnico adecuado a la resolución de problemas.
 *   Ser capaz de autogestionar tu trabajo bajo la metodología remota.
-*   Positiva y sobre todo buena gente :)
 
 ## Qué ofrecen
 
