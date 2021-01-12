@@ -1,4 +1,4 @@
-Nuestros amigos de [Cobee](https://cobee.io/) nos han pedido que les echemos un cable para encontrar al siguiente miembro del equipazo que están montando y es uno de esos proyectos que nos encanta arrancar 🎉. Necesitan incorporar a sus filas un/a Lead Mobile Engineer que quiera crecer y hacer crecer el proyecto que tienen montado para seguir poniendo patas arriba el mercado.
+Nuestros amigos de [Cobee](https://cobee.io/) nos han pedido que les echemos un cable para encontrar al siguiente miembro del equipazo que están montando y es uno de esos proyectos que nos encanta arrancar 🎉. Necesitan incorporar a sus filas un/a Senior Mobile Engineer que quiera crecer para liderar esa parte del desarrollo y hacer crecer el proyecto que tienen montado para seguir poniendo patas arriba el mercado.
 
 Cobee es la startup española que está revolucionando la gestión de los beneficios para empleados. Ganadores del BBVA Open Talent 2019, la mayor competición de startups fintech a nivel mundial y del CNP Start, ya están trabajando con más de un centenar de compañías nacionales e internacionales, como Telefónica o Glovo.
 
@@ -31,7 +31,7 @@ Has empezado a meterte en las tripas del proyecto.
 
 ### En 3 meses...
 
-Tienes una visión clara de la base de código de la app y cómo está montado  \
+Tienes una visión clara de la base de código de la app y cómo está montado.
 Cobee por dentro y ya conoces el producto en profundidad, además de entender cómo funciona el negocio a alto nivel.
 
 **Estás empezando a tomar decisiones a nivel técnico** sobre el camino que debe llevar la app, iterándolas con Daniel, el CTO y además, junto con el equipo, estáis entregando funcionalidades completas y complejas. 😮
@@ -91,7 +91,7 @@ Cuando todo vuelva a la normalidad, **les gusta verse aunque son muy flexibles c
 
 ## Qué piden
 
-Serás el Lead de la parte de mobile, es decir, tendrás que _Leadear_ y _mobilear_ ;)
+Serás el la cabeza visible de la parte de mobile, por lo que debes ser lo que entendemos por un _senior_ en este sentido, no necesitas mentorización constante y eres totalmente autónomo en tu trabajo aunque sigas aprendiendo del resto del equipo.
 
 **Llevas al menos 4 - 5 años trabajando en la parte mobile** de productos que se han montado con criterio, ¿a qué nos referimos con esto?:
 
@@ -121,4 +121,4 @@ Tienes bastantes tiros pegados con automatizaciones de despliegues y testing aut
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente escríbeme a jose@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Lead Mobile en Cobee ¡Graciñas!
+Si ya eres manfredita, simplemente escríbeme a jose@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Mobile en Cobee ¡Graciñas!
