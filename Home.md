@@ -31,7 +31,7 @@
 * [Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
-* [Senior CMS Developer (€30 − 35K) para ICTI en Remoto 100%](https://github.com/getmanfred/offers/wiki/Lead-CMS-Developer-100%25-Remoto-para-ICTI-(Entre-30-y-35K))
+* [Senior CMS Developer (€35 − 40K) para ICTI en Remoto 100%](https://github.com/getmanfred/offers/wiki/Senior-CMS-Developer-(%E2%82%AC35-%E2%88%92-40K)-para-ICTI-en-Remoto-100%25)
 * [🌱 Java Backend Developer (€40 − 45K ➕ Perks) para Energía Independiente 🔋 Madrid con remoto parcial](https://github.com/getmanfred/offers/wiki/🌱-Java-Backend-Developer-(€40-%E2%88%92-45K-➕-Perks)-para-Energ%C3%ADa-Independiente-🔋-Madrid-con-remoto-parcial)
 *  [Lead Backend Engineer (€55 − 65K) para Cobee en Madrid con Remoto 60%](https://github.com/getmanfred/offers/wiki/Lead-Backend-Engineer-(€55-%E2%88%92-65K)-para-Cobee-en-Madrid-con-Remoto-60%25)
 
