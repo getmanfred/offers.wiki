@@ -105,4 +105,4 @@ Para nosotros -y aunque ellos no lo destaquen- lo más interesante es entrar en 
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escribe a cualquiera de nosotros con quien ya hayas estado en contacto. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, **indica en tu "Dream Job" que aplicas para el puesto de Backend Developer en Ei Energía Independiente** ¡Graciñas!
+Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Galp_EI_Nov20_JavaBackend&offer=Java%20Backend%20at%20Energ%C3%ADa%20Independiente&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, **indica en tu "Dream Job" que aplicas para el puesto de Backend Developer en Ei Energía Independiente** ¡Graciñas!
