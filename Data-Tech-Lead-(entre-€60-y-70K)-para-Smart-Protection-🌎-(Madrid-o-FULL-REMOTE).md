@@ -139,4 +139,6 @@ Necesitan una mezcla de Skills técnicas y personales para hacer crecer al equip
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Tech Lead Data de Smart Protection ¡Graciñas!**
+Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=SmartProtection_Sept20_DataScientist&offer=Data%20Tech%20Lead%20at%20Smart%20Protection&scoutname=Jose&scoutmail=jose%40getmanfred.com). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Tech Lead Data de Smart Protection. 
+
+Si tienes cualquier duda, escribe a jose@getmanfred.com ¡Graciñas!**
