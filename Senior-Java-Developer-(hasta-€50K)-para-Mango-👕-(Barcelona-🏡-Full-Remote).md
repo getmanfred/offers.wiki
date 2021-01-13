@@ -109,4 +109,6 @@ Por pedir que no quede. Hemos hecho la **lista de los Reyes Magos** pero, ¿cuá
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escríbeme a yago@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Mango_OCT20_JAVADev&offer=Senior%20Java%20Developer%20at%20Mango&scoutname=Yago&scoutmail=yago%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Senior JAVA Developer de Mango** ¡Graciñas!
+Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Mango_OCT20_JAVADev&offer=Senior%20Java%20Developer%20at%20Mango&scoutname=Yago&scoutmail=yago%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Senior JAVA Developer de Mango**.
+
+Si tienes cualquier duda, escribe a yago@getmanfred.com. ¡Graciñas!
