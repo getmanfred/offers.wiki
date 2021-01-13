@@ -121,4 +121,6 @@ La principal es tener profundo interés en las personas y en sus necesidades, al
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente pégame un toque o escríbeme a marina@getmanfred.com. Si aún no lo eres, solo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Engineering Managera de Smart Protection ¡Graciñas!**
+Para aplicar, solo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=SmartProtection_Dic20_SrEngineerManager&offer=Senior%20Engineering%20Manager%20at%20Smart%20Protection&scoutname=Marina&scoutmail=marina%40getmanfred.com). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Engineering Managera de Smart Protection.**
+
+Si tienes cualquier duda, simplemente pégame un toque o escríbeme a marina@getmanfred.com. ¡Graciñas!
