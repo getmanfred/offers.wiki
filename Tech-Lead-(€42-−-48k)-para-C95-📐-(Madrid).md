@@ -117,6 +117,6 @@ Para completar la lista de deseos hay unos cuantos adicionales que si tienes la 
 
 ## ¿Cómo aplico?
 
-Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=C95_DIC20_TechLead&offer=Tech%20Lead%20at%20C95&scoutname=Juanan&scoutmail=juanan%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **FullStack Developer en C95** 
-Este proceso lo lleva Juanan, así que si tienes cualquier duda escríbele a juanan@getmanfred.com. 
-¡Graciñas!
+Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=C95_DIC20_TechLead&offer=Tech%20Lead%20at%20C95&scoutname=Juanan&scoutmail=juanan%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **FullStack Developer en C95**.
+
+Este proceso lo lleva Juanan, así que si tienes cualquier duda escríbele a juanan@getmanfred.com.¡Graciñas!
