@@ -158,4 +158,4 @@ Y lo que te dará puntos extras y te hará destacar al resto:
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar[ este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Este proceso lo lleva Raúl, así que si tienes cualquier duda escríbele a [raul.cotrina@getmanfred.com](mailto:raul.cotrina@getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Packlink QA Team Lead ¡Graciñas!
+Para aplicar, sólo tienes que rellenar[ este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Packlink_SEP20_QA&offer=QA%20Team%20Lead%20at%20Packlink&scoutname=Ra%C3%BAl%20Cotrina&scoutmail=raul.cotrina%40getmanfred.com). Este proceso lo lleva Raúl, así que si tienes cualquier duda escríbele a [raul.cotrina@getmanfred.com](mailto:raul.cotrina@getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Packlink QA Team Lead ¡Graciñas!
