@@ -108,6 +108,6 @@ Y para ganar por goleada...**¡¡que te apasione el deporte!!**
 
 ## ¿Cómo aplico?
 
-Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Playtomic_ct20_MobileDev&offer=Mobile%20Developer%20at%20Playtomic&scoutname=Juanan&scoutmail=juanan%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Mobile Developer en Playtomic.
+Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Playtomic_Oct20_MobileDev&offer=Mobile%20Developer%20at%20Playtomic&scoutname=Juanan&scoutmail=juanan%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Mobile Developer en Playtomic.
 Si te surge cualquier duda, este proceso lo lleva Juanan, siempre puedes escribirle a juanan@getmanfred.com.
 ¡Graciñas!
