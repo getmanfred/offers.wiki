@@ -78,7 +78,7 @@ Lo primero que buscan en Sngular es que a nivel personal encajes con la cultura 
 Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista exhaustiva y, si cumples con la_ mayoría _de los requisitos y crees que estás capacitado/a para el puesto, no dudes en ponerte en contacto con nosotros. Si creemos que estás preparado/a te lo diremos; y si no, también. Y, por supuesto, te explicaremos por qué.
 
 *   Más de 15 años de experiencia en ecosistema tecnológico, si es en modernización IT, mejor 😍.
-*   Haber trabajado los últimos años liderando** equipos técnicos**.
+*   Haber trabajado los últimos años liderando **equipos técnicos**.
 *   Tener conocimientos de:
     *   Diseño e implementación de **arquitecturas de microservicios**.
     *   Sólidos conocimientos de los principios de **diseño de API REST.**
