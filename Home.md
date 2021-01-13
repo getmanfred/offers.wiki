@@ -7,7 +7,7 @@
 >
 >Si ya eres manfredita y te interesa una oferta, contáctanos directamente, no hace falta que pases de nuevo por el Typeform. Nosotros contactaremos contigo igualmente si vemos que tu encaje con la oferta va más allá del stack.
 >
->Si aún no eres manfredita apúntate [aquí](https://getmanfred.typeform.com/to/GDvgX5?source=manfred).
+>Si aún no eres manfredita apúntate [aquí](https://getmanfred.typeform.com/to/GDvgX5?source=githubintro).
 >
 >Si no encuentras lo que buscas o tienes alguna duda ¡PREGÚNTANOS! La mayoría de los procesos los cubrimos sin llegar a publicar la oferta, y desde [team@getmanfred.com](mailto:team@getmanfred.com) te echaremos una mano encantados con lo que necesites 😊.
 ***
