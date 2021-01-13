@@ -147,4 +147,6 @@ Un puesto de esta magnitud tendrá una remuneración acorde:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque o escribe directamente a yago@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Engineering Manager de Nextail** ¡Graciñas!
+Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Nextail_Nov20_Engineering_Manager&offer=Engineering%20Manager%20at%20Nextail&scoutname=Yago&scoutmail=yago%40getmanfred.com). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Engineering Manager de Nextail** 
+
+Para cualquier duda, simplemente péganos un toque o escribe directamente a yago@getmanfred.com. ¡Graciñas!
