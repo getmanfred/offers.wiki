@@ -58,7 +58,7 @@ Terminarás tus primeros 3 meses con el mid-probation feedback - un feedback 360
 
 ### En 6 meses...
 
-Conocerás el producto al 100% y sentirás tu impacto en la organización aportando soluciones completas a los problemas planteados. Serás capaz de entender el 100% las metas y misión de tu tribu y estarás totalmente integrado en la cultura. \
+Conocerás el producto al 100% y sentirás tu impacto en la organización aportando soluciones completas a los problemas planteados. Serás capaz de entender el 100% las metas y misión de tu tribu y estarás totalmente integrado en la cultura. 
 Tu equipo habrá crecido más. Verás el avance de las personas que estés mentorizado técnicamente y ayudarás a contratar más compañeros evaluando candidatos a nivel técnico.
 
 Además en el 5º mes habrás tenido tu end-probation feedback para hacer una evaluación de tus primeros meses juntándose con el feedback de tus compañeros de la tribu.
@@ -100,7 +100,7 @@ Estos son algunos de los compis con los que trabajarás en tu día a día:
 
 [Arseniy Vershinin](https://www.linkedin.com/in/arseniyvershinin/) (CTO & Co-Founder) - Fundó Personio en 2015 junto con Roman y Hanno. Creó la estructura y cultura de Ingeniería de Personio. Le apasiona cualquier reto técnico. Aporta sobre la parte de la estrategia técnica de la solución.
 
-[Sebastian Enderlein](https://www.linkedin.com/in/sebastianenderlein/) (VP of Engineering) - Se unió al equipo hace 1 año y medio después de haber trabajado en empresas como Salesforce y Uber para ayudar a escalar el equipo de producto e ingeniería a un nivel más internacional. Entre otros proyectos ha introducido un plan de carrera que da cabida a un crecimiento sostenible. \
+[Sebastian Enderlein](https://www.linkedin.com/in/sebastianenderlein/) (VP of Engineering) - Se unió al equipo hace 1 año y medio después de haber trabajado en empresas como Salesforce y Uber para ayudar a escalar el equipo de producto e ingeniería a un nivel más internacional. Entre otros proyectos ha introducido un plan de carrera que da cabida a un crecimiento sostenible. 
  
 **Payroll Tribe**
 
@@ -110,11 +110,11 @@ Estos son algunos de los compis con los que trabajarás en tu día a día:
 
 [Marco Sparagna](https://www.linkedin.com/in/marcosparagna) (Engineering Manager) - Ha ayudado a hacer crecer los equipos de [Eventbrite](https://www.eventbrite.com/). Ahora se asegura de que el producto y los equipos de Personio sigan creciendo. El que más risas crea en las reuniones y hace que el equipo no solo logre sus objetivos, sino que también se lo pase bien.
 
-[Matias Castilla](https://www.linkedin.com/in/matias-castilla-2282447/) (Senior Backend Engineer) - Obsesionado con la calidad de código y aprendizaje. Se ha unido desde [Mercadolibre](https://www.mercadolibre.com.ar/). \
+[Matias Castilla](https://www.linkedin.com/in/matias-castilla-2282447/) (Senior Backend Engineer) - Obsesionado con la calidad de código y aprendizaje. Se ha unido desde [Mercadolibre](https://www.mercadolibre.com.ar/). 
 
 [Manolo Montenegro Barberá]( https://www.linkedin.com/in/manuelmontenegro/) (Senior Backend Engineer) - Uno de los developers más creativos y curiosos que conocerás. Lleva muchos años trabajando en empresas como Sngular, Finizens y Rollbox. Siempre tratando de aprender y construir mejores productos.
 
-[Sarvenaz Saberi](https://www.linkedin.com/in/sarvenaz7/) (Senior Product Manager) - Gran fan del fútbol, pero seguro que no ha sido el único motivo de mudarse a Madrid después de unos años en Alemania;). Viene de [Trivago](https://www.trivago.es/es?sLanguageLocale=ES) y aporta, no solo conocimiento de product management, sino también mucho conocimiento técnico al haber estudiado Computer Science. \
+[Sarvenaz Saberi](https://www.linkedin.com/in/sarvenaz7/) (Senior Product Manager) - Gran fan del fútbol, pero seguro que no ha sido el único motivo de mudarse a Madrid después de unos años en Alemania;). Viene de [Trivago](https://www.trivago.es/es?sLanguageLocale=ES) y aporta, no solo conocimiento de product management, sino también mucho conocimiento técnico al haber estudiado Computer Science. 
 
 
 [Marta Reiz](https://www.linkedin.com/in/martareiz) (Senior Product Manager) - Aporta mucha pasión por el producto al equipo, siempre con una sonrisa y ganas de mejora. Ya lleva 1,5 años con el equipo de Payroll y su mayor aliado es el cliente. Te ayudará a entender muy rápido lo que nos pidan los usuarios de Payroll. 
