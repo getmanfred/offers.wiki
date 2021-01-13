@@ -2,7 +2,7 @@ Aventurer@s del universo tecnológico, ¡¡esta oferta va destinada a vosotr@s!!
 
 Sngular es nuestra matriz, una empresa de servicios informáticos con más de 600 empleados y filiales en España, México, Estados Unidos y ahora, SINGAPUR, que ha desarrollado con éxito más de 500 proyectos para 60 clientes.
 
-Pero no creas que Sngular es “otra empresa más” de servicios informáticos, ¡¡empezando porque tienen un Presidente-programador!! **Se comporta como una startup **-desarrolla productos propios e incuba algunos de terceros- y ha diseñado todo su modelo de negocio alrededor de una sencilla idea:** **la mejor forma de crecer y ser rentables en un sector como es el informático, que depende al 100% del capital humano, es **asegurarse de que sus empleados sean felices en el trabajo** (hasta cuentan con perfiles como CHO -Chief Happiness Officer- o CLO -Chief Learning Officer-) y eso se refleja en el slogan de la empresa: “No sabemos lo que seremos en 10 años, pero si sabemos cómo seremos”.
+Pero no creas que Sngular es “otra empresa más” de servicios informáticos, ¡¡empezando porque tienen un Presidente-programador!! Se comporta como una startup **-desarrolla productos propios e incuba algunos de terceros- y ha diseñado todo su modelo de negocio alrededor de una sencilla idea:** la mejor forma de crecer y ser rentables en un sector como es el informático, que depende al 100% del capital humano, es **asegurarse de que sus empleados sean felices en el trabajo** (hasta cuentan con perfiles como CHO -Chief Happiness Officer- o CLO -Chief Learning Officer-) y eso se refleja en el slogan de la empresa: “No sabemos lo que seremos en 10 años, pero si sabemos cómo seremos”.
 
 ![alt_text](https://github.com/getmanfred/offers/blob/master/images/SngularSingapurFoto.jpg)
 
@@ -16,7 +16,7 @@ Como experto/a en tecnología de la región, gestionarás un equipo de ingeniero
 
 Como Jefe/a de Tecnología **<span style="text-decoration:underline;">tendrás diferentes facetas</span>**:
 
-**Ventas y desarrollo comercial: **aportarás tus conocimientos técnicos al desarrollo comercial, haciendo de nexo que traslade la parte más técnica a la empresarial. Explicando honestamente al cliente lo que realmente necesita.
+**Ventas y desarrollo comercial:** aportarás tus conocimientos técnicos al desarrollo comercial, haciendo de nexo que traslade la parte más técnica a la empresarial. Explicando honestamente al cliente lo que realmente necesita.
 
 **Innovación:** Conocerás las capacidades digitales claves en Sngular como AI, VR/AR, IoT, Blockchain... e investigarás las nuevas tendencias tecnológicas para aplicarlas a los proyectos y a las posibles oportunidades compartiéndolas de forma activa con el equipo y los clientes.
 
@@ -55,7 +55,7 @@ Ya desde el principio se definirán tus **responsabilidades y objetivos**. Está
 
 Con un equipo humano de excelentes profesionales y mejores compañeros.
 
-Sngular está abriendo proyectos, así que** serás una de las personas que conformaron el equipo original, una especie de “cabeza de puente”**. Siempre podrás decir a tus compañeros “_yo ya estaba aquí cuando todo esto era campo_”, pero no estarás solo/a. Podrás apoyarte en tus compañeros no solo de Singapur, sino también de España y de EE. UU. Personas que, como tú, se lanzaron al desafío de abrir barreras :).
+Sngular está abriendo proyectos, así que **serás una de las personas que conformaron el equipo original, una especie de “cabeza de puente”**. Siempre podrás decir a tus compañeros “_yo ya estaba aquí cuando todo esto era campo_”, pero no estarás solo/a. Podrás apoyarte en tus compañeros no solo de Singapur, sino también de España y de EE. UU. Personas que, como tú, se lanzaron al desafío de abrir barreras :).
 
 Tu día a día será en un equipo multidisciplinar e internacional así que será inevitable celebrar jornadas gastronómicas internacionales. ¿Ganarán los noodles o la tortilla de patata? Eso dependerá de si lleva cebolla o no :P
 
