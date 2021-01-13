@@ -61,6 +61,9 @@
 
 # C Level
 
+* [Head of Technology (entre $175 y $225k PERKS) para Sngular en Singapur 🥢](https://github.com/getmanfred/offers/wiki/Head-of-Technology-(entre-$175-y-$225k---PERKS)-para-Sngular-en-Singapur-%F0%9F%A5%A2)
+
+
 # Advocate
 # Support
 
