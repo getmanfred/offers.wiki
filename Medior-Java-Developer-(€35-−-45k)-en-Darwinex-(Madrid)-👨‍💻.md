@@ -138,7 +138,6 @@ Dan importancia a que cuentes con:
 
 ## ¿Cómo aplico?
 
-
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Darwinex**. Si lo prefieres, escríbeme a raul.cotrina@getmanfred.com y comentamos la posición, el proceso y cómo podemos ayudarte desde Manfred.¡Graciñas!
+Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Darwinex_Sep19_Java&offer=Medior%20Java%20Developer%20at%20Darwinex&scoutname=Ra%C3%BAl%20Cotrina&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Darwinex**. Si lo prefieres, escríbeme a raul.cotrina@getmanfred.com y comentamos la posición, el proceso y cómo podemos ayudarte desde Manfred.¡Graciñas!
 
 Por supuesto, si no estás interesa@, te estaré eternamente agradecido si compartes este documento con cualquiera que pueda estarlo :D
