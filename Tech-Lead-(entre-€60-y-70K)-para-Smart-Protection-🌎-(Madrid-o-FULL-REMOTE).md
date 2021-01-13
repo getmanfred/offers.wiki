@@ -133,6 +133,6 @@ Necesitan una mezcla de Skills técnicas y personales para hacer crecer al equip
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Tech Lead de Smart Protection ¡Graciñas!**
+Para aplicar, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=SmartProtection_Dic20_TechLead&offer=Tech%20Lead%20at%20Smart%20Protection&scoutname=Marta&scoutmail=marta%40getmanfred.com). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Tech Lead de Smart Protection ¡Graciñas!**
 
-Este proceso está gestionado por [Marina](https://twitter.com/MinaMRP), así que, si tienes cualquier pregunta, no dudes en contactarle en marina@getmanfred.com :)
+Este proceso está gestionado por Marta, así que, si tienes cualquier pregunta, no dudes en contactarle en marta@getmanfred.com :)
