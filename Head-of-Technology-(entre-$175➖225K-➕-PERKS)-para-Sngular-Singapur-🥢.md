@@ -16,11 +16,11 @@ Como experto/a en tecnología de la región, gestionarás un equipo de ingeniero
 
 Como Jefe/a de Tecnología **<span style="text-decoration:underline;">tendrás diferentes facetas</span>**:
 
-**Ventas y desarrollo comercial:** aportarás tus conocimientos técnicos al desarrollo comercial, haciendo de nexo que traslade la parte más técnica a la empresarial. Explicando honestamente al cliente lo que realmente necesita.
+* **Ventas y desarrollo comercial:** aportarás tus conocimientos técnicos al desarrollo comercial, haciendo de nexo que traslade la parte más técnica a la empresarial. Explicando honestamente al cliente lo que realmente necesita.
 
-**Innovación:** Conocerás las capacidades digitales claves en Sngular como AI, VR/AR, IoT, Blockchain... e investigarás las nuevas tendencias tecnológicas para aplicarlas a los proyectos y a las posibles oportunidades compartiéndolas de forma activa con el equipo y los clientes.
+* **Innovación:** Conocerás las capacidades digitales claves en Sngular como AI, VR/AR, IoT, Blockchain... e investigarás las nuevas tendencias tecnológicas para aplicarlas a los proyectos y a las posibles oportunidades compartiéndolas de forma activa con el equipo y los clientes.
 
-**Modelo para los ingenieros del equipo:** Compartirás con el equipo tus aprendizajes tanto de proyectos actuales como anteriores para evitar problemas en las entregas y en la calidad de las mismas. Con esta dinámica de enseñar y compartir conocimientos ayudarás a la atracción de talento y a su mentorización alineados con los valores y la cultura de Sngular.
+* **Modelo para los ingenieros del equipo:** Compartirás con el equipo tus aprendizajes tanto de proyectos actuales como anteriores para evitar problemas en las entregas y en la calidad de las mismas. Con esta dinámica de enseñar y compartir conocimientos ayudarás a la atracción de talento y a su mentorización alineados con los valores y la cultura de Sngular.
 
 
 ### **En 1 mes…**
@@ -39,7 +39,7 @@ Seguro que ya tendrás la confianza suficiente para confesar a tus compañeros p
 
 Probablemente ya seas una de las personas con más experiencia en el equipo, por lo que guiarás a otros que -como lo fuiste tú en un momento- son nuevos. Ya habrás tomado el control de todos los procesos y conocerás a los principales clientes. En este punto ya estarás participando en todos las áreas de Sngular Singapur: preventa y comercial, innovación y dirección de tecnología.
 
-Pensarás por qué no diste el salto antes a Singapur. Después de seis meses, por fin **verás que estabas preparado de sobra para esta aventura.**
+Pensarás por qué no diste el salto antes a Singapur. Después de seis meses, **verás que estabas preparado/a de sobra para esta aventura.**
 
 
 ![alt_text](https://github.com/getmanfred/offers/blob/master/images/SngularSingapur.gif)
@@ -75,7 +75,7 @@ Lo primero que buscan en Sngular es que a nivel personal encajes con la cultura 
 *   **Capacidad para trabajar en equipo:** no solo capacidad de trabajar con el equipo de IT, sino colaborar con todas las áreas que puedan estar involucradas en el proyecto para conseguir tus objetivos.
 *   **Curioso/a y con ansias de adquirir y transmitir conocimientos:** en este ámbito profesional existe una gran evolución y es importante mantenerse _informado/a y formado/a_.
 
-Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista exhaustiva y, si cumples con la_ mayoría _de los requisitos y crees que estás capacitado/a para el puesto, no dudes en ponerte en contacto con nosotros. Si creemos que estás preparado/a te lo diremos; y si no, también. Y, por supuesto, te explicaremos por qué.
+Además, Sngular nos ha trasladado su lista de _superpoderes_. NO es una lista exhaustiva y, si cumples con la_ mayoría _de los requisitos y crees que estás capacitado/a para el puesto, no dudes en ponerte en contacto con nosotros. Si creemos que estás preparado/a te lo diremos; y si no, también. Y, por supuesto, te explicaremos por qué.
 
 *   Más de 15 años de experiencia en ecosistema tecnológico, si es en modernización IT, mejor 😍.
 *   Haber trabajado los últimos años liderando **equipos técnicos**.
@@ -95,7 +95,7 @@ Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista e
 
 ## **Qué ofrecen**
 
-*   **Salario base: $175-225K (Singapurenses),** en función de tu experiencia. 
+*   **Salario base: $175-225K (dólares de Singapur),** en función de tu experiencia. 
 *   Variable en función de la facturación, sin límite.
 *   Cuenta de gastos flexible.
 *   Plan _referral_: 3,000 € por persona referenciada que se incorpora el equipo de Singapur, 550 € por dar una charla técnica al equipo interno (en este caso sería al de R3 = EE. UU.), 550 € por certificación.
@@ -115,8 +115,6 @@ Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista e
 *   Billetes de avión.
 
 ### **Paquete de vacaciones**
-
-
 
 *   23 días de vacaciones.
 *   11 días festivos oficiales.
