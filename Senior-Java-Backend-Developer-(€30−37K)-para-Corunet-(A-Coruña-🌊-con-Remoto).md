@@ -132,6 +132,4 @@ Son un equipo de **80 personas** que se dedican al desarrollo de **software a me
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Este proceso lo lleva [Marina](https://www.getmanfred.com/presentacion-manfred-marina-ramos/), le puedes escribir directamente. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Corunet Java ¡Graciñas!
-
-Este proceso está gestionado por [Marina](https://twitter.com/MinaMRP), así que, si tienes cualquier pregunta, no dudes en contactarle en marina@getmanfred.com :)
+Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Corunet_Sept20_JAVA&offer=Senior%20Java%20Developer%20at%20Corunet&scoutname=Ra%C3%BAl%20Cotrina&scoutmail=raul.cotrina%40getmanfred.com). Este proceso lo lleva [Raúl Cotrina](mailto:raul.cotrina@getmanfred.com), le puedes escribir directamente. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Corunet Java ¡Graciñas!
