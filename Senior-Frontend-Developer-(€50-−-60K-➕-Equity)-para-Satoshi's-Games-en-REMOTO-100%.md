@@ -106,4 +106,6 @@ Gran parte de las comunicaciones tanto internas como externas en la compañía s
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escribe a [jose@getmanfred.com](mailto:jose@getmanfred.com) que es quien está llevando este proceso. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](http://bit.ly/2Xe4KGd). Por favor, **indica en tu "Dream Job" que aplicas para el puesto de Frontender para Satoshi’s Games** ¡Graciñas!
+Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=satoshis_Dov20_LeadFront&offer=Senior%20Frontend%20at%20Satoshis%20Games&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, **indica en tu "Dream Job" que aplicas para el puesto de Frontender para Satoshi’s Games**.
+
+Si tienes cualquier duda, simplemente escribe a [jose@getmanfred.com](mailto:jose@getmanfred.com) que es quien está llevando este proceso. ¡Graciñas!
