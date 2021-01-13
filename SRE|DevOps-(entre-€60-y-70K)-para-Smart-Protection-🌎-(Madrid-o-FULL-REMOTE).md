@@ -140,4 +140,6 @@ Buena comunicación en la lengua de Shakespeare. Son un equipo multicultural y m
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escríbeme a marta@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de SRE/DevOps de Smart Protection ¡Graciñas!**
+Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=SmartProtection_Sept20_SRE%2FDevOps&offer=SRE%7CDevOps%20at%20Smart%20Protection&scoutname=Marta&scoutmail=marta%40getmanfred.com). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de SRE/DevOps de Smart Protection**
+
+Cualquier duda, simplemente escríbeme a marta@getmanfred.com. Si aún no lo eres ¡Graciñas!
