@@ -101,4 +101,4 @@ Para el ganar por goleada:
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Este proceso lo lleva Marina, así que si tienes cualquier duda escríbele a marina@getmanfred.com. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend Developer en Playtomic ¡Graciñas!
+Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Playtomic_Nov20_frontend&offer=Frontend%20Developer%20at%20Playtomic&scoutname=Marina&scoutmail=marina%40getmanfred.com). Este proceso lo lleva Marina, así que si tienes cualquier duda escríbele a marina@getmanfred.com. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend Developer en Playtomic ¡Graciñas!
