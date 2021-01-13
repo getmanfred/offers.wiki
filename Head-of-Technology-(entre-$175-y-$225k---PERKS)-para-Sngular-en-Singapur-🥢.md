@@ -69,11 +69,11 @@ Ubicado/a físicamente Singapur cuando la situación mejore, podrás empezar el 
 
 Lo primero que buscan en Sngular es que a nivel personal encajes con la cultura del equipo:
 
-*   Necesitarás **dominio del inglés. **Todos sabemos que cuando no lo usas se oxida, pero te ayudarán a mejorar en ese aspecto con clases pagadas.
-*   **Capacidad de adaptación y superación. **Buscan personas camaleónicas, versátiles y flexibles, a las que no les importe adaptarse a los cambios tecnológicos y metodologías existentes.
+*   Necesitarás **dominio del inglés.** Todos sabemos que cuando no lo usas se oxida, pero te ayudarán a mejorar en ese aspecto con clases pagadas.
+*   **Capacidad de adaptación y superación.** Buscan personas camaleónicas, versátiles y flexibles, a las que no les importe adaptarse a los cambios tecnológicos y metodologías existentes.
 *   **Capacidad analítica y capaz de transmitir confianza en entornos de incertidumbre:** debes tener capacidad para gestionar los problemas y verlos como punto de partida para la mejora. Tener y transmitir actitud positiva al cliente y a tu equipo.
-*   **Capacidad para trabajar en equipo: **no solo capacidad de trabajar con el equipo de IT, sino colaborar con todas las áreas que puedan estar involucradas en el proyecto para conseguir tus objetivos.
-*   **Curioso/a y con ansias de adquirir y transmitir conocimientos: **en este ámbito profesional existe una gran evolución y es importante mantenerse _informado/a y formado/a_.
+*   **Capacidad para trabajar en equipo:** no solo capacidad de trabajar con el equipo de IT, sino colaborar con todas las áreas que puedan estar involucradas en el proyecto para conseguir tus objetivos.
+*   **Curioso/a y con ansias de adquirir y transmitir conocimientos:** en este ámbito profesional existe una gran evolución y es importante mantenerse _informado/a y formado/a_.
 
 Además, Sngular nos ha trasladado su lista de _superpoderes_. No es una lista exhaustiva y, si cumples con la_ mayoría _de los requisitos y crees que estás capacitado/a para el puesto, no dudes en ponerte en contacto con nosotros. Si creemos que estás preparado/a te lo diremos; y si no, también. Y, por supuesto, te explicaremos por qué.
 
