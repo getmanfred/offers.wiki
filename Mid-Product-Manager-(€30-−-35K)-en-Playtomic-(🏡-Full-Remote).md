@@ -106,6 +106,8 @@ A nivel personal necesitan a una persona deportista, organizada y responsable. Q
 ## **¿Cómo aplico?**
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Product Manager en Playtomic. Si lo prefieres, escríbeme a raul.cotrina@getmanfred.com y comentamos la posición, el proceso y cómo podemos ayudarte desde Manfred.¡Graciñas!
+Si quieres aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Playtomic_Oct20_ProductManager&offer=Mid%20Product%20Manager%20at%20Playtomic&scoutname=Ra%C3%BAl%20Cotrina&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Product Manager en Playtomic. 
+
+Si lo prefieres, escríbeme a raul.cotrina@getmanfred.com y comentamos la posición, el proceso y cómo podemos ayudarte desde Manfred.¡Graciñas!
 
 Por supuesto, si no estás interesa@, te estaré eternamente agradecido si compartes este documento con cualquiera que pueda estarlo :D
