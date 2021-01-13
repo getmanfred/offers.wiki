@@ -126,4 +126,6 @@ Y sería un puntazo:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, este proceso lo lleva Marina, así que si quieres aplicar o tienes cualquier duda escríbele a marina@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Sparta_Dic20_QA&offer=QA%20at%20Sparta&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de QA en Sparta. ¡Graciñas!
+Este proceso lo lleva Marina, así que si tienes cualquier duda escríbele a marina@getmanfred.com. 
+
+Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Sparta_Dic20_QA&offer=QA%20at%20Sparta&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de QA en Sparta. ¡Graciñas!
