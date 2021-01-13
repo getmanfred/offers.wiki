@@ -158,5 +158,4 @@ Están buscando a alguien que asuma el reto de dirigir la parte de desarrollo, q
 
 ## ¿Cómo aplico?
 
-
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](http://bit.ly/39iKVmI). Por favor, indica en tu "Dream Job" que aplicas para el puesto de ICTI ¡Graciñas!
+Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=ICTI_Nov20_CMS&offer=Senior%20CMS%20Developer%20at%20ICTI&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de ICTI ¡Graciñas!
