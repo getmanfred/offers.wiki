@@ -113,7 +113,7 @@ Por si no ha quedado muy claro durante el documento, el perfil ideal que están 
 
 * Al menos 2 años de experiencia programando en algún framework javascript, si encima es **React**, mucho mejor.
 * Destreza programando aplicaciones móviles  -con gran número de usuarios reales- híbridas (preferiblemente con **React Native**) o nativas. 
-* Experiencia con el SDK iOS y el SDK de Android.
+* > Experiencia con el SDK iOS y el SDK de Android.
 * Tengas experiencia con el **sistema de pagos de Apple**.
 * No te suene a chino el lanzamiento de aplicaciones móviles a través de las diferentes tiendas de Google Play y/o Apple Store, ni palabras como prueba abierta, prueba cerrada, canal beta… etc
 * Tengas experiencia con herramientas como Sentry para poder detectar errores de los usuarios antes de que se pongan en contacto ellos con nosotros.
