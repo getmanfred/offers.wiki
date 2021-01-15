@@ -1,5 +1,7 @@
 Nuestros amigos de [Sparta](https://spartacommodities.com) nos han pedido que les ayudemos a completar el Dream Team que necesitan para construir la plataforma que tienen entre manos: un **B2B SaaS de trading de commodities**.
 
+Despues de incorporar a varias personas al equipo, **quieren seguir creciendo y volvemos a buscar un/a Backend developer :)**
+
 Su empeño está en automatizar, optimizar y aumentar la productividad de los traders de materias primas. Su aventura comienza en 2019 cuando **Felipe** (CEO) y **Miles** (COO) deciden dejar el mundo del trading de petróleo, con más de 35 años de experiencia a sus espaldas, cuando se dieron cuenta de que la ola de digitalización y nuevas tecnologías aún no había llegado al mercado del trading de materias primas. Con la colaboración de **Luis** (CTO) se lanzaron a la piscina y decidieron montar **Sparta**.
 
 Como ha pasado con muchas otras industrias lo primero es resolver un problema, y con el tiempo se pasa a automatizar y digitalizar tareas. Cuando uno se imagina el mundo del trading, suele pensar en múltiples pantallas con todo tipo de gráficos y tecnología punta… pero la realidad es muy distinta. La gestión de datos se hace con hojas de cálculo tradicionales (Excel), la información es intercambiada mediante correos electrónicos, con pdf o texto sin formato, no existiendo ningún tipo de automatización de procesos…
