@@ -1,3 +1,6 @@
+>> PROCESO PAUSADO
+***
+
 Estamos ayudando a nuestros amigos de [Avantio](https://www.avantio.es/) a encontrar un/a **Junior Backend Developer** que quiera seguir aprendiendo y aportando cada día más al equipo :)
 
 **Si eres Front y quieres conocerlos**, [¡también te buscan!](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(hasta-%E2%82%AC25K)-para-Avantio-%F0%9F%A7%B3-(Paterna,-Valencia))
