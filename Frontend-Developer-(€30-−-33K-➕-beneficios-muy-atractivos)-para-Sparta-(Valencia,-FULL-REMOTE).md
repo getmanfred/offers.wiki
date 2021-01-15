@@ -2,6 +2,8 @@
 
 Nuestros amigos de [Sparta](https://spartacommodities.com) nos han pedido que les ayudemos a completar el Dream Team que necesitan para construir la plataforma que tienen entre manos: un **B2B SaaS de trading de commodities**.
 
+Este año **van a crecer como equipo**, asi que si lo que te gusta es el [Backend](https://github.com/getmanfred/offers/wiki/Backend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE)) o quieres ser quien les ayude a mejorar con tu experiencia como [QA](https://github.com/getmanfred/offers/wiki/QA-(entre-28-y-30.000%E2%82%AC-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE)), **¡También te buscan!**
+
 <p align="center">
 <img src="https://github.com/getmanfred/offers/blob/master/images/Sparta_Logo.png" />
 </p>
