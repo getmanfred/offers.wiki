@@ -1,4 +1,5 @@
-> CANDIDATURAS COMPLETAS
+> PROCESO FINALIZADO CON ÉXITO. Tinybird ya tiene a su nuevo Developer :)
+
 ***
 
 Estamos buscando para [Tinybird](https://www.tinybird.co/), una de las startups más prometedoras del panorama nacional, un/a **Backend Developer** que no quiera trabajar CON una base de datos sino trabajar HACIENDO una base de datos, que es algo muy diferente. Uno de esos proyectos que se te cruzan una vez en la vida durante tu carrera profesional. Como te lo cuento.
