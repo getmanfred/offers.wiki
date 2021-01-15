@@ -131,4 +131,4 @@ Y sería todo un plus si:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Backend Developer en Sparta. ¡Graciñas!
+Si ya eres manfredita, este proceso lo lleva marina, asi que escribela a marina@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Sparta_Ene21_Backend&offer=Backend%20Developer%20Sparta&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Backend Developer en Sparta. ¡Graciñas!
