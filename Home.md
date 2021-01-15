@@ -37,6 +37,7 @@
 
 # Frontend
 
+* [Medior Frontend Developer (€26 − 36k) para OpositaTest (Coruña 🌊 o FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-(%E2%82%AC26-%E2%88%92-36k)-para-OpositaTest-(Coru%C3%B1a-%F0%9F%8C%8A-o-FULL-REMOTE-%F0%9F%8F%A1))
 * [Senior Frontend Developer (€50 − 60K ➕ Equity) para Satoshi's Games en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(€50-%E2%88%92-60K-➕-Equity)-para-Satoshi's-Games-en-REMOTO-100%25)
 * [Junior Frontend Developer (hasta €25K) para Avantio 🧳 (Paterna, Valencia)](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(hasta-%E2%82%AC25K)-para-Avantio-%F0%9F%A7%B3-(Paterna,-Valencia))
 * [Frontend Developer (€43 − 46K) para Playtomic 🎾 (Madrid, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE-(Madrid,-FULL-REMOTE))
