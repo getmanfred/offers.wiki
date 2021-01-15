@@ -56,7 +56,7 @@ A nivel de herramientas, para la comunicación diaria usan **Slack** y para la c
 
 **Todas tus tareas de sprint estarán en kanbanflow** e irás cogiendo las tareas según te vaya apeteciendo. A veces estarás con ganas de programar en React Native y cogerás tareas de la app, a veces con ganas de hacerlo en la web, a veces con ganas de testear alguna funcionalidad poco testeada, otras veces te levantarás con ganas de afinar algún diseño… Podrás ponerte con lo que te apetezca, siempre y cuando vaya acorde a los objetivos del sprint. Vamos, ¡¡lo que se suele llamar CHOLLO!!
 
-![OpositaTest Kanban](https://github.com/getmanfred/offers/blob/master/images/Opositatest%20Kanban.gif)
+![OpositaTest Kanban](https://github.com/getmanfred/offers/blob/master/images/OpositaTest%20Kanban%202.gif)
 
 ## Con quién lo harás
 
