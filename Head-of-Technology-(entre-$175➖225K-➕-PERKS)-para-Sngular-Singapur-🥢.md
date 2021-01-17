@@ -97,7 +97,6 @@ Además, Sngular nos ha trasladado su lista de _superpoderes_. NO es una lista e
 
 *   **Salario base: $175-225K (dólares de Singapur),** en función de tu experiencia. 
 *   Variable en función de la facturación, sin límite.
-*   Cuenta de gastos flexible.
 *   Plan _referral_: 3,000 € por persona referenciada que se incorpora el equipo de Singapur, 550 € por dar una charla técnica al equipo interno (en este caso sería al de R3 = EE. UU.), 550 € por certificación.
 
 
