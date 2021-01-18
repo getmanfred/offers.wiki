@@ -1,6 +1,6 @@
-En Soluble Studio están que lo tiran y han decidido incorporar a [otro miembro más](https://github.com/getmanfred/offers/wiki/Maquetador-%E2%9E%96-a-con-base-de-React-(entre-%E2%82%AC25-y-30K)-para-Soluble-Studio-(Barcelona-%F0%9F%8F%A1-Full-Remote)) al equipo. Están buscando un perfil fundamental para el equipo de desarrollo, que les permita seguir creciendo en su misión por ayudar a startups y empresas a crear marcas activas. Un/a frontend developer con experiencia en Javascript y en React, y que tenga cierta sensibilidad por el diseño, que es algo importante para los chicos de Soluble 😀
+En Soluble Studio están que lo tiran y, tras incorporar a nada más y nada menos que 3 manfreditas a su equipo - un Frontend Tech Lead, un Frontend Developer y una maquetadora con React -, ahora confían en nosotros para buscar a su próximo/a Frontend Developer. Están buscando un perfil fundamental para el equipo de desarrollo, que les permita seguir creciendo en su misión por ayudar a startups y empresas a crear marcas activas. Alguien con experiencia en Javascript y en React, y que tenga cierta sensibilidad por el diseño, que es algo importante para el día a día de Soluble 😀
 
-Soluble es ese personaje outsider de la peli que te atrapa precisamente porque hace las cosas a su manera y le funcionan. Arrancaron como empresa en 2016 después de que las trayectorias como freelances de sus dos socios fundadores se les fueran de las manos.
+Soluble es ese personaje outsider de la peli que te atrapa precisamente porque hace las cosas a su manera y le funcionan. Arrancaron como empresa en 2016 después de que las trayectorias como freelancers de sus dos socios fundadores se les fueran de las manos.
 
 En este tiempo han multiplicado su tamaño por 5 en todos los sentidos 🚀: facturación, equipo, clientes... El crecimiento en el último año fue del 90% y en 2020 suben la apuesta para plantarle cara al dichoso virus. Aquí puedes [echar un vistazo a quiénes son](https://vimeo.com/418388156).
 
@@ -18,7 +18,7 @@ Serás una de las piezas fundamentales de un equipo técnico compacto y con gana
 
 Buscarán darte tanto espacio y apoyo como necesites para que entres en elementos tan importantes como las presentaciones a clientes. 
 
-A pesar de las incorporaciones de Eli y Javi, el desarrollo sigue siendo un cuello de botella para seguir creciendo y una de sus prioridades de este año es seguir preparando el fichaje de varios miembros que les permita dar un paso adelante en cuanto a capacidad y calidad. Tienen claro hacia dónde van y quieren sumar personas que les hagan mejores y más rápidos. 
+A pesar de las recientes incorporaciones de Eli y Javi, el desarrollo sigue siendo un cuello de botella para seguir creciendo y una de sus prioridades de este año es seguir preparando el fichaje de varios miembros que les permita dar un paso adelante en cuanto a capacidad y calidad. Tienen claro hacia dónde van y quieren sumar personas que les hagan mejores y más rápidos. 
 
 Esto son solo dos ejemplos de sus trabajos para [Ontruck](https://vimeo.com/321950689) y [NAE](https://vimeo.com/369538112), su canal de Vimeo y su [podcast](https://solublestudio.com/solublabla/) está plagado de ellos :D
 
@@ -62,7 +62,7 @@ El día a día de Soluble Studio lo forman nueve personas que están deseando co
 
 ## Cuándo lo harás
 
-Debido al Covidgedón el equipo está ahora mismo en remoto completo y todo sigue funcionando muy bien. Tienen una Daily a las 9:30 pero priorizan la flexibilidad y capacidad de conciliación de todos. Todo (prácticamente) se puede hablar con cercanía y franqueza, que seguro que encontráis una solución. 
+Debido al COVIDgedón el equipo está ahora mismo en remoto completo y todo sigue funcionando muy bien. Tienen una Daily a las 9:30 pero priorizan la flexibilidad y capacidad de conciliación de todos. Todo (prácticamente) se puede hablar con cercanía y franqueza, que seguro que encontráis una solución. 
 
 Además de eso, los viernes de todo el año hay jornada intensiva y horario de verano durante los meses de julio y agosto, para disfrutar de tu tiempo libre lo mejor posible. 
 
