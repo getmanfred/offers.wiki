@@ -14,11 +14,11 @@ Si te interesa el puesto, te ayudaremos de principio a fin informándote de todo
 
 ## Qué harás
 
-Serás una de las piezas fundamentales de un equipo técnico compacto y con ganas de seguir creciendo y mejorando. Lo principal en tu día a día será diseñar e implementar las partes más core de los productos, a nivel lógica y arquitectura, tanto para clientes como los desarrollos internos, te encargarás también de implementar diseños y ayudar a la maquetación; HTML y CSS serán tus amigos 🎎
+Serás una de las piezas fundamentales de un equipo técnico compacto y con ganas de seguir creciendo y mejorando. Lo principal en tu día a día será diseñar e implementar los principales componentes de los productos, a nivel lógico y a nivel visual, trabajando intensamente con Javascript , HTML y CSS para conseguir el nivel de precisión y trabajo bien hecho que nos gusta dar a nuestros clientes.
 
 Buscarán darte tanto espacio y apoyo como necesites para que entres en elementos tan importantes como las presentaciones a clientes. 
 
-A pesar del fichaje de Pablo, el flamante manfredita que ha entrado recientemente, el desarrollo sigue siendo un cuello de botella para seguir creciendo y una de sus prioridades de este año es seguir preparando el fichaje de varios miembros que les permita dar un paso adelante en cuanto a capacidad y calidad. Tienen claro hacia dónde van y quieren sumar personas que les hagan mejores y más rápidos. 
+A pesar de las incorporaciones de Eli y Javi, el desarrollo sigue siendo un cuello de botella para seguir creciendo y una de sus prioridades de este año es seguir preparando el fichaje de varios miembros que les permita dar un paso adelante en cuanto a capacidad y calidad. Tienen claro hacia dónde van y quieren sumar personas que les hagan mejores y más rápidos. 
 
 Esto son solo dos ejemplos de sus trabajos para [Ontruck](https://vimeo.com/321950689) y [NAE](https://vimeo.com/369538112), su canal de Vimeo y su [podcast](https://solublestudio.com/solublabla/) está plagado de ellos :D
 
@@ -30,8 +30,7 @@ Empezarás a conocer e integrarte en la metodología de trabajo y adentrarte en 
 
 ### En 3 meses...
 
-Ya te habrás hecho con las herramientas y la dinámica de trabajo, es momento de empezar a coger responsabilidad y diseñar e implementar tus propios bloques funcionales, así como ayudar a las decisiones de lógica y arquitectura.
-
+Ya te habrás hecho con las herramientas y la dinámica de trabajo, es momento de empezar a coger responsabilidad y diseñar e implementar tus propios bloques funcionales, así como ayudar a las decisiones de implementación de los proyectos.
 
 ### En 6 meses...
 
