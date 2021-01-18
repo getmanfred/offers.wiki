@@ -113,7 +113,7 @@ Sumar a una persona que será importante en el corto como en el largo plazo de S
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Programador Frontend en Soluble Studio. 
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=SolubleStudio_Ene21_Frontend&offer=Frontend%20Developer%20at%20Soluble&scoutname=Ra%C3%BAl%20Cotrina&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Programador Frontend en Soluble Studio. 
 
 Si lo prefieres, escríbeme a raul.cotrina@getmanfred.com y comentamos la posición, el proceso y cómo podemos ayudarte desde Manfred.¡Graciñas!
 
