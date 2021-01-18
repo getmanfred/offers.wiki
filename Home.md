@@ -33,6 +33,7 @@
 * [Senior CMS Developer (€35 − 40K) para ICTI en Remoto 100%](https://github.com/getmanfred/offers/wiki/Senior-CMS-Developer-(%E2%82%AC35-%E2%88%92-40K)-para-ICTI-en-Remoto-100%25)
 * [🌱 Java Backend Developer (€40 − 45K ➕ Perks) para Energía Independiente 🔋 Madrid con remoto parcial](https://github.com/getmanfred/offers/wiki/🌱-Java-Backend-Developer-(€40-%E2%88%92-45K-➕-Perks)-para-Energ%C3%ADa-Independiente-🔋-Madrid-con-remoto-parcial)
 *  [Lead Backend Engineer (€55 − 65K) para Cobee en Madrid con Remoto 60%](https://github.com/getmanfred/offers/wiki/Lead-Backend-Engineer-(€55-%E2%88%92-65K)-para-Cobee-en-Madrid-con-Remoto-60%25)
+*  [Senior Backend Developer (€45 − 55K) para Ninety Nine en Remoto 100% 🏝](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(€45-%E2%88%92-55K)-para-Ninety-Nine-en-Remoto-100%25-🏝)
 
 # Frontend
 
