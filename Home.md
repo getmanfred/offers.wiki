@@ -37,6 +37,7 @@
 
 # Frontend
 
+* [Frontend Developer (entre €30 − 35k) en Soluble Studio (Barcelona   🏠 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC30-%E2%88%92-35k)-en-Soluble-Studio-(Barcelona---%F0%9F%8F%A0-Full-Remote))
 * [Frontend Developer (€30 − 33K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-33K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
 * [Medior Frontend Developer (€26 − 36k) para OpositaTest (Coruña 🌊 o FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-(%E2%82%AC26-%E2%88%92-36k)-para-OpositaTest-(Coru%C3%B1a-%F0%9F%8C%8A-o-FULL-REMOTE-%F0%9F%8F%A1))
 * [Senior Frontend Developer (€50 − 60K ➕ Equity) para Satoshi's Games en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(€50-%E2%88%92-60K-➕-Equity)-para-Satoshi's-Games-en-REMOTO-100%25)
@@ -213,7 +214,6 @@
 * FINALIZADO [Frontend Developer (entre €35 - 40k ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(Entre-%E2%82%AC35-%E2%88%92-40K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Tech Lead Frontend (entre 45K y 55€) en Mindcurv (Madrid 🌐 con Remoto)](https://github.com/getmanfred/offers/wiki/Tech-Lead-Frontend-(entre-45K-y-55%E2%82%AC)-en-Mindcurv-(Madrid-%F0%9F%8C%90-con-Remoto)))
 * FINALIZADO [C# WPF Developer (entre €30 y 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/C%23-WPF-Developer-(entre-%E2%82%AC30-y-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,--FULL-REMOTE))
-* FINALIZADO [Frontend Developer (entre €30 − 35k) en Soluble Studio (Barcelona   🏠 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC30-%E2%88%92-35k)-en-Soluble-Studio-(Barcelona---%F0%9F%8F%A0-Full-Remote))
 * FINALIZADO [Maquetador ➖ a con base de React (entre €25 y 30K) para Soluble Studio (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Maquetador-%E2%9E%96-a-con-base-de-React-(entre-%E2%82%AC25-y-30K)-para-Soluble-Studio-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Frontend Developer (entre €25 y 35K) en Bimba y Lola (Vigo) 2nd position](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC25-y-35K)-en-Bimba-y-Lola-(Vigo)-2nd-position)
 * FINALIZADO [PHP Developer (entre €28 y 32k) para Innovative Hall (Barakaldo 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC28-y-32k)-para-Innovative-Hall-(Barakaldo-%F0%9F%8F%A1-Full-Remote))
