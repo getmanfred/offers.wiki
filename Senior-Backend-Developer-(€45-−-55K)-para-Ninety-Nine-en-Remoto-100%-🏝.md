@@ -97,5 +97,5 @@ Nos parece que los requisitos para la posición tienen todo el sentidiño del mu
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=NinetyNine_Ene21_BackRepo&offer=Senior%20Backend%20Developer%20at%20Ninety%20Nine&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de 99 Backend Engineer  ¡Graciñas!
+Si ya eres manfredita, escríbeme (jose@getmanfred.com). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=NinetyNine_Ene21_BackRepo&offer=Senior%20Backend%20Developer%20at%20Ninety%20Nine&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de 99 Backend Developer  ¡Graciñas!
 
