@@ -129,7 +129,7 @@ Aparte de trabajar con el equipo fundador de Tutellus y de Shatoshis.games, el r
 *   Salario bruto anual entre **€51 - 60K** con un paquete accionarial más que interesante teniendo en cuenta la acogida que están teniendo..
 *   **Tú opinión cuenta**. Parece una chorrada pero en Manfred creemos que tener voz y voto en un proyecto de nueva creación y de esta envergadura no solo hará tus días mucho más emocionantes, sino que te hará crecer profesionalmente más que un geranio en verano.
 *   **Formación a saco** (Tutellus, Bootcamps)
-*   Serás dueño de **tu tiempo**.
+*   Serás dueño/a de **tu tiempo**.
 *   Podrás trabajar **desde donde te apetezca.**
 
 ## ¿Cómo aplico?
