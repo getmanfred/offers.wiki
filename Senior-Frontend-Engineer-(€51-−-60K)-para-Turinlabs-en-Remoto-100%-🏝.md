@@ -134,5 +134,5 @@ Aparte de trabajar con el equipo fundador de Tutellus y de Shatoshis.games, el r
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escribe a jose@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Frontender en Turinlabs ¡Graciñas!
+Si ya eres manfredita, simplemente escribe a jose@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Turinlabs_Ene21_FrontREPO&offer=Senior%20Frontend%20Engineer%20at%20Turinlabs&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Frontender en Turinlabs ¡Graciñas!
 
