@@ -22,7 +22,7 @@ Cobee **está en un momento muy dulce**, ese punto en que una startup ya no es u
 
 ### En 1 mes...
 
-**El equipo te ha recibido con los brazos abiertos** 🤜🤛
+**El equipo te ha recibido con los brazos abiertos** Presencial, o virtualmente hablando 🤜🤛
 
 Has aterrizado suavemente y ya conoces a todos los que van a ser tus compañeros en esta nueva aventura, además se encargarán de que tu período de onboarding sirva para que tengas todas las herramientas listas y estés a tope cuanto antes.
 
@@ -84,9 +84,9 @@ No son amigos de calentar la silla, tú serás dueño de tu tiempo y de tu traba
 
 ## Dónde lo harás
 
-Tienen sus oficinas en pleno centro de Madrid, Paseo del General Martinez Campos, 41. Durante la situación actual están yendo a la oficina 1 día por semana, guardando todas las medidas y haciéndolo con total seguridad.
+**Podrás trabajar en remoto 100%** desde donde quieras (si hay conexión).
 
-Cuando todo vuelva a la normalidad, **les gusta verse aunque son muy flexibles con el trabajo remoto**, podrás trabajar desde donde quieras 3 días a la semana sin problema y, si en algún momento tienes alguna necesidad especial, no problem :)
+Si prefieres hacerlo cerca de tus compañeros, tienen sus oficinas en pleno centro de Madrid, Paseo del General Martinez Campos, 41. Durante la situación actual están yendo a la oficina 1 día por semana, guardando todas las medidas y haciéndolo con total seguridad.
 
 
 ## Qué piden
@@ -111,7 +111,7 @@ Tienes bastantes tiros pegados con automatizaciones de despliegues y testing aut
 *   Salario de **€55 - 65k** anuales + **stock options**.
 *   Trabajar en un equipo donde **prima la calidad de código**, buenas prácticas y mejora continua.
 *   **Horario 100% flexible**: puedes entrar en cualquier momento hasta las 10:00 (hora de la daily), parar para comer lo que necesites, etc.
-*   **Teletrabajo**: días de teletrabajo fijos a la semana (ahora mismo 4 por la situación, después la idea es que sean 2/3).
+*   Posibilidad de trabajar en **remoto o de forma presencial** it's up to you ;)
 *   Tener **los mejores beneficios del mercado** con Cobee: 45% de descuento en comidas, transporte, formación, guardería, seguros de salud y mucho más..
 *   Oficina muy bien situada (General Martinez Campos).
 *   Ambiente de trabajo con mucho humor flotando en el aire.
