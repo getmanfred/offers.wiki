@@ -3,7 +3,7 @@ Estamos gestionando en exclusiva para **nuestros amigos de<span style="text-deco
 Ninety Nine es una Fintech española que se ha propuesto facilitarle la vida a todo aquel que quiera acceder al mundo de la inversión en bolsa con un producto intuitivo y muy potente.
 En Mayo de 2020 lanzaron una app para acercar el funcionamiento de la bolsa a ese 99% de las personas que nunca ha invertido, permitiendo operar a cualquier persona con las comisiones más bajas del mercado, con cualquier importe y de manera sencilla e intuitiva.
 
-**Si os interesa el puesto** ([Here you have the english version](https://www.notion.so/ninetynine99/Senior-Backend-Engineer-b6cb5b99736e4a209877dbe2545c064a)), nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas. 😲🙌
+**Si os interesa el puesto** ([Here you have the english version](https://www.notion.so/ninetynine99/Senior-Backend-Engineer-b6cb5b99736e4a209877dbe2545c064a)), nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes fases del proceso, sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas. 😲🙌
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Ninetynine_Soundsgood.gif)
 
@@ -72,8 +72,7 @@ Dicho esto, les gusta ir a comer de vez en cuando, ¡y de cervezas algún que ot
 
 **En remoto, desde donde más te apetezca ;)**
 
-Están abiertos al trabajo en remoto, aunque les gusta que sus equipos puedan verse de vez en cuando (Cuando todo se normalice).
-Cuando decidas ir por la ofi, la tienen en Plaza Castilla en Madrid.
+Si te gusta tener un lugar al que acudir para cambiar de ambiente, tienen espacio en un coworking de Avenida America, en Madrid :D 
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Vital_remote.gif)
 
