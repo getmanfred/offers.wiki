@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de [Tot-em](https://www.tot-em.com/es/) un proceso de selección para encontrar a un desarrollador senior de Prestashopque sume músculo a un equipo en plena expansión y pueda crecer en un entorno preparado para ello. 
+Estamos gestionando en exclusiva para nuestros amigos de [Tot-em](https://www.tot-em.com/es/) un proceso de selección para encontrar a un desarrollador senior de Prestashop que sume músculo a un equipo en plena expansión y pueda crecer en un entorno preparado para ello. 
 
 Un viaje que comenzó hace seis años con la idea de dos amigos en la universidad y que ahora se ha convertido en un **equipo de 32 personas con 1.100.000 en 2020 de ventas y taller propio**, casi nada. Tot-em es un modelo de joyería centrado en momentos, localizaciones y mensajes de voz, algo que ha sacudido el sector y al que **le están metiendo por detrás una capa de tecnología para comerse el mundo.**
 
