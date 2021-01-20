@@ -89,6 +89,7 @@ Tienen oficina en [Cryptoplaza](http://cryptoplaza.es) por si te apetece trabaja
 
 ## Qué piden
 
+Llevas **al menos 4 años** peleando con el frontend, idealmente en compañías de producto.
 Ordenado de mayor a menor importancia, este es el stack que manejan. Será imprescindible que tengas experiencia con las primeras, conozcas las siguientes y te puedas/quieras poner al día con las últimas.
 
 - React
