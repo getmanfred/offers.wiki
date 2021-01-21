@@ -1,6 +1,6 @@
-Estamos ayudando en exclusiva a nuestros amigos de [Rolnik Capital Owners](https://www.rolnik.es/) con el proceso de selección para encontrar **un/a CTO "startupero"**. Lo están partiendo con su startup de fondos de inversión para gente joven y necesitan una persona que lidere la parte tecnológica del proyecto, para poder seguir creciendo y ayudando a la gente joven a invertir en empresas de calidad y así multiplicar sus ahorros. 
+Estamos ayudando en exclusiva a nuestros amigos de [Rolnik Capital Owners](https://www.rolnik.es/) con el proceso de selección para encontrar **un/a Tech Lead "startupero"**. Lo están partiendo con su startup de fondos de inversión para gente joven y necesitan una persona que lidere la parte tecnológica del proyecto, para poder seguir creciendo y ayudando a la gente joven a invertir en empresas de calidad y así multiplicar sus ahorros. 
 
-Constituida en 2019 -aunque algunos miembros del equipo llevan trabajando juntos desde 2011- y con una proyección de crecimiento enorme -su objetivo es ser una de las mayores gestoras europeas independientes de fondos de inversión en menos de 20 años-, es momento de hacer crecer el equipo técnico y fichar a un/a CTO que contará con un presupuesto amplio para diseñar la arquitectura tecnológica, moldear el departamento y crear su equipo de trabajo.
+Constituida en 2019 -aunque algunos miembros del equipo llevan trabajando juntos desde 2011- y con una proyección de crecimiento enorme -su objetivo es ser una de las mayores gestoras europeas independientes de fondos de inversión en menos de 20 años-, es momento de hacer crecer el equipo técnico y fichar a un/a Tech Lead que contará con un presupuesto amplio para diseñar la arquitectura tecnológica, moldear el departamento y crear su equipo de trabajo.
 
 Al estar centrada en un perfil de inversor joven, **es fundamental que Rolnik sea muy puntera tecnológicamente**. Así que, amigo/a a quien le gusta lo innovador y pensar fuera de la caja, esto es para ti.
 
@@ -57,7 +57,7 @@ La app móvil transaccional estará funcionando, el plan de Data Analytics defin
 
 ## Cómo lo harás
 
-Para el equipo de Rolnik, lo más importante es el encaje cultural, así pues, **el/la CTO tiene que cuadrar en lo personal y en lo laboral con el equipo**. 
+Para el equipo de Rolnik, lo más importante es el encaje cultural, así pues, **el/la Tech Lead tiene que cuadrar en lo personal y en lo laboral con el equipo**. 
 
 Tendrás todo el apoyo que necesites. Trabajarás mano a mano con el fundador Jaime y los líderes de cada departamento. Hay una gran relación personal entre todos ellos, de hecho desde 2011 que el equipo empezó a formarse, nunca nadie ha salido porque tienen claro que este encaje es primordial. 
 
@@ -127,6 +127,6 @@ Como punto de partida tienen estos requisitos:
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Rolnik_ENE21_CTO&offer=CTO%20at%20Rolnik&scoutname=Juanan&scoutmail=juanan%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de CTO para Rolnik ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Rolnik_ENE21_Tech Lead&offer=Tech Lead%20at%20Rolnik&scoutname=Juanan&scoutmail=juanan%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Tech Lead para Rolnik ¡Graciñas!
 
 Este proceso está gestionado por [Juanan](https://twitter.com/jadrior), así que, si tienes cualquier pregunta, no dudes en contactarle en juanan@getmanfred.com :)
