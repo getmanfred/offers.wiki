@@ -16,7 +16,7 @@ Serás uno de los faros dentro del equipo de desarrollo, podrás aprender y crea
 
 Ahora mismo están inmersos en una modulación y mejora de su código, lo que les permite crecer y reordenar sus productos sin llegar a los microservicios puros por la tipología de sus clientes. 
 
-Podrás entrar en contacto con un stack diverso y que te permitirá aprender un montón. Desde la parte de JAVA 11 con despliegues en Docker y con proyectos en GitLab hasta partes más concretas con bases de datos como Liquibase o MongoDB. Buscarán criterio a la hora de meterle mano al código y proponer mejoras, ser capaz de dar dos pasos atrás y ver toda la imagen. 
+Podrás entrar en contacto con un stack divers que te permitirá aprender un montón. Desde la parte de JAVA 11 con despliegues en Docker y con proyectos en GitLab hasta partes más concretas con bases de datos como Liquibase o MongoDB. Buscarán criterio a la hora de meterle mano al código y proponer mejoras, ser capaz de dar dos pasos atrás y ver toda la imagen. 
 
 Además, seguirás su trabajo con el testing, donde están buscando los mejores estándares de calidad. 
 
@@ -34,14 +34,14 @@ Conocerás a todos los trabajadores de la empresa, lo que hace cada departamento
 
 Ya habrás contribuido al código en tus primeros proyectos, además tendrás mayor conocimiento de las peculiaridades técnicas y las dependencias entre los mismos. 
 
-Por otro lado, habrás resuelto incidencias y estarás preparado para aportar mejoras en el diseño, implementación y procesos que van desde la concepción de las funcionalidades hasta el despliegue en producción.
+Por otro lado, habrás resuelto incidencias y estarás preparado/a para aportar mejoras en el diseño, implementación y procesos que van desde la concepción de las funcionalidades hasta el despliegue en producción.
 
 
 ### En 6 meses…
 
-Echarás la vista atrás y verás todo lo que has avanzado en tu nueva empresa, pero lo mejor está por llegar :) 
+Echarás la vista atrás y verás todo lo que has avanzado en tu nueva empresa, pero lo mejor estará por llegar :) 
 
-Tendrás un conocimiento profundo de los distintos proyectos y las relaciones entre ellos. Por ello podrás diseñar la arquitectura de los nuevos que vengan. **También tomarás decisiones sobre las mejores prácticas y tecnologías a aplicar según los requisitos necesarios y habrás alcanzado tu velocidad de crucero.** Toca expandir tus límites y lo harás junto a tu equipo.
+Tendrás un conocimiento profundo de los distintos proyectos y las relaciones entre ellos. Por ello podrás diseñar la arquitectura de los nuevos que vengan. **También tomarás decisiones sobre las mejores prácticas y tecnologías a aplicar según los requisitos necesarios y habrás alcanzado tu velocidad de crucero.** Tocará expandir tus límites y lo harás junto a tu equipo.
 
 
 ![MyValue_GIF](https://github.com/getmanfred/offers/blob/master/images/MyValue_GIF%20_FistBump.gif)
@@ -53,26 +53,26 @@ En MyValue tendrás la oportunidad de investigar, proponer soluciones e innovar 
 
 Es importante que sepas que la empresa es pequeña por diseño y convicción. El equipo técnico se divide entre Frontend (dos personas y el 50% de un Full-Stack), Backend (nueve personas y el 50% restante) y Sistemas (dos personas más), pero todos hacen de todo para sacar adelante el producto. Les encanta bajar al barro y salir fuera de la zona de confort para solucionar sus problemas. 
 
-En tu día a día trabajarás codo con codo con **Roberto García**, el que será tu compañero desde que entres por la puerta. Además contarás con el apoyo de **Daniel Pérez**, el CTO, y de tanto del Arquitecto de Software, **José Miguel Besada**, como del resto de equipo de backend. Tendrás espacio para implementar los requisitos recogidos por el Product Manager, **Jacobo Busto**, todo esto con total libertad en tu elección de herramientas. 
+En tu día a día trabajarás codo con codo con **Roberto García**, el que será tu compañero desde que entres por la puerta. Además contarás con el apoyo de **Daniel Pérez**, el CTO, y del Arquitecto de Software, **José Miguel Besada**, así como del resto de equipo de backend. Tendrás espacio para implementar los requisitos recogidos por el Product Manager, **Jacobo Busto**, todo esto con total libertad en tu elección de herramientas. 
 
 Para ello contarás con la ayuda de todos tus compañeros en un ambiente distendido y cordial.
 
 
 ## Con quién lo harás
 
-Saber algo más de los creadores y artífices de MyValue, te ayudará a entender un poco más la empresa. Ya rozan las 20 personas en un equipo que cuando empezamos a trabajar era de 10:
+Saber algo más de los creadores y artífices de MyValue, te ayudará a entender un poco más la empresa. Ya rozan las 20 personas en un equipo que cuando empezamos a trabajar con ellos era de 10:
 
 *   [Andrés Romerales](https://www.linkedin.com/in/andres-romerales/) (CEO y cofundador) – Ingeniero industrial especializado en finanzas. Extensa experiencia en consultoría y gestión de proyectos e implementando sistemas de tesorería en grandes compañías
-*   [Jesús Besada](https://www.linkedin.com/in/jbesada/) (socio) – Ingeniero industrial, Doctor, Especializado en inteligencia artificial, ingeniería de software, consultoría tecnológica y gestión de proyectos
+*   [Jesús Besada](https://www.linkedin.com/in/jbesada/) (socio) – Ingeniero industrial, Doctor, especializado en inteligencia artificial, ingeniería de software, consultoría tecnológica y gestión de proyectos
 *   [Gustavo Plaza](https://www.linkedin.com/in/gustavoplaza/) (socio) –- Ingeniero informático especializado en desarrollo de software personalizado, arquitectura de software, diseño de bases de datos y sistemas de alto rendimiento
 *   [Daniel Pérez](https://www.linkedin.com/in/danipereza/) (CTO) –- Director de Tecnología de la compañía. Ingeniero de software con amplia experiencia en entornos Java/J2EE, adquirida principalmente en compañías multinacionales. Apasionado por las nuevas tecnologías y la construcción de software de calidad y mantenible, con especial énfasis en el diseño, las buenas prácticas y metodologías productivas a lo largo de toda la vida del proyecto. Cuenta con más de 15 años de experiencia como Ingeniero de software. Daniel cuenta con un Máster en Big Data y Business Analytics. 
-*   [Roberto García](https://www.linkedin.com/in/roberto-garc%C3%ADa-garc%C3%ADa-811a9a37/) (compañero) –- Analista Programador Senior de MyValue Solutions. Ingeniero Informático con más de 11 años de experiencia en el desarrollo de software en entornos Java y .Net. Amplia experiencia en el desarrollo de servicios web SOAP y REST. Con experiencia en gestión de proyectos y trato directo con clientes y proveedores. Acostumbrado a trabajar en situaciones de presión
+*   [Roberto García](https://www.linkedin.com/in/roberto-garc%C3%ADa-garc%C3%ADa-811a9a37/) (compañero) –- Analista Programador Senior de MyValue Solutions. Ingeniero Informático con más de 11 años de experiencia en el desarrollo de software en entornos Java y .Net. Amplia experiencia en el desarrollo de servicios web SOAP y REST. Con experiencia en gestión de proyectos y trato directo con clientes y proveedores. Acostumbrado a trabajar en situaciones de presión.
 
-Ya hemos trabajado antes con ellos así que hemos preguntado a nuestros manfreditas cómo es trabajar con ellos. Este es el resultado:
+No es la primera vez que Manfred y Myvalue se unen, así que hemos preguntado a nuestros manfreditas cómo es trabajar con ellos. Este es el resultado:
 
 **José Manuel Cristóbal:** “la verdad es que son muy buena gente, profesionales y el trato es ideal. Me dieron muy buena bienvenida con lo que estoy muy a gusto. En 6 meses que llevo solo he aprendido cosas nuevas y todo con total libertad, sin presiones.”
 
-**Mykhaylo Mykhaylov:** “recomendaría trabajar aquí principalmente por la rapidez con la que se pueden hacer las cosas, en el sentido de que no se depende de N departamentos sin los cuales no puedes avanzar en el día a día, y que la parte técnica se puede aportar, dar tu opinión, etc.. No hay una arquitectura legacy por detrás que es la que hay que usar porque no hay otra opción vaya. Además, la flexibilidad horaria y el hecho de que esté la empresa en la zona sur, no es algo común.” 
+**Mykhaylo Mykhaylov:** “recomendaría trabajar aquí principalmente por la rapidez con la que se pueden hacer las cosas, en el sentido de que no se depende de N departamentos sin los cuales no puedes avanzar en el día a día, y que la parte técnica se puede aportar, dar tu opinión, etc. No hay una arquitectura legacy por detrás que es la que hay que usar porque no hay otra opción vaya. Además, la flexibilidad horaria y el hecho de que esté la empresa en la zona sur, no es algo común.” 
 
 
 ## Cuándo lo harás
@@ -89,7 +89,7 @@ La empresa tiene su sede en Alcorcón, Madrid, a 5 minutos andando (los hemos co
 
 ## Qué piden
 
-Para realizar todas estas tareas, MyValue está buscando a un desarrollador para el que este no sea su primer rodeo ni mucho menos. Es difícil etiquetar a alguien como Senior y eso que [David ya ha tratado el tema en la Bonilista](https://us2.campaign-archive.com/?u=374c664073e1a1fa3deca53b4&id=5f777ee792), pero vamos a describiros los requisitos técnicos lo mejor posible:
+Para realizar todas estas tareas, MyValue está buscando a un/a desarrollador/a para el que este no sea su primer rodeo ni mucho menos. Es difícil etiquetar a alguien como Senior y eso que [David ya ha tratado el tema en la Bonilista](https://us2.campaign-archive.com/?u=374c664073e1a1fa3deca53b4&id=5f777ee792), pero vamos a describiros los requisitos técnicos lo mejor posible:
 
 *   **Sólida experiencia como programador, más de 5 años**. Con capacidad para analizar, desarrollar y dar soporte a aplicaciones web y servicios REST
     *   Antes de ponerte a programar, siempre podrás usar tu experiencia y conocimientos para poder entender la mejor manera posible de encarar el reto.
