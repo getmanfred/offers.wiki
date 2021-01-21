@@ -1,6 +1,6 @@
 Empezamos el año ayudando de nuevo a nuestros amigos de [Addentra](https://github.com/getmanfred/offers/wiki/Engineer-manager-(hasta-60K-y-hasta-15K-de-variable)-para-Addentra-(Guadalajara)) a encontrar a su nueva piedra filosofal,  **un/a Full-Stack developer** que llegue para hacer su magia y ayude a construir un nuevo roadmap de cero. 
 
-![magic](https://github.com/getmanfred/offers/blob/master/images/magic.jfif)
+![magic](https://github.com/getmanfred/offers/blob/master/images/magic.gif)
 
 Para los que estuvieron distraídos con el partido de Quidditch entre Gryffindor y Slytherin, os recordamos qué hacen en Addentra… 
 
@@ -10,7 +10,7 @@ Además, han desarrollado otras herramientas para ir un paso por delante de la c
 
 ¿Dónde tienen puesto ahora el foco? En una **nueva plataforma que ofrezca un servicio 360º con proyección internacional** y especial cuidado en proporcionar la mejor experiencia para los usuarios.
 
-Tanto si eres manfredita como si aún no lo eres, no dudes en [escribirme](https://www.getmanfred.com/hola-soy-marta-lora/) porque en Manfred te acompañaremos durante todo el proceso, informándote sobre las diferentes entrevistas y ayudándote a superar cada una de ellas para que seas tú quien ganes el partido y atrapes la Snitch Dorada. 
+Tanto si eres manfredita como si aún no lo eres, no dudes en [escribirme](mailto:marta@getmanfred.com) porque en Manfred te acompañaremos durante todo el proceso, informándote sobre las diferentes entrevistas y ayudándote a superar cada una de ellas para que seas tú quien ganes el partido y atrapes la Snitch Dorada. 
 
 
 ## Qué harás
@@ -27,21 +27,21 @@ Cuando te unes a un equipo inquieto y con pasión por lo que hacen surgen cosas 
 
 Conocerás a todo el equipo de Gestiona, lo que hace cada departamento, los retos técnicos y de negocio, y te familiarizarás con las metodologías y herramientas de la compañía. Sin olvidarte de hacerte un par de endodoncias para comprobar que se registran bien en la plataforma _acceptance testing_.
 
-Estarás desarrollando funcionalidades nuevas para que el producto estrella de la compañía cada vez esté más cerca de esa, VUESTRA visión. 
+**Estarás desarrollando funcionalidades nuevas para que el producto** estrella de la compañía cada vez esté más cerca de esa, VUESTRA visión. 
 
 
 ### En 3 meses...
 
 Ya estarás completamente integrado/a con el equipo, el producto y la visión de futuro. Valoran mucho el desarrollo profesional y la formación 🤓, por lo que te facilitarán todos los medios para que estés GENIAL. 
 
-Tu día a día girará en torno al análisis de requisitos, modelado de datos, diseño de arquitectura y desarrollo de TU producto, siempre apoyándote en las últimas tecnologías y las buenas prácticas ♾️. 
+**Tu día a día girará en torno al análisis de requisitos, modelado de datos, diseño de arquitectura y desarrollo de TU producto, siempre apoyándote en las últimas tecnologías y las buenas prácticas** ♾️. 
 
 
 ### En 6 meses...
 
-Serás capaz de entender la idea del producto y podrás desarrollar con cierta autonomía las nuevas funcionalidades. Convertirás los funcionales a código (que llegan hechos desde producto) de manera efectiva, realizarás el análisis de requisitos y participarás activamente en la toma de decisiones para hacer el mejor producto. 
+Serás capaz de entender la idea del producto y **podrás desarrollar con cierta autonomía las nuevas funcionalidades. Convertirás los funcionales a código (que llegan hechos desde producto) de manera efectiva, realizarás el análisis de requisitos y participarás activamente en la toma de decisiones para hacer el mejor producto** .
 
-Tu experiencia será clave para decidir sobre la arquitectura de las nuevas funcionalidades.Realizarás la prospección de nuevas tecnologías para mejorar los productos y deberás valorar la viabilidad de nuevas integraciones.
+Tu experiencia será clave para decidir sobre la arquitectura de las nuevas funcionalidades. Realizarás la prospección de nuevas tecnologías para mejorar los productos y deberás valorar la viabilidad de nuevas integraciones.
 
 Para entonces, esperan que te hayas convertido en un referente dentro del equipo, 👨‍🏫 mentorizando a los más juniors y guiándonos en su desarrollo profesional..
 
@@ -114,4 +114,4 @@ Como era de esperar, no nos han pedido a un muggle cualquiera, sino a una person
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, escríbeme a marta@getmanfred.com. Si aún no lo eres, puedes convertirte en uno/a simplemente rellenando [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Full-Stack Developer en Addentra** ¡Graciñas 💃!
+Si ya eres manfredita, escríbeme a marta@getmanfred.com. Si aún no lo eres, puedes convertirte en uno/a simplemente rellenando [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Addentra_Ene21_SrFullstack&offer=Senior%20Full-Stack%20Developer%20at%20Addentra&scoutname=Marta&scoutmail=marta%40getmanfred.com). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Full-Stack Developer en Addentra** ¡Graciñas 💃!
