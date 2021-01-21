@@ -48,6 +48,7 @@
 
 
 # Full-Stack
+* [Senior Full Stack Developer (PHP ➕ Javascript) (€45 − 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Senior-Full-Stack-Developer-(PHP-%E2%9E%95-Javascript)-(%E2%82%AC45-%E2%88%92-50K)-para-Addentra-(Guadalajara))
 
 # Data
 
