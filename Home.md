@@ -15,7 +15,7 @@
 # Mobile
 
 * [Mobile Developer (€43 − 46K) para Playtomic 🎾  (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Mobile-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE--(Madrid-o-FULL-REMOTE))
-* [Senior Mobile Engineer (€55 − 65K) para Cobee en Madrid con Remoto 60%](https://github.com/getmanfred/offers/wiki/Senior-Mobile-Engineer-(%E2%82%AC55-%E2%88%92-65K)-para-Cobee-en-Madrid-con-Remoto-60%25)
+* [Senior Mobile Engineer (€55 − 65K) para Cobee en Madrid con Remoto 100%](https://github.com/getmanfred/offers/wiki/Senior-Mobile-Engineer-(%E2%82%AC55-%E2%88%92-65K)-para-Cobee-en-Madrid-o-REMOTO-100%25)
 
 # Backend
 
