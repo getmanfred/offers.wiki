@@ -48,6 +48,8 @@
 
 
 # Full-Stack
+
+* [Tech Lead (hasta €55k) para Rolnik Capital Owners 📈 (Madrid Centro)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC55k)-para-Rolnik-Capital-Owners-%F0%9F%93%88-(Madrid-Centro))
 * [Senior Full Stack Developer (PHP ➕ Javascript) (€45 − 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Senior-Full-Stack-Developer-(PHP-%E2%9E%95-Javascript)-(%E2%82%AC45-%E2%88%92-50K)-para-Addentra-(Guadalajara))
 
 # Data
