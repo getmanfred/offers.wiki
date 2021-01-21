@@ -45,7 +45,7 @@ Tu experiencia será clave para decidir sobre la arquitectura de las nuevas func
 
 Para entonces, esperan que te hayas convertido en un referente dentro del equipo, 👨‍🏫 mentorizando a los más juniors y guiándonos en su desarrollo profesional..
 
-![Addentra](https://github.com/getmanfred/offers/blob/master/images/Addentra-jedis.gif)
+![Addentra](https://github.com/getmanfred/offers/blob/master/images/teacher.gif)
 
 ## Cómo lo harás
 
