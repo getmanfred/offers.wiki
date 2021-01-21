@@ -87,7 +87,7 @@ El espacio es de 300m2 e incluye la oficina, el taller, la cocina y terraza. Van
 
 ## Qué piden
 
-En Tot-em están buscando a una persona con amplia experiencia en Prestashop, idealmente que haya desarrollado temas y módulos custom. Creen que una persona con experiencia profesional y cierta autonomía con el código sería perfecta para el puesto y hemos hecho su lista de los Reyes Magos, pero si no encajas con alguno de los criterios y crees que eres válido/a para el puesto, nuestro compañero [Yago](mailto: yago@getmanfred.com) estará encantado de conoceros:
+En Tot-em están buscando a una persona con amplia experiencia en Prestashop, idealmente que haya desarrollado temas y módulos custom. Creen que una persona con experiencia profesional y cierta autonomía con el código sería perfecta para el puesto y hemos hecho su lista de los Reyes Magos, pero si no encajas con alguno de los criterios y crees que eres válido/a para el puesto, nuestro compañero [Yago](mailto:yago@getmanfred.com) estará encantado de conoceros:
 
 *   Experiencia equivalente a **dos años de experiencia en el desarrollo de temas y módulos de Prestashop.**
 *   Cierta autonomía manteniendo y mejorando plantillas orientadas a web.
