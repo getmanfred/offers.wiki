@@ -119,7 +119,7 @@ Como punto de partida tienen estos requisitos:
 ## Qué ofrecen
 
 * 💸 **Salario de hasta €55k**.
-* 🤓 Clases de **ingles** gratuitas los viernes por la mañana.
+* 🤓 Clases de **inglés** gratuitas los viernes por la mañana.
 * 🏡 **Remote Friendly** 
 * 😎 **Jornada intensiva los viernes**.
 
