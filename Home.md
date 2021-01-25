@@ -40,7 +40,6 @@
 * [Frontend Developer (entre €30 − 35k) en Soluble Studio (Barcelona   🏠 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC30-%E2%88%92-35k)-en-Soluble-Studio-(Barcelona---%F0%9F%8F%A0-Full-Remote))
 * [Frontend Developer (€30 − 33K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-33K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
 * [Medior Frontend Developer (€26 − 36k) para OpositaTest (Coruña 🌊 o FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-(%E2%82%AC26-%E2%88%92-36k)-para-OpositaTest-(Coru%C3%B1a-%F0%9F%8C%8A-o-FULL-REMOTE-%F0%9F%8F%A1))
-* [Senior Frontend Developer (€50 − 60K ➕ Equity) para Satoshi's Games en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(€50-%E2%88%92-60K-➕-Equity)-para-Satoshi's-Games-en-REMOTO-100%25)
 * [Frontend Developer (€43 − 46K) para Playtomic 🎾 (Madrid, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE-(Madrid,-FULL-REMOTE))
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 
@@ -253,6 +252,7 @@
 * FINALIZADO [Frontend Developer para ICTI (Remoto 100%) entre €30 ➖ 35K fijo ➕ Variable](https://github.com/getmanfred/offers/wiki/Frontend-Developer-para-ICTI-(Remoto-100%25)-entre-€30-➖-35K-fijo-➕-Variable)
 * FINALIZADO [Mid Frontender React (€30 ➖ 33K Fijos ➕ Perks) para ThepowerMBA en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Mid-Frontender-React-(€30-➖-33K-Fijos-➕-Perks)-para-ThepowerMBA-en-Madrid-con-Remoto)
 * FINALIZADO [🚀 Frontend Developer (€45 − 55K) para Genial.ly en REMOTO 100%](https://github.com/getmanfred/offers/wiki/🚀-Frontend-Developer-(€45-%E2%88%92-55K)-para-Genial.ly-en-REMOTO-100%25)
+* FINALIZADO [Senior Frontend Developer (€50 − 60K ➕ Equity) para Satoshi's Games en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(€50-%E2%88%92-60K-➕-Equity)-para-Satoshi's-Games-en-REMOTO-100%25)
 
 ## Full-Stack
 * FINALIZADO [FullStack Developer (Hasta 50K) para Payvision 💳 (Madrid−Remoto 40%)](https://github.com/getmanfred/offers/wiki/FullStack-Developer-(Hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid%E2%88%92Remoto-40%25))
