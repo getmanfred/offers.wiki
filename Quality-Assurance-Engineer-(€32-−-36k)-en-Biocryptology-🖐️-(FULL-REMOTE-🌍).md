@@ -1,3 +1,5 @@
+> PROCESO FINALIZADO. BIOCRYTOLOGY YA CUENTA CON NUEVO QA ENGINEER EN SU EQUIPO :)
+
 ¿Alguien duda de la necesidad de incrementar la seguridad en los accesos físicos y virtuales? [Biocryptology](https://biocryptology.es/) aporta un haz de luz en este asunto y ofrece soluciones basadas en el uso de perfiles biométricos. La necesidad es tal que no dan abasto y nos han llamado para que les ayudemos a encontrar **un/a buen/a Quality Assurance Engineer** que ayude al equipo de QA a mantener la calidad en sus soluciones a la altura de sus clientes.
 
 Actualmente Biocryptology cuenta con un pool de advisors internacionales de primer nivel y el objetivo es ser un servicio global en 2 años (lanzamiento internacional en Q3 de 2021). Este crecimiento, se reflejará en el tráfico de usuarios que harán uso de la solución software que ofrecen y en previsión de esas necesidades futuras a nivel de rendimiento, están buscando un perfil de QA especializado en pruebas de carga del sistema.
