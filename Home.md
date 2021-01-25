@@ -49,7 +49,6 @@
 
 # Full-Stack
 
-* [Tech Lead (hasta €55k) para Rolnik Capital Owners 📈 (Madrid Centro)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC55k)-para-Rolnik-Capital-Owners-%F0%9F%93%88-(Madrid-Centro))
 * [Senior Full Stack Developer (PHP ➕ Javascript) (€45 − 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Senior-Full-Stack-Developer-(PHP-%E2%9E%95-Javascript)-(%E2%82%AC45-%E2%88%92-50K)-para-Addentra-(Guadalajara))
 
 # Data
@@ -93,6 +92,7 @@
 
 # Team Lead / Engineer Manager
 
+* [Tech Lead (hasta €55k) para Rolnik Capital Owners 📈 (Madrid Centro)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC55k)-para-Rolnik-Capital-Owners-%F0%9F%93%88-(Madrid-Centro))
 * [Tech Lead (€42 − 48k) para C95 📐 (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC42-%E2%88%92-48k)-para-C95-%F0%9F%93%90-(Madrid))
 * [Development Manager (€65 − 70k ➕ Stock) en JFrog (Madrid con remoto💻)](https://github.com/getmanfred/offers/wiki/Development-Manager-(%E2%82%AC65-%E2%88%92-70k-%E2%9E%95-Stock)-en-JFrog-(Madrid-con-remoto%F0%9F%92%BB))
 * [Senior Engineering Manager (entre €70 y 80K) para Smart Protection 🌎 (Madrid o FULL REMOTE)
