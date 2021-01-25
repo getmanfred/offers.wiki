@@ -1,4 +1,4 @@
-> PROCESO PAUSADO
+> PROCESO FINALIZADO
 ***
 
 Estamos ayudando a nuestros amigos de [Avantio](https://www.avantio.es/) a encontrar un/a **Junior Frontend Developer** que quiera seguir aprendiendo y aportando cada día más al equipo :)
