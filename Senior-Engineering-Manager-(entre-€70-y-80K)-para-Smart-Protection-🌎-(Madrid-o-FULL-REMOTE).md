@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO. Smart Protection ya tiene su Senior Engineering Manager :)
+***
+
 Volvemos de nuevo para hablaros de nuestros amigos de [Smart Protection](https://smartprotection.com/es/), esta vez para ayudarlos a encontrar en exclusiva un/a **Senior Engineering Manager** que les ayude a hacer crecer el equipo fomentando un entorno de flexibilidad y trabajo en equipo. 🤜🤛
 
 [Smart Protection](https://smartprotection.com/es/) nace en 2015 para luchar contra la piratería digital y proteger a las marcas de la falsificación online. Desde entonces, se ha convertido en la **primera empresa española dedicada a proteger contenidos audiovisuales de la industria cinematográfica**. 
