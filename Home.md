@@ -23,7 +23,6 @@
 * [Backend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
 * [Senior Backend Engineer (€55 − 70k Perks) en Personio 🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(%E2%82%AC55-%E2%88%92-70k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
 * [Senior Developer (entre €50 y 65K con Stock Options) para Capchase en Madrid 🏡 Remote 100%](https://github.com/getmanfred/offers/wiki/Senior-Developer-(entre-%E2%82%AC50-y-65K-con-Stock-Options)-para-Capchase-en-Madrid-%F0%9F%8F%A1-Remote-100%25)
-* [Junior Backend Developer (hasta €25K) para Avantio 🧳 (Paterna, Valencia)](https://github.com/getmanfred/offers/wiki/Junior-Backend-Developer-(hasta-%E2%82%AC25K)-para-Avantio-%F0%9F%A7%B3-(Paterna,-Valencia))
 * [Senior JAVA Developer (hasta €50K) para Mango 👕 (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Senior-Java-Developer-(hasta-%E2%82%AC50K)-para-Mango-%F0%9F%91%95-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * [Senior Backend Developer (hasta 60K) para Devengo 👛 (100%Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(hasta-60K)-para-Devengo-%F0%9F%91%9B-(100%25Remoto))
 * [Medior Java Developer (€35-45k) en Darwinex (Madrid) 👨‍💻](https://github.com/getmanfred/offers/wiki/Medior-Java-Developer-(%E2%82%AC35-%E2%88%92-45k)-en-Darwinex-(Madrid)-%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB)
@@ -42,7 +41,6 @@
 * [Frontend Developer (€30 − 33K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-33K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
 * [Medior Frontend Developer (€26 − 36k) para OpositaTest (Coruña 🌊 o FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-(%E2%82%AC26-%E2%88%92-36k)-para-OpositaTest-(Coru%C3%B1a-%F0%9F%8C%8A-o-FULL-REMOTE-%F0%9F%8F%A1))
 * [Senior Frontend Developer (€50 − 60K ➕ Equity) para Satoshi's Games en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(€50-%E2%88%92-60K-➕-Equity)-para-Satoshi's-Games-en-REMOTO-100%25)
-* [Junior Frontend Developer (hasta €25K) para Avantio 🧳 (Paterna, Valencia)](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(hasta-%E2%82%AC25K)-para-Avantio-%F0%9F%A7%B3-(Paterna,-Valencia))
 * [Frontend Developer (€43 − 46K) para Playtomic 🎾 (Madrid, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE-(Madrid,-FULL-REMOTE))
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 
@@ -198,6 +196,7 @@
 * FINALIZADO [Node Developer (hasta €55K) para Taxfix (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Developer-(hasta-%E2%82%AC55K)-para-Taxfix-(Madrid))
 * FINALIZADO [Líder del Chapter JAVA (🍌🍌🍌🍌🍌 ➕ 20% de variable ➕ zillones de beneficios sociales) en Orange Bank (Madrid)](https://github.com/getmanfred/offers/wiki/L%C3%ADder-del-Chapter-JAVA-(%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C%F0%9F%8D%8C-%E2%9E%95-20%25-de-variable--%E2%9E%95-zillones-de-beneficios-sociales)-en-Orange-Bank-(Madrid))
 * FINALIZADO [Arquitecto de Software (entre 30 y 41.000€) para Ipglobal (A Coruña 🌊)](https://github.com/getmanfred/offers/wiki/Arquitecto-de-Software-(entre-30-y-41.000%E2%82%AC)-para-Ipglobal-(A-Coru%C3%B1a-%F0%9F%8C%8A))
+* FINALIZADO [Junior Backend Developer (hasta €25K) para Avantio 🧳 (Paterna, Valencia)](https://github.com/getmanfred/offers/wiki/Junior-Backend-Developer-(hasta-%E2%82%AC25K)-para-Avantio-%F0%9F%A7%B3-(Paterna,-Valencia))
 * FINALIZADO [Node Backend Developer (€30K 10% bonus) en Homeria (Cáceres + Remote friendly) 🌰](https://github.com/getmanfred/offers/wiki/Node-Backend-Developer-(%E2%82%AC30K-y-10%25-bonus)-en-Homeria-(C%C3%A1ceres)-%F0%9F%8C%B0)
 * FINALIZADO [Head of Backend (entre €60 y 80K) para Ninety Nine (Madrid)](https://github.com/getmanfred/offers/wiki/Head-of-Backend-(entre-€60-%E2%88%92-80K)-en-Ninety-Nine-(Madrid))
 * FINALIZADO [Medior Java Developer para Salesland entre €35 y 40K (Madrid, remote friendly)](https://github.com/getmanfred/offers/wiki/Medior-Java-Developer-para-Salesland-entre-€35-y-40K-(Madrid,-remote-friendly))
@@ -213,6 +212,7 @@
 ## Frontend
 
 * FINALIZADO [Frontend Developer (entre €30 y 40K ➕ Perks) en Bimba y Lola (Vigo 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC30-y-40K-%E2%9E%95-Perks)-en-Bimba-y-Lola-(Vigo-%F0%9F%8F%A1-Full-Remote))
+* FINALIDAD [Junior Frontend Developer (hasta €25K) para Avantio 🧳 (Paterna, Valencia)](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(hasta-%E2%82%AC25K)-para-Avantio-%F0%9F%A7%B3-(Paterna,-Valencia))
 * FINALIZADO [Frontend Developer (entre €35 - 40k ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(Entre-%E2%82%AC35-%E2%88%92-40K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Tech Lead Frontend (entre 45K y 55€) en Mindcurv (Madrid 🌐 con Remoto)](https://github.com/getmanfred/offers/wiki/Tech-Lead-Frontend-(entre-45K-y-55%E2%82%AC)-en-Mindcurv-(Madrid-%F0%9F%8C%90-con-Remoto)))
 * FINALIZADO [C# WPF Developer (entre €30 y 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/C%23-WPF-Developer-(entre-%E2%82%AC30-y-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,--FULL-REMOTE))
