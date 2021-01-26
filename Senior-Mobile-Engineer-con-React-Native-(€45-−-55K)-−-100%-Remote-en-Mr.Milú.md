@@ -10,12 +10,13 @@ Es una empresa en la que la calidad humana y la felicidad del equipo es tan impo
 
 ## Qué harás
 
-Formarás parte de un equipo de desarrollo de casi 30 desarrollador@s que domina un abanico amplio de tecnologías para poder ofrecer a sus clientes el mejor servicio como por ejemplo React Native, Flutter, Python, Django, RabbitMQ, Elastic, Node JS, Docker y un largo etcétera. No se casan con ninguna tecnología porque entienden que no existe una solución para todos los problemas y son conscientes de que vivimos en un sector en constante evolución.
+Formarás parte de un equipo de desarrollo de casi **30 desarrollador@s que domina un abanico amplio de tecnologías para poder ofrecer a sus clientes el mejor servicio** como por ejemplo React Native, Flutter, Python, Django, RabbitMQ, Elastic, Node JS, Docker y un largo etcétera. No se casan con ninguna tecnología porque entienden que no existe una solución para todos los problemas y son conscientes de que vivimos en un sector en constante evolución.
 
 Creen que la mejor forma de ayudar a sus clientes es que todas las personas que participan en los proyectos lo hagan como si fueran suyos: todo el mundo tiene voz y puede proponer.
+
 La calidad y la entrega constante son algunos de sus principios. Para conseguirlo, trabajan con integración y despliegue continuo en infraestructuras que varían por cada cliente: AWS, Azure, Google Cloud e incluso sus propios servidores gestionados. Todo automatizado con los pipelines de Gitlab. YEAH!  💪
 
-Pero, ¿qué harás en tu día a día? Pues bien:
+Pero, **¿qué harás en tu día a día?** Pues bien:
 
 - Serás partícipe en las daily meetings de equipo para coordinar y discutir sobre el plan de trabajo con tus compañeros de back, front, mobile, product owner, etc.
 - Trabajarás en el desarrollo de aplicaciones mobile offline-first en React Native: modelado de datos, definición de flujos (ej.: persistencia en local y sincronización tras reconexión), implementación, testing, etc. con el objetivo de garantizar la calidad del código: modularidad, reusabilidad, robustez...
@@ -42,15 +43,15 @@ Tendrás más autonomía y los conocimientos necesarios para participar en la de
 
 ## Cómo lo harás
 
-Los tres socios son parte del equipo y buscan que se respire muy buen rollo para que todos puedan trabajar a gusto. La estructura es muy plana y les encanta que todo el mundo se sienta cómodo para poder proponer y opinar sobre cualquier tema.
+**Los tres socios son parte del equipo y buscan que se respire muy buen rollo para que todos puedan trabajar a gusto.** La estructura es muy plana y les encanta que todo el mundo se sienta cómodo para poder proponer y opinar sobre cualquier tema.
 
-Apuestan por la formación continua y el aprendizaje de nuevas tecnologías para poder descubrir nuevas vías de ayudar a sus clientes. Con ese objetivo, hay charlas e iniciativas internas: podrás aprender de tus compañeros o dar una charla cuando quieras. También podrás asistir a conferencias nacionales e internacionales: en grupo o individualmente.
+**Apuestan por la formación continua y el aprendizaje de nuevas tecnologías** para poder descubrir nuevas vías de ayudar a sus clientes. Con ese objetivo, hay charlas e iniciativas internas: podrás aprender de tus compañeros o dar una charla cuando quieras. También podrás asistir a conferencias nacionales e internacionales: en grupo o individualmente.
 
 Trabajan en equipos multidisciplinares autónomos y con un líder que es quien organiza el trabajo y el contacto principal con los clientes. También organizan reuniones de departamento para poner en común lo que todos los desarrolladores mobile están haciendo en el resto de equipos / proyectos.
 
 En cuanto a herramientas comunes usan Slack, Jira, Notion y la G-Suite de Google. Dentro del equipo de desarrollo usan herramientas open source, en las que su equipo ha aportado en muchas de ellas: Django, Drupal, Flutter, etc.
 
-Tienen una filosofía de trabajo ágil y dinámica para trabajar y adaptarse a un entorno cambiante. Para conseguir sus objetivos usan metodologías ágiles, con SCRUM y Kanban como principales marcos de trabajo.
+**Tienen una filosofía de trabajo ágil y dinámica** para trabajar y adaptarse a un entorno cambiante. Para conseguir sus objetivos usan metodologías ágiles, con SCRUM y Kanban como principales marcos de trabajo.
 
 ## Con quién lo harás
 
@@ -69,13 +70,13 @@ El equipo de Mr. Milú está compuesto por un equipo joven y dinámico con mucho
 
 ## Cuándo lo harás 
 
-Son un equipo donde prima la confianza, con lo cual tendrás flexibilidad. Pero no olvides que toda gran flexibilidad, conlleva una gran responsabilidad 🕸️ 
+Son un equipo donde **prima la confianza**, con lo cual tendrás flexibilidad. Pero no olvides que toda gran flexibilidad, conlleva una gran responsabilidad 🕸️ 
 
 Pero tampoco tenemos que olvidar que su día a día es acompañar a clientes y darles un servicio especial, con lo que tendrás que tener una disponibilidad en cierta franja horaria. 
 
 ## Dónde lo harás
 
-Su oficina está en el centro de Madrid, pero ojo, eso no quiere decir que tengas que ir a la oficina, lo elegirás tú. Puedes elegir tener unos días específicos en los que trabajar desde casa, hacerlo a demanda o de manera 100% remota, con lo que puedes vivir en la playa, en la montaña o en la gran ciudad... eso lo decides tú 🚐
+Su oficina está en el centro de Madrid, pero ojo, eso no quiere decir que tengas que ir a la oficina, **lo elegirás tú**. Puedes elegir tener unos días específicos en los que trabajar desde casa, hacerlo a demanda o de manera 100% remota, con lo que puedes vivir en la playa, en la montaña o en la gran ciudad... eso lo decides tú 🚐
 
 ## Qué piden
 
