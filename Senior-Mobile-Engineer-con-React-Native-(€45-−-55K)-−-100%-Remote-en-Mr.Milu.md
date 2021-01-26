@@ -38,7 +38,7 @@ Cada vez entenderás más partes de la arquitectura de los proyectos e irás gan
 
 Tendrás más autonomía y los conocimientos necesarios para participar en la definición de las soluciones. Te sentirás parte del equipo y trabajarás codo con codo con ellos en proyectos con mucha exigencia: aplicaciones que usan en el día a día muchas personas.
 
-![](https://github.com/getmanfred/offers/blob/master/images/mrmilu-senior-mobile-engineer/mrmilu-letsgo.gif)
+<center>![](https://github.com/getmanfred/offers/blob/master/images/mrmilu-senior-mobile-engineer/mrmilu-letsgo.gif)</center>
 
 ## Cómo lo harás
 
