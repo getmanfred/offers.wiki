@@ -73,7 +73,7 @@
 
 # QA
 
-* [QA (entre 28 y 30.000€ ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/QA-(entre-28-y-30.000%E2%82%AC-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
+* [QA (€30 y 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/QA-(%E2%82%AC30-y-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
 * [QA Team Lead Engineering (€55 − 65K) en Packlink (Madrid  🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/QA-Team-Lead-Engineering-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(Madrid--%F0%9F%8F%A1-Full-Remote))
 
 # DevOps, SRE, SysAd
