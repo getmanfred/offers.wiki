@@ -1,6 +1,6 @@
 ## Introducción
 
-Hace poco publicamos una oferta para buscarles [un/a nuevo/a Senior Frontend Developer](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-Angular-(entre-%E2%82%AC30-y-37K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A)) y hoy de nuevo volvemos con una de nuestras empresas favoritas: [Corunet](https://coru.net). Esta empresa **lleva 20 años** (este año 2020 celebran el aniversario, estamos esperando la invitación todavía) como uno de los líderes tecnológicos gallegos, y está _Manfred Certified™_ por su transparencia (encontraréis todos los rangos salariales en web) y por el cariño que procesan a las personas que trabajan ahí 🥰
+Hace poco publicamos una oferta para buscarles [un/a nuevo/a Senior Frontend Developer](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-Angular-(entre-%E2%82%AC30-y-37K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A)) y hoy de nuevo volvemos con una de nuestras empresas favoritas: [Corunet](https://coru.net). Esta empresa **lleva 21 años** (sí, sí, y desde el año que viene estamos esperando la invitación, ejem, ejem...) como uno de los líderes tecnológicos gallegos, y está _Manfred Certified™_ por su transparencia (encontraréis todos los rangos salariales en web) y por el cariño que procesan a las personas que trabajan ahí 🥰
 
 Están especializados en la creación de entornos para la gestión de grandes volúmenes de datos (tamaño comida de boda gallega), medios de pago, noSQL y ETL en tiempo real. Y están buscando a varios/as **Senior Java Backend Developers** para seguir desarrollando el back de uno de sus principales clientes, pero siempre, desde sus oficinas con vistas la Torre de Hércules, no en la de su cliente :)
 
@@ -26,7 +26,7 @@ Y algo que valoran, y esperan de ti, es que no tengas miedo a cuestionar y mejor
 
 Deberías haber empezado con ellos antes, ya lo sabemos, pero ha sido ahora, así que deja de lamentarte y disfruta de tu nuevo equipo. Y también de Piti. Piti es una perrita rescatada que será tu compañera también 🐶
 
-Habrás conocido a muchos de tus 80 nuevos compañeros, los retos técnicos a los que te enfrentarás los próximos meses y quién te puede echar una mano cuando no sepas de dónde crear una rama para ese nuevo componente en el que estás trabajando.
+Habrás conocido a muchos de tus casi 100 nuevos compañeros, los retos técnicos a los que te enfrentarás los próximos meses y quién te puede echar una mano cuando no sepas de dónde crear una rama para ese nuevo componente en el que estás trabajando.
 
 
 ### En 3 meses...
@@ -66,7 +66,7 @@ En Corunet tienen **Líderes de Equipo para ayudarte a sacar lo mejor de ti mism
 
 Su equipo _Delta force_ de Principals, está formado por [Felix Horro](https://www.linkedin.com/in/felixhorro/), Alfonso Parga y [Pedro Menchén](https://www.linkedin.com/in/pedro-mench%C3%A9n-l%C3%B3pez-863b1266/). Mezclan experiencia, buen hacer y siempre estarán para "remangarse" y apoyar donde sea necesario. Quieren que la comunicación fluya lo mejor posible y esta nueva organización gira entorno a esa idea. 
 
-Además, tendrás a tu lado **David Pardo** Uno de los dos fundadores de Corunet. Es el encargado de la dirección de producción en la empresa. Cuenta con experiencia en la gestión de proyectos desde hace veinte años. Él, junto con el equipo, te asignará el destino en el proyecto más adecuado a tus capacidades.
+Además, tendrás a tu lado **David Pardo**, uno de los dos fundadores de Corunet. Es el encargado de la dirección de producción en la empresa. Cuenta con experiencia en la gestión de proyectos desde hace veinte años. Él, junto con el equipo, te asignará el destino en el proyecto más adecuado a tus capacidades.
 
 
 ![Corunet](/getmanfred/offers/blob/master/images/Corunet-team.jpg "Team Corunet")
@@ -79,7 +79,7 @@ En Corunet hay flexibilidad horaria DE VERDAD, la entrada es **de 08:00 a 10:00 
 
 ## Dónde lo harás
 
-Hasta que pase la pandemia todos los integrantes del equipo trabajan desde casa. Esperan poder volver a la normalidad a lo largo del año que viene. Les gustaría que vayas a la oficina de manera regular para no poder el contacto con el equipo y hacer team-building. Si estás lejos de Coruña, no te preocupes, simplemente con ir un par de días al mes será suficiente.
+Hasta que pase la pandemia todos los integrantes del equipo trabajan desde casa. Esperan poder volver a la normalidad a lo largo del año que viene, y les gustaría que fueras a la oficina de manera regular, para no perder el contacto con el equipo y hacer team-building. Si estás lejos de Coruña, no te preocupes, simplemente con ir un par de días al mes será suficiente.
 
 Tienen la oficina en Sor Joaquina 6 Zona de San Roque de Afuera (A Coruña), con vistas a la Torre de Hércules. Con lo que es muy **fácil llegar a la oficina** en transporte público, caminando por el paseo marítimo o aparcar cerca. Y podemos confirmar™, porque hemos estado allí, que el ambiente en la oficina es GENIAL (y huele a Atlántico).
 
@@ -114,12 +114,12 @@ Sabemos que no es tarea fácil, pero **para el pleno al 10**:
 ## Qué ofrecen
 
 
-Son un equipo de **80 personas** que se dedican al desarrollo de **software a medida** y están muy orgullosos del **buen ambiente** que siempre han tenido, e intentan crear las mejores condiciones posibles para mantenerlo (rmmbr _Manfred Certified™_):
+Son un equipo de casi **100 personas** que se dedican al desarrollo de **software a medida** y están muy orgullosos del **buen ambiente** que siempre han tenido, e intentan crear las mejores condiciones posibles para mantenerlo (rmmbr _Manfred Certified™_):
 
 
 *   Para compaginar el trabajo con el resto de tu vida, **Flexibilidad horaria.** Entrada de 08:00 a 10:00 horas y el tiempo que quieras para comer en la oficina o ir a casa.
 *   Para este puesto un **Salario bruto de entre €30-37K** dependiendo de tu experiencia y habilidades.
-*   **Están en A Coruña**, al pie del paseo marítimo y al lado del MUNCYT: es fácil llegar en transporte público, caminando y aparcar cerca. Pero como mandan las circunstancias, **ahora mismo están trabajando en REMOTO**. En un futuro, su idea mas allá de que les gusta estar juntos es coincidir periódicamente pero poder seguir teletrabajando según las necesidades de cada uno.
+*   **Están en A Coruña**, al pie del paseo marítimo y al lado del MUNCYT: es fácil llegar en transporte público, caminando y aparcar cerca. Pero como mandan las circunstancias, **ahora mismo están trabajando en REMOTO**. En un futuro, Su idea, más allá de que les gusta estar juntos, es coincidir periódicamente pero poder seguir teletrabajando, según las necesidades de cada uno.
 *   **Puesto estable.** Tienen un índice de rotación muy bajo y les gusta incorporar a personas que piensan en el medio/largo plazo.
 *   **Plan de carrera con revisiones semestrales :)**
 *   Café, té, Coca-Cola, fruta... a tu libre disposición en la oficina, nevera, microondas, hornillo y dos salas de descanso, una habilitada para comer y otra con sofá y puffs.
