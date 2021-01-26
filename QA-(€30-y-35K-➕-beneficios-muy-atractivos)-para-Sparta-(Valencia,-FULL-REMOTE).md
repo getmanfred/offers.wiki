@@ -115,7 +115,7 @@ Y sería un puntazo:
 
 ## Qué ofrecen
 
-*   **Salario €28-30K.**
+*   **Salario €30-35K.**
 *   Posibilidad de obtener algún tipo de participación de la compañía.
 *   Presupuesto para co-working / oficina.
 *   Clases de inglés.
