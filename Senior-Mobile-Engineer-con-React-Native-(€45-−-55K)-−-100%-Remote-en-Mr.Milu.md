@@ -38,7 +38,7 @@ Cada vez entenderás más partes de la arquitectura de los proyectos e irás gan
 
 Tendrás más autonomía y los conocimientos necesarios para participar en la definición de las soluciones. Te sentirás parte del equipo y trabajarás codo con codo con ellos en proyectos con mucha exigencia: aplicaciones que usan en el día a día muchas personas.
 
-<center>![](https://github.com/getmanfred/offers/blob/master/images/mrmilu-senior-mobile-engineer/mrmilu-letsgo.gif)</center>
+![](https://github.com/getmanfred/offers/blob/master/images/mrmilu-senior-mobile-engineer/mrmilu-letsgo.gif)
 
 ## Cómo lo harás
 
@@ -81,11 +81,11 @@ Su oficina está en el centro de Madrid, pero ojo, eso no quiere decir que tenga
 
 Están buscando que se incorpore a su equipo una persona que traiga en la mochila estos conocimientos:
 
-- Llevar más o menos 3 años de pelea con React Native + Redux
-- Conocer las tripas de JavaScript y ES6
+- Llevar más o menos 3 años de pelea con **React Native + Redux**
+- Conocer las tripas de **JavaScript y ES6**
 - Experiencia con el ecosistema webpack, npm o yarn
-- Que hayas participado en proyectos con UX/UI exigentes primando la fiel representación de los diseños y experiencia de usuario
-- No tienes que ser Shakespeare pero sí dominar el Inglés técnico
+- Que hayas participado en **proyectos con UX/UI exigentes** primando la fiel representación de los diseños y experiencia de usuario
+- No tienes que ser Shakespeare pero sí dominar el **Inglés técnico**
 
 Son conscientes de que no se puede pedir todo en esta vida, pero si además tienes experiencia en alguno de estos puntos, **sería la re-pera**:
 
@@ -100,11 +100,11 @@ Son conscientes de que no se puede pedir todo en esta vida, pero si además tien
 
 ## Qué ofrecen
 
-- 💸 Salario de entre €45-55K
-- 🏡 Puedes elegir tener unos días específicos en los que trabajar desde casa, hacerlo a demanda o de manera 100% remota.
-- 🕓 Con un horario flexible. Jornada intensiva 6 semanas en verano, los viernes y previos festivos.
-- 🤓 Formaciones (internas dentro del equipo donde un compañero forma a los demás sobre alguna temática), asistencia a conferencias & la posibilidad de crecer en un proyecto lleno de retos. 
-- 🚀 Utilización de las últimas técnicas y frameworks del sector
+- 💸  Salario de entre **€45-55K**
+- 🏡  Puedes elegir tener unos días específicos en los que trabajar desde casa, hacerlo a demanda o de manera **100% remota**.
+- 🕓  **Con un horario flexible**. Jornada intensiva 6 semanas en verano, los viernes y previos festivos.
+- 🤓  **Formaciones** (internas dentro del equipo donde un compañero forma a los demás sobre alguna temática), asistencia a conferencias & la posibilidad de crecer en un proyecto lleno de retos. 
+- 🚀  Utilización de las últimas técnicas y frameworks del sector
 - Por último, pero no menos importante, un muy buen ambiente de trabajo en un equipo de apasionados por la tecnología.
 
 ## ¿Cómo aplico?
