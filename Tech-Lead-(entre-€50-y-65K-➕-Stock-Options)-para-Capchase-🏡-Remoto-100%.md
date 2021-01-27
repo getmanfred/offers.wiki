@@ -14,7 +14,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-Trabajarás en una empresa que buscará cambiar y mejorar constantemente, no se dará nada por sentado y eso puede que produzca cambios en el medio plazo.** Entrarás en el área de la empresa que se ocupa de los productos de cara al cliente.**
+Trabajarás en una empresa que buscará cambiar y mejorar constantemente, no se dará nada por sentado y eso puede que produzca cambios en el medio plazo. **Entrarás en el área de la empresa que se ocupa de los productos de cara al cliente.**
 
 Tendrás tareas tanto en el Backend como en el Frontend, pero buscarán que tu mayor peso técnico sea de Backend, por darte números, un 70-30. No les importará tanto el stack, aunque usan JavaScript, sino la base técnica con la que vengas y las ganas que tengas por construir un gran producto.
 
