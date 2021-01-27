@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO. Boatjump ya tiene su Senior Developer :)
+
+***
+
 Las mejores previsiones para [Capchase](https://www.capchase.com/) se han roto y quieren seguir reforzando su equipo para atacar varios retos nuevos y acelerar sus planes de crecimiento. **Esta startup que ya es un cohete está buscando transformar radicalmente la financiación de las compañías SaaS** al proporcionarles por adelantado el montante de los contratos que firmen llevándose a cambio una pequeña cuota. 
 
 En sólo tres meses de ventas (y cinco de vida) ya han prestado decenas de millones de dólares a varias empresas, cuadruplicando los objetivos de final de año marcados por los inversores.
