@@ -117,7 +117,7 @@ Como no todo es el proyecto, y aquí tienen una cosa muy chula entre manos, en M
 * **Rango salarial de €45-50K anuales**
 *   Opción de retribución flexible que incluye tarjeta restaurante y/o seguro de salud.
 *   Jornada intensiva los viernes.
-*   Opción de trabajar en remoto puntualmente .
+*   Opción de trabajar en remoto de manera regular, aunque no full-remote.
 *   Apoyo en la formación desde el primer día.
 
 
