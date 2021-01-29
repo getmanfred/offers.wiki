@@ -117,9 +117,9 @@ Si vienes del mundo del recruiting y quieres impresionarnos, sería increíble q
 
 ## Qué ofrecemos
 
-Un **salario en un rango entre 20 y 30.000€ brutos anuales + plan de incentivos** trimestrales vinculados a objetivos de equipo. ¡Aquí no queremos lobos solitarios!, todos podemos ayudarnos en cada proceso.
+Un **salario en un rango entre 25 y 30.000€ brutos anuales + plan de incentivos** trimestrales vinculados a objetivos de equipo. ¡Aquí no queremos lobos solitarios!, todos podemos ayudarnos en cada proceso.
 
-**¿Por qué un rango salarial tan grande?** Porque estamos abiertos a contratar tanto a gente con poca experiencia laboral como a gente más senior. Además de tu nómina, contarás con:
+Además de tu nómina, contarás con:
 
 🏖️ 25 días de vacaciones (los 22 de toda la vida + tu cumpleaños + nochebuena + fin de año)
 
