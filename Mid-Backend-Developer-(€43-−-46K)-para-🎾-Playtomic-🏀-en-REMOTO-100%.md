@@ -1,6 +1,6 @@
-Volvemos con nuestros amigos de [Playtomic](https://playtomic.io/) (rmmbr [Senior Frontend Developer](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-45-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)), [Senior Product Manager](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)) y [Senior UX Designer](https://github.com/getmanfred/offers/wiki/Senior-UX-UI-Designer-(entre-%E2%82%AC40K-y-50.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))) con un nuevo fichaje para el equipazo que están montando; Un Mid Backend Developer COMO LA COPA DE UN PINO.
+Volvemos con nuestros amigos de [Playtomic](https://playtomic.io/) (rmmbr [Senior Frontend Developer](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-45-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)), [Senior Product Manager](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)) y [Senior UX Designer](https://github.com/getmanfred/offers/wiki/Senior-UX-UI-Designer-(entre-%E2%82%AC40K-y-50.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))) con un nuevo fichaje para el equipazo que están montando; Un/a Mid Backend Developer COMO LA COPA DE UN PINO.
 
-¿Pero de verdad no os suenan todavía? Entonces es que no soléis reservar pistas de pádel, fútbol, tenis, squash… Es **la aplicación y plataforma SaaS de reservas de sedes deportivas más grande de Europa**: más de 100.000 usuarios activos, más de 3.000 pistas para reservar en 850 clubs. En España tienen el 80% del mercado del pádel, y llegan al 100% en Madrid… ¡OSOM!
+¿Pero de verdad no os suenan todavía? Entonces es que no soléis reservar pistas de pádel, fútbol, tenis, squash… Es **la aplicación y plataforma SaaS de reservas de sedes deportivas más grande de Europa**: más de 100.000 usuarios activos, más de 3.000 pistas para reservar en 850 clubs. En España tienen el 80% del mercado del pádel, y llegan al 100% en Madrid… *¡ÓSOM!*
 
 Son ya unas 50 personas, pero **siguen funcionando como una startup**: ambiente de trabajo dinámico, equipos ágiles y un enfoque muy pragmático en cuanto al uso de las tecnologías y un gran objetivo. Además, con la reciente adquisición de Playven [(noticia aquí)](https://www.marca.com/padel/2020/01/15/5e1f4f39268e3ea6208b45c1.html) han aumentado el equipo y el músculo para seguir haciendo cosas muy chulas.
 
@@ -45,7 +45,7 @@ En estos seis meses ya habrás hecho algún lanzamiento importante, y la primera
 
 ## Cómo lo harás
 
-Te unirás a un nuevo equipo con **colegas de Helsinki y Madrid**, pero no te preocupes, cuando el _Covidgedón_ pase, tendrás ocasión de jugar con todos ellos, porque viajan a menudo a Madrid.
+Te unirás a un nuevo equipo con **colegas de Helsinki y Madrid**, pero no te preocupes, cuando el _COVIDgedón_ pase, tendrás ocasión de jugar con todos ellos, porque viajan a menudo a Madrid.
 
 Este nuevo **equipo está a cargo de crear la nueva versión de la herramienta B2B**, así que vas a ser parte clave de las decisiones de arquitectura y de su implementación.
 
