@@ -42,7 +42,7 @@ Tu principal misión será **comprender las motivaciones y objetivos de las pers
 
 Somos una empresa con pocos años de vida, así que llegarás a un sitio donde los procesos y la cultura aún se están definiendo y que cada vez va más rápido. Tenemos un "Plan Maestro" y, al principio de cada mes, nos reunimos para planificar los hitos que queremos cumplir para avanzar con el mismo. Revisamos nuestro progreso cada dos semanas y hacemos una brevísima reunión diaria para comprobar que no hay ningún problema que nos impida cumplir nuestros objetivos.
 
-Usamos _hasta hoy😉_ **Slack** para comunicarnos continuamente, **Trello** para organizarnos, **Confluence** para recoger todo el conocimiento de la empresa, **Airtable** para administrar nuestra base de datos de candidatos y **Pipedrive** para gestionar los procesos de selección.
+Usamos _hasta hoy_ 😉 **Slack** para comunicarnos continuamente, **Trello** para organizarnos, **Confluence** para recoger todo el conocimiento de la empresa, **Airtable** para administrar nuestra base de datos de candidatos y **Pipedrive** para gestionar los procesos de selección.
 
 Una cosa está asegurada, y es que en Manfred, pasar, nos lo pasamos bien!
 
