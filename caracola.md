@@ -6,7 +6,6 @@ Aún tenemos mucho campo de mejora, seguimos trabajando en la construcción de (
 
 En este contexto, y COVIDgedón mediante, seguimos creciendo y por ello, **buscamos un nuevo scout/recruiter que quiera unirse a nosotros**. Un/a nuevo/a compañero/a de aventuras que comparta nuestra visión y que quiera formar parte de este equipazo que tenemos montado y que nos ayude a seguir conectando talento y empresas💟. 
 
-![Manfred team](https://github.com/getmanfred/offers/blob/master/images/Teambuilding%20Manfred%20Viernes%2018_12_2020%201.png =250x250)
 
 ## ¿Qué harás?
 
