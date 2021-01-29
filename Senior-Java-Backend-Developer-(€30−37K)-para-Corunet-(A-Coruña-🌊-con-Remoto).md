@@ -64,7 +64,7 @@ Una cosa IMPORTANTE es que **eres de Corunet y trabajas en Corunet**, no trabaja
 
 En Corunet tienen **Líderes de Equipo para ayudarte a sacar lo mejor de ti mismo y desplegar todo tu potencial**...
 
-Su equipo _Delta force_ de Principals, está formado por [Felix Horro](https://www.linkedin.com/in/felixhorro/), Alfonso Parga y [Pedro Menchén](https://www.linkedin.com/in/pedro-mench%C3%A9n-l%C3%B3pez-863b1266/). Mezclan experiencia, buen hacer y siempre estarán para "remangarse" y apoyar donde sea necesario. Quieren que la comunicación fluya lo mejor posible y esta nueva organización gira entorno a esa idea. 
+Su equipo _Delta force_ de Principals, está formado por [Felix Horro](https://www.linkedin.com/in/felixhorro/), Alfonso Parga, [Pedro Menchén](https://www.linkedin.com/in/pedro-mench%C3%A9n-l%C3%B3pez-863b1266/) y Fran Entenza. Mezclan experiencia, buen hacer y siempre estarán para "remangarse" y apoyar donde sea necesario. Quieren que la comunicación fluya lo mejor posible y esta nueva organización gira entorno a esa idea. 
 
 Además, tendrás a tu lado a **David Pardo**, uno de los dos fundadores de Corunet. Es el encargado de la dirección de producción en la empresa. Cuenta con experiencia en la gestión de proyectos desde hace veinte años. Él, junto con el equipo, te asignará el destino en el proyecto más adecuado a tus capacidades.
 
