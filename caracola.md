@@ -6,7 +6,7 @@ Aún tenemos mucho campo de mejora, seguimos trabajando en la construcción de (
 
 En este contexto, y COVIDgedón mediante, seguimos creciendo y por ello, **buscamos un nuevo scout/recruiter que quiera unirse a nosotros**. Un/a nuevo/a compañero/a de aventuras que comparta nuestra visión y que quiera formar parte de este equipazo que tenemos montado y que nos ayude a seguir conectando talento y empresas💟. 
 
-![Manfred team](https://github.com/getmanfred/offers/blob/master/images/Teambuilding%20Manfred%20Viernes%2018_12_2020%201.png | width=100)
+![Manfred team](https://github.com/getmanfred/offers/blob/master/images/Teambuilding%20Manfred%20Viernes%2018_12_2020%201.png =250x250)
 
 ## ¿Qué harás?
 
@@ -27,12 +27,12 @@ Tu principal misión será **comprender las motivaciones y objetivos de las pers
 
 ### En 3 meses...
 
-**Ejecutarás**. Conocerás los principales lenguajes de programación, tecnologías y herramientas técnicas del mercado; y sabrás cuándo y por qué se usan unas y otras. Habrás convertido en manfreditas a decenas de técnicos y completado varios procesos de selección. Serás uno/a más en Manfred y ya habrás salido a la Comunidad a presentarte.
+**Mejorarás**. Conocerás los principales lenguajes de programación, tecnologías y herramientas técnicas del mercado; y sabrás cuándo y por qué se usan unas y otras. Habrás convertido en manfreditas a decenas de técnicos y completado varios procesos de selección. Serás uno/a más en Manfred y ya habrás salido a la Comunidad a presentarte.
 
 
 ### En 6 meses...
 
-**Liderarás**. Serás capaz de aconsejar a las empresas para que optimicen sus ofertas de empleo y -aún más difícil- entender qué es lo que quieren y necesitan los manfreditas, más allá de una mejora salarial. **Dedicarás parte de tu tiempo a actividades que no estarán relacionadas necesariamente con el recruiting:** desarrollo, product management, marketing… porque la mejor manera de ayudar a los manfreditas es entender a lo que se enfrentan cada día.
+**Ejecutarás**. Serás capaz de aconsejar a las empresas para que optimicen sus ofertas de empleo y -aún más difícil- entender qué es lo que quieren y necesitan los manfreditas, más allá de una mejora salarial. **Dedicarás parte de tu tiempo a actividades que no estarán relacionadas necesariamente con el recruiting:** desarrollo, product management, marketing… porque la mejor manera de ayudar a los manfreditas es entender a lo que se enfrentan cada día.
 
 
 ## Cómo lo harás
@@ -45,7 +45,8 @@ Usamos _hasta hoy😉_ **Slack** para comunicarnos continuamente, **Trello** par
 
 Una cosa está asegurada, y es que en Manfred, pasar, nos lo pasamos bien!
 
-![Manfred video](https://github.com/getmanfred/offers/blob/master/images/Manfred_video.mp4)
+[![Video Manfred](https://github.com/getmanfred/offers/blob/master/images/Manfred_video.mp4](https://youtu.be/2LOe7glGj8U)
+
 
 ## Con quién lo harás
 
