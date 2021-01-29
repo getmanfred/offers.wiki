@@ -125,7 +125,7 @@ Además de tu nómina, contarás con:
 
 📡 Trabajo remoto 100%, pero siempre con la posibilidad de acudir a la oficina de Madrid cuando quieras.
 
-🕓 Horario flexible (sólo se pide que estés disponible de 10:00 a 15:00h).
+🕓 Horario flexible (sólo se pide que estés disponible de 10:00 a 16:00h).
 
 🗺️ Plan de carrera.
 
