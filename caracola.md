@@ -59,9 +59,9 @@ Una cosa está asegurada, y es que en Manfred, pasar, nos lo pasamos bien!
 
 *   [Jose Martín](https://www.linkedin.com/in/josemartinb26534116/) (Scout): el dandy del equipo. Unos 10 meses al año te contará las aventuras inverosímiles en entornos naturales que son sus fines de semana, sospechamos que algunas son películas de Netflix. Es el maestro de LinkedIn del equipo y como buen manfredita, ha hecho sus pinitos en programación. [Este fue su 2019.](https://www.youtube.com/watch?v=zTrLEbz03_M&feature=emb_logo)
 
-* [Marta Lora](https://www.getmanfred.com/hola-soy-marta-lora/)(Scout): ha subido una marcha la velocidad del equipo. Es nuestra Chief Happiness Officer, ya que combina entusiasmo y efectividad. Nos ha animado a documentar, medir y optimizar todos nuestros procesos. Le gusta viajar, los molletes de Antequera y C. Tangana.
+* [Marta Lora](https://www.getmanfred.com/hola-soy-marta-lora/) (Scout): ha subido una marcha la velocidad del equipo. Es nuestra Chief Happiness Officer, ya que combina entusiasmo y efectividad. Nos ha animado a documentar, medir y optimizar todos nuestros procesos. Le gusta viajar, los molletes de Antequera y C. Tangana.
 
-* [Cristina Miquel](https://www.getmanfred.com/presentacion-manfred-cristina-miquel/)(Marketing): con sus 23 primaveras ha llegado para revolucionar motores, empezando a hacer nuestras primeras acciones de de marketing y de comunicación, y de tantas otras cosas que necesitaríamos varios tomos. 
+* [Cristina Miquel](https://www.getmanfred.com/presentacion-manfred-cristina-miquel/) (Marketing): con sus 23 primaveras ha llegado para revolucionar motores, empezando a hacer nuestras primeras acciones de de marketing y de comunicación, y de tantas otras cosas que necesitaríamos varios tomos. Es polivalente: con lo dulce que es nadie se imaginaría que es una apasionada del hip hop y que en baloncesto se enfrentaba a mostrencos.
 
 * [Juanan Del Río](https://www.getmanfred.com/bienvenida-manfred-juanan/)(Scout): Trotamundos Andaluz, cocinillas - ¡se presentó a Masterchef! -, informático y amante del deporte. Su referente es Monchi -por eso ha acabado en Manfred-, al que tiene tatuado en el pecho junto a las 6 copas de la UEFA. Es quien pone orden en nuestro CRM y estrategia a nuestros procesos de selección. Siempre tiene una visión interesante que aportar.
 
@@ -75,7 +75,7 @@ Una cosa está asegurada, y es que en Manfred, pasar, nos lo pasamos bien!
 
 Hemos intentado enseñarte una foto presentable de todo el equipo, esto es lo mejor que hemos conseguido. 
 
-![Cena Navidad Manfred](https://github.com/getmanfred/offers/blob/master/images/Cena%20de%20Navidad%20Manfred.jpg)
+![Cena Navidad Manfred](https://github.com/getmanfred/offers/blob/master/images/Captura%20Navidad%20Manfred.png)
 
 
 ## Cuándo lo harás
