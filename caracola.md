@@ -6,6 +6,8 @@ Aún tenemos mucho campo de mejora, seguimos trabajando en la construcción de (
 
 En este contexto, y COVIDgedón mediante, seguimos creciendo y por ello, **buscamos un nuevo scout/recruiter que quiera unirse a nosotros**. Un/a nuevo/a compañero/a de aventuras que comparta nuestra visión y que quiera formar parte de este equipazo que tenemos montado y que nos ayude a seguir conectando talento y empresas💟. 
 
+<div style="text-align:center"><img src="https://github.com/getmanfred/offers/blob/master/images/MANFREDTEAM.PNG" width="700" height="400" alt="Manfred Team"> </img></div>
+
 
 ## ¿Qué harás?
 
@@ -44,7 +46,7 @@ Usamos _hasta hoy😉_ **Slack** para comunicarnos continuamente, **Trello** par
 
 Una cosa está asegurada, y es que en Manfred, pasar, nos lo pasamos bien!
 
-[![Video Manfred](https://github.com/getmanfred/offers/blob/master/images/Manfred_video.mp4](https://youtu.be/2LOe7glGj8U)
+[![Video Manfred](https://github.com/getmanfred/offers/blob/master/images/Manfred_video.mp4)](https://www.youtube.com/watch?v=akrOf-B7zBs&feature=youtu.be)
 
 
 ## Con quién lo harás
