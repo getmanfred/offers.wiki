@@ -98,11 +98,11 @@ En nuestra lista de los Reyes Magos nos hemos pedido a un/a nuevo/a compañero/a
 
 ### MUST HAVEs
 
-*   Buenas capacidades de comunicación, tanto oral como escrita.
-*   Que te guste trabajar con personas y para personas.
+*   Buenas **capacidades de comunicación**, tanto oral como escrita.
+*   Que te guste **trabajar con personas y para personas**.
 *   Que te guste el desarrollo de software, el mundo de la tecnología y las startups.
-*   Que puedas trabajar en equipo: pedir ayuda y saber prestarla cuando sea necesario.
-*   Que sepas trabajar en una empresa orientada a objetivos no a horarios. Recuerda que, un gran poder implica una gran responsabilidad.
+*   Que puedas **trabajar en equipo**: pedir ayuda y saber prestarla cuando sea necesario.
+*   Que sepas trabajar en una **empresa orientada a objetivos** no a horarios. Recuerda que, un gran poder implica una gran responsabilidad.
 
 ### NICE TO HAVEs
 
@@ -118,7 +118,7 @@ Si vienes del mundo del recruiting y quieres impresionarnos, sería increíble q
 
 Además de un **salario en un rango entre 20 y 30.000€ brutos anuales + plan de incentivos** trimestrales vinculados a objetivos de equipo. Aquí no queremos lobos solitarios, todos podemos ayudarnos en cada proceso.
 
-**¿Por qué un rango salarial tan grande?** Porque estamos abiertos a contratar tanto a gente con poca experiencia laboral como a gente más senior. Además de tu nómina contarás con:
+**¿Por qué un rango salarial tan grande?** Porque estamos abiertos a contratar tanto a gente con poca experiencia laboral como a gente más senior. Además de tu nómina, contarás con:
 
 🏖️ 25 días de vacaciones (los 22 de toda la vida + tu cumpleaños + nochebuena + fin de año)
 
