@@ -127,7 +127,7 @@ Además de tu nómina, contarás con:
 
 🕓 Horario flexible (sólo se pide que estés disponible de 10:00 a 15:00h).
 
-🗺️ Plan de carrera & y revisión de salario a los 6 meses.
+🗺️ Plan de carrera & revisión de salario a los 6 meses.
 
 💻 Equipo necesario para que puedas trabajar cómodamente (portátil, monitor de 27' y Passion Planner) & 🧸 Posibilidad de elegir tu entorno de trabajo: Linux, MacOS o Güindous.
 
