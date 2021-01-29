@@ -152,17 +152,17 @@ A la vuelta a la oficina se implementará un nuevo sistema que permita a los Per
 
 En Personio tienen un equipo de _shempions_, ya no solo técnicamente, sino además por su calidad humana. A nivel conocimientos, nos han hecho llegar su descripción de match ideal:
 
-- Más de 3 años de experiencia en gestión de personas. Les gustaría que hayas creado y gestionado equipos de alto rendimiento, principalmente equipos de desarrollo de software.
+- Más de 3 años de **experiencia en gestión de personas**. Les gustaría que hayas creado y gestionado equipos de alto rendimiento, principalmente equipos de desarrollo de software.
 
 - Más de 5 años de experiencia como ingeniero/a de software. Esperan que aportes un background potente en construcción y diseño de sistemas distribuidos donde la escalabilidad fuera uno de los pilares fundamentales.
 
 - Experiencia probada en creación de equipos. Para Personio es importante la transparencia, y valorarán mucho que tus equipos tengan como pilar no solo la excelencia técnica sino también la transparencia.
 
-- Vas a abrir camino, así que se espera que seas un líder nato, capaz de tomar decisiones en contextos ambiguos y que seas capaz de ser un faro a seguir para tu equipo.
+- Vas a abrir camino, así que se espera que seas un/a líder nato/a, capaz de tomar decisiones en contextos ambiguos y que seas capaz de ser un faro a seguir para tu equipo.
 
 - Ser “Data-Driven”, es decir, que te sientas cómodo y seas capaz de sacar métricas y datos para que tus decisiones se basen en ellos.
 
-- Ser un líder significa ayudar, en todos los aspectos, así que les gustará que te remangues y ayudes a tu equipo en cualquier tarea.
+- Liderar significa ayudar, en todos los aspectos, así que les gustará que te remangues y ayudes a tu equipo en cualquier tarea.
 
 - El reto de Personio implica que tengas experiencia con arquitecturas basadas en microservicios y donde la fiabilidad esté siempre presente.
 
@@ -174,30 +174,30 @@ Por encima de todo, valoran que cumplas con los valores del equipo:
 
 - Ser una persona proactiva, un “proactive problem solver”. Ser capaz de detectar puntos de mejora 💡 y dejar las cosas mejor que cuando te las encontraste.
 
-- Quieren un auténtico jugador de equipo, una persona que disfrute trabajando en un entorno con otros cracks, que le guste dar feedback y recibirlo. Personio quiere que crezcas no solo como ingeniero, también como persona 💑
+- Quieren **un/a auténtico/a jugador/a de equipo**, una persona que disfrute trabajando en un entorno con otros cracks, que le guste dar feedback y recibirlo. Personio quiere que crezcas no solo como ingeniero/a, también como persona.
 
-- Qué desarrollar software sea tu pasión. Experimentar con nuevas tecnologías, implementar buenas prácticas y nuevas metodologías.
+- **Que desarrollar software sea tu pasión**. Experimentar con nuevas tecnologías, implementar buenas prácticas y nuevas metodologías.
 
 - Estar acostumbrado/a a trabajar en entornos ágiles.
 
 
 ## Qué ofrecen
 
-- 💸 Salario de entre €70-80K.
+- 💸 Salario de entre **€70-80K**.
 - Employee Stock Options Plan (ESOP) - Recibirás un % de tu salario base en virtual share options 
-- Flexibilidad de horarios y posibilidad de teletrabajar 🏡. Durante este periodo todos nuestros empleados están trabajando en remoto y en el futuro habrá la posibilidad de trabajar varios días en remoto.
+- **Flexibilidad** de horarios y posibilidad de teletrabajar 🏡. Durante este periodo todos nuestros empleados están trabajando en remoto y en el futuro habrá la posibilidad de trabajar varios días en remoto.
 - 26 + 2 días de vacaciones (24 y 31 de diciembre para que puedas pasar las navidades más tranquilo/a). 
-- 1 día para formación + Personio Impact Day`s - puedes dedicar un día al año en un proyecto social de tu elección.
+- 1 día para formación + Personio Impact Day's - puedes dedicar un día al año en un proyecto social de tu elección.
 - Facilidades para los papis. Si tu hij@ 🧒 se pone malit@ tendrás días extra (5 por cada hijo) para poder cuidarlos.
 - Si no vives en España te ayudarán a mudarte.
-- Presupuesto de 1.500€ para formación: conferencias, cursos, libros...
+- Presupuesto de 1.500€ para **formación**: conferencias, cursos, libros...
 - Clases de idiomas. 3 horas a la semana de Inglés o Español.
 - Ayuda para transporte 🚌  y comida de unos 68€ mensuales.
 - Retribución flexible con [Cobee](https://cobee.io/blog/retribucion-flexible-cobee/): Usando la tarjeta Cobee puedes consumir determinados productos y servicios (guardería, transporte, educación, restaurantes) a través de tu salario y conseguir así una exención fiscal en tus gastos. 
 - MacBook Pro y otras cosillas, como unos cascos BOSE tope gama 🤪.
 - Unas preciosas oficinas en el centro de Madrid.
 - Seguro médico privado a un precio muy competitivo con Sanitas no solo para ti, también disponible para tu familia - a 42 € mensuales.
-- Por último, pero no menos importante, un muy buen ambiente de trabajo en un equipo de apasionados por la tecnología.
+- Por último, pero no menos importante, un **muy buen ambiente de trabajo** en un equipo de apasionados por la tecnología.
 
 ## ¿Cómo aplico?
 
