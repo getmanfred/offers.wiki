@@ -51,29 +51,30 @@ Una cosa está asegurada, y es que en Manfred, pasar, nos lo pasamos bien!
 
 ## Con quién lo harás
 
-*   [Candela Milán](https://www.linkedin.com/in/candelamilan/) (Jefaza): es la que paga las nóminas y las facturas. Está a cargo de las Operaciones y de cuidar tanto a la comunidad de manfreditas como al resto del equipo.
+*   [Candela Milán](https://www.linkedin.com/in/candelamilan/) **(Jefaza)**: es la que paga las nóminas y las facturas. Está a cargo de las Operaciones y de cuidar tanto a la comunidad de manfreditas como al resto del equipo.
 
-*   [Yago Cousiño ](https://www.linkedin.com/in/yago-cousi%C3%B1o-13533261/)(Scout & Product Manager): llegó aquí cuando todo esto era campo y sobrevivió. Es el ejemplo de lo que debe ser cualquier manfredita: siempre dispuesto a ayudar y a echar una mano. Si le hablas de NBA, te contarás entre sus amigos. Permanentemente lesionado, algún día retomará su carrera profesional en el mundo del basket.
+*   [Yago Cousiño ](https://www.linkedin.com/in/yago-cousi%C3%B1o-13533261/) **(Scout & Product Manager)**: llegó aquí cuando todo esto era campo y sobrevivió. Es el ejemplo de lo que debe ser cualquier manfredita: siempre dispuesto a ayudar y a echar una mano. Si le hablas de NBA, te contarás entre sus amigos. Permanentemente lesionado, algún día retomará su carrera profesional en el mundo del basket.
 
-*   [Marina Ramos](https://www.linkedin.com/in/marinaramosp/) (Scout & Frontender): Siempre con una sonrisa en la boca y con la fuerza interior suficiente para mover montañas. Si te toca hablar con algún manfredita o cliente que haya tratado antes con ella, estás perdido/a, no vas a poder mantener el listón.
+*   [Marina Ramos](https://www.linkedin.com/in/marinaramosp/) **(Scout & Frontender)**: Siempre con una sonrisa en la boca y con la fuerza interior suficiente para mover montañas. Si te toca hablar con algún manfredita o cliente que haya tratado antes con ella, estás perdido/a, no vas a poder mantener el listón.
 
-*   [Jose Martín](https://www.linkedin.com/in/josemartinb26534116/) (Scout): el dandy del equipo. Unos 10 meses al año te contará las aventuras inverosímiles en entornos naturales que son sus fines de semana, sospechamos que algunas son películas de Netflix. Es el maestro de LinkedIn del equipo y como buen manfredita, ha hecho sus pinitos en programación. [Este fue su 2019.](https://www.youtube.com/watch?v=zTrLEbz03_M&feature=emb_logo)
+*   [Jose Martín](https://www.linkedin.com/in/josemartinb26534116/) **(Scout)**: el dandy del equipo. Unos 10 meses al año te contará las aventuras inverosímiles en entornos naturales que son sus fines de semana, sospechamos que algunas son películas de Netflix. Es el maestro de LinkedIn del equipo y como buen manfredita, ha hecho sus pinitos en programación. [Este fue su 2019.](https://www.youtube.com/watch?v=zTrLEbz03_M&feature=emb_logo)
 
-* [Marta Lora](https://www.getmanfred.com/hola-soy-marta-lora/) (Scout): ha subido una marcha la velocidad del equipo. Es nuestra Chief Happiness Officer, ya que combina entusiasmo y efectividad. Nos ha animado a documentar, medir y optimizar todos nuestros procesos. Le gusta viajar, los molletes de Antequera y C. Tangana.
+* [Marta Lora](https://www.getmanfred.com/hola-soy-marta-lora/) **(Scout)**: ha subido una marcha la velocidad del equipo. Es nuestra Chief Happiness Officer, ya que combina entusiasmo y efectividad. Nos ha animado a documentar, medir y optimizar todos nuestros procesos. Le gusta viajar, los molletes de Antequera y C. Tangana.
 
-* [Cristina Miquel](https://www.getmanfred.com/presentacion-manfred-cristina-miquel/) (Marketing): con sus 23 primaveras ha llegado para revolucionar motores, empezando a hacer nuestras primeras acciones de de marketing y de comunicación, y de tantas otras cosas que necesitaríamos varios tomos. Es polivalente: con lo dulce que es nadie se imaginaría que es una apasionada del hip hop y que en baloncesto se enfrentaba a mostrencos.
+* [Cristina Miquel](https://www.getmanfred.com/presentacion-manfred-cristina-miquel/) **(Scout)**: con sus 23 primaveras ha llegado para revolucionar motores, empezando a hacer nuestras primeras acciones de marketing y de comunicación, y de tantas otras cosas que necesitaríamos varios tomos. Es chica polivalente: nadie se imaginaría que es una apasionada del hip hop y que en baloncesto se enfrentaba a _mostrencos_
 
-* [Juanan Del Río](https://www.getmanfred.com/bienvenida-manfred-juanan/)(Scout): Trotamundos Andaluz, cocinillas - ¡se presentó a Masterchef! -, informático y amante del deporte. Su referente es Monchi -por eso ha acabado en Manfred-, al que tiene tatuado en el pecho junto a las 6 copas de la UEFA. Es quien pone orden en nuestro CRM y estrategia a nuestros procesos de selección. Siempre tiene una visión interesante que aportar.
+* [Juanan Del Río](https://www.getmanfred.com/bienvenida-manfred-juanan/)**(Scout)**: Trotamundos Andaluz, cocinillas - ¡se presentó a Masterchef! -, informático y amante del deporte. Su referente es Monchi -por eso ha acabado en Manfred-, al que tiene tatuado en el pecho junto a las 6 copas de la UEFA. Es quien pone orden en nuestro CRM y estrategia a nuestros procesos de selección. Siempre tiene una visión interesante que aportar.
 
-* [Raúl Cotrina](https://www.getmanfred.com/llego-raul-cotrina/) (Scout): ¡Il capo! Alcalaíno que comenzó -hace milenios- como desarollador de Java, coqueteó con el mundo del Business Intelligence, hasta que se dejó seducir por la parte comercial y por Manfred 😉 donde nos deleita frecuentemente con el *"EFECTO COTRI"* -ya te pondremos al día :P-. Es un colchonero irredento y tiene *famiglia napoletana*, así que, si se la juegas te la juegas.
+* [Raúl Cotrina](https://www.getmanfred.com/llego-raul-cotrina/) **(Scout)**: ¡Il capo! Alcalaíno que comenzó -hace milenios- como desarollador de Java, coqueteó con el mundo del Business Intelligence, hasta que se dejó seducir por la parte comercial y por Manfred 😉 donde nos deleita frecuentemente con el *"EFECTO COTRI"* -ya te pondremos al día :P-. Es un colchonero irredento y tiene *famiglia napoletana*, así que, si se la juegas te la juegas.
 
-*  [Raúl Recacha](https://www.getmanfred.com/nuevo-tech-lead-raul/) (Tech Lead): Ha cubierto el cupo de Raúles y de sevillanos admisible en una empresa tan gallega como la nuestra. Es una pieza clave no sólo para lanzar *Asgard*, sino también para el equipo de Manfred. Además, a veces gana partidos de tenis y está siempre dispuesto a hablar de rock de los 70 :P.
+*  [Raúl Recacha](https://www.getmanfred.com/nuevo-tech-lead-raul/) **(Tech Lead)**: Ha cubierto el cupo de Raúles y de sevillanos admisible en una empresa tan gallega como la nuestra. Es una pieza clave no sólo para lanzar *Asgard*, sino también para el equipo de Manfred. Además, a veces gana partidos de tenis y está siempre dispuesto a hablar de rock de los 70 :P.
 
-* [Leo Poza](https://www.getmanfred.com/leo-se-une-a-manfred/)(Scout): después de haber pasado 15 años como desarrollador, decidió cambiarse al mundo del recruiting. Ha sido nuestra última incorporación, ¡pero ya lo sentimos como si llevara con nosotros años! A Leo, le encanta la cocina, la fotografía y la morcilla de Burgos. 
+* [Leo Poza](https://www.getmanfred.com/leo-se-une-a-manfred/)**(Scout)**: después de haber pasado 15 años como desarrollador, decidió cambiarse al mundo del recruiting. Ha sido nuestra última incorporación, ¡pero ya lo sentimos como si llevara con nosotros años! A Leo, le encanta la cocina, la fotografía y la morcilla de Burgos. 
 
-*   [David Bonilla](https://twitter.com/david_bonilla) (Fundador): si un explorador ayuda a abrir rutas, la principal labor de David es identificar el destino donde nos deben llevar esas rutas e intentar que no nos desviemos demasiado. A veces lo consigue. Dice la leyenda que una vez acabó una maratón sin lesionarse.
+*   [David Bonilla](https://twitter.com/david_bonilla) **(Fundador)**: si un explorador ayuda a abrir rutas, la principal labor de David es identificar el destino donde nos deben llevar esas rutas e intentar que no nos desviemos demasiado. A veces lo consigue. Dice la leyenda que una vez acabó una maratón sin lesionarse.
 
-Hemos intentado enseñarte una foto presentable de todo el equipo, esto es lo mejor que hemos conseguido. 
+
+Hemos intentado enseñarte una foto presentable de todo el equipo, pero esto es lo mejor que hemos conseguido!. 
 
 ![Cena Navidad Manfred](https://github.com/getmanfred/offers/blob/master/images/Captura%20Navidad%20Manfred.png)
 
@@ -116,7 +117,7 @@ Si vienes del mundo del recruiting y quieres impresionarnos, sería increíble q
 
 ## Qué ofrecemos
 
-Además de un **salario en un rango entre 20 y 30.000€ brutos anuales + plan de incentivos** trimestrales vinculados a objetivos de equipo. Aquí no queremos lobos solitarios, todos podemos ayudarnos en cada proceso.
+Un **salario en un rango entre 20 y 30.000€ brutos anuales + plan de incentivos** trimestrales vinculados a objetivos de equipo. ¡Aquí no queremos lobos solitarios!, todos podemos ayudarnos en cada proceso.
 
 **¿Por qué un rango salarial tan grande?** Porque estamos abiertos a contratar tanto a gente con poca experiencia laboral como a gente más senior. Además de tu nómina, contarás con:
 
@@ -137,4 +138,4 @@ Además de un **salario en un rango entre 20 y 30.000€ brutos anuales + plan d
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente pégale un toque a [Marta](mailto:marta@getmanfred.com). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/BWIPLf). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Scout en Manfred ¡Graciñas!
+Si ya eres manfredita, simplemente pégale un toque a [Marta](mailto:marta@getmanfred.com). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5source=manfred&apply=Manfred_Ene21_Scout&offer=Scout%20at%20Manfred&scoutname=Marta&scoutmail=marta%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Scout en Manfred ¡Graciñas!
