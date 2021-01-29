@@ -109,7 +109,7 @@ En nuestra lista de los Reyes Magos nos hemos pedido a un/a nuevo/a compañero/a
 *   Experiencia trabajando en empresas de gestión de talento.
 *   Experiencia trabajando en empresas tecnológicas.
 *   Conocimientos de los fundamentos de metodologías ágiles.
-*   Saber gallego o andalú
+*   Saber gallego o andalú 💃
 
 Si vienes del mundo del recruiting y quieres impresionarnos, sería increíble que supieras explicarnos qué es una API REST. Si vienes del mundo tecnológico, nos dejarás picuetos si sabes enumerarnos al menos 4-5 canales de captación de talento más allá de LinkedIn.
 
