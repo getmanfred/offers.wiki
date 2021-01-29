@@ -20,6 +20,7 @@
 
 # Backend
 
+* [Senior JAVA Developer (entre €45 y 50K) para MyValue (Madrid (Alcorcón) 🏡 Remote 60➖80% after COVID)](https://github.com/getmanfred/offers/wiki/Senior-JAVA-Developer-(entre-%E2%82%AC45-y-50K)-para-MyValue-(Madrid-(Alcorc%C3%B3n)-%F0%9F%8F%A1-Remote-60%E2%9E%9680%25-after-COVID))
 * [Prestashop Developer (entre €35 y 40K ➕ Perks) para Tot-em (Madrid 🏡 Remote)](https://github.com/getmanfred/offers/wiki/Prestashop-Developer-(entre-%E2%82%AC35-y-40K-%E2%9E%95-Perks)-para-Tot%E2%9E%96em-(Madrid-%F0%9F%8F%A1-Remote))
 * [Backend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
 * [Senior Backend Engineer (€55 − 70k Perks) en Personio 🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(%E2%82%AC55-%E2%88%92-70k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
