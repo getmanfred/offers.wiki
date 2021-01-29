@@ -46,22 +46,31 @@ Usamos _hasta hoy😉_ **Slack** para comunicarnos continuamente, **Trello** par
 
 Una cosa está asegurada, y es que en Manfred, pasar, nos lo pasamos bien!
 
-[![Video Manfred](https://github.com/getmanfred/offers/blob/master/images/Manfred_video.mp4)](https://www.youtube.com/watch?v=akrOf-B7zBs&feature=youtu.be)
+[![Video Manfred](https://github.com/getmanfred/offers/blob/master/images/Group%205.jpg)](https://www.youtube.com/watch?v=akrOf-B7zBs&feature=youtu.be)
 
 
 ## Con quién lo harás
 
 *   [Candela Milán](https://www.linkedin.com/in/candelamilan/) (Jefaza): es la que paga las nóminas y las facturas. Está a cargo de las Operaciones y de cuidar tanto a la comunidad de manfreditas como al resto del equipo.
+
 *   [Yago Cousiño ](https://www.linkedin.com/in/yago-cousi%C3%B1o-13533261/)(Scout & Product Manager): llegó aquí cuando todo esto era campo y sobrevivió. Es el ejemplo de lo que debe ser cualquier manfredita: siempre dispuesto a ayudar y a echar una mano. Si le hablas de NBA, te contarás entre sus amigos. Permanentemente lesionado, algún día retomará su carrera profesional en el mundo del basket.
+
 *   [Marina Ramos](https://www.linkedin.com/in/marinaramosp/) (Scout & Frontender): Siempre con una sonrisa en la boca y con la fuerza interior suficiente para mover montañas. Si te toca hablar con algún manfredita o cliente que haya tratado antes con ella, estás perdido/a, no vas a poder mantener el listón.
-*   [Jose Martín](https://www.linkedin.com/in/josemartinb26534116/) (Scout): el dandy del equipo. Unos 10 meses al año te contará las aventuras inverosímiles en entornos naturales que son sus fines de semana, sospechamos que algunas son películas de Netflix. Es el maestro de LinkedIn del equipo y como buen manfredita, ha hecho sus pinitos en programación. [Este ha sido su 2019.](https://www.youtube.com/watch?v=zTrLEbz03_M&feature=emb_logo)
+
+*   [Jose Martín](https://www.linkedin.com/in/josemartinb26534116/) (Scout): el dandy del equipo. Unos 10 meses al año te contará las aventuras inverosímiles en entornos naturales que son sus fines de semana, sospechamos que algunas son películas de Netflix. Es el maestro de LinkedIn del equipo y como buen manfredita, ha hecho sus pinitos en programación. [Este fue su 2019.](https://www.youtube.com/watch?v=zTrLEbz03_M&feature=emb_logo)
+
 * [Marta Lora](https://www.getmanfred.com/hola-soy-marta-lora/)(Scout): ha subido una marcha la velocidad del equipo. Es nuestra Chief Happiness Officer, ya que combina entusiasmo y efectividad. Nos ha animado a documentar, medir y optimizar todos nuestros procesos. Le gusta viajar, los molletes de Antequera y C. Tangana.
-* [Cristina Miquel](https://www.getmanfred.com/presentacion-manfred-cristina-miquel/)(Marketing): con sus 25 primaveras ha llegado para revolucionar motores, implementando nuevas estrategias de marketing y de comunicación. Le gusta el breakdance, el basket y el ballet. 
-* [Juanan Del Río](https://www.getmanfred.com/bienvenida-manfred-juanan/)(Scout): 
-* [Raúl Cotrina](https://www.getmanfred.com/llego-raul-cotrina/) (Scout): ¡Il capo! Comenzó -hace milenios- como desarollador de Java, coqueteó con el mundo del Business Intelligence, y ahora ha llegado a Manfred a  ¡A Raúl no hay nada que se le resista! inquieto por naturaleza. 
-A LA PARTE COMERCIAL, a vender motos 😉. Me embarqué en un proyecto precioso llevando la línea comercial y estratégica para el área de Business Analytics y Data Manangement en una consultora.
-*  [Raúl Recacha](https://www.getmanfred.com/nuevo-tech-lead-raul/) (Tech Lead): llegó con la misión de formar un equipo de desarrollo para construir Asgard (y todo lo que está por venir). La prueba de que está en ello es la oferta que estás leyendo 😉.
-* [Leo Poza](https://www.getmanfred.com/leo-se-une-a-manfred/)(Scout): después de haber pasado 15 años como desarrollador, decidió cambiarse al mundo del recruiting. Ha sido nuestra última incorporación, pero ya lo sentimos como si llevara con nosotros dos años! A Leo, le encanta la cocina, la fotografía y la morcilla de Burgos. 
+
+* [Cristina Miquel](https://www.getmanfred.com/presentacion-manfred-cristina-miquel/)(Marketing): con sus 23 primaveras ha llegado para revolucionar motores, empezando a hacer nuestras primeras acciones de de marketing y de comunicación, y de tantas otras cosas que necesitaríamos varios tomos. 
+
+* [Juanan Del Río](https://www.getmanfred.com/bienvenida-manfred-juanan/)(Scout): Trotamundos Andaluz, cocinillas - ¡se presentó a Masterchef! -, informático y amante del deporte. Su referente es Monchi -por eso ha acabado en Manfred-, al que tiene tatuado en el pecho junto a las 6 copas de la UEFA. Es quien pone orden en nuestro CRM y estrategia a nuestros procesos de selección. Siempre tiene una visión interesante que aportar.
+
+* [Raúl Cotrina](https://www.getmanfred.com/llego-raul-cotrina/) (Scout): ¡Il capo! Alcalaíno que comenzó -hace milenios- como desarollador de Java, coqueteó con el mundo del Business Intelligence, hasta que se dejó seducir por la parte comercial y por Manfred 😉 donde nos deleita frecuentemente con el *"EFECTO COTRI"* -ya te pondremos al día :P-. Es un colchonero irredento y tiene *famiglia napoletana*, así que, si se la juegas te la juegas.
+
+*  [Raúl Recacha](https://www.getmanfred.com/nuevo-tech-lead-raul/) (Tech Lead): Ha cubierto el cupo de Raúles y de sevillanos admisible en una empresa tan gallega como la nuestra. Es una pieza clave no sólo para lanzar *Asgard*, sino también para el equipo de Manfred. Además, a veces gana partidos de tenis y está siempre dispuesto a hablar de rock de los 70 :P.
+
+* [Leo Poza](https://www.getmanfred.com/leo-se-une-a-manfred/)(Scout): después de haber pasado 15 años como desarrollador, decidió cambiarse al mundo del recruiting. Ha sido nuestra última incorporación, ¡pero ya lo sentimos como si llevara con nosotros años! A Leo, le encanta la cocina, la fotografía y la morcilla de Burgos. 
+
 *   [David Bonilla](https://twitter.com/david_bonilla) (Fundador): si un explorador ayuda a abrir rutas, la principal labor de David es identificar el destino donde nos deben llevar esas rutas e intentar que no nos desviemos demasiado. A veces lo consigue. Dice la leyenda que una vez acabó una maratón sin lesionarse.
 
 Hemos intentado enseñarte una foto presentable de todo el equipo, esto es lo mejor que hemos conseguido. 
@@ -79,9 +88,9 @@ Manfred es una empresa diseñada desde el Día 1 para ser **remota al 100%**, po
 
 Si estás en Madrid o pasas por allí, podrás ir al Hub de Sngular en Madrid, en la Calle Labastida, 1, desde el que te saludamos:
 
-![Equipo en la oficina](https://github.com/getmanfred/offers/blob/master/images/manfred-office-big.gif)
+<img src="https://github.com/getmanfred/offers/blob/master/images/manfred-office-big.gif" width="500" height="300" alt="Manfred Team"> </img></div>
 
-![Equipo en la grada de la oficina](https://github.com/getmanfred/offers/blob/master/images/manfred-office-grada.gif)
+<img src="https://github.com/getmanfred/offers/blob/master/images/manfred-office-grada.gif" width="500" height="300" alt="Manfred Team"> </img></div>
 
 ## Qué pedimos
 
