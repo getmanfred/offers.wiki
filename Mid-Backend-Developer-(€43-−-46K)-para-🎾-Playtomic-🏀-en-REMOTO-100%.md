@@ -87,8 +87,7 @@ Si cuando termine todo esto, quieres trabajar desde la oficina podrás hacerlo e
 
 ## Qué piden
 
-La lista de los Reyes Magos de Playtomic es muy sencilla y creemos que tiene todo el sentido del mundo:
-
+Nos han contado lo que buscan en el nuevo miembro de la familia Playtomic y nos nos parece nada descabellado 😜 
 
 *   Conocimiento sólido de **Java 8/9** habiendo trabajado con **Spring**.
 *   **Buena base en testing** con JUnit, TestNG o similares.
@@ -97,24 +96,22 @@ La lista de los Reyes Magos de Playtomic es muy sencilla y creemos que tiene tod
 
 Y para ir a por el pleno al quince, pero no indispensable...
 
-
-*   Spring Boot.
+*   Has trabajado en un entorno de microservicios usando Spring Boot.
+*   Has trabajado en un ambiente internacional y multicultural como el de Playtomic.
 *   Bases de datos NoSQL.
-*   Microservicios.
 *   Docker Swarm.
-*   Kakfa.
 *   Arquitecturas CQRS.
 *   Desarrollo siguiendo TDD. Si no has tenido ocasión de hacerlo, **en Playtomic estarán encantados de acompañarte en tu aprendizaje**.
 
 ## Qué ofrecen
 
-*   **Salario bruto de entre €43 y 46K** anuales según tu experiencia
-*   Trabajo **100% REMOTO**
-*   Oportunidad de trabajar en un **equipo top a nivel internacional, además de divertido** ¿quién juega al pádel en el trabajo?
+*   **Salario bruto de entre €43 y 46K** anuales según tu experiencia.
+*   Trabajo **100% REMOTO**.
+*   Oportunidad de trabajar en un **internacional y multicultural al que le encanta divertirse** ¿quién juega al pádel en el trabajo?
 *   **Jornada intensiva los meses de verano** 🌠
-*   **500 euros anuales** para formación
-*   Flexibilidad horaria y **autogestión del tiempo de trabajo**
-*   El mejor hardware para llevar a cabo tu trabajo (Suelen trabajar con Macbook Pro 13”)
+*   **500 euros anuales** para formación.
+*   Flexibilidad horaria y **autogestión del tiempo de trabajo**.
+*   El mejor hardware para llevar a cabo tu trabajo (Suelen trabajar con Macbook Pro 13”).
 *   Todos los años organizan varios all-hands donde dedican un día entero jugando al pádel, tenis, en la piscina o tomando cañas.
 *   Flexibilidad para acudir a eventos u organizar eventos en la oficina, en cuanto las circunstancias lo permitan :)
 *   Trabajar en un ambiente internacional con gente de distintos países.
