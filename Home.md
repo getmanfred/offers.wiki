@@ -98,6 +98,8 @@
 
 * [Engineering Manager (€70 − 80k + Perks) en Personio 🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(%E2%82%AC70-%E2%88%92-80k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
 # Operations
+* [Recruiter➖Scout (€25 − 30K ➕ Bonus) para Manfred (🏡 Full Remote)
+](https://github.com/getmanfred/offers/wiki/Recruiter%E2%9E%96Scout-(%E2%82%AC25-%E2%88%92-30K-%E2%9E%95-Bonus)-para-Manfred-(%F0%9F%8F%A1-Full-Remote))
 
 # FINALIZADOS
 
