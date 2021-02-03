@@ -1,3 +1,5 @@
+> Proceso finalizado con éxito. Turinlabs ya tiene a su senior Fontender :)
+***
 
 Nuestros amigos de [Turinlabs](https://turinlabs.com) nos han pedido ayuda para encontrar la pieza que les falta para completar el equipazo de producto que están montando: **Un o una developer que borde React en el front y que no se asuste por acercarse puntualmente a Node en el back**.
 
