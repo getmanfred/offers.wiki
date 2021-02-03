@@ -91,7 +91,7 @@ Si estás en Madrid o pasas por allí, podrás ir al Hub de Sngular en Madrid, e
 
 <img src="https://github.com/getmanfred/offers/blob/master/images/manfred-office-big.gif" width="500" height="300" alt="Manfred Team"> </img></div>
 
-<img src="https://github.com/getmanfred/offers/blob/master/images/manfred-office-grada.gif" width="500" height="300" alt="Manfred Team"> </img></div>
+<img src="https://github.com/getmanfred/offers/blob/master/images/manfred-office-grada.gif" width="500" height="300" alt="Manfred Team"> </img> </div>
 
 ## Qué pedimos
 
