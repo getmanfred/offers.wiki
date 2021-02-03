@@ -257,6 +257,7 @@
 * FINALIZADO [Mid Frontender React (€30 ➖ 33K Fijos ➕ Perks) para ThepowerMBA en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Mid-Frontender-React-(€30-➖-33K-Fijos-➕-Perks)-para-ThepowerMBA-en-Madrid-con-Remoto)
 * FINALIZADO [🚀 Frontend Developer (€45 − 55K) para Genial.ly en REMOTO 100%](https://github.com/getmanfred/offers/wiki/🚀-Frontend-Developer-(€45-%E2%88%92-55K)-para-Genial.ly-en-REMOTO-100%25)
 * FINALIZADO [Senior Frontend Developer (€50 − 60K ➕ Equity) para Satoshi's Games en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(€50-%E2%88%92-60K-➕-Equity)-para-Satoshi's-Games-en-REMOTO-100%25)
+* FINALIZADO [Senior Frontend Engineer (€51 − 60K) para Turinlabs en Remoto 100% 🏝](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Engineer-(%E2%82%AC51-%E2%88%92-60K)-para-Turinlabs-en-Remoto-100%25-%F0%9F%8F%9D)
 
 ## Full-Stack
 
