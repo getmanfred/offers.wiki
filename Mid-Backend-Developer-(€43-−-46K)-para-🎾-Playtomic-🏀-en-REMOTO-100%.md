@@ -119,4 +119,4 @@ Y para ir a por el pleno al quince, pero no indispensable...
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente escribe a jose@getmanfred. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Mid Backend Developer en Playtomic ¡Graciñas!
+Si ya eres manfredita, simplemente escribe a jose@getmanfred. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Aplaytomic_Ene21_JavaBack&offer=Mid%20Backend%20Developer%20at%20Playtomic&scoutname=Jose&scoutmail=jose%40getmanfred.com.) Por favor, indica en tu "Dream Job" que aplicas para el puesto de Mid Backend Developer en Playtomic ¡Graciñas!
