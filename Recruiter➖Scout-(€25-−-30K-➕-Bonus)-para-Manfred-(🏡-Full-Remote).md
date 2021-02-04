@@ -99,15 +99,16 @@ En nuestra lista de los Reyes Magos nos hemos pedido a un/a nuevo/a compañero/a
 
 ### MUST HAVEs
 
-*   Buenas **capacidades de comunicación**, tanto oral como escrita.
-*   Que te guste **trabajar con personas y para personas**.
-*   Que te guste el desarrollo de software, el mundo de la tecnología y las startups.
-*   Que puedas **trabajar en equipo**: pedir ayuda y saber prestarla cuando sea necesario.
+*   Tienes **experiencia como recruiter dentro del mundo _techie_ y startup**. 
 *   Que sepas trabajar en una **empresa orientada a objetivos** no a horarios. Recuerda que, un gran poder implica una gran responsabilidad.
+*   Buenas capacidades de comunicación, tanto oral como escrita.
+*   Que te guste **trabajar con personas y para personas**.
+*   Que te apasione la tecnología y entiendas como ésta puede cambiar la vida de las personas.
+*   Que sepas trabajar en equipo: pedir ayuda y saber prestarla cuando sea necesario.
+
 
 ### NICE TO HAVEs
 
-*   Experiencia trabajando en empresas de gestión de talento.
 *   Experiencia trabajando en empresas tecnológicas.
 *   Conocimientos de los fundamentos de metodologías ágiles.
 *   Saber gallego o andalú 💃
