@@ -20,6 +20,7 @@
 
 # Backend
 
+* [PHP Developer (entre €35 − 40K ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC35-%E2%88%92-40K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * [Senior JAVA Developer (entre €45 y 50K) para MyValue (Madrid (Alcorcón) 🏡 Remote 60➖80% after COVID)](https://github.com/getmanfred/offers/wiki/Senior-JAVA-Developer-(entre-%E2%82%AC45-y-50K)-para-MyValue-(Madrid-(Alcorc%C3%B3n)-%F0%9F%8F%A1-Remote-60%E2%9E%9680%25-after-COVID))
 * [Prestashop Developer (entre €35 y 40K ➕ Perks) para Tot-em (Madrid 🏡 Remote)](https://github.com/getmanfred/offers/wiki/Prestashop-Developer-(entre-%E2%82%AC35-y-40K-%E2%9E%95-Perks)-para-Tot%E2%9E%96em-(Madrid-%F0%9F%8F%A1-Remote))
 * [Backend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
@@ -129,7 +130,6 @@
 * FINALIZADO [Node Backend Developer (€40 − 45K) para Manfred (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Node-Backend-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-Manfred-(%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Backend developer (hasta 51K) para Tinybird 🐦 (Full Remote)](https://github.com/getmanfred/offers/wiki/Backend-developer-(hasta-51K)-para-Tinybird-%F0%9F%90%A6-(Full-Remote))
 * FINALIZADO [ERP .NET Developer (entre €37 y 45K) para Lucera en Valencia 🏡 80% Remote](https://github.com/getmanfred/offers/wiki/ERP-.NET-Developer-(entre-%E2%82%AC37-y-45K)-para-Lucera-en-Valencia-%F0%9F%8F%A1--80%25-Remote)
-* FINALIZADO [PHP Developer (entre €35 − 40K ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC35-%E2%88%92-40K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [PHP DEVELOPER (€35−42K) para isEazy 🌐🎓 (100% Remote)](https://github.com/getmanfred/offers/wiki/PHP-DEVELOPER-(%E2%82%AC35%E2%88%9242K)-para-isEazy-%F0%9F%8C%90%F0%9F%8E%93-(100%25-Remote))
 * FINALIZADO [PHP Developer (entre €30 y 35K) para Siguetuliga (A Coruña 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC30-y-35K)-para-Siguetuliga-(A-Coru%C3%B1a-%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [API Developer (hasta €30k) para Kronte 🎮 (Málaga ☀️ o Full Remote)](https://github.com/getmanfred/offers/wiki/API-Developer-(hasta-%E2%82%AC30k)-para-Kronte-%F0%9F%8E%AE--(M%C3%A1laga-%E2%98%80%EF%B8%8F--o-Full-Remoto))
