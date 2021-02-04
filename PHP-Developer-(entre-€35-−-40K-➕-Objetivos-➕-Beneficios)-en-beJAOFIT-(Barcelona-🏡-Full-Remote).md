@@ -1,5 +1,3 @@
-> PROCESO FINALIZADO
-
 Estamos gestionando para nuestros amigos de [beJAOFIT](https://www.bejaofit.com/) un proceso de selección para encontrar a una persona con la que contar para hacer despegar un producto que acaba de empezar. Un/a backend sin miedo a los retos.
 
 **beJAOFIT es una startup que busca mejorar los entrenamientos personalizados**, tanto desde la vista del usuario a través de una app, como del profesional que diseña los mismos, usando un CRM. Una solución que ayudará a muchos profesionales del deporte tanto en momentos del COVIDgedón como en el futuro.
