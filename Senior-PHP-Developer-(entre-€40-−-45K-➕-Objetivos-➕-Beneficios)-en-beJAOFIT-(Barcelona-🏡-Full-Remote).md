@@ -109,7 +109,7 @@ El equipo está compuesto por gente activa con un sentimiento de familia y piña
 
 Por pedir que no quede. Hemos hecho la lista de los Reyes Magos, pero ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
-*   3 años o más de experiencia profesional con Frameworks de PHP 
+*   4 años o más de experiencia profesional con Frameworks de PHP 
 *   Manejar GIT con soltura
 *   No tener miedo a la línea de comandos. No hace falta ser un crack en sistemas, pero sí saber brujulearse en entornos Unix.
 *   Experiencia profesional MySQL u otra base de datos relacional.
@@ -130,7 +130,7 @@ Raúl (raul.cotrina@getmanfred.com) estará encantado de ayudaros con cualquier 
 
 ## Qué ofrecen
 
-*   **Banda Salarial entre €35-40k fijos más un bonus por objetivos de €2K**.
+*   **Banda Salarial entre €40-45k fijos más un bonus por objetivos de €2K**.
 *   Bolsa de formación de hasta 1000€.
 *   Plan de entrenamiento personal y dietista. Ventajas de trabajar en el sector ;).
 *   Copago de iniciativas y beneficios a demanda.
