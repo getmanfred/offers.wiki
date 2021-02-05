@@ -20,7 +20,7 @@
 
 # Backend
 
-* [PHP Developer (entre €35 − 40K ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(entre-%E2%82%AC35-%E2%88%92-40K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
+* [Senior PHP Developer (entre €40 − 45K ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Developer-(entre-%E2%82%AC40-%E2%88%92-45K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * [Senior JAVA Developer (entre €45 y 50K) para MyValue (Madrid (Alcorcón) 🏡 Remote 60➖80% after COVID)](https://github.com/getmanfred/offers/wiki/Senior-JAVA-Developer-(entre-%E2%82%AC45-y-50K)-para-MyValue-(Madrid-(Alcorc%C3%B3n)-%F0%9F%8F%A1-Remote-60%E2%9E%9680%25-after-COVID))
 * [Prestashop Developer (entre €35 y 40K ➕ Perks) para Tot-em (Madrid 🏡 Remote)](https://github.com/getmanfred/offers/wiki/Prestashop-Developer-(entre-%E2%82%AC35-y-40K-%E2%9E%95-Perks)-para-Tot%E2%9E%96em-(Madrid-%F0%9F%8F%A1-Remote))
 * [Backend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
