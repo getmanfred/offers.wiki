@@ -109,15 +109,15 @@ El equipo está compuesto por gente activa con un sentimiento de familia y piña
 
 Por pedir que no quede. Hemos hecho la lista de los Reyes Magos, pero ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
-*   4 años o más de experiencia profesional con Frameworks de PHP 
+*   5 años o más de experiencia profesional con PHP 
+*   Experiencia solvente con Laravel 5
 *   Manejar GIT con soltura
 *   No tener miedo a la línea de comandos. No hace falta ser un crack en sistemas, pero sí saber brujulearse en entornos Unix.
 *   Experiencia profesional MySQL u otra base de datos relacional.
 *   Capacidad analítica y resolutiva para solventar desarrollos complejos
 
 ### Para ir a por el 10 (Opcional)
-
-*   Experiencia solvente con Laravel 5 
+ 
 *   Experiencia con Amazon AWS
 *   Experiencia desarrollando APIS
 *   Dominio de las llamadas a API e integraciones.
