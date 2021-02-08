@@ -40,7 +40,6 @@
 
 * [Frontend Developer (entre €30 − 35k) en Soluble Studio (Barcelona   🏠 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC30-%E2%88%92-35k)-en-Soluble-Studio-(Barcelona---%F0%9F%8F%A0-Full-Remote))
 * [Frontend Developer (€30 − 33K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-33K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
-* [Medior Frontend Developer (€26 − 36k) para OpositaTest (Coruña 🌊 o FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-(%E2%82%AC26-%E2%88%92-36k)-para-OpositaTest-(Coru%C3%B1a-%F0%9F%8C%8A-o-FULL-REMOTE-%F0%9F%8F%A1))
 * [Frontend Developer (€43 − 46K) para Playtomic 🎾 (Madrid, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE-(Madrid,-FULL-REMOTE))
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 
@@ -214,6 +213,7 @@
 
 ## Frontend
 
+* FINALIZADO [Medior Frontend Developer (€26 − 36k) para OpositaTest (Coruña 🌊 o FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-(%E2%82%AC26-%E2%88%92-36k)-para-OpositaTest-(Coru%C3%B1a-%F0%9F%8C%8A-o-FULL-REMOTE-%F0%9F%8F%A1))
 * FINALIZADO [Frontend Developer (entre €30 y 40K ➕ Perks) en Bimba y Lola (Vigo 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC30-y-40K-%E2%9E%95-Perks)-en-Bimba-y-Lola-(Vigo-%F0%9F%8F%A1-Full-Remote))
 * FINALIDAD [Junior Frontend Developer (hasta €25K) para Avantio 🧳 (Paterna, Valencia)](https://github.com/getmanfred/offers/wiki/Junior-Frontend-Developer-(hasta-%E2%82%AC25K)-para-Avantio-%F0%9F%A7%B3-(Paterna,-Valencia))
 * FINALIZADO [Frontend Developer (entre €35 - 40k ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(Entre-%E2%82%AC35-%E2%88%92-40K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
