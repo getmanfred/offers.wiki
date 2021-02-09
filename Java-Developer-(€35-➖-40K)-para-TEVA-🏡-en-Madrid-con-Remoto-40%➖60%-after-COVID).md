@@ -52,7 +52,7 @@ A estas alturas ya tendrás claras las áreas donde te gustaría mejorar y tendr
 
 ## Cómo lo harás
 
-No os vamos a engañar, **están en pleno proceso de transformación de sus procedimientos. Quieren más agilismo, más trabajo en equipo, más tests, más CI, más DevOps… Así que, todo lo que puedas aportar será bienvenido. **
+No os vamos a engañar, **están en pleno proceso de transformación de sus procedimientos. Quieren más agilismo, más trabajo en equipo, más tests, más CI, más DevOps… Así que, todo lo que puedas aportar será bienvenido.**
 
 Están abiertos al conocimiento. Cuentan con una biblioteca muy interesante a la que van incorporando nuevos títulos frecuentemente. Si necesitas un libro o un curso sobre una tecnología que te interese, lo tendrás a tu disposición. 
 
