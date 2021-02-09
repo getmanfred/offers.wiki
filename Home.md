@@ -12,7 +12,7 @@
 >Si no encuentras lo que buscas o tienes alguna duda ¡PREGÚNTANOS! La mayoría de los procesos los cubrimos sin llegar a publicar la oferta, y desde [team@getmanfred.com](mailto:team@getmanfred.com) te echaremos una mano encantados con lo que necesites 😊.
 ***
 >
-[Link button](http://example.com/){: .btn .btn-green }
+
 
 # Mobile
 
