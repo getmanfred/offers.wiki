@@ -1,4 +1,4 @@
-¿Estás al tanto de la polémica de los «youtubers andorranos»? ¿Crees que los impuestos son un robo? No, no es necesario que respondas ─todavía─ 😏. 
+¿Estás al tanto de la polémica de los «youtubers andorranos»? ¿Crees que los impuestos son un robo? No, no es necesario que respondas, no te preocupes 😏. 
 
 **TEVA transforma impuestos, contribuciones, tasas, alcabalas y gravámenes en maravillosas soluciones de gestión de la movilidad, control de accesos de vehículos a zonas restringidas, lectura de placas de matrículas…** **En fin, cosas de Smart Cities🏙️**. Y es que sus clientes son las administraciones públicas de cualquier tamaño. Te sentirás como un Robin Hood del siglo XXI, transformando el dinero de los impuestos arrebatados a los indefensos ciudadanos en prístinas ciudades de aires serranos. Con atascos, sí, pero de coches ECO.
 
@@ -21,7 +21,7 @@ Aunque el proyecto lleva ya varios años en producción no para de crecer (¡en 
 
 En el proyecto de Madrid Central **trabajan con Java 8 (a pelo) y con Spring Boot 2.x.** El _frontend_ está perpetrado con PrimeFaces 6.x, y la lógica de negocio de una gran parte está directamente en funciones de PL/PgSQL, que son invocadas bien EJB, bien con JPA. Para otra parte importante del proyecto usan Drools como motor de reglas de negocio, RabbitMQ como Middleware, Python 3 y hasta PHP 7.x con Symfony 5.x en contenedores Docker. Usan Jira de un modo particular, hay aplicativos en contenedores Docker, y de momento la integración continua es desconocida por esos lares. 
 
-Y **aquí es donde entras TÚ en juego. Están buscando una persona que quiera trabajar para los buenos, un Robin Hood con tiros pegaos en Java para que complemente al equipo y les ayude a refactorizar la plataforma**. 
+Y **aquí es donde entras TÚ en juego. Están buscando una persona que quiera trabajar para los buenos, un/a Robin Hood con tiros pegaos en Java para que complemente al equipo y les ayude a refactorizar la plataforma**. 
 
 
 ### En 1 mes...
