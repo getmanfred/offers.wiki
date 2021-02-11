@@ -1,4 +1,6 @@
-> Proceso abierto de forma recurrente, seguro que tenemos una nueva vacante esperando para ti :) 
+> PROCESO FINALIZADO CON ÉXITO. Mango ya tiene su Backend Developer :)
+
+***
 
 Estamos gestionando en exclusiva para nuestros amigos de **MANGO** un proceso de selección para reforzar la plantilla de un tremendo equipo que quiere seguir creciendo y perfeccionando un producto que recibe una **bestialidad de visitas diarias**.
 

@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO CON EXITO! OPOSITATEST YA TIENE, NO SOLO UNO SINO DOS FRONTENDERS!! ENHORABUENA A LOS MANFREDITAS QUE SE HAN INCORPORADO A ESTA GRAN FAMILIA.
+
+
 [Opositatest](https://www.opositatest.com/), ganadores en 2018 de la aceleradora SeedRocket y ganadores en 2019 del premio Emprendedor XXI en Galicia, están buscando sumar a **un/a desarrollador/a de JavaScript para web y mobile** de cara a reforzar su equipo técnico y seguir haciendo crecer un producto que está revolucionando la preparación de exámenes para oposiciones. Han contado con nosotros para echarles una mano en el proceso en exclusiva, por lo que os ayudaremos con todo lo necesario para conocer mejor su proyecto.
 
 Son la plataforma líder para la preparación tipo test de las oposiciones, **cuentan con más de ¡¡¡500.000!!! opositores inscritos en la plataforma** y una cuota de mercado envidiable que crece a buen ritmo.

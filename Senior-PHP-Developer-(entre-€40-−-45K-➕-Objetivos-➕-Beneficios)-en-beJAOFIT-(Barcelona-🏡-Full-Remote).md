@@ -1,5 +1,3 @@
-> PROCESO FINALIZADO
-
 Estamos gestionando para nuestros amigos de [beJAOFIT](https://www.bejaofit.com/) un proceso de selección para encontrar a una persona con la que contar para hacer despegar un producto que acaba de empezar. Un/a backend sin miedo a los retos.
 
 **beJAOFIT es una startup que busca mejorar los entrenamientos personalizados**, tanto desde la vista del usuario a través de una app, como del profesional que diseña los mismos, usando un CRM. Una solución que ayudará a muchos profesionales del deporte tanto en momentos del COVIDgedón como en el futuro.
@@ -21,7 +19,7 @@ Tendrás a dos personas ya asentadas en tareas de backend con los que podrás ha
 
 Después de un primer contacto con el mercado, han decidido priorizar la vía B2C de su negocio, creando[ una app](https://apps.apple.com/us/app/bejaofit/id1524479208) con la que ayudan a deportistas a crear un plan personalizado de ejercicios para alcanzar tus objetivos. Con un motor de creación de entrenamientos personalizados adaptados tanto para el gimnasio como para ejercicios en casa, se hará un coaching personalizado de cada usuario supervisado por profesionales. 
 
-**En unos pocos días tras haber lanzado un acuerdo con UN influencer de todos los que tienen preparados para publicar, han facturado en cinco cifras.** Y ni siquiera han tocado la vertiente B2B que le llevaría a adaptar su tecnología para servir contenido a gimnasios y entrenadores. CASI NADA. 
+**En unos pocos días tras haber lanzado un acuerdo con UN influencer de todos los que tienen preparados para publicar, han facturado en cinco cifras.** CASI NADA. En tres meses ya están presentes en 3 países y han lanzado 10 influencers. La previsión es lanzar 2 más a la semana, incorporando al menos 2 países al mes.
 
 **Toca ahora solucionar los primeros bugs y re-priorizar el roadmap después de medir el contacto con los usuarios.** Podrás tomar decisiones en la arquitectura de la app y empezar a implementar nuevas funcionalidades. Todo esto teniendo en mente que quieren abrir países nuevos y ya están pensando en la escalabilidad del producto. 
 
@@ -82,7 +80,8 @@ Adicionalmente al equipo técnico trabajarás con dos personas en el área de ma
 Las tres personas con las que tendrás más contacto en los primeros días serán:
 
 *   [Jordi Touza:](https://www.linkedin.com/in/jtouza/) CTO, más de 15 años de experiencia dirigiendo proyectos online. Ha trabajado en Atrápalo y los últimos ocho años mano a mano con el fundador de beJAOFIT en neventum, una plataforma líder en el sector de los eventos. Jordi es un Unicornio, un auténtico Full-Stack de los que pocos quedan.
-*   Dani: desarrollador con más de 15 años de experiencia en webs y 8 en desarrollo de apps. Dani probó suerte y lanzó su propia app hace ya cuatro años por lo que conoce de primera mano todas las dificultades con las que se encontrarán. Hace más de cinco años que el equipo trabaja con Dani así que la relación sigue consolidándose.
+* Javier y JJ, auténticos magos del frontEnd, con experiencia y solvencia, tú dale sun end point en el que apoyarse y moverán el mundo poniéndolo del revés
+* Víctor, recién incorporado, un ingeniero con pasión por el deporte con experiencia en el backend y en el emprendimiento, enamorado del Scrum y que lleva ya unas semanas peleándose con nuestro codigo para ayudarnos a crecer desde el back
 *   [Luis Rollón:](https://www.linkedin.com/in/luisrollongordo/?lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_top%3B8KMwpumCS0exXM89MXjOpQ%3D%3D&licu=urn%3Ali%3Acontrol%3Ad_flagship3_search_srp_top-search_srp_result&lici=lwfV3U1DSJej612u0XmClQ%3D%3D) Luis es un mago del UX pero con la sensibilidad de un developer. No en vano es ingeniero informático y cuenta con amplia experiencia como iOS Software Engineer. También sabe lo que se sufre cuando los creativos “toman más té del necesario”. Desde nuestra querida Zamora pone orden y unifica el producto trabajando 100% remoto. 
 *   [Alberto Sanz](https://www.linkedin.com/in/albertosanzalonso), CEO con más de 10 años en el sector online dirigiendo proyectos web. Sabe lo que es lanzar un proyecto de cero y acabar en 10 años prestando servicios en 72 países y gestionando la contratación de stands vía web con un GMV de más de 70M€ anuales. Le encanta navegar, la cocina y todo lo que sea aprender ;).
 
@@ -110,15 +109,15 @@ El equipo está compuesto por gente activa con un sentimiento de familia y piña
 
 Por pedir que no quede. Hemos hecho la lista de los Reyes Magos, pero ¿cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
-*   3 años o más de experiencia profesional con Frameworks de PHP 
+*   5 años o más de experiencia profesional con PHP 
+*   Experiencia solvente con Laravel 5
 *   Manejar GIT con soltura
 *   No tener miedo a la línea de comandos. No hace falta ser un crack en sistemas, pero sí saber brujulearse en entornos Unix.
 *   Experiencia profesional MySQL u otra base de datos relacional.
 *   Capacidad analítica y resolutiva para solventar desarrollos complejos
 
 ### Para ir a por el 10 (Opcional)
-
-*   Experiencia solvente con Laravel 5 
+ 
 *   Experiencia con Amazon AWS
 *   Experiencia desarrollando APIS
 *   Dominio de las llamadas a API e integraciones.
@@ -131,7 +130,7 @@ Raúl (raul.cotrina@getmanfred.com) estará encantado de ayudaros con cualquier 
 
 ## Qué ofrecen
 
-*   **Banda Salarial entre €35-40k fijos más un bonus por objetivos de €2K**.
+*   **Banda Salarial entre €40-45k fijos más un bonus por objetivos de €2K**.
 *   Bolsa de formación de hasta 1000€.
 *   Plan de entrenamiento personal y dietista. Ventajas de trabajar en el sector ;).
 *   Copago de iniciativas y beneficios a demanda.
@@ -139,4 +138,4 @@ Raúl (raul.cotrina@getmanfred.com) estará encantado de ayudaros con cualquier 
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **PHP Developer de beJAOFIT** ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=BeJAOFIT_Feb21_PHP&offer=Senior%20PHP%20Developer%20at%20BeJAOFIT&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **PHP Developer de beJAOFIT** ¡Graciñas!

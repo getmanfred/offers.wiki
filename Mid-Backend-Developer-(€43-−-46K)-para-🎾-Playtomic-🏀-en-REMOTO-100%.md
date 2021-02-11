@@ -1,9 +1,6 @@
-> PROCESO FINALIZADO CON ÉXITO. Playtomic ya tiene a su nuevo Mid Backend Developer :)
+Volvemos con nuestros amigos de [Playtomic](https://playtomic.io/) (rmmbr [Senior Frontend Developer](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-45-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)), [Senior Product Manager](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)) y [Senior UX Designer](https://github.com/getmanfred/offers/wiki/Senior-UX-UI-Designer-(entre-%E2%82%AC40K-y-50.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))) con un nuevo fichaje para el equipazo que están montando; Un/a Mid Backend Developer COMO LA COPA DE UN PINO.
 
-***
-Volvemos con nuestros amigos de [Playtomic](https://playtomic.io/) (rmmbr [Senior Frontend Developer](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-45-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)), [Senior Product Manager](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(entre-%E2%82%AC45K-y-60.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid)) y [Senior UX Designer](https://github.com/getmanfred/offers/wiki/Senior-UX-UI-Designer-(entre-%E2%82%AC40K-y-50.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))) con un nuevo fichaje para el equipazo que están montando; Un Mid Backend Developer COMO LA COPA DE UN PINO.
-
-¿Pero de verdad no os suenan todavía? Entonces es que no soléis reservar pistas de pádel, fútbol, tenis, squash… Es **la aplicación y plataforma SaaS de reservas de sedes deportivas más grande de Europa**: más de 100.000 usuarios activos, más de 3.000 pistas para reservar en 850 clubs. En España tienen el 80% del mercado del pádel, y llegan al 100% en Madrid… ¡OSOM!
+¿Pero de verdad no os suenan todavía? Entonces es que no soléis reservar pistas de pádel, fútbol, tenis, squash… Es **la aplicación y plataforma SaaS de reservas de sedes deportivas más grande de Europa**: más de 100.000 usuarios activos, más de 3.000 pistas para reservar en 850 clubs. En España tienen el 80% del mercado del pádel, y llegan al 100% en Madrid… *¡ÓSOM!*
 
 Son ya unas 50 personas, pero **siguen funcionando como una startup**: ambiente de trabajo dinámico, equipos ágiles y un enfoque muy pragmático en cuanto al uso de las tecnologías y un gran objetivo. Además, con la reciente adquisición de Playven [(noticia aquí)](https://www.marca.com/padel/2020/01/15/5e1f4f39268e3ea6208b45c1.html) han aumentado el equipo y el músculo para seguir haciendo cosas muy chulas.
 
@@ -48,7 +45,7 @@ En estos seis meses ya habrás hecho algún lanzamiento importante, y la primera
 
 ## Cómo lo harás
 
-Te unirás a un nuevo equipo con **colegas de Helsinki y Madrid**, pero no te preocupes, cuando el _Covidgedón_ pase, tendrás ocasión de jugar con todos ellos, porque viajan a menudo a Madrid.
+Te unirás a un nuevo equipo con **colegas de Helsinki y Madrid**, pero no te preocupes, cuando el _COVIDgedón_ pase, tendrás ocasión de jugar con todos ellos, porque viajan a menudo a Madrid.
 
 Este nuevo **equipo está a cargo de crear la nueva versión de la herramienta B2B**, así que vas a ser parte clave de las decisiones de arquitectura y de su implementación.
 
@@ -90,8 +87,7 @@ Si cuando termine todo esto, quieres trabajar desde la oficina podrás hacerlo e
 
 ## Qué piden
 
-La lista de los Reyes Magos de Playtomic es muy sencilla y creemos que tiene todo el sentido del mundo:
-
+Nos han contado lo que buscan en el nuevo miembro de la familia Playtomic y nos nos parece nada descabellado 😜 
 
 *   Conocimiento sólido de **Java 8/9** habiendo trabajado con **Spring**.
 *   **Buena base en testing** con JUnit, TestNG o similares.
@@ -100,24 +96,22 @@ La lista de los Reyes Magos de Playtomic es muy sencilla y creemos que tiene tod
 
 Y para ir a por el pleno al quince, pero no indispensable...
 
-
-*   Spring Boot.
+*   Has trabajado en un entorno de microservicios usando Spring Boot.
+*   Has trabajado en un ambiente internacional y multicultural como el de Playtomic.
 *   Bases de datos NoSQL.
-*   Microservicios.
 *   Docker Swarm.
-*   Kakfa.
 *   Arquitecturas CQRS.
 *   Desarrollo siguiendo TDD. Si no has tenido ocasión de hacerlo, **en Playtomic estarán encantados de acompañarte en tu aprendizaje**.
 
 ## Qué ofrecen
 
-*   **Salario bruto de entre €43 y 46K** anuales según tu experiencia
-*   Trabajo **100% REMOTO**
-*   Oportunidad de trabajar en un **equipo top a nivel internacional, además de divertido** ¿quién juega al pádel en el trabajo?
+*   **Salario bruto de entre €43 y 46K** anuales según tu experiencia.
+*   Trabajo **100% REMOTO**.
+*   Oportunidad de trabajar en un **internacional y multicultural al que le encanta divertirse** ¿quién juega al pádel en el trabajo?
 *   **Jornada intensiva los meses de verano** 🌠
-*   **500 euros anuales** para formación
-*   Flexibilidad horaria y **autogestión del tiempo de trabajo**
-*   El mejor hardware para llevar a cabo tu trabajo (Suelen trabajar con Macbook Pro 13”)
+*   **500 euros anuales** para formación.
+*   Flexibilidad horaria y **autogestión del tiempo de trabajo**.
+*   El mejor hardware para llevar a cabo tu trabajo (Suelen trabajar con Macbook Pro 13”).
 *   Todos los años organizan varios all-hands donde dedican un día entero jugando al pádel, tenis, en la piscina o tomando cañas.
 *   Flexibilidad para acudir a eventos u organizar eventos en la oficina, en cuanto las circunstancias lo permitan :)
 *   Trabajar en un ambiente internacional con gente de distintos países.
@@ -125,4 +119,4 @@ Y para ir a por el pleno al quince, pero no indispensable...
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente escribe a jose@getmanfred. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Mid Backend Developer en Playtomic ¡Graciñas!
+Si ya eres manfredita, simplemente escribe a jose@getmanfred. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Aplaytomic_Ene21_JavaBack&offer=Mid%20Backend%20Developer%20at%20Playtomic&scoutname=Jose&scoutmail=jose%40getmanfred.com.) Por favor, indica en tu "Dream Job" que aplicas para el puesto de Mid Backend Developer en Playtomic ¡Graciñas!

@@ -1,3 +1,6 @@
+> UPDATE 09 feb 2021: PROCESO PAUSADO. Hemos recibido +50 candidaturas para el puesto, ¡¡muchísimas gracias!! 
+No podemos atender más aplicaciones si queremos hacerlo con la profesionalidad y el cariño que siempre tratamos de hacer las cosas, aunque corramos el riesgo de dejar fuera a alguien que pueda encajar muy bien. Lo más importante ahora es daros respuesta lo antes posible, ¡en ellos estamos! 👩‍💻 
+
 Teniendo en cuenta que nos pasamos más de la mitad de nuestra vida adulta trabajando, en Manfred creemos que **todo el mundo merece un trabajo que le guste** y nuestra misión es ayudarles a conseguirlo.
 
 Bajo este lema, llevamos ya más de 2 años y cientos de procesos de selección cerrados con éxito y lo que es aún más importante para nosotros, con la mayor transparencia posible. Cada día seguimos luchando por hacer las cosas bien, con cariño, eficiencia y diseñando nuestro propio camino mientras lo recorremos.
@@ -42,7 +45,7 @@ Tu principal misión será **comprender las motivaciones y objetivos de las pers
 
 Somos una empresa con pocos años de vida, así que llegarás a un sitio donde los procesos y la cultura aún se están definiendo y que cada vez va más rápido. Tenemos un "Plan Maestro" y, al principio de cada mes, nos reunimos para planificar los hitos que queremos cumplir para avanzar con el mismo. Revisamos nuestro progreso cada dos semanas y hacemos una brevísima reunión diaria para comprobar que no hay ningún problema que nos impida cumplir nuestros objetivos.
 
-Usamos _hasta hoy😉_ **Slack** para comunicarnos continuamente, **Trello** para organizarnos, **Confluence** para recoger todo el conocimiento de la empresa, **Airtable** para administrar nuestra base de datos de candidatos y **Pipedrive** para gestionar los procesos de selección.
+Usamos _hasta hoy_ 😉 **Slack** para comunicarnos continuamente, **Trello** para organizarnos, **Confluence** para recoger todo el conocimiento de la empresa, **Airtable** para administrar nuestra base de datos de candidatos y **Pipedrive** para gestionar los procesos de selección.
 
 Una cosa está asegurada, y es que en Manfred, pasar, nos lo pasamos bien!
 
@@ -91,7 +94,7 @@ Si estás en Madrid o pasas por allí, podrás ir al Hub de Sngular en Madrid, e
 
 <img src="https://github.com/getmanfred/offers/blob/master/images/manfred-office-big.gif" width="500" height="300" alt="Manfred Team"> </img></div>
 
-<img src="https://github.com/getmanfred/offers/blob/master/images/manfred-office-grada.gif" width="500" height="300" alt="Manfred Team"> </img></div>
+<img src="https://github.com/getmanfred/offers/blob/master/images/manfred-office-grada.gif?raw=true" width="500" height="300" alt="Manfred Team"> </img> </div>
 
 ## Qué pedimos
 
@@ -99,15 +102,16 @@ En nuestra lista de los Reyes Magos nos hemos pedido a un/a nuevo/a compañero/a
 
 ### MUST HAVEs
 
-*   Buenas **capacidades de comunicación**, tanto oral como escrita.
-*   Que te guste **trabajar con personas y para personas**.
-*   Que te guste el desarrollo de software, el mundo de la tecnología y las startups.
-*   Que puedas **trabajar en equipo**: pedir ayuda y saber prestarla cuando sea necesario.
+*   Tienes **experiencia como recruiter dentro del mundo _techie_ y startup**. 
 *   Que sepas trabajar en una **empresa orientada a objetivos** no a horarios. Recuerda que, un gran poder implica una gran responsabilidad.
+*   Buenas capacidades de comunicación, tanto oral como escrita.
+*   Que te guste **trabajar con personas y para personas**.
+*   Que te apasione la tecnología y entiendas como ésta puede cambiar la vida de las personas.
+*   Que sepas trabajar en equipo: pedir ayuda y saber prestarla cuando sea necesario.
+
 
 ### NICE TO HAVEs
 
-*   Experiencia trabajando en empresas de gestión de talento.
 *   Experiencia trabajando en empresas tecnológicas.
 *   Conocimientos de los fundamentos de metodologías ágiles.
 *   Saber gallego o andalú 💃
@@ -125,9 +129,9 @@ Además de tu nómina, contarás con:
 
 📡 Trabajo remoto 100%, pero siempre con la posibilidad de acudir a la oficina de Madrid cuando quieras.
 
-🕓 Horario flexible (sólo se pide que estés disponible de 10:00 a 15:00h).
+🕓 Horario flexible (sólo se pide que estés disponible de 10:00 a 16:00h).
 
-🗺️ Plan de carrera & revisión de salario a los 6 meses.
+🗺️ Plan de carrera.
 
 💻 Equipo necesario para que puedas trabajar cómodamente (portátil, monitor de 27' y Passion Planner) & 🧸 Posibilidad de elegir tu entorno de trabajo: Linux, MacOS o Güindous.
 
@@ -138,4 +142,4 @@ Además de tu nómina, contarás con:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente pégale un toque a [Marta](mailto:marta@getmanfred.com). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5source=manfred&apply=Manfred_Ene21_Scout&offer=Scout%20at%20Manfred&scoutname=Marta&scoutmail=marta%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Scout en Manfred ¡Graciñas!
+Si ya eres manfredita, simplemente pégale un toque a [Marta](mailto:marta@getmanfred.com). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Manfred_Ene21_Scout&offer=Scout%20at%20Manfred&scoutname=Marta&scoutmail=marta%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Scout en Manfred ¡Graciñas!
