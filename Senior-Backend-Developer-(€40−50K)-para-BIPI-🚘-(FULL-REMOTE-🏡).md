@@ -114,6 +114,6 @@ Si quieres Kudos que te posicionen en la pole position 🏎️ o cerca en la par
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=BIPI_Feb20_SeniorBackendDev&offer=Sr_Backend_Developer%20at%20BIPI&scoutname=Juanan&scoutmail=juanan%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Tech Lead para Rolnik ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=BIPI_Feb20_SeniorBackendDev&offer=Sr_Backend_Developer%20at%20BIPI&scoutname=Juanan&scoutmail=juanan%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Backend Developer de BIPI ¡Graciñas!
 
 Este proceso está gestionado por [Juanan](https://twitter.com/jadrior), así que, si tienes cualquier pregunta, no dudes en contactarle en juanan@getmanfred.com :)
