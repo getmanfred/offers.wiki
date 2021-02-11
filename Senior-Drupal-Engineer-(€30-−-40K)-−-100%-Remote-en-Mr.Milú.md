@@ -86,22 +86,22 @@ Su oficina está en el centro de Madrid, pero ojo, eso no quiere decir que tenga
 
 Están buscando que se incorpore a su equipo una persona que traiga en la mochila estos conocimientos:
 
-- Cuatro o más años de experiencia en desarrollo Drupal
-- Experiencia en desarrollos de APIs (REST, GraphQL, etc)
-- Cuenta con experiencia en frameworks PHP (Symfony, Laravel, Codeigniter, etc)
-- MySQL / PostgreSQL
+- Cuatro o más años de experiencia en desarrollo **Drupal**
+- Experiencia en desarrollos de **APIs (REST, GraphQL, etc)**
+- Cuenta con experiencia en frameworks **PHP (Symfony, Laravel, Codeigniter, etc)**
+- **MySQL / PostgreSQL**
 - Uso habitual de control de versiones Git
-- Inglés técnico
+- **Inglés técnico**
 
 Son conscientes de que no se puede pedir todo en esta vida, pero si además tienes experiencia en alguno de estos puntos, sería la **re-pera**:
 
-- Ser miembro activo de la comunidad Drupal
+- **Ser miembro activo de la comunidad Drupal**
 - Ser organizado/a, intenta cada día mejorar y es consciente de que una programación modular y reutilizable ahorra tiempo
 - Haber trabajado en proyectos grandes en equipo, en los que había abstracción entre desarrollo back y front
-- Tener cuenta de Github y/o Bitbucket y aportaciones propias al software libre
+- Tener cuenta de **Github y/o Bitbucket** y aportaciones propias al software libre
 - Tener conocimientos básicos de servidores (Debian/Ubuntu, Apache, Nginx, MySQL, etc)
 - Conocimientos e integraciones con herramientas orientadas a la mejora de rendimiento y escalabilidad (varnish, redis, etc)
-- Tener experiencia de desarrollo en entornos virtualizados (vagrant, docker, etc)
+- Tener experiencia de desarrollo en entornos virtualizados **(vagrant, docker, etc)**
 - Contar con experiencia en frameworks e-commerce (Magento)
 
 
