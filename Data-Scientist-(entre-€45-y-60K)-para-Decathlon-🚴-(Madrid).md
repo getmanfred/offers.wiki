@@ -53,7 +53,9 @@ Empezarás a tener conversaciones con los equipos de negocio sobre posibles futu
 
 Y como no todo va a ser mejorar la vida de los demás, a Decathlon también le interesa   poder contribuir para aumentar tus competencias (soft skills y competencias técnicas) por lo que tu coach y tú, identificaréis las competencias clave para que puedas ir desarrollándolas de manera progresiva durante el primer año. 
 
-![coachin Decathlon](https://github.com/getmanfred/offers/blob/master/images/cocahing%20Decathlon.gif)
+[![Video Decathlon](https://github.com/getmanfred/offers/blob/master/images/Captura%20Video%20Decathlon.png)](https://www.youtube.com/watch?v=vm6bTozWUQI)
+
+
 
 ### En 6 meses...
 
