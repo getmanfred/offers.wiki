@@ -7,7 +7,7 @@ Por aportar algunos datos, Decathlon es un retailer de deporte y bienestar con 1
 
 Con la evolución de su modelo de negocio y el crecimiento digital actual, se están enfrentando a complejos desafíos a gran escala que requieren del mejor talento para superarlos con éxito y poner la Inteligencia Artificial al servicio de las personas. 
 
-![https://www.youtube.com/watch?v=vm6bTozWUQI](https://github.com/getmanfred/offers/blob/master/images/Captura%20Video%20Decathlon.png)
+[![Video Decathlon](https://github.com/getmanfred/offers/blob/master/images/Captura%20Video%20Decathlon.png)](https://www.youtube.com/watch?v=vm6bTozWUQI)
 
 ## Qué harás
 
