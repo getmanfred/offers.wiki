@@ -1,3 +1,5 @@
+> PROCESO FINALIZADO
+
 Nuestros amigos de [Smart Protection](https://smartprotection.com/es/) están creciendo rápidamente, y por ello, se han puesto en contacto con nosotros, para que los ayudemos a encontrar el talento que necesitan para seguir evolucionando. En esta ocasión, nos vamos a centrar en la figura de **SRE/DevOps** , pero podéis echar un vistazo a otras posiciones que estamos gestionando en exclusiva con ellos: [Tech Lead (entre €60 y 70K)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE)) , [Data Scientist (entre €50 y 60K)](https://github.com/getmanfred/offers/wiki/Data-Scientist-(entre-%E2%82%AC50-y-60K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE)) y la de [DecSecOps (entre €60 y 70K)](https://github.com/getmanfred/offers/wiki/DevSecOps-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE)).
 
 Smart Protection nace en 2015 para luchar contra la piratería digital y proteger a las marcas de la falsificación online.
