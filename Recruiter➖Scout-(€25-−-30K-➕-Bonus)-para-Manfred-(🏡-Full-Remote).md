@@ -1,4 +1,4 @@
-> UPDATE 09 feb 2021: PROCESO PAUSADO. Hemos recibido +50 candidaturas para el puesto, ¡¡muchísimas gracias!! 
+> UPDATE 09 feb 2021: NO SE ACEPTAN MÁS CANDIDATURAS. PROCESO PAUSADO. Hemos recibido +50 candidaturas para el puesto, ¡¡muchísimas gracias!! 
 No podemos atender más aplicaciones si queremos hacerlo con la profesionalidad y el cariño que siempre tratamos de hacer las cosas, aunque corramos el riesgo de dejar fuera a alguien que pueda encajar muy bien. Lo más importante ahora es daros respuesta lo antes posible, ¡en ellos estamos! 👩‍💻 
 
 Teniendo en cuenta que nos pasamos más de la mitad de nuestra vida adulta trabajando, en Manfred creemos que **todo el mundo merece un trabajo que le guste** y nuestra misión es ayudarles a conseguirlo.
