@@ -1,9 +1,9 @@
-Volvemos a la carga con nuestros amigos de [Portfolio Stock Exchange](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC50K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote)), pero esta vez lo hacemos para ayudarles a encontrar dos posiciones. En esta nos vamos a centrar en la de SRE/DevOps obsesionado con la seguridad.
+Volvemos a la carga con nuestros amigos de [Portfolio Stock Exchange](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC50K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote)), pero esta vez lo hacemos para ayudarles a encontrar dos posiciones. En esta nos vamos a centrar en la de SRE/DevOps obsesionado/a con la seguridad.
 
 
 Para los que estuvisteis despistados el año pasado, os contamos 👀: 
 
-**[Portfolio Stock Exchange](https://portfolio.exchange/) es la primera bolsa de valores del mundo que ofrece un mercado primario y secundario en la misma plataforma**, encargándose de la custodia y la post contratación de todos los emisores e inversores. Quieren traer el s.XXI a los mercados de capitales y cambiar los procesos caros, largos e infumables por unos procesos simplificados, ágiles y eficientes en tiempo y coste. Para ello Portfolio elimina 14 intermediarios tradicionales ahorrando a los clientes hasta el 90% del coste total mientras que da acceso directo a inversores de todos los tamaños, incluso minoristas.  
+**[Portfolio Stock Exchange](https://portfolio.exchange/) es la primera bolsa de valores del mundo que ofrece un mercado primario y secundario en la misma plataforma**, encargándose de la custodia y la post contratación de todos los emisores e inversores. Quieren actualizar al siglo XXI los mercados de capitales y cambiar los procesos caros, largos e infumables por unos procesos simplificados, ágiles y eficientes en tiempo y coste. Para ello Portfolio elimina 14 intermediarios tradicionales ahorrando a los clientes hasta el 90% del coste total mientras que da acceso directo a inversores de todos los tamaños, incluso minoristas.  
 
 ![](https://github.com/getmanfred/offers/blob/master/images/1.webp)
 
@@ -15,7 +15,7 @@ Son una compañía que espera liderar pronto los mercados de capitales europeo
 
 ## Qué harás
 
-En Portfolio hay dos empresas que están colaborando con los desarrollos y, lo que buscan es seguir creando su equipo interno. **Necesitan un perfil con canas en cloud que coja el toro por los cuernos y se encargue del diseño de la infra, y de seguir automatizando sus procesos.** 
+En Portfolio hay dos empresas que están colaborando con los desarrollos y lo que buscan es seguir creando su equipo interno. **Necesitan un perfil con canas en cloud que coja el toro por los cuernos y se encargue del diseño de la infra, y de seguir automatizando sus procesos.** 
 
 Normalmente llegamos a proyectos bastante avanzados, donde todas las decisiones estratégicas ya se han tomado. Pero aquí, la solución está en fase de diseño, por ello tu reto será:
 
@@ -25,7 +25,7 @@ Normalmente llegamos a proyectos bastante avanzados, donde todas las decisiones 
 
 **Son una empresa cloud native con toda su infra en AWS. Tienen montado un entorno de desarrollo con algunos pipelines automatizados para desplegar contenedores y aplicaciones serverless.** Ahora falta que les ayudes a acabar de definir esos pipelines y llevar el sistema a pre-producción y producción! 
 
-Quieren contar con tu opinión desde el primer momento. Valorarán tu crítica y reconducción desde el primer minuto. El equipo de Portfolio Stock Exchange quiere que te conviertas en el máximo conocedor de los vericuetos de cloud.🤓  Por ello, trabajarás en tu día a día con el equipo técnico  y las empresas de desarrollo, para alinear la infraestructura  a los requisitos de negocio, aportando tu experiencia y tus ganas para definir y construir la solución de IT que soportará el mercado de valores que están creando. 
+Quieren contar con tu opinión desde el primer momento, y valorarán tu crítica y reconducción desde que aterrices. El equipo de Portfolio Stock Exchange quiere que te conviertas en el/la máximo/a conocedor/a de los vericuetos de cloud.🤓  Por ello, trabajarás en tu día a día con el equipo técnico  y las empresas de desarrollo, para alinear la infraestructura  a los requisitos de negocio, aportando tu experiencia y tus ganas para definir y construir la solución de IT que soportará el mercado de valores que están creando. 
 
 **Tendrás la oportunidad de orientar el diseño de la infraestructura tanto para el producto como para las herramientas internas, así como definir e implementar los pipelines de CI/CD para los diferentes componentes**: frontend web, contenedores y aplicaciones serverless. Pero sobre todo, ayudarás a **implementar las best practices de la filosofía DevOps.**
  
@@ -45,7 +45,7 @@ Tendrás tiempo para **ojear cómo está desplegada la solución en AWS, sus com
 
 ### En 3 meses...
 
-Serás el máster de la infraestructura as a code, habrás automatizado despliegues, implementado nuevos componentes, definido la monitorización y habrás implementado tus propias recomendaciones de organización y seguridad. 🔒
+Serás el/la máster de la infraestructura as a code, habrás automatizado despliegues, implementado nuevos componentes, definido la monitorización y habrás implementado tus propias recomendaciones de organización y seguridad. 🔒
 
 
 ### En 6 meses...
@@ -60,7 +60,7 @@ Tendrás un conocimiento detallado de todo lo que hay montado. Se habrán desple
 
 ## Cómo lo harás
 
-Son un equipo bastante cohesionado, tanto en lo laboral, como en lo personal. Se sienten  orgullosos de que esto no es un trabajo, sino una pasión, donde se ayudan mutuamente si alguien se atranca. Trabajan y aprenden recíprocamente, compartiendo cervezas y música por videollamada para celebrar los éxitos que van consiguiendo  !Ya te advertimos que esto no era una startup convencional! 🦄
+Son un equipo bastante cohesionado, tanto en lo laboral, como en lo personal. Se sienten  orgullosos de que esto no es un trabajo, sino una pasión, donde se ayudan mutuamente si alguien se atranca. Trabajan y aprenden recíprocamente, compartiendo cervezas y música por videollamada para celebrar los éxitos que van consiguiendo. ¡Ya te advertimos que esto no era una startup convencional! 🦄
 
 **Serás parte fundamental de un equipo de primer nivel que está dispuesto a dejarse la piel para conseguir el éxito. Llevan más de dos años trabajando en la estructura legal, tecnológica y preparando el pipeline de ventas para facturar desde el día 1.**
 
@@ -73,7 +73,7 @@ Tendrás dailies, reuniones con proveedores de servicio, con las empresas de des
 
 ## Con quién lo harás
 
-El equipo está formado por gente que tiene entre 10 y 30 años de experiencia en mercados de capitales, inversión, legal y hasta ciberseguridad. Te presentamos a parte del equipo con el trabajarás en tu día a día:
+El equipo está formado por gente que tiene entre 10 y 30 años de experiencia en mercados de capitales, inversión, legal y hasta ciberseguridad. Te presentamos a algunas de las personas con las que trabajarás en tu día a día:
 
 *   [Mariano Torrecilla](https://www.linkedin.com/in/marianotorrecilla/) (Fundador) – Tiene más de 10 años de experiencia ayudando a startups a crecer y consolidarse, impartiendo formación en Marketing, Productos financieros y Blockchain en las mejores escuelas de negocios. Tiene un perfil dual de negocio y técnico, que te ayudará a aterrizar la solución. Y como le gusta la aventura, en sus ratos libres se escapa a perderse por el monte.
 
@@ -84,7 +84,7 @@ El equipo está formado por gente que tiene entre 10 y 30 años de experiencia e
 *   [Gonzalo Navarro](https://www.linkedin.com/in/gonzalo-navarro-ruiz-78258427/)  (Director de Compliance)–  Le acompañan 10 años de experiencia trabajando en BME (Bolsa española) e Iberclear, el depositario central de valores español, con un conocimiento profundo de la regulación y normativa aplicable (RGPD, LSSI, etc). Como buen abogado, es detallista, pero además entusiasta. Es otro abogado raro porque le apasiona la IA.
 
 *   [José López](https://www.linkedin.com/in/joselopezca/) (Tech Lead) y manfredita. Vamos a dejar que él mismo se presente y nos cuente su experiencia en Portfolio: 
-**"Después de 7 años como desarrollador backend y Tech Lead me uní a Portfolio buscando un nuevo reto profesional y vaya si lo encontré! En el día a día en Portfolio estoy rodeado de un equipo genial, con gente siempre dispuesta a echarte un cable y donde la palabra "proactividad" ha dejado de ser una palabra vacía : )  Aquí valoramos mucho las ideas y propuestas de todos y nos apoyamos para llevarlas adelante. Un entorno de 10 para seguir aprendiendo y creciendo profesionalmente" ;)**
+>*"Después de 7 años como desarrollador backend y Tech Lead me uní a Portfolio buscando un nuevo reto profesional y vaya si lo encontré! En el día a día en Portfolio estoy rodeado de un equipo genial, con gente siempre dispuesta a echarte un cable y donde la palabra "proactividad" ha dejado de ser una palabra vacía :).  Aquí valoramos mucho las ideas y propuestas de todos y nos apoyamos para llevarlas adelante. Un entorno de 10 para seguir aprendiendo y creciendo profesionalmente" ;)*
 
 
 ## Cuándo lo harás
@@ -111,7 +111,7 @@ Nos han pedido al Leonardo di Caprio de Wall Street, pero sabemos que eso va a s
 * Experiencia en **desarrollo de pipelines de CI/CD**
 
 
-### Para ir a por el 10 (❤️‍🔥 Lo importante  es lo anterior, pero... si además tuvieses experiencia en alguno de los siguientes puntos sería espectacular!!!):
+**Para ir a por el 10** (❤️‍🔥 Lo importante  es lo anterior, pero... si además tuvieses experiencia en alguno de los siguientes puntos sería espectacular!!!):
 
 * Conocimiento de redes
 * Experiencia en Seguridad en el desarrollo (DevSecOps), OWASP o hacking ético de aplicaciones web
