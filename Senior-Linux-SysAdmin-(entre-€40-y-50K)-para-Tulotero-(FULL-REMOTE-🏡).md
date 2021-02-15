@@ -124,7 +124,7 @@ Seguimos con más puntos extras 😉 si dispones de **conocimientos** en
 
 ## Qué ofrecen
 
-* 💸 Salario **entre €40k-50K** según experiencia y competencias.
+* 💸 Salario **entre €40k-50K** según experiencia y competencia + **1.200€ anuales por teletrabajo**
 * 🏡 Trabajo **100% remoto**, con un horario flexible.
 * 🎂 El día de **tu cumpleaños** es festivo para ti.
 * 💻 El equipo y accesorios que necesites para trabajar a gusto: Mac, Dell o similar.
