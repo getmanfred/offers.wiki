@@ -133,4 +133,4 @@ En resumen... **quieren a una persona con motivación y ganas de sacar adelante 
 ## ¿Cómo aplico?
 
 Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=PortfolioStockExchange_Feb21_SRE&offer=SRE%20at%20Portfolio%20Stock%20Exchange&scoutname=Marta&scoutmail=marta%40getmanfred.com). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de SRE/DevOps de Portfolio Stock Exchange**
-Recuerda, que si ya eres manfredita, sólo tienes que péganos un toque. Cualquier duda, simplemente escríbeme a marta@getmanfred.com. ¡Graciñas!
+Recuerda, que si ya eres manfredita, sólo tienes que pégarnos un toque. Cualquier duda, simplemente escríbeme a marta@getmanfred.com. ¡Graciñas!
