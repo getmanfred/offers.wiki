@@ -82,6 +82,7 @@
 
 # DevOps, SRE, SysAd
 
+* [Senior Linux SysAdmin (entre €40 y 50K) para Tulotero (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Linux-SysAdmin-(entre-%E2%82%AC40-y-50K)-para-Tulotero-(FULL-REMOTE-%F0%9F%8F%A1))
 * [SRE|DevOps (hasta €40K) para Portfolio Stock Exchange (🏡 Full Remote)
 ](https://github.com/getmanfred/offers/wiki/SRE%7CDevOps-(hasta-%E2%82%AC40K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote))
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
