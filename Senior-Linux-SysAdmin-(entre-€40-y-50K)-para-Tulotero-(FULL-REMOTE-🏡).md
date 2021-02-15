@@ -15,11 +15,11 @@ Como Ingeniero/a de Sistemas formarás parte del departamento de Sistemas (no po
 
 Trabajarás mano a mano con Fernando, que será tu medio limón 🍋 en el departamento y conjuntamente tomaréis las decisiones que haya que abordar en cada momento. 
 
-Poco a poco te harás con el dominio de cada uno de los sistemas involucrados en el negocio y su cometido. Será entonces cuando empieces a proponer mejoras, a definir tareas y llevarlas a cabo. Necesitan de tu proactividad para seguir mejorando la infraestructura, así que no dejes en el tintero ninguna de tus propuestas por muy loca que te parezca.
+Poco a poco te harás con el dominio de cada uno de los sistemas involucrados en el negocio y su cometido. Será entonces cuando empieces a proponer mejoras, a definir tareas y llevarlas a cabo. **Necesitan de tu proactividad** para seguir mejorando la infraestructura, así que no dejes en el tintero ninguna de tus propuestas por muy loca que te parezca.
 
-El primer reto al que te enfrentarás (aunque ya se están dando los primeros pasos) será la migración de toda la infraestructura, que actualmente tienen en Digital Ocean, a AWS. Una vez ahí se tendrán que configurar y procedimentar todas las tareas de mantenimiento y mejoras necesarias para poder escalar la carga de cada uno de los países donde tienen presencia actualmente acorde a la previsión de crecimiento que hay en los mismos. 
+El primer reto al que te enfrentarás (aunque ya se están dando los primeros pasos) será la **migración de toda la infraestructura, que actualmente tienen en Digital Ocean, a AWS**. Una vez ahí se tendrán que configurar y procedimentar todas las tareas de mantenimiento y mejoras necesarias para poder escalar la carga de cada uno de los países donde tienen presencia actualmente acorde a la previsión de crecimiento que hay en los mismos. 
 
-Esperan que te guste el “rock&roll” 🎸 (¡¡y las automatizaciones!!), porque además tendréis que hacer frente a aperturas en otros países, por lo que esta infraestructura tendrá que estar lo más automatizada posible.
+Esperan que te guste el “rock&roll” 🎸 (**¡¡y las automatizaciones!!**), porque además tendréis que hacer frente a aperturas en otros países, por lo que esta infraestructura tendrá que estar lo más automatizada posible.
 
 En Tulotero no entienden otra forma de trabajar que no sea mediante la colaboración entre equipos, así que para superar todos estos retos, trabajarás codo con codo con el resto de departamentos de Ingeniería, en especial con el área de Backend. Conjuntamente le sacaréis el máximo partido a AWS y aprovecharéis todo su potencial para seguir creciendo.
  
@@ -27,9 +27,9 @@ En Tulotero no entienden otra forma de trabajar que no sea mediante la colaborac
 
 ### En 1 mes...
 
-Tus ganas por conocer cómo funciona todo en Tulotero serán vitales para que tras este primer mes te hayas podido poner al día a nivel de tecnologías y entornos.
+Tus ganas por conocer cómo funciona todo en Tulotero serán vitales para que tras este primer mes te hayas podido **poner al día a nivel de tecnologías y entornos**.
 
-Igualmente, te habrá dado tiempo a conocer la mayoría de los procedimientos y el funcionamiento interno de Tulotero. Ya controlarás cada uno de los canales de Slack a través de los cuales te comunicarás con todos tus compañeros, así como con Notion para todas las tareas de gestión.
+Igualmente, te habrá dado tiempo a conocer la mayoría de los procedimientos y el funcionamiento interno de Tulotero. **Ya controlarás cada uno de los canales de Slack a través de los cuales te comunicarás con todos tus compañeros**, así como con Notion para todas las tareas de gestión.
 
 Habrás llevado a cabo tus primeras tareas, pero tranqui, las primeras no serán muy complejas y además tendrás todo el apoyo del resto de los equipos, independientemente del departamento que sean.
 
@@ -37,26 +37,26 @@ Irás conociendo poco a poco a todo el mundo, sabrás cuáles son sus puntos fue
 
 ### En 3 meses...
 
-Ya serás uno más dentro del equipo de Ingeniería y como tal comenzarás a participar en tus primeras guardias técnicas. Esto te permitirá disponer de una visión global de la empresa y saber cómo funciona el negocio en muchas capas. 
+Ya serás uno más dentro del equipo de Ingeniería y como tal **comenzarás a participar en tus primeras guardias técnicas**. Esto te permitirá disponer de una visión global de la empresa y saber cómo funciona el negocio en muchas capas. 
 
 Identificarás puntos de mejora e implementarás soluciones enfocadas a que vayan desapareciendo las incidencias poco a poco en las guardias.
-Trabajarás de forma autónoma en las tareas asignadas y serás responsable de algunos procesos internos, pero siempre contando con el apoyo del resto del equipo. Code Review es una máxima en Tulotero y el trabajo en equipo siempre por encima de las individualidades.
+Trabajarás de forma autónoma en las tareas asignadas y serás responsable de algunos procesos internos, pero siempre contando con el apoyo del resto del equipo. **_Code Review_** es una máxima en Tulotero y el trabajo en equipo siempre por encima de las individualidades.
 
 ### En 6 meses...
 
 Te sentirás cómodo/a ejecutando, resolviendo y planteando nuevas tareas sobre los diferentes entornos.
 
-Tus dotes de liderazgo y tu capacidad de proponer soluciones, harán que te conviertas en una pieza clave en el equipo, tu opinión será muy importante de cara a la toma de decisiones estratégicas relacionadas con sistemas y arquitectura de “infra”.
+**Tus dotes de liderazgo y tu capacidad de proponer soluciones**, harán que te conviertas en una pieza clave en el equipo, tu opinión será muy importante de cara a la toma de decisiones estratégicas relacionadas con sistemas y arquitectura de “infra”.
 
 ## Cómo lo harás
 
 En el día a día trabajarás con Fernando, con quien te distribuirás cada una de las tareas a abordar y codefinirás cada una de las soluciones que implantaréis con la ayuda del resto de áreas. Igualmente  mantendrás contacto continuo y fluido con el Project Manager.
 
-Todos los viernes se organizan sprints semanales con los que planifican lo que hay que hacer durante la semana siguiente. Se planifica junto con el manager cada una de las tareas que hay que abordar siguiendo un equilibrio entre avanzar en producto, incidencias urgentes que hayan podido salir durante la semana y deuda técnica que haya que ir reduciendo.
+**Todos los viernes se organizan sprints semanales con los que planifican lo que hay que hacer durante la semana siguiente**. Se planifica junto con el manager cada una de las tareas que hay que abordar siguiendo un equilibrio entre avanzar en producto, incidencias urgentes que hayan podido salir durante la semana y deuda técnica que haya que ir reduciendo.
 
 Esta reunión semanal se aborda siempre con el manager, y se decide a nivel de departamento las tareas que hay que llevar a cabo.
 
-Todas las tareas siempre se abordan como mínimo entre 2 personas. Por lo general para cada tarea se nombra un responsable y uno o varios revisores. Si la tarea lo requiere, y en función de su complejidad, se realiza una primera fase de planificación liderada por el responsable, que también deberá ser aprobada por los revisores. Una vez está definido lo qué hay que hacer y cómo, el desarrollo pasará por un Pull Request que también deberá ser aprobado antes de que se mergee en la rama principal que se desplegará en producción.
+**Todas las tareas siempre se abordan como mínimo entre 2 personas**. Por lo general para cada tarea se nombra un responsable y uno o varios revisores. Si la tarea lo requiere, y en función de su complejidad, se realiza una primera fase de planificación liderada por el responsable, que también deberá ser aprobada por los revisores. Una vez está definido lo qué hay que hacer y cómo, el desarrollo pasará por un Pull Request que también deberá ser aprobado antes de que se mergee en la rama principal que se desplegará en producción.
 
 La comunicación entre compañeros se realiza principalmente mediante 2 vías:
 * **Notion**: Donde gestionan una base de datos bastante flexible para hacer el seguimiento de las tareas que tiene cada uno y sus revisiones. La comunicación en esta vía es asíncrona y no se espera un feedback inmediato en cuanto a revisiones ni respuestas.
@@ -103,19 +103,19 @@ Cuando acabe esta situación anormal en la que nos encontramos, cada persona pod
 
 Hemos preguntado al propio equipo qué es lo que necesita un/a manfredita para esta posición, y la respuesta ha sido:  _“Alguien que sea un/a friki de Linux y a ser posible que haya trabajado en equipos responsables de la administración de sistemas en tiempo real con millones de usuarios”._ 
 Como esto es algo amplio, hemos querido aterrizar bien a la persona ideal:
-* Experiencia con arquitectura de sistemas Linux.
-* Sólidos conocimientos prácticos en Terraform y ansible.
-* Experiencia trabajando con la nube pública (si es AWS mejor que mejor!)
-* Que sea resolutivo/a y que a la hora de empezar una tarea intente llevarla a cabo hasta su finalización
+* Experiencia con **arquitectura de sistemas Linux**.
+* Sólidos conocimientos prácticos en **Terraform y ansible**.
+* Experiencia trabajando con la **nube pública** (si es AWS mejor que mejor!)
+* Que seas resolutivo/a y que a la hora de empezar una tarea intente llevarla a cabo hasta su finalización
 
-Si quieres posicionarte como uno de l@s candidat@s TOP, aquí tenemos algunas tecnologías que si has tocado te aportarán puntos extras:
+Si quieres posicionarte como uno de l@s candidat@s TOP, aquí tenemos algunas tecnologías que si **has tocado** te aportarán puntos extras:
 * Packer
 * Algún sistema RDBMS con preferencia PostgreSQL
 * Grafana y todo el stack de monitorización
 * Elastic Search
 * Wildfly
 
-Seguimos con más puntos extras 😉 si dispones de conocimientos en
+Seguimos con más puntos extras 😉 si dispones de **conocimientos** en
 * Postfix
 * Docker
 * Seguridad 
