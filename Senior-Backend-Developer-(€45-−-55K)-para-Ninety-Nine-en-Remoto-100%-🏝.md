@@ -1,3 +1,7 @@
+> Proceso finalizado con éxito, 99 ya tiene a su nuevo compi en el equipo.
+
+***
+
 Estamos gestionando en exclusiva para **nuestros amigos de<span style="text-decoration:underline;"> [Ninety Nine](https://www.ninetynine.com/)</span>** un proceso de selección para encontrar a un nuevo integrante del equipo de backend para trabajar dentro de un entorno de producto y seguir facilitanto a más y más personas acceder al mundo de la inversión. **(más info [en su blog de Medium](https://medium.com/ninetyniners/engineering-a-fintech-from-scratch-from-zero-to-one-93899ad9cac0)).**
 
 Ninety Nine es una Fintech española que se ha propuesto facilitarle la vida a todo aquel que quiera acceder al mundo de la inversión en bolsa con un producto intuitivo y muy potente.
