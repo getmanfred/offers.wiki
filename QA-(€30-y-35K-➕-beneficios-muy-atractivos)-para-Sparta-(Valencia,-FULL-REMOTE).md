@@ -102,7 +102,7 @@ Y, por si fuera poco, tienen intención de reunirse físicamente cada 3 meses en
 El stack de la API de Sparta es principalmente Kotlin y alguna pieza de Python, tienen un cliente web hecho con React, un cliente iOS, y una aplicación en Windows con WPF. Con lo cual buscan. Y con esto, ¿qué están buscando?:
 
 * **Experiencia en testing manual de aplicaciones web y móvil**
-* Experiencia profesional trabajando o gestionando una **aplicación de gestión de tests** como Xray, TestRay, Zephyr, etc.
+* Experiencia profesional trabajando o gestionando una **aplicación de gestión de tests** como Xray, TestRay, Zephyr, etc.. Ellos trabajan con Xray pero en ningun caso es un _blocker_ si has trabajado con otra :)
 * Mentalidad Analítica
 * Inglés hablado y escrito de forma fluida.
 
