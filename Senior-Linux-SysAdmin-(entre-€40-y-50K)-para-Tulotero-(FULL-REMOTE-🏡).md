@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de Tulotero un proceso de selección para encontrar a un/a Administrador de Sistemas preparado/a para aprender y aportar conocimientos. Que tenga una muy buena base de Linux con la que seguir sumando a un equipo pequeño, compenetrado y 100% remoto. Suena bien, ¿verdad?
+Estamos gestionando en exclusiva para nuestros amigos de Tulotero un proceso de selección para encontrar a **un/a Administrador de Sistemas** preparado/a para aprender y aportar conocimientos. Que tenga una muy buena base de Linux con la que seguir sumando a un equipo pequeño, compenetrado y 100% remoto. Suena bien, ¿verdad?
 
 TuLotero es una startup que empezó en el 2015 con el objetivo de hacer más divertida la compra de las loterías y apuestas del Estado (Euromillones, Primitiva, Lotería, etc.) aportando diferentes modalidades o funcionalidades como peñas, grupos de amigos... 
 
