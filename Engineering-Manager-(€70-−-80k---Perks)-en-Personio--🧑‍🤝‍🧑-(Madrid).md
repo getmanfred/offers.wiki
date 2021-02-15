@@ -1,6 +1,6 @@
 ## Introducción
 
-Personio es una start-up fundada en Alemania (🤤🥨) en 2015 por Hanno Renner, Roman Schumacher y Arseniy Vershinin. El primer paso en el mercado español ha sido [la adquisición de Rollbox ](https://elreferente.es/tecnologicos/personio-adquiere-la-staartup-espanola-rollbox/)en Abril 2018, una plataforma web para la automatización y cálculo de nóminas. Desde entonces han ido creciendo 🚀 y hoy en día ya son 42 Personios en el equipo en Madrid ;). 
+Personio es una start-up fundada en Alemania (🤤🥨) en 2015 por Hanno Renner, Roman Schumacher y Arseniy Vershinin. El primer paso en el mercado español ha sido [la adquisición de Rollbox ](https://elreferente.es/tecnologicos/personio-adquiere-la-staartup-espanola-rollbox/)en Abril 2018, una plataforma web para la automatización y cálculo de nóminas. Desde entonces han ido creciendo como un cohete 🚀 y hoy en día ya son 42 Personios en el equipo en Madrid ;). 
 
 Ojito que además, hace unos pocos días, Personio ha cerrado una ronda de financiación de 125 millones dólares, alcanzando así una valoración total de 1.700 millones para acelerar su expansión internacional. CASI NADA.
 
@@ -30,9 +30,9 @@ Te comentamos algunas de las funciones que harás en tu día a día 😊. **No l
 
 Tu foco estará puesto en:
 - Crear un **equipo de alto rendimiento**, motivado y donde tu máxima, como buen/a sensei, será el desarrollo de los ingenieros de tu equipo.
-- **Maximizing Impact**: tendrás que trabajar de manera estrecha con tus compañeros de producto y diseño para definir y llevar a cabo acciones que generen en mayor impacto posible.
-- **Arquitectura** deberás trabajar con tu equipo ayudando en la definición de las arquitecturas para lograr que se entreguen productos fiables, escalables, seguros y fáciles de mantener.
-- **Engineering culture** deberás ayudar a crear esa cultura ingenieril no solo dentro de tu departamento, también en toda la compañía.
+- **Maximizing Impact**: tendrás que trabajar de manera estrecha con tus compañeros de producto y diseño para definir y llevar a cabo acciones que generen el mayor impacto posible.
+- **Arquitectura** deberás trabajar con tu equipo en la definición del software a implementar para lograr productos fiables, escalables, seguros y fáciles de mantener.
+- **Engineering culture** deberás ayudar a crear esa cultura ingenieril en tu departamento y también en toda la compañía.
 - **Excelencia técnica**. Evangelizar e impulsar para que tu equipo desarrolle sus productos desde la excelencia técnica, que implemente las mejores prácticas y que tenga “hambre” de innovación y mejora constante.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/personio-engineering-manager/stack-tech.png)
@@ -58,13 +58,13 @@ Terminarás tus primeros 3 meses con el mid-probation feedback - un feedback 360
 ### En 6 meses...
 
 Conocerás el producto al 100% y sentirás tu impacto en la organización aportando soluciones completas a los problemas planteados. Serás capaz de entender el 100% de las metas y misión de tu tribu y estarás totalmente integrado/a en la cultura.
-Tu equipo habrá crecido más. Verás el avance de las personas que estés dirigiendo.
+Tu equipo habrá crecido más. Verás el avance de las personas que estés dirigiendo. Tendrás con todos ellos los primeros 1:1 y les ayudarás a crecer dentro de la empresa.
 
-Además en el 5º mes habrás tenido tu end-probation feedback para hacer una evaluación de tu aterrizaje en Personio.
+Además, en el 5º mes habrás tenido tu end-probation feedback para hacer una evaluación de tu aterrizaje en Personio.
 
 ## Cómo lo harás
 
-Ante todo esperan que afrontes tus retos con muchas ganas para crecer y mejorar el producto y que tú puedas seguir creciendo profesionalmente - ya que uno de sus Operating principles es #SeekToImprove. En tu día a día tendrás 1:1 con tu manager y feedback continuo de tu equipo. Además, dos veces al año tendrás una performance review para evaluar los logros y metas para el siguiente ciclo. Para ir mejorando en tu carrera, cuentan con formaciones internas y un presupuesto de formación (1.500€ por año). Para ello tienen definido un Career Path que diferencia  una carrera más centrada en liderando proyectos más complejos a nivel técnico o seguir creciendo como Engineering Manager.
+Ante todo, esperan que afrontes tus retos con muchas ganas para crecer y mejorar el producto y que tú puedas seguir creciendo profesionalmente - ya que uno de sus Operating principles es #SeekToImprove. En tu día a día tendrás 1:1 con tu manager y feedback continuo de tu equipo. Además, dos veces al año tendrás una performance review para evaluar los logros y metas para el siguiente ciclo. Para ir mejorando en tu carrera, cuentan con formaciones internas y un presupuesto de formación (1.500€ por año). Para ello tienen definido un Career Path que diferencia  una carrera más centrada en el liderazgo de proyectos más complejos a nivel técnico o seguir creciendo como Engineering Manager.
 
 Se organizan en equipos cross-funcionales. Trabajarás con otros engineering managers, backend, frontend engineers, diseñadores y product managers en un producto o funcionalidad de manera vertical. De esta manera tendrás la visión completa de las implicaciones de tu trabajo y podrás colaborar y aprender en todas las áreas del producto. 
 
