@@ -78,7 +78,6 @@
 # QA
 
 * [QA (€30 y 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/QA-(%E2%82%AC30-y-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
-* [QA Team Lead Engineering (€55 − 65K) en Packlink (Madrid  🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/QA-Team-Lead-Engineering-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(Madrid--%F0%9F%8F%A1-Full-Remote))
 
 # DevOps, SRE, SysAd
 
@@ -345,6 +344,7 @@
 
 ## QA
 
+* FINALIZADO [QA Team Lead Engineering (€55 − 65K) en Packlink (Madrid  🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/QA-Team-Lead-Engineering-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(Madrid--%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Quality Assurance Engineer (€32 − 36k) en Biocryptology 🖐️ (FULL REMOTE 🌍)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-Engineer-(%E2%82%AC32-%E2%88%92-36k)-en-Biocryptology-%F0%9F%96%90%EF%B8%8F-(FULL-REMOTE-%F0%9F%8C%8D))
 * FINALIZADO [QA Automation Manager (entre €40K y 50K ➕ PERKS) para Abiquo (Barcelona) 🏡 Remote Friendly](https://github.com/getmanfred/offers/wiki/QA-Automation-Manager-(entre-%E2%82%AC40K-y-50K-%E2%9E%95-PERKS)-para-Abiquo-(Barcelona)-%F0%9F%8F%A1-Remote-Friendly))
 * FINALIZADO [Senior QA Automation Engineer (€50 − 60 K ➕ stock) en Zscaler (Valencia 🌊)](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(€50%E2%88%92-60K-➕-stock)-en-Zscaler-(Valencia-🌊))
