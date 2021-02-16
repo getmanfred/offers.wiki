@@ -1,4 +1,4 @@
-> PROCESO FINALIZADO: C95 YA TIENE SU TECH LEAD!! GRACIAS A TOD@S LOS QUE HAN PARTICIPADO EN EL PROCESO.
+> **PROCESO FINALIZADO:** C95 YA TIENE SU TECH LEAD!! GRACIAS A TOD@S LOS QUE HAN PARTICIPADO EN EL PROCESO.
 
 **AVISO A NAVEGANTES**, Esta oferta únicamente está **dirigida a técnicos aventureros y amantes de participar en proyectos desde sus primeras fases**. [C95Creative](https://c95creative.com/) nos ha pedido que les ayudemos a encontrar con exclusividad **un/a Tech Lead** con numerosas muescas en su revólver y muchos tiros pegados. 
 
