@@ -95,7 +95,6 @@
 
 * [Tech Lead (hasta €55k) para Rolnik Capital Owners 📈 (Madrid Centro)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC55k)-para-Rolnik-Capital-Owners-%F0%9F%93%88-(Madrid-Centro))
 * [Tech Lead (entre €55 y 70K con Stock Options) para Capchase 🏡 Full Remote I 2nd position](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC55-y-70K-con-Stock-Options)-para-Capchase-%F0%9F%8F%A1-Full-Remote-%7C-2nd-position)
-* [Tech Lead (€42 − 48k) para C95 📐 (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC42-%E2%88%92-48k)-para-C95-%F0%9F%93%90-(Madrid))
 * [Development Manager (€65 − 70k ➕ Stock) en JFrog (Madrid con remoto💻)](https://github.com/getmanfred/offers/wiki/Development-Manager-(%E2%82%AC65-%E2%88%92-70k-%E2%9E%95-Stock)-en-JFrog-(Madrid-con-remoto%F0%9F%92%BB))
 * [Data Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Tech-Lead-(entre-€60-y-70K)-para-Smart-Protection-🌎-(Madrid-o-FULL-REMOTE))
 * [Engineering Manager (€70 − 80k + Perks) en Personio 🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(%E2%82%AC70-%E2%88%92-80k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
@@ -386,6 +385,7 @@
 
 ## Team Lead / Engineer Manager
 
+* FINALIZADO [Tech Lead (€42 − 48k) para C95 📐 (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC42-%E2%88%92-48k)-para-C95-%F0%9F%93%90-(Madrid))
 * FINALIZADO [Engineering Manager (hasta €60K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(hasta-%E2%82%AC60K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * FINALIZADO [Senior Engineering Manager (entre €70 y 80K) para Smart Protection 🌎 (Madrid o FULL REMOTE)
 ](https://github.com/getmanfred/offers/wiki/Senior-Engineering-Manager-(entre-%E2%82%AC70-y-80K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
