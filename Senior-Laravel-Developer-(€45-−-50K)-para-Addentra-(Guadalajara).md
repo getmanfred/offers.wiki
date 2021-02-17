@@ -1,4 +1,4 @@
-Empezamos el año ayudando de nuevo a nuestros amigos de [Addentra](https://github.com/getmanfred/offers/wiki/Engineer-manager-(hasta-60K-y-hasta-15K-de-variable)-para-Addentra-(Guadalajara)) a encontrar a su nueva piedra filosofal,  **un/a Full-Stack developer** que llegue para hacer su magia y ayude a construir un nuevo roadmap de cero. 
+Empezamos el año ayudando de nuevo a nuestros amigos de [Addentra](https://github.com/getmanfred/offers/wiki/Engineer-manager-(hasta-60K-y-hasta-15K-de-variable)-para-Addentra-(Guadalajara)) a encontrar a su nueva piedra filosofal,  **un/a Senior Laravel Developer** que llegue para hacer su magia y ayude a construir un nuevo roadmap de cero. 
 
 ![magic](https://github.com/getmanfred/offers/blob/master/images/magic.gif)
 
@@ -19,7 +19,7 @@ Gestiona está desarrollado en .NET, C# y SQL Server, pero para encarar el nuevo
 
 Desarrollando las nuevas funcionalidades que iban a impactar directamente en la internacionalización del producto y su escalabilidad, han visto que esta elección no era del todo eficiente, y ahí es cuando Esther, actual CTO y manfredita, llegó para hacer su magia y poner patas arriba todo lo que tenían. El rendimiento que les da **PHP+Laravel** no es comparable :D
 
-Como **Senior Full-Stack Developer**, te integrarás en el equipo muy rápidamente. **Pasarás tus días desarrollando en Laravel y les ayudarás con la interfaz y la parte de diseño. ¡JavaScript tiene que ser tu amigo!**
+Como **Senior Laravel Developer**, te integrarás en el equipo muy rápidamente. **Pasarás tus días desarrollando en Laravel** y poco a poco también podrás ir ayudándolos con la interfaz y la parte de diseño. ¡JavaScript será tu amigo!**
 
 Cuando te unes a un equipo inquieto y con pasión por lo que hacen surgen cosas tan chulas como esta :)  
 
@@ -88,8 +88,7 @@ Además tienes **posibilidad de teletrabajar** cuando lo necesites.
 Como era de esperar, no nos han pedido a un muggle cualquiera, sino a una persona que sepa conjurar un _Avada Kedavra_  sin que se le trabe la lengua... ¿Te atreves?
 
 
-* Bases sólidas de **Laravel o Symfony**
-* Conocimientos profundo en **Vanilla JS o Jquery**
+* Bases sólidas de **Laravel** Aunque si te  o Symfony**
 * Experiencia trabajando con MySQL y/o MariaDB en sistemas de alta disponibilidad
 * Conocimientos de **Testing y TDD**
 * Haber trabajado en entornos con metodología Agile, ellos trabajan con Scrum :)
@@ -98,6 +97,7 @@ Como era de esperar, no nos han pedido a un muggle cualquiera, sino a una person
 
 * Conocimientos de AWS
 * Entender un código .NET cuando lo ves
+* Algo de **Vanilla JS o Jquery**
 * Experiencia con automatizaciones (Jenkins…)
 
 ¡mejor que mejor!
@@ -114,4 +114,4 @@ Como era de esperar, no nos han pedido a un muggle cualquiera, sino a una person
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, escríbeme a marta@getmanfred.com. Si aún no lo eres, puedes convertirte en uno/a simplemente rellenando [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Addentra_Ene21_SrFullstack&offer=Senior%20Full-Stack%20Developer%20at%20Addentra&scoutname=Marta&scoutmail=marta%40getmanfred.com). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Full-Stack Developer en Addentra** ¡Graciñas 💃!
+Si ya eres manfredita, escríbeme a marta@getmanfred.com. Si aún no lo eres, puedes convertirte en uno/a simplemente rellenando [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Addentra_Ene21_Laravel&offer=Senior%20Laravel%20Developer%20at%20%20Addentra&scoutname=Marta&scoutmail=marta%40getmanfred.com). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Laravel Developer en Addentra** ¡Graciñas 💃!
