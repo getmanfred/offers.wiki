@@ -129,8 +129,8 @@ Y sería todo un plus si:
 *   **Salario €40-45K.**
 *   Posibilidad de obtener algún tipo de participación de la compañía.
 *   Presupuesto para coworking / oficina.
-*   Clases de inglés.
-*   **Horario flexible**, aunque deberás coincidir con el resto del equipo al menos cuatro horas de trabajo.
+*   Clases de inglés. 
+*   **Horario flexible**, aunque quieren coincidir con el resto del equipo al menos cuatro horas de trabajo.
 *   22 días de vacaciones.
 *   Presupuesto para formación.
 
