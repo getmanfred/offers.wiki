@@ -22,6 +22,7 @@
 
 # Backend
 
+* [Senior Laravel Developer (€45 − 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Senior-Laravel-Developer-(%E2%82%AC45-%E2%88%92-50K)-para-Addentra-(Guadalajara))
 * [Senior Backend Developer (€40−50K) para BIPI 🚘 (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC40%E2%88%9250K)-para-BIPI-%F0%9F%9A%98-(FULL-REMOTE-%F0%9F%8F%A1))
 * [Java Developer (€35 ➖ 40K) para TEVA 🏡 en Madrid con Remoto 40%➖60% after COVID](https://github.com/getmanfred/offers/wiki/Java-Developer-(%E2%82%AC35-%E2%9E%96-40K)-para-TEVA-%F0%9F%8F%A1-en-Madrid-con-Remoto-40%25%E2%9E%9660%25-after-COVID)
 * [Senior PHP Developer (entre €40 − 45K ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Developer-(entre-%E2%82%AC40-%E2%88%92-45K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
@@ -51,7 +52,6 @@
 
 # Full-Stack
 
-* [Senior Full Stack Developer (PHP ➕ Javascript) (€45 − 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Senior-Full-Stack-Developer-(PHP-%E2%9E%95-Javascript)-(%E2%82%AC45-%E2%88%92-50K)-para-Addentra-(Guadalajara))
 
 # Data
 
