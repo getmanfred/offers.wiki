@@ -397,4 +397,5 @@
 
 ## Operations
 
+* FINALIZADO [Customer Success Manager (€32 − 36k) en Biocryptology 🖐️🔓 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Customer-Success-Manager-(%E2%82%AC32-%E2%88%92-36k)-en-Biocryptology-%F0%9F%96%90%EF%B8%8F%F0%9F%94%93-(FULL-REMOTE))
 * FINALIZADO [Explorador@ (entre €18 y 35K ➕ Bonus) para Manfred (Madrid ➖ Remote friendly)](https://github.com/getmanfred/offers/wiki/Explorador@-(entre-%E2%82%AC18-y-35K-%E2%9E%95-Bonus)-para-Manfred-(Madrid-%E2%9E%96-Remote-friendly))
