@@ -111,7 +111,7 @@ Nos han pedido al Leonardo di Caprio del Lobo de Wall Street, pero sabemos que e
 * Experiencia en **entornos de integración continua para proyectos de front** 
 * El **testing automático** es tan importante o más que el propio código, queremos gente que tenga esto clarísimo 
 * Que pienses siempre en la UX (vamos a tener diferentes tipos de usuario y eso es un reto elegante).  
-* Experiencia en **proyectos web con front/back desacoplado. **
+* Experiencia en **proyectos web con front/back desacoplado.**
 * Conocimientos en sistemas de autenticación basados en OAuth/JWT. 
 
 **Para ir a por el 10** (❤️‍🔥 Lo importante  es lo anterior, pero... si además tuvieses experiencia en alguno de los siguientes puntos sería espectacular!!!):
