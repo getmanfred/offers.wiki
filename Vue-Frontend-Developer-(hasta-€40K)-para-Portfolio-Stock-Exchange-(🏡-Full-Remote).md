@@ -109,8 +109,8 @@ Nos han pedido al Leonardo di Caprio del Lobo de Wall Street, pero sabemos que e
 
 * **Dominio de Vue.js**
 * Experiencia en **entornos de integración continua para proyectos de front** 
-* El **testing automático** es tan importante o más que el propio código, queremos gente que tenga esto clarísimo 
-* Que pienses siempre en la UX (vamos a tener diferentes tipos de usuario y eso es un reto elegante).  
+* El **testing automático** es tan importante o más que el propio código, quieren gente que tenga esto clarísimo 
+* Que pienses siempre en la UX (van a tener diferentes tipos de usuario y es un reto elegante).  
 * Experiencia en **proyectos web con front/back desacoplado.**
 * Conocimientos en sistemas de autenticación basados en OAuth/JWT. 
 
