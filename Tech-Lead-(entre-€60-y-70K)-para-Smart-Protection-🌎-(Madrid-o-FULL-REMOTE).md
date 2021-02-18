@@ -1,5 +1,6 @@
 
->CANDIDATURAS COMPLETAS
+> PROCESO FINALIZADO CON ÉXITO. Smart Protection ya tiene su Tech Lead :)
+
 ***
 
 Estamos buscando en exclusiva para nuestros amigos de [Smart Protection](https://smartprotection.com/es/) un/a **Tech Lead** que sea la mezcla perfecta de espíritu analitico y creativo que encuentre su lugar en un entorno de flexibilidad y trabajo en equipo. 
