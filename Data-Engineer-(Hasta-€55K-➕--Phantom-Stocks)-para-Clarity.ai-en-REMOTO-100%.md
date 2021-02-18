@@ -27,7 +27,7 @@ Después del primer mes ya sabrás cómo está todo montado, te habrás empapado
 
 Empezarás a **analizar las decisiones que han hecho los diferentes equipos -back-end, infraestructura y _data science_- para empezar a enfrentarte a tus primeros retos.**
 
-Ya habrás asistido a un **_Tech Thursday_**, un jueves de cada dos el equipo de -video- junta para hablar de nuevas tendencias, tecnologías y todo lo que puedas esperar de un equipo que quiere mantenerse siempre al día.
+Ya habrás asistido a un **_Tech Thursday_**, un jueves de cada dos el equipo se -video- junta para hablar de nuevas tendencias, tecnologías y todo lo que puedas esperar de un equipo que quiere mantenerse siempre al día.
 
 ### **En 3 meses...**
 
