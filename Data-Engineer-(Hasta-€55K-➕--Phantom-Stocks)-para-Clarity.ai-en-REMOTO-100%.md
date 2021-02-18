@@ -35,7 +35,7 @@ En Clarity.ai tienen claro que su arquitectura no es la más sencilla del mundo 
 
 Estás empezando a tomar decisiones sobre cómo carajo mover los datos al Data Warehouse y viceversa -cómo ponerlos a disposición del producto- y ya comprenderás alguno de los retos más interesantes que se plantean, como el versionado y la trazabilidad de la información.
 
-Habrás disfrutado de tu primer viaje con el equipo y habrás tenido la oportunidad de dar una charla en un _Tech Thursday._
+Habrás tenido la oportunidad de dar una charla en un _Tech Thursday._
 
 ### **En 6 meses...**
 
