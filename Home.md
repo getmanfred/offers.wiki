@@ -53,6 +53,7 @@
 
 # Data
 
+*  [Data Engineer (Hasta €55K ➕ Phantom Stocks) para Clarity.ai en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Data-Engineer-(Hasta-%E2%82%AC55K-%E2%9E%95--Phantom-Stocks)-para-Clarity.ai-en-REMOTO-100%25)
 
 # Product
 
