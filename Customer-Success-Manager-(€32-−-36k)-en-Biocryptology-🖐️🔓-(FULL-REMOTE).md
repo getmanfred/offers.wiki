@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Biocryptology ya tiene a su nuevo Customer Success Manager :)
+
+***
+
 La mejora en la seguridad de los accesos físicos y virtuales es una realidad muy tangible. [Biocryptology](https://biocryptology.es/) ha venido a resolverlo ofreciendo **soluciones basadas en el uso de perfiles biométricos**. La necesidad es tal que no dan abasto y nos han llamado para que les ayudemos a encontrar al **Customer Success Manager** que ayude al producto a pasar al siguiente nivel.
 
 **Actualmente Biocryptology cuenta con un pool de advisors internacionales de primer nivel y el objetivo es ser un servicio global en 2 años** (lanzamiento internacional en Q3 de 2021). 
