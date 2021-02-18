@@ -1,3 +1,5 @@
+>> PROCESO FINALIZADO
+
 En Soluble Studio están que lo tiran y, tras incorporar a nada más y nada menos que 3 manfreditas a su equipo - un Frontend Tech Lead, un Frontend Developer y una maquetadora con React -, ahora confían en nosotros para buscar a su próximo/a Frontend Developer. Están buscando un perfil fundamental para el equipo de desarrollo, que les permita seguir creciendo en su misión por ayudar a startups y empresas a crear marcas activas. Alguien con experiencia en Javascript y en React, y que tenga cierta sensibilidad por el diseño, que es algo importante para el día a día de Soluble 😀
 
 Soluble es ese personaje outsider de la peli que te atrapa precisamente porque hace las cosas a su manera y le funcionan. Arrancaron como empresa en 2016 después de que las trayectorias como freelancers de sus dos socios fundadores se les fueran de las manos.
