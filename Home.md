@@ -181,6 +181,7 @@
 * FINALIZADO [Node Backend Lead (entre 42 y 50.000€ ➕ entre 0,75 y 1,5% EQUITY) en beClocked (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Backend-Lead-(entre-42-y-50.000%E2%82%AC-%E2%9E%95-entre-0,75-y-1,5%25-EQUITY)-en-beClocked-(Madrid))
 * FINALIZADO [Node Tech Lead (hasta 50.000€ ➕ Equity) en Racetick (Barcelona)](https://github.com/getmanfred/offers/wiki/Node-Tech-Lead-(hasta-50.000%E2%82%AC-%E2%9E%95--Equity)-en-Racetick-(Barcelona))
 * FINALIZADO [Lead CMS Developer 100% Remoto para ICTI (Entre 30 y 35K)](https://github.com/getmanfred/offers/wiki/Lead-CMS-Developer-100%25-Remoto-para-ICTI-(Entre-30-y-35K))
+* FINALIZADO [Senior CMS Developer (€35 − 40K) para ICTI en Remoto 100%](https://github.com/getmanfred/offers/wiki/Senior-CMS-Developer-(%E2%82%AC35-%E2%88%92-40K)-para-ICTI-en-Remoto-100%25)
 * FINALIZADO [NodeJS Medior Developer (entre 34 y 39.000€) para QDQ Media (Carabanchel, Madrid)](https://github.com/getmanfred/offers/wiki/NodeJS-Medior-Developer-(entre-34-y-39.000%E2%82%AC)-para-QDQ-Media-(Carabanchel,-Madrid))
 * FINALIZADO [PHP Developer (a partir de 30.000€) para Techpump (REMOTE FULL TIME) PROCESO FINALIZADO](https://github.com/getmanfred/offers/wiki/PHP-Developer-(a-partir-de-30.000%E2%82%AC)-para-Techpump-(REMOTE-FULL-TIME)--PROCESO-FINALIZADO)
 * FINALIZADO [Python Developer (entre €40 y 45K) para Passporter App (Valencia)](https://github.com/getmanfred/offers/wiki/Python-Developer-(entre-%E2%82%AC40-y-45K)-para-Passporter-App-(Valencia))
