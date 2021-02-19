@@ -38,7 +38,7 @@
 *  [Lead Backend Engineer (€55 − 65K) para Cobee en Madrid con Remoto 60%](https://github.com/getmanfred/offers/wiki/Lead-Backend-Engineer-(€55-%E2%88%92-65K)-para-Cobee-en-Madrid-con-Remoto-60%25)
 *  [Mid Backend Developer (€43 − 46K) para 🎾 Playtomic 🏀 en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-(€43-%E2%88%92-46K)-para-🎾-Playtomic-🏀-en-REMOTO-100%25)
 *  [Senior Drupal Engineer (€30 − 40K) − 100% Remote en Mr.Milú](https://github.com/getmanfred/offers/wiki/Senior-Drupal-Engineer-(%E2%82%AC30-%E2%88%92-40K)-%E2%88%92-100%25-Remote-en-Mr.Mil%C3%BA)
-* [Mid Senior JAVA backender (€35 − 45K) para Tulotero en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid---Senior-JAVA-backender-(%E2%82%AC35-%E2%88%92-45K)-para-Tulotero-en-REMOTO-100%25)
+*  [Mid−Senior JAVA backender (€35 − 45K) para Tulotero en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid%E2%88%92Senior-JAVA-backender-(%E2%82%AC35-%E2%88%92-45K)-para-Tulotero-en-REMOTO-100%25)
 
 # Frontend
 
