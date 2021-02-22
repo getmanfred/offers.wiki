@@ -2,9 +2,9 @@
 
 <table>
   <tr>
-    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="33%" alt="Manfred Team"></td>
-<td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="33%" alt="Manfred Team"></td>
-<td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="33%" alt="Manfred Team"></td>
+    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="100%" alt="Manfred Team"></td>
+<td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="100%" alt="Manfred Team"></td>
+<td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="100%" alt="Manfred Team"></td>
   </tr>
 </table>
 
