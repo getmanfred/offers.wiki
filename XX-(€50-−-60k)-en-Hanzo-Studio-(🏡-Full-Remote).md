@@ -16,8 +16,6 @@
   </tr>
 </table>
 
-<div style="text-align:center"><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" height="400" alt="Manfred Team"> </img></div>
-
 ## Qué harás
 
 **Serás el/la máximo/a responsable técnico/a de la compañía**, trabajando día a día con el fundador y demás miembros del equipo, por lo tanto, es un puesto técnico pero a la vez estratégico, actuando como bisagra entre la parte de negocio y la parte técnica, creando y liderando el equipo de ingeniería del software.
