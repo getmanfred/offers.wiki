@@ -1,10 +1,13 @@
-![Cristina](https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg?w=4000)
-
 <table>
   <tr>
     <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="100%" alt="Manfred Team"></td>
 <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/EduardodeFelipe-2x.jpg" width="100%" alt="Manfred Team"></td>
 <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/MiquelLopez.jpg" width="100%" alt="Manfred Team"></td>
+  </tr>
+  <tr>
+    <td>Cristina Gomez</td>
+<td>Eduardo de Felipe</td>
+<td>Miquel Lopez</td>
   </tr>
 </table>
 
