@@ -1,6 +1,6 @@
 <table cellspacing="0" cellpadding="0">
   <tr>
-  <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/MiquelLopez.jpg" height="500px" width="100%" alt="Hanzo Team"></td>
+  <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/MiquelLopez.jpg" width="100%" alt="Hanzo Team"></td>
     <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/pasted%20image%200.png" width="100%" alt="Hanzo Team"></td>
   </tr>
   <tr>
@@ -13,7 +13,7 @@
 
 <table cellspacing="0" cellpadding="0">
   <tr>
-    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" height="500px" width="100%" alt="Manfred Team"></td>
+    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="100%" alt="Manfred Team"></td>
 <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/EduardodeFelipe-2x.jpg" width="100%" alt="Manfred Team"></td>
   </tr>
   <tr>
