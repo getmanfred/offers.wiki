@@ -1,7 +1,7 @@
 <table cellspacing="0" cellpadding="0">
   <tr>
   <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/MiquelLopez.jpg" width="700px" height="637px" alt="Hanzo Team"></td>
-    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/pasted%20image%200.png" width="522px" height="637px" alt="Hanzo Team"></td>
+    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/pasted%20image%200.png" width="522px" height="600px" alt="Hanzo Team"></td>
   </tr>
   <tr>
     <td>Miquel Lopez</td>
@@ -13,8 +13,8 @@
 
 <table cellspacing="0" cellpadding="0">
   <tr>
-    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="522px" height="637px" alt="Manfred Team"></td>
-<td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/EduardodeFelipe-2x.jpg" width="522px" height="637px" alt="Manfred Team"></td>
+    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="522px" height="600px" alt="Manfred Team"></td>
+<td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/EduardodeFelipe-2x.jpg" width="522px" height="600px" alt="Manfred Team"></td>
   </tr>
   <tr>
     <td>Cristina Gomez</td>
