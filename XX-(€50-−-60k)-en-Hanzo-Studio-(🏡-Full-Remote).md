@@ -8,13 +8,13 @@
 <td>Joaquin Martí</td>
   </tr>
 <tr>
-    <td>CTO y socio de Hanzo. Miquel ha sido el motor a la hora de ir reposicionando Hanzo como un híbrido de diseño y tecnología. </td>
-<td>Technical Lead y uno de los fundadores de Hanzo. Joaquín es no sólo uno de los especialistas en front-end más fuertes que conocerás jamás, sino también un amor de persona. </td>
+    <td width="50%">CTO y socio de Hanzo. Miquel ha sido el motor a la hora de ir reposicionando Hanzo como un híbrido de diseño y tecnología. </td>
+<td width="50%">Technical Lead y uno de los fundadores de Hanzo. Joaquín es no sólo uno de los especialistas en front-end más fuertes que conocerás jamás, sino también un amor de persona. </td>
 
 <table cellspacing="0" cellpadding="0">
   <tr>
-    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="522px" height="600px" alt="Manfred Team"></td>
-<td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/EduardodeFelipe-2x.jpg" width="522px" height="600px" alt="Manfred Team"></td>
+    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="100%" alt="Manfred Team"></td>
+<td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/EduardodeFelipe-2x.jpg" width="100%" alt="Manfred Team"></td>
   </tr>
   <tr>
     <td>Cristina Gomez</td>
