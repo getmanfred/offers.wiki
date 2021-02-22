@@ -142,9 +142,9 @@ Valorarán si además de esos superpoderes, eres capaz de demostrarles que:
 ## Qué ofrecen
 
 * 💸 **Salario fijo de entre €50-60k**.
-* 🤓 Clases de **inglés** gratuitas los viernes por la mañana.
-* 🏡 **Remote Friendly** 
-* 😎 **Jornada intensiva los viernes**.
+* 🤓 Acceso a **formaciones**
+* 🏡 Trabajo **100% remoto y flexible** 
+* 😎 Trabajar con un equipazo de personas, donde _"the Sky is the limit"_
 
 
 ## ¿Cómo aplico?
