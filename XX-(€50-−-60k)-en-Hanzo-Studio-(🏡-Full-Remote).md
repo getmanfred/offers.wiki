@@ -1,5 +1,16 @@
 ![Cristina](https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg?w=4000)
 
+<table>
+  <tr>
+    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" height="400" alt="Manfred Team"></td>
+    <td>Maria Anders</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" height="400" alt="Manfred Team"></td>
+   <td>Mexico</td>
+  </tr>
+</table>
+
 <div style="text-align:center"><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" height="400" alt="Manfred Team"> </img></div>
 
 ## Qué harás
