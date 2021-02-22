@@ -1,7 +1,7 @@
 <table cellspacing="0" cellpadding="0">
   <tr>
   <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/MiquelLopez.jpg" width="100%" alt="Hanzo Team"></td>
-    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/pasted%20image%200.png" width="100%" alt="Hanzo Team"></td>
+    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/pasted%20image%200.png" width="100%" alt="Hanzo Team"></td>
   </tr>
   <tr>
     <td>Miquel Lopez</td>
