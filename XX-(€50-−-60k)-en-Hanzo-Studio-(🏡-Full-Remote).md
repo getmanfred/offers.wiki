@@ -1,38 +1,28 @@
 <table cellspacing="0" cellpadding="0">
   <tr>
-  <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/MiquelLopez.jpg" width="750px" alt="Hanzo Team"></td>
-    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/pasted%20image%200.png" width="750px" alt="Hanzo Team"></td>
-<td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/EduardodeFelipe-2x.jpg" width="750px" alt="Hanzo Team"></td>
-<td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="750px" alt="Manfred Team"></td>
+  <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/MiquelLopez.jpg" width="700px" height="637px" alt="Hanzo Team"></td>
+    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/pasted%20image%200.png" width="522px" height="637px" alt="Hanzo Team"></td>
   </tr>
   <tr>
     <td>Miquel Lopez</td>
 <td>Joaquin Martí</td>
-<td>Eduardo de Felipe</td>
-<td>Cristina Gomez</td>
   </tr>
 <tr>
     <td>CTO y socio de Hanzo. Miquel ha sido el motor a la hora de ir reposicionando Hanzo como un híbrido de diseño y tecnología. </td>
 <td>Technical Lead y uno de los fundadores de Hanzo. Joaquín es no sólo uno de los especialistas en front-end más fuertes que conocerás jamás, sino también un amor de persona. </td>
-<td>Entre otras cosas, Eduardo ha sido capaz de un equipo de 30+ de cero en UK y acabar trabajando para Google, Vodafone, Rolex, McLaren o Nike, Eduardo aterrizó en 2019 en Hanzo con unas ganas tremendas y el objetivo de convertirlo en el estudio con el que todos los clientes quieran trabajar y al que todo el mundo quiera pertenecer.</td>
-<td>Tras haber liderado equipos multidisciplinares en Jazztel, The Cocktail o Fjord, Cristina llegó en 2020 a Hanzo para darle un empujón a los procesos, el negocio y lo que se ponga por delante. Es más maja que las pesetas y entre muchas otras cosas, guardiana de la cultura Hanzo. </td>
-
 
 <table cellspacing="0" cellpadding="0">
   <tr>
-    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="100%" alt="Manfred Team"></td>
-<td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/EduardodeFelipe-2x.jpg" width="100%" alt="Manfred Team"></td>
-<td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/MiquelLopez.jpg" width="100%" alt="Manfred Team"></td>
+    <td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="522px" height="637px" alt="Manfred Team"></td>
+<td><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/EduardodeFelipe-2x.jpg" width="522px" height="637px" alt="Manfred Team"></td>
   </tr>
   <tr>
     <td>Cristina Gomez</td>
 <td>Eduardo de Felipe</td>
-<td>Miquel Lopez</td>
   </tr>
 <tr>
-    <td>Lorem fistrum a peich hasta luego Lucas no te digo trigo por no llamarte Rodrigor me cago en tus muelas caballo blanco caballo negroorl diodeno está la cosa muy malar amatomaa. Ese que llega no te digo trigo por no llamarte Rodrigor quietooor benemeritaar fistro. A gramenawer a peich pecador fistro. Diodenoo a gramenawer qué dise usteer pecador. De la pradera de la pradera no te digo trigo por no llamarte Rodrigor pecador pecador.</td>
-<td>Lorem fistrum a peich hasta luego Lucas no te digo trigo por no llamarte Rodrigor me cago en tus muelas caballo blanco caballo negroorl diodeno está la cosa muy malar amatomaa. Ese que llega no te digo trigo por no llamarte Rodrigor quietooor benemeritaar fistro. A gramenawer a peich pecador fistro. Diodenoo a gramenawer qué dise usteer pecador. De la pradera de la pradera no te digo trigo por no llamarte Rodrigor pecador pecador.</td>
-<td>Lorem fistrum a peich hasta luego Lucas no te digo trigo por no llamarte Rodrigor me cago en tus muelas caballo blanco caballo negroorl diodeno está la cosa muy malar amatomaa. Ese que llega no te digo trigo por no llamarte Rodrigor quietooor benemeritaar fistro. A gramenawer a peich pecador fistro. Diodenoo a gramenawer qué dise usteer pecador. De la pradera de la pradera no te digo trigo por no llamarte Rodrigor pecador pecador.</td>
+<td>Tras haber liderado equipos multidisciplinares en Jazztel, The Cocktail o Fjord, Cristina llegó en 2020 a Hanzo para darle un empujón a los procesos, el negocio y lo que se ponga por delante. Es más maja que las pesetas y entre muchas otras cosas, guardiana de la cultura Hanzo. </td>
+<td>Entre otras cosas, Eduardo ha sido capaz de un equipo de 30+ de cero en UK y acabar trabajando para Google, Vodafone, Rolex, McLaren o Nike, Eduardo aterrizó en 2019 en Hanzo con unas ganas tremendas y el objetivo de convertirlo en el estudio con el que todos los clientes quieran trabajar y al que todo el mundo quiera pertenecer.</td>
   </tr>
 </table>
 
