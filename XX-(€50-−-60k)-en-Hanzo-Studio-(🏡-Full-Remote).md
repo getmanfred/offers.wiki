@@ -1,4 +1,4 @@
-![Rolnik Owner](https://github.com/getmanfred/offers/blob/master/images/Rolnik%20-%20Deal%20Owner.gif)
+![Cristina](https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg?w=4000)
 
 
 
@@ -63,7 +63,7 @@ Tendrás todo el apoyo que necesites. Trabajarás mano a mano con el fundador Ja
 
 El día a día de Rolnik lo forman siete personas que están deseando conocerte y que tienen diversas habilidades que se complementan para que Rolnik funcione como un reloj. Estos son algunos de los actores principales con los que trabajarás todos los días:
 
-![Cristina](https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg)
+![Cristina](https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg?w=40)
 
 Puedes encontrar más información sobre cada uno de ellos en la sección [EQUIPO](http://www.rolnik.es/equipo) de su propia web.
 
