@@ -1,6 +1,6 @@
 ![Cristina](https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg?w=4000)
 
-
+<div style="text-align:center"><img src="https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/CristinaGomez-2x.jpg" width="700" height="400" alt="Manfred Team"> </img></div>
 
 ## Qué harás
 
