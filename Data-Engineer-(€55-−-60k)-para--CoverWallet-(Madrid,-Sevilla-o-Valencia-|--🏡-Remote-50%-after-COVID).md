@@ -163,4 +163,4 @@ Valorarán si además tienes experiencia en alguno de estos puntos:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escríbeme a marta@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](ttps://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=CoverWallet_Feb21_DataEngineer&offer=Data%20Engineer%20at%20CoverWallet&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Data Engineer de CoverWallet ¡Graciñas!
+Si ya eres manfredita, simplemente escríbeme a raul.cotrina@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](ttps://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=CoverWallet_Feb21_DataEngineer&offer=Data%20Engineer%20at%20CoverWallet&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Data Engineer de CoverWallet ¡Graciñas!
