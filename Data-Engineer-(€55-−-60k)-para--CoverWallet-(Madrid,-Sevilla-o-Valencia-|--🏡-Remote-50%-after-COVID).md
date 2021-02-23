@@ -129,6 +129,9 @@ CowerWallet crece como la espuma y ya tienen tres sedes en España:
 
 A los/as chicos/as de CoverWallet les gusta hacer piña, así que han implementado un modelo mixto: trabajan 3 días a la semana en la oficina y dos desde casa (o desde donde tú quieras 🚎)
 
+![CoverWaller](https://github.com/getmanfred/offers/blob/master/images/CoverWallet_team.jpg)
+
+
 ## Qué piden
 
 Los requisitos para este puesto son:
