@@ -19,7 +19,7 @@ Gestiona está desarrollado en .NET, C# y SQL Server, pero para encarar el nuevo
 
 Desarrollando las nuevas funcionalidades que iban a impactar directamente en la internacionalización del producto y su escalabilidad, han visto que esta elección no era del todo eficiente, y ahí es cuando Esther, actual CTO y manfredita, llegó para hacer su magia y poner patas arriba todo lo que tenían. El rendimiento que les da **PHP+Laravel** no es comparable :D
 
-Como **Senior Laravel Developer**, te integrarás en el equipo muy rápidamente. **Pasarás tus días desarrollando en Laravel** y poco a poco también podrás ir ayudándolos con la interfaz y la parte de diseño. ¡JavaScript será tu amigo!**
+Como **Senior Laravel Developer**, te integrarás en el equipo muy rápidamente. **Pasarás tus días desarrollando en Laravel** y poco a poco también podrás ir ayudándolos con la interfaz y la parte de diseño. ¡JavaScript será tu amigo!
 
 Cuando te unes a un equipo inquieto y con pasión por lo que hacen surgen cosas tan chulas como esta :)  
 
