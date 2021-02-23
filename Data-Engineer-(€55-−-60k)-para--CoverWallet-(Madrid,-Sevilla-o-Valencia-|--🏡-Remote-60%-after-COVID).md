@@ -61,58 +61,59 @@ Aparte de que estés cómodo en tu puesto, también quieren que puedas evolucion
 
 ## Con quién lo harás
 
-** Pablo Molina - CTO **
+<table cellspacing="0" cellpadding="0">
+  <tr>
+  <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember1.png" width="100%" alt="Hanzo Team"></td>
+    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember2.png" width="100%" alt="Hanzo Team"></td>
+  </tr>
+  <tr>
+    <td>Pablo Molina - CTO</td>
+<td>Javier de la Cueva - VP of Software Development (ex-facebook)</td>
+  </tr>
+<tr>
+    <td width="50%">Pablo es el CTO de CoverWallet, responsable de la visión técnica y de la estrategia de la plataforma. Gestiona todo el equipo de ingenieros (+100) incluyendo desarrollo, data, infra o seguridad. 
 
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember1.png)
+Antes de CoverWallet fue el **CTO de Kelisto** o **Justlanded** </td>
+<td width="50%">Javier es el VP de Software Development en Coverwallet, se encarga principalmente de asegurar la escalabilidad de los equipos y el éxito de los proyectos poniendo foco en metodologías y procesos.
 
+Antes de Coverwallet fue **Team manager en Facebook**, **profesor adjunto** en la Universidad Internacional de Valencia (VIU) y **Co-founder & CTO** de **Bookitit**.</td>
+</table>
 
-Pablo es el CTO de CoverWallet, responsable de la **visión técnica** y de la estrategia de la plataforma. Gestiona todo el equipo de ingenieros (+100) incluyendo desarrollo, data, infra o seguridad. 
+<table cellspacing="0" cellpadding="0">
+  <tr>
+  <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember3.jpeg" width="100%" alt="Hanzo Team"></td>
+    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember4.png" width="100%" alt="Hanzo Team"></td>
+  </tr>
+  <tr>
+    <td>Andrea Carrozo - Senior Backend - Valencia</td>
+<td>Abel Bendana Nuñez - Senior Salesforce - Madrid</td>
+  </tr>
+<tr>
+    <td width="50%">Andrea es Senior Ruby engineer en CoverWallet y actualmente está centrado en la escalabilidad de los sistemas que dan soporte a la plataforma en Australia.
 
-Antes de CoverWallet fue el **CTO de Kelisto** o **Justlanded**
+Antes de CoverWallet trabajó como software developer y project manager en **Norauto**</td>
+<td width="50%">Abel es Senior Salesforce engineer en CoverWallet y actualmente está centrado el crecimiento y mejora de los sistemas internos de Salesforce para garantizar la escalabilidad de la plataforma y mejora de las automatizaciones.
 
-**Javier de la Cueva - VP of Software Development (ex-facebook)**
+Antes de CoverWallet trabajó como salesforce developer en **Pharma Advisors** </td>
+</table>
 
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember2.png)
+<table cellspacing="0" cellpadding="0">
+  <tr>
+  <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember5.jpeg" width="100%" alt="Hanzo Team"></td>
+    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember6.png" width="100%" alt="Hanzo Team"></td>
+  </tr>
+  <tr>
+    <td>Antonio Monteagudo Zahoner - Senior Frontend - Valencia</td>
+<td>Daniel Ruiz- Lead Data Science - Madrid</td>
+  </tr>
+<tr>
+    <td width="50%">Antonio es Senior FrontEnd engineer en CoverWallet y actualmente está centrado en el área de pagos o checkout dando cabida a las distintas opciones que ofrece la plataforma en todo el mundo.
 
-Javier es el VP de Software Development en Coverwallet, se encarga principalmente de asegurar la **escalabilidad de los equipos** y el **éxito de los proyectos** poniendo foco en metodologías y procesos.
+Antes de CoverWallet trabajó como senior software developer en **Enalquiler** o **rumbo.es**</td>
+<td width="50%">Daniel es Data Science leader en CoverWallet y actualmente está centrado en la creación de modelos predictivos para estimación de precios o recomendaciones de productos.
 
-Antes de Coverwallet fue **Team manager en Facebook**, **profesor adjunto** en la Universidad Internacional de Valencia (VIU) y **Co-founder & CTO** de **Bookitit**.
-
-**Andrea Carrozo - Senior Backend - Valencia**
-
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember3.jpeg)
-
-
-Andrea es Senior Ruby engineer en CoverWallet y actualmente está centrado en la **escalabilidad de los sistemas** que dan soporte a la plataforma en Australia.
-
-Antes de CoverWallet trabajó como software developer y project manager en **Norauto**
-
-**Abel Bendana Nuñez - Senior Salesforce - Madrid**
-
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember4.png)
-
-
-Abel es Senior Salesforce engineer en CoverWallet y actualmente está centrado el **crecimiento y mejora de los sistemas internos de Salesforce** para garantizar la escalabilidad de la plataforma y mejora de las automatizaciones.
-
-Antes de CoverWallet trabajó como salesforce developer en **Pharma Advisors**
-
-**Antonio Monteagudo Zahoner - Senior Frontend - Valencia**
-
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember5.jpeg)
-
-Antonio es Senior FrontEnd engineer en CoverWallet y actualmente está centrado en el área de **pagos o checkout** dando cabida a las distintas opciones que ofrece la plataforma en todo el mundo.
-
-Antes de CoverWallet trabajó como senior software developer en **Enalquiler **o **rumbo.es**
-
-**Daniel Ruiz- Lead Data Science - Madrid**
-
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember6.png)
-
-
-Daniel es Data Science leader en CoverWallet y actualmente está centrado en la creación de **modelos predictivos** para estimación de precios o recomendaciones de productos.
-
-Antes de CoverWallet trabajó como senior Data Scientist en **Cabify**
-
+Antes de CoverWallet trabajó como senior Data Scientist en **Cabify**</td>
+</table>
 
 ## Cuándo lo harás
 
