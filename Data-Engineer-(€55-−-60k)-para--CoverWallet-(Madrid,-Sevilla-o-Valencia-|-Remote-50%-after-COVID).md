@@ -10,7 +10,7 @@ En esa capacidad de ofrecer un servicio en tan poco tiempo y de dar muchas posib
 
 En resumen, buscan a un/a enamorado/a del dato y de su procesamiento… ¿Serás tú?
 
-![alt_text]https://github.com/getmanfred/offers/blob/master/images/CowerWallet_gif1.gif)
+![alt_text](https://github.com/getmanfred/offers/blob/master/images/CowerWallet_gif1.gif)
 
 ## Qué harás
 
@@ -59,7 +59,7 @@ Los equipos se dividen por Tribus y dentro de cada Tribu existe la figura del Sc
 
 Aparte de que estés cómodo en tu puesto, también quieren que puedas evolucionar dentro de CoverWallet y tienen un “Carrer Path” muy bien implementado para que puedas crecer, pero no solo verticalmente, también de manera horizontal. ¿Por qué no? Imagina que en alguna de las muchas katas y hackathons que organizan descubres que quieres aprender una tecnología nueva o que te apasiona otra disciplina 🚀
 
- Con quién lo harás
+## Con quién lo harás
 
 **_Pablo Molina - CTO_**
 
