@@ -88,7 +88,7 @@ Además tienes **posibilidad de teletrabajar** cuando lo necesites.
 Como era de esperar, no nos han pedido a un muggle cualquiera, sino a una persona que sepa conjurar un _Avada Kedavra_  sin que se le trabe la lengua... ¿Te atreves?
 
 
-* Bases sólidas de **Laravel** Aunque si te  o Symfony**
+* Bases sólidas de **Laravel**. Aunque sirve también si las tienes en Symfony**
 * Experiencia trabajando con MySQL y/o MariaDB en sistemas de alta disponibilidad
 * Conocimientos de **Testing y TDD**
 * Haber trabajado en entornos con metodología Agile, ellos trabajan con Scrum :)
@@ -100,7 +100,7 @@ Como era de esperar, no nos han pedido a un muggle cualquiera, sino a una person
 * Algo de **Vanilla JS o Jquery**
 * Experiencia con automatizaciones (Jenkins…)
 
-¡mejor que mejor!
+...¡mejor que mejor!
 
 
 ## Qué ofrecen
