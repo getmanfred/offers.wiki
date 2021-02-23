@@ -15,7 +15,7 @@ El equipo de Hanzo sigue creciendo, en cuanto a proyectos, equipos y roadmaps se
 
 Bajo este contexto, aparece la necesidad de incorporar un **Technical Lead, una persona con superpoderes técnicos y de gestión, que trabaje de la mano del CTO y resto de leads (tanto técnicos como creativos).**
 
-**Ayudarás a definir todo tipo de proyectos,** desde pequeñas librerías de UI a complejos procesos de onboarding. Y **lo harás, desde la fase inicial de definición y venta del proyecto, pasando por la arquitectura de la solución, estructuración del proyecto y hasta la última línea de código o test de aceptación.** ¡Tienes que entender que en este proyecto _The Sky is the Limit_! 
+**Ayudarás a definir todo tipo de proyectos,** desde pequeñas librerías de UI a complejos procesos de onboarding, ecommerce con cloud engineering e integraciones. Y **lo harás, desde la fase inicial de definición y venta del proyecto, pasando por la arquitectura de la solución, estructuración del proyecto y hasta la última línea de código o test de aceptación.** ¡Tienes que entender que en este proyecto los límites sólo te los pondrás tú! 
 
 Te pedirán **interés por entender la estrategia, y el diseño de los productos y servicios.** La unión de estos con la tecnología es lo que hacen de Hanzo algo diferente a otras agencias o consultoras.
 
@@ -117,6 +117,7 @@ Son pioneros en esto, por lo que llevan  siglos  escuchando cómo diferentes ago
 
 De igual forma, Hanzo Studio tiene varias sedes en España, tanto en el centro de [Madrid](https://www.google.com/maps/place/Hanzo+Studio+S+L/@40.4080156,-3.7146526,15z/data=!4m2!3m1!1s0x0:0x4e994be526753f69?sa=X&ved=2ahUKEwjDu5qcgc7uAhVCKBoKHbh6DgIQ_BIwD3oECCAQBQ) como de [Barcelona](https://www.google.com/maps/place/Hanzo+Studio+S+L/@41.3937341,2.1666989,15z/data=!4m2!3m1!1s0x0:0x74d7fe529c8948e2?sa=X&ved=2ahUKEwjTyZuogc7uAhWjzIUKHXDTCH8Q_BIwCnoECBMQBQ) por lo que serás bien recibido/a, café en mano, si algún día quieres ir a trabajar a la ofi y así conocer algunos compañeros. 
 
+![Team](https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/Hanzo.png)
 
 ## Qué piden
 
@@ -144,7 +145,7 @@ Valorarán si además de esos superpoderes, eres capaz de demostrarles que:
 * 💸 **Salario fijo de entre €50-60k**.
 * 🤓 Acceso a **formaciones**
 * 🏡 Trabajo **100% remoto y flexible** 
-* 😎 Trabajar con un equipazo de personas, donde _"the Sky is the limit"_
+* 😎 Trabajar con un equipazo de personas, y en un proyectazo donde los únicos límites que te encontrarás serás los que te marques tú mismo.
 
 
 ## ¿Cómo aplico?
