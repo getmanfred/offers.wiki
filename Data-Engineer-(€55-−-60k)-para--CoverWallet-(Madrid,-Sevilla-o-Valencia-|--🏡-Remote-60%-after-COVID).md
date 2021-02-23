@@ -64,7 +64,7 @@ Aparte de que estés cómodo en tu puesto, también quieren que puedas evolucion
 <table cellspacing="0" cellpadding="0">
   <tr>
   <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember1.png" width="100%" alt="Hanzo Team"></td>
-    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember2.png" width="322px" alt="Hanzo Team"></td>
+    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember2.png" height="370px" alt="Hanzo Team"></td>
   </tr>
   <tr>
     <td>Pablo Molina - CTO</td>
