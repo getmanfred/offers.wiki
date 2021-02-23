@@ -61,7 +61,7 @@ Aparte de que estés cómodo en tu puesto, también quieren que puedas evolucion
 
 ## Con quién lo harás
 
-**_Pablo Molina - CTO_**
+** Pablo Molina - CTO **
 
 ![alt_text](https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember1.png)
 
