@@ -125,7 +125,7 @@ Hemos preguntado al propio equipo qué es lo que necesita un/a manfredita para e
 Como esto es algo amplio, hemos querido aterrizar bien a la persona ideal:
 
 *   Experiencia con **JAVA en la parte del backend**.
-*   Sólidos conocimientos en **buenas prácticas de programación, **sobre todo **testing** y preferiblemente **TDD**.
+*   Sólidos conocimientos en **buenas prácticas de programación,** sobre todo **testing** y preferiblemente **TDD**.
 *   Es muy recomendable que hayas trabajado en sistemas con alta concurrencia y operaciones transaccionales.
 *   Familiarizado con **CI/CD**.
 *   Recomendable experiencia trabajando con la **nube pública** (si es AWS ¡mejor que mejor!)
