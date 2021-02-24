@@ -1,19 +1,15 @@
 ¿Cuántas veces has visto startups que han despegado, se han asentado en el mercado y son de lo más top? ¿Cuántas de esas veces has pensado que te hubiera encantado formar parte de un proyecto similar desde sus inicios? Esta es tu oportunidad para formar parte de una startup que lleva desde 2016 en el mercado y trabaja ya con _la [crème de la crème](https://www.linguee.es/frances-espanol/traduccion/cr%C3%A8me+de+la+cr%C3%A8me.html)._ 🍦
 
-[Hdiv Security](https://hdivsecurity.com/) es tu oportunidad de unirte a un proyecto-cohete: son proveedores líderes de software de seguridad y una de las más importantes firmas en el mercado de las tecnologías IAST (Interactive Application Security Testing) y RASP (Runtime Application Self Protection) por sus productos rápidos de implementar y su cobertura completa sobre las principales amenazas.
+[Hdiv Security](https://hdivsecurity.com/) es tu oportunidad de unirte a un proyecto-cohete: son **proveedores líderes de software de seguridad y una de las más importantes firmas en el mercado de las tecnologías IAST** (Interactive Application Security Testing) **y RASP** (Runtime Application Self Protection) por sus productos rápidos de implementar y su cobertura completa sobre las principales amenazas.
 
 La compañía, ubicada en San Sebastián, está considerada pionera desde 2016 en el software de autoprotección. Actualmente, se integra con proveedores líderes de software comercial como Oracle, Spring (Pivotal) o Microsoft. La empresa cumple con los estándares establecidos por las agencias de ciberseguridad europeas y norteamericanas. 
 
-El hecho de que no hubiera ninguna herramienta similar en el mercado ha empujado a Hdiv a contar entre sus clientes con 4 de los 10 entidades financieras más importantes de Estados Unidos, y con 3 organizaciones gubernamentales de Estados Unidos, entre otros CLIENTACOS.
-
-
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.gif). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.gif "image_tooltip")
-
-
+El hecho de que no hubiera ninguna herramienta similar en el mercado ha empujado a Hdiv a contar entre sus clientes con 4 de los 10 entidades financieras más importantes de Estados Unidos, y con 3 organizaciones gubernamentales de Estados Unidos, entre otros **CLIENTACOS**.
+>
+<br>
+<img src="https://github.com/getmanfred/offers/blob/master/images/giphy%20(61).gif" alt="Spy Kid" width="50%"></img>
+<br>
+<br>
 Si te interesa esta oportunidad, ¡haznos un ping! Te guiaremos a través de todo el proceso para asegurarnos de que puedas BRILLAR y tener éxito :)
 
 
@@ -51,11 +47,10 @@ Habrás aterrizado, cada vez irás entendiendo más el producto HDIV y te sentir
 
 Te sentirás cómodo/a moviéndote por todos los ámbitos y recónditos de Marketing y serás capaz de proponer soluciones completas a los problemas planteados y liderar el equipo con total soltura, planteando incorporaciones valiosas para el mismo. Estarás haciendo grandes proyectos mano a mano con el resto de la troupe. 
 
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.gif). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.gif "image_tooltip")
-
+<br>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Hdiv_NinjaKidGif.gif" alt="Spy Kid" width="50%"></img>
+<br>
+<br>
 
 
 ## Cómo lo harás
@@ -85,11 +80,10 @@ El equipo de Hdiv está compuesto actualmente por unas 30 personas. Estos son al
 
 
     
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.jpg "image_tooltip")
+<br>
+<img src="https://github.com/getmanfred/offers/blob/master/images/HDiv_Team.jpg" alt="Spy Kid" width="50%"></img>
+<br>
+<br>
 
 
 
