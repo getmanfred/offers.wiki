@@ -81,7 +81,7 @@ El equipo de Hdiv está compuesto actualmente por unas 30 personas. Estos son al
 
     
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/HDiv_Team.jpg" alt="HDIV Team" width="75%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/HDiv_Team.jpg" alt="HDIV Team" width="85%"></img>
 <br>
 <br>
 
