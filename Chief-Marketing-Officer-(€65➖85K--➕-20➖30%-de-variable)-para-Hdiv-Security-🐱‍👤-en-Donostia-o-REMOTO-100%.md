@@ -93,7 +93,7 @@ El horario es flexible en Hdiv Security. Buscan facilitarte la vida, no complica
 
 Procuran que los integrantes de un equipo coincidan en su mayor parte de la jornada. ¡Tampoco mola trabajar solo/a por las noches cuando no tienes nadie al que preguntar! :)
 
-El horario más habitual en el equipo es de 8 horitas y 12 de lunes a jueves para disfrutar de la tarde del viernes, que a todos nos gusta, haciendo 6h y 15 min.
+El horario más habitual en el equipo es de 8 horitas y 15 minutos de lunes a jueves para disfrutar de la tarde del viernes, que a todos nos gusta, haciendo 6h y 15 min.
 
 
 ## Dónde lo harás
