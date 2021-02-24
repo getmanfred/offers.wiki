@@ -24,7 +24,7 @@ Liderarás esta área y, como persona de referencia en ella, **tendrás libertad
 *   Por supuesto tratarás el diseño, ejecución y **optimización SEO**, analizando y llevando a cabo estrategias de linkbuilding. 
 *   Asimismo, tendrás en tu mano la creación de un plan de contenidos orientados a la mejora del posicionamiento orgánico.
 *   Se llevará a cabo un análisis periódico de la competencia, no sólo a nivel SEO sino también a nivel SEM, lo cual te ayudará a detectar nuevas oportunidades que incrementen el ROI de las campañas publicitarias. 
-*   En lo relativo a** Paid Media**, también serás la persona referente en el diseño, ejecución y optimización de campañas PPC en Google, LinkedIn y Twitter. 
+*   En lo relativo a **Paid Media**, también serás la persona referente en el diseño, ejecución y optimización de campañas PPC en Google, LinkedIn y Twitter. 
 *   También tendrás el foco puesto en la optimización de landing pages para maximizar la **tasa de conversión**.
 *   Te encargarás de determinar la manera en la que se **distribuirán los contenidos** a través de los distintos canales SEO, Social Media, Email Marketing y Community Management que tendrás a tu disposición.
 
@@ -107,7 +107,7 @@ Cada trimestre, eso sí, se juntan para conocerse, comer juntos, hacer diferente
 
 ## Qué piden
 
-Buscan a una persona apasionada por el Marketing, y con experiencia previa (r)evolucionando equipos y llevando proyectos a otro nivel. Una combinación de visión estratégica y capacidad de liderazgo que cuadre con las siguientes capacidades y actitudes:
+Buscan a una persona apasionada por el Marketing, y con experiencia previa (r)evolucionando equipos y llevando proyectos a otro nivel. Una combinación de visión estratégica y capacidad de liderazgo que cuadre con las siguientes **capacidades y actitudes**:
 
 
 * Capacidad para trabajar en un entorno dinámico y en constante cambio. ¡En HDiv no te vas a aburrir!
@@ -157,7 +157,7 @@ Buscan a una persona apasionada por el Marketing, y con experiencia previa (r)ev
 
 * Conocimientos básicos de programación HTML, CSS y Javascript. En otras palabras, que el oscuro mundo del código (😜) no te dé miedo.
 
-Te sumarán minipuntos si además tienes experiencia en alguno de estos puntos:
+**Sumarás minipuntos** si además tienes experiencia en alguno de estos puntos:
 
 
 *   Trabajarás con SDR, por lo que se tendrá en cuenta experiencia probada en lead generation y/o market research para outbound.
@@ -169,11 +169,11 @@ Sabemos que la lista de los reyes magos es extensa en este caso, ¡pero no te pr
 
 ## Qué ofrecen
 
-*   💸 Salario de entre €70k-85K y 20%-30% de variable.
-*   🏡 Trabajo 100% remoto, con un horario flexible que te ayude a conciliar. 
+*   💸 Salario de entre **€70k-85K y 20%-30% de variable**.
+*   🏡 Trabajo **100% remoto**, con un horario flexible que te ayude a conciliar. 
 *   🤓 Formaciones (internas, en las que un compañero forma a los demás sobre alguna temática), asistencia a conferencias y posibilidad de crecer un proyecto propio lleno de retos. 
 *   Ambiente de trabajo internacional.
-*   Todo lo necesario para que estés cómodo/a allá donde trabajes: Equipo MacBook Pro nuevo, segunda pantalla...
+*   **Todo lo necesario para que estés cómodo/a allá donde trabajes**: Equipo MacBook Pro nuevo, segunda pantalla...
 *   Por último, pero no menos importante, un muy buen ambiente de trabajo en un equipo de apasionados por la tecnología.
 
 ## 
