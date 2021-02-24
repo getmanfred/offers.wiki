@@ -63,8 +63,8 @@ Aparte de que estés cómodo en tu puesto, también quieren que puedas evolucion
 
 <table cellspacing="0" cellpadding="0">
   <tr>
-  <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember1.png" width="100%" alt="Hanzo Team"></td>
-    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember2.png" width="100%" alt="Hanzo Team"></td>
+  <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember1.png" width="75%" alt="Hanzo Team"></td>
+    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember2.png" width="75%" alt="Hanzo Team"></td>
   </tr>
   <tr>
     <td>Pablo Molina - CTO</td>
@@ -81,8 +81,8 @@ Antes de Coverwallet fue **Team manager en Facebook**, **profesor adjunto** en l
 
 <table cellspacing="0" cellpadding="0">
   <tr>
-  <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember3.jpeg" width="100%" alt="Hanzo Team"></td>
-    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember4.png" width="100%" alt="Hanzo Team"></td>
+  <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember3.jpeg" width="75%" alt="Hanzo Team"></td>
+    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember4.png" width="75%" alt="Hanzo Team"></td>
   </tr>
   <tr>
     <td>Andrea Carrozo - Senior Backend - Valencia</td>
@@ -99,8 +99,8 @@ Antes de CoverWallet trabajó como salesforce developer en **Pharma Advisors** <
 
 <table cellspacing="0" cellpadding="0">
   <tr>
-  <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember5.jpeg" width="100%" alt="Hanzo Team"></td>
-    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember6.png" width="100%" alt="Hanzo Team"></td>
+  <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember5.jpeg" width="75%" alt="Hanzo Team"></td>
+    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember6.png" width="75%" alt="Hanzo Team"></td>
   </tr>
   <tr>
     <td>Antonio Monteagudo Zahoner - Senior Frontend - Valencia</td>
