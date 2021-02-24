@@ -72,7 +72,7 @@ En cuanto a metodologías, **utilizan Scrum, con sprints cada dos semanas, daily
 
 * [Esther García](https://www.linkedin.com/in/esthergb000/). CTO y manfredita. Esther llegó a Addentra hace poco menos de un año, y como mujer todoterreno que es, los ha ayudado a empujar el producto en la dirección necesaria para que sigan creciendo y mejorando como la espuma. Esther es ingeniera informática, y a lo largo de su carrera ha montado varias empresas, ha trabajado para Ebay, ha sido CTO... Como véis ¡A Esther no hay quien la pare! 
 
-![Addentra-Team](https://github.com/getmanfred/offers/blob/master/images/Addentra.jpeg)
+
 
 ## Cuándo lo harás
 
