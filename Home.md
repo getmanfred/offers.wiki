@@ -63,6 +63,8 @@
 
 # Marketing
 
+* [Chief Marketing Officer ((€65➖85K ➕ 20➖30% de variable) para Hdiv Security 🐱‍👤 en Donostia o REMOTO 100%](https://github.com/getmanfred/offers/wiki/Chief-Marketing-Officer-(%E2%82%AC65%E2%9E%9685K--%E2%9E%95-20%E2%9E%9630%25-de-variable)-para-Hdiv-Security-%F0%9F%90%B1%E2%80%8D%F0%9F%91%A4-en-Donostia-o-REMOTO-100%25)
+
 # Sales
 
 # C Level
