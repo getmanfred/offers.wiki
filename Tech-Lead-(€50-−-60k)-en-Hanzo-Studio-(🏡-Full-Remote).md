@@ -125,7 +125,7 @@ Como era de esperar, los chicos de Hanzo están abiertos a todo, por lo que no i
 
 Vamos a intentar dar forma a este superhumano que necesitan y a convertir esas necesidades en requisitos.¡Allá vamos! 
 
-* **Experiencia como arquitecto de soluciones y fundamentos sólidos en ingeniería del software.** 
+* **Experiencia como arquitecto/a de soluciones y fundamentos sólidos en ingeniería del software.** 
 * Experiencia convirtiendo requisitos/ necesidades en soluciones.
 * Experiencia en el desarrollo de canales digitales (front-end, back-end, móvil, nube pública, etc)
 * **Conocimiento y/o deseos de alinear tecnología con estrategia, diseño y contenido.** 
