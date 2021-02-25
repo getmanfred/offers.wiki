@@ -52,7 +52,7 @@
 
 # Data
 
-*  [Data Engineer (€55 − 60k) para  CoverWallet (Madrid, Sevilla o Valencia | 🏡 Remote 60% after COVID)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC55-%E2%88%92-60k)-para--CoverWallet-(Madrid,-Sevilla-o-Valencia-%7C--%F0%9F%8F%A1-Remote-60%25-after-COVID))
+*  [Data Engineer (€55 − 60k) para  CoverWallet (Madrid, Sevilla o Valencia | 🏡 Remote 60% after COVID)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC55-%E2%88%92-60k)-para--CoverWallet-(Madrid,-Sevilla-o-Valencia-%7C--%F0%9F%8F%A1-Remote-40%25-after-COVID))
 *  [Data Engineer (Hasta €55K ➕ Phantom Stocks) para Clarity.ai en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Data-Engineer-(Hasta-%E2%82%AC55K-%E2%9E%95--Phantom-Stocks)-para-Clarity.ai-en-REMOTO-100%25)
 
 # Product
