@@ -180,4 +180,4 @@ Sabemos que la lista de los reyes magos es extensa en este caso, ¡pero no te pr
 ¿Cómo aplico?
 
 
-Para aplicar sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de CMO para Hdiv, ¡GRACIÑAS!
+Para aplicar sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=HDIV_Feb21_CMO&offer=CMO%20at%20Hdiv&scoutname=Ra%C3%BAl&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de CMO para Hdiv, ¡GRACIÑAS!
