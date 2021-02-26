@@ -45,14 +45,16 @@ Te moverás por la consola como pez en el agua. Tendrás una idea más profunda 
  
 Irás asumiendo tareas y responsabilidades de forma progresiva, llevando el control y la comunicación con la empresa de Service Design.
 
+<br>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Hdiv%20Cat%20II.gif" alt="HDiv Geek Cat" width="50%"></img>
+<br>
+<br>
+
+
+
 ### En 6 meses...
 
 Será amo/a y Señor/a de todo el área front y empezarás a tomar tus propias decisiones estratégicas que incidirán en una mejora sustancial del producto. Los usuarios estarán encantados de tu incorporación al equipo porque la usabilidad de la aplicación habrá mejorado radicalmente. 
-
-<br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Hdiv_NinjaKidGif.gif" alt="Spy Kid" width="50%"></img>
-<br>
-<br>
 
 
 ## Cómo lo harás
@@ -95,6 +97,11 @@ La sede central la tienen en Donostia- San Sebastián, pero el equipo está dist
 Antes del COVIDgedón ya apoyaban en el trabajo remoto y desde el primer día han trabajado de esta forma. Creen fehacientemente en que es la forma más productiva, motivadora y compatible con la familia.
 
 Cada trimestre, eso sí, se juntan para conocerse, comer juntos, hacer diferentes actividades… El remoto no es ni mucho menos una barrera para fortalecer el equipazo que tienen y crear lazos entre ellos 😊.
+
+<br>
+<img src="https://github.com/getmanfred/offers/blob/master/images/HDiv%20Rol%20Game.png" alt="HDIV Team" width="85%"></img>
+<br>
+<br>
 
 ## Qué piden
 
