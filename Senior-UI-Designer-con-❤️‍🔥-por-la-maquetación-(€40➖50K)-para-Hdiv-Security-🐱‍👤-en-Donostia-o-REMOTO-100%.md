@@ -136,6 +136,6 @@ Si no cumples con todo al 100%, pero tienes claro que podrías cuadrar con el pu
 ## 
 ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=HDiv_Feb21_SeniorFrontend&offer=Sr_Frontend%20at%20HDiv&scoutname=Juanan&scoutmail=juanan%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior SysAdmin de Tulotero ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=HDiv_Feb21_SeniorFrontend&offer=Sr_Frontend%20at%20HDiv&scoutname=Juanan&scoutmail=juanan%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior UI Designer para HDiv ¡Graciñas!
 
 Este proceso está gestionado por [Juanan](https://twitter.com/jadrior), así que, si tienes cualquier pregunta, no dudes en contactarle en juanan@getmanfred.com :)
