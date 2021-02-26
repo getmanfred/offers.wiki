@@ -78,7 +78,7 @@ El equipo de Hdiv está compuesto actualmente por unas 30 personas distribuidas 
 Pero son muchos más los integrantes del equipo Java que irás conociendo si deseas embarcarte en esta aventura.
     
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/HDiv_Team.jpg" alt="HDIV Team" width="85%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/HDiv_Team.jpg" alt="HDIV Rol Game" width="50%"></img>
 <br>
 <br>
 
