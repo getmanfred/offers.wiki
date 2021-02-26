@@ -78,7 +78,7 @@ El equipo de Hdiv está compuesto actualmente por unas 30 personas distribuidas 
 Pero son muchos más los integrantes del equipo Java que irás conociendo si deseas embarcarte en esta aventura.
     
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/HDiv_Team.jpg" alt="HDIV Rol Game" width="50%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/HDiv_Team.jpg" alt="HDIV Team" width="85%"></img>
 <br>
 <br>
 
@@ -99,7 +99,7 @@ Antes del COVIDgedón ya apoyaban en el trabajo remoto y desde el primer día ha
 Cada trimestre, eso sí, se juntan para conocerse, comer juntos, hacer diferentes actividades… El remoto no es ni mucho menos una barrera para fortalecer el equipazo que tienen y crear lazos entre ellos 😊.
 
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/HDiv%20Rol%20Game.png" alt="HDIV Team" width="85%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/HDiv%20Rol%20Game.png" alt="HDIV Rol Game" width="50%"></img>
 <br>
 <br>
 
