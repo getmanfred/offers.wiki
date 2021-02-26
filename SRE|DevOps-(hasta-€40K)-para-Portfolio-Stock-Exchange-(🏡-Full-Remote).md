@@ -1,3 +1,7 @@
+> PROCESO CERRADO
+****
+
+
 Volvemos a la carga con nuestros amigos de [Portfolio Stock Exchange](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC50K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote)), pero esta vez lo hacemos para ayudarles a encontrar dos posiciones. En esta nos vamos a centrar en la de **SRE/DevOps obsesionado/a con la seguridad,** pero puedes echarle un vistazo a esta de [Vue Frontend Developer](https://github.com/getmanfred/offers/wiki/Vue-Frontend-Developer-(hasta-%E2%82%AC40K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote)).
 
 
