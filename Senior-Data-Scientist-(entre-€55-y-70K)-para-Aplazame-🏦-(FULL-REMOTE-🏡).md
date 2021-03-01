@@ -6,7 +6,7 @@ Uno de los pilares del área de Data es el desarrollo de un innovador sistema de
 
 >
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Burn%20Credit%20Card%20-%20Aplazame.gif" alt="Burn Credit Card" width="50%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Burn%20Credit%20Card%20-%20Aplazame.gif" alt="Burn Credit Card" width="70%"></img>
 <br>
 <br>
 
@@ -54,7 +54,7 @@ Estarás ejecutando tareas más avanzadas y de cierta complejidad con autonomía
 Despliegues automáticos de los modelos entrenados, manejo bayesiano de muestras censuradas, modelos de decisión en tiempo real, A/B testing con multi-armed bandits y detección de anomalías son algunos de los retos que estarás resolviendo.
 
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/row%20team%20Aplazame.gif" alt="HDiv Geek Cat" width="50%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/row%20team%20Aplazame.gif" alt="HDiv Geek Cat" width="85%"></img>
 <br>
 <br>
 
@@ -105,7 +105,7 @@ El equipo de Data de Aplazame está en pleno crecimiento e incorporarán a 3 per
 Y te dejamos por aquí una foto de equipo para que puedas ponerles cara 😉
     
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Aplazame%20Team.png" alt="Aplazame Team" width="85%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Aplazame%20Team.png" alt="Aplazame Team" width="70%"></img>
 <br>
 <br>
 
@@ -121,12 +121,12 @@ Los viernes salen a las 15h y en verano (julio y agosto) también tienen jornada
 
 ¡¡Donde quieras trabajar!! Podrás elegir si quieres trabajar en la oficina, en tu casa, o en cualquier lugar con buena conexión y unas bonitas vistas. 🏝️
 
-Disponen de una preciosa oficina preciosa en cuatro caminos (Madrid), donde podrás trabajar como si estuvieses en medio de un bosque, pero la realidad es que desde que empezó la pandemia se han preocupado muy mucho de la salud de su equipo y solamente van cuando lo necesitan. 
+Disponen de una preciosa oficina preciosa en cuatro caminos (Madrid), donde podrás trabajar como si estuvieses en medio de un bosque 🌳🌳 (si no te lo crees, mira la  imagen), pero la realidad es que desde que empezó la pandemia se han preocupado muy mucho de la salud de su equipo y solamente van cuando lo necesitan. 
 
 Tienen a gran parte del equipo trabajando desde otras ciudades. Así que eso no será ningún problema seas de donde seas.
 
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Captura%20de%20pantalla%202021-02-22%20a%20las%2016.03.29.png" alt="Aplazame Office" width="85%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Captura%20de%20pantalla%202021-02-22%20a%20las%2016.03.29.png" alt="Aplazame Office" width="90%"></img>
 <br>
 <br>
 
