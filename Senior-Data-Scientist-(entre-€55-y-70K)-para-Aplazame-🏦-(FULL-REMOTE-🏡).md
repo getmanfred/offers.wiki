@@ -105,7 +105,7 @@ El equipo de Data de Aplazame está en pleno crecimiento e incorporarán a 3 per
 Y te dejamos por aquí una foto de equipo para que puedas ponerles cara 😉
     
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Aplazame%20Team.png" alt="Aplazame Team" width="70%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Aplazame%20Team.png" alt="Aplazame Team" width="80%"></img>
 <br>
 <br>
 
