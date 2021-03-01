@@ -179,7 +179,8 @@ Por encima de todo, valoran que cumplas con los valores del equipo:
 *   Si no vives en España te ayudarán a mudarte.
 *   Presupuesto de 1.500€ para formación: conferencias, cursos, libros...
 *   Clases de idiomas. 3 horas a la semana de Inglés o Español.
-*   Ayuda para transporte 🚌  y comida de unos 68€ mensuales.
+*   Ayuda para transporte 🚌 / child care / health insurance de unos 68€ mensuales.
+*   300€ para que puedas montarte tu oficina 👩‍💻 
 *   Retribución flexible con [Cobee](https://cobee.io/blog/retribucion-flexible-cobee/): Usando la tarjeta Cobee puedes consumir determinados productos y servicios (guardería, transporte, educación, restaurantes) a través de tu salario y conseguir así una exención fiscal en tus gastos. 
 *   MacBook Pro y otras cosillas, como unos cascos BOSE tope gama 🤪.
 *   Unas preciosas oficinas en el centro de Madrid.
