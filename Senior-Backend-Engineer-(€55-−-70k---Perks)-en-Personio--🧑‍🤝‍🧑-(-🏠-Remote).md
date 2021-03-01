@@ -144,9 +144,8 @@ En Personio la mayoría de los equipos empieza entre las 8 y las 10h y se termin
 
 ## Dónde lo harás
 
-Durante este periodo la mayoría de los Personios están trabajando en remoto, aunque deseando poder volver a estas preciosas y recién reformadas [oficinas al lado del estadio Santiago Bernabeu](https://www.google.com/maps/place/Personio+SL/@40.4519221,-3.6928323,15z/data=!4m5!3m4!1s0x0:0x12934d213a6eabd3!8m2!3d40.4519221!4d-3.6928323) ⚽. Allí tendrás todo lo que necesites para poder trabajar de forma cómoda,  y también, desconectar en la hora de la comida o descansos: una cocina enorme con una cafetera 🔝, fruta, refrescos y algunas cervezas (nos han dicho que son muy fans de Estrella Galicia, importante), una “silent room” por si quieres meditar, rezar o simplemente estar solo un rato, whiteboards y muchas zonas de coworking por si te apetece cambiar de aires.
-
-A la vuelta a la oficina se implementará un nuevo sistema que permita a los Personios teletrabajar 🏠 algunos días a la semana. 
+Esta posición es 100% remota, es decir, podrás trabajar desde donde tú quieras. Si algún día te pesa demasiado estar tanto tiempo en casa,
+podrás ir a estas preciosas y recién reformadas [oficinas al lado del estadio Santiago Bernabeu](https://www.google.com/maps/place/Personio+SL/@40.4519221,-3.6928323,15z/data=!4m5!3m4!1s0x0:0x12934d213a6eabd3!8m2!3d40.4519221!4d-3.6928323) ⚽. Allí tendrás todo lo que necesites para poder trabajar de forma cómoda,  y también, desconectar en la hora de la comida o descansos: una cocina enorme con una cafetera 🔝, fruta, refrescos y algunas cervezas (nos han dicho que son muy fans de Estrella Galicia, importante), una “silent room” por si quieres meditar, rezar o simplemente estar solo un rato, whiteboards y muchas zonas de coworking por si te apetece cambiar de aires.
 
 ![alt_text](https://github.com/getmanfred/offers/blob/master/images/personio7.jpg)
 
@@ -174,7 +173,6 @@ Por encima de todo, valoran que cumplas con los valores del equipo:
 ## Qué ofrecen
 
 *   💸 Salario de entre €55-70K.
-*   Flexibilidad de horarios y posibilidad de teletrabajar 🏡. Durante este periodo todos nuestros empleados están trabajando en remoto y en el futuro habrá la posibilidad de trabajar varios días en remoto.
 *   26 + 2 días de vacaciones (24 y 31 de diciembre para que puedas pasar las navidades más tranquilo/a). 
 *   1 día para formación + Personio Impact Day`s - puedes dedicar un día al año en un proyecto social de tu elección.
 *   Facilidades para los papis. Si tu hij@ 🧒 se pone malit@ tendrás días extra (5 por cada hijo) para poder cuidarlos.
