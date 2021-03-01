@@ -1,6 +1,6 @@
 [Aplazame](https://aplazame.com/) es una FinTech adquirida por el grupo WiZink Bank que ofrece financiación instantánea para compras online y offline. Sin papeleo, sin letra pequeña y sin llamar a tu banco. Sólo tú con tu móvil y en cuestión de segundos.
 
-Su principal objetivo es ofrecer productos financieros simples, transparentes y justos, que permita a la gente comprar con flexibilidad. Si quieres participar en el reto que supone trabajar y aprender en una de las historias de éxito más importantes del panorama nacional, desde Manfred estamos gestionando en exclusiva para Aplazame una posición de Senior Data Scientist con sólidos conocimientos estadísticos, que complemente su equipo de Credit Risk. Si crees que encajas con el perfil, no pierdas la oportunidad, ¡¡queremos saber de ti!!
+Su principal objetivo es ofrecer productos financieros simples, transparentes y justos, que permita a la gente comprar con flexibilidad. Si quieres participar en el reto que supone trabajar y aprender en una de las historias de éxito más importantes del panorama nacional, desde Manfred estamos gestionando en exclusiva para Aplazame una posición de **Senior Data Scientist con sólidos conocimientos estadísticos**, que complemente su equipo de Credit Risk. Si crees que encajas con el perfil, no pierdas la oportunidad, ¡¡queremos saber de ti!!
 
 Uno de los pilares del área de Data es el desarrollo de un innovador sistema de decisión de crédito con características bastante únicas en el sector. Están en un momento de crecimiento y expansión muy interesante, que les permite pivotar a otros aspectos como sistemas de recomendación u optimización de canales. Además, nos encargamos de crear inteligencia a través de la democratización del acceso al dato al resto de compañeros. ¿Te apetecería sumarte al reto?
 
@@ -32,13 +32,13 @@ Tu día a día consistirá en:
 
 Tendrás una visión general de todos los productos de Aplazame gracias a los geniales onboardings de todos los equipos. Ya habrás tenido múltiples ocasiones para hablar con el equipo y el CDO sobre tus intereses personales y habrás definido como quieres que tu carrera siga desarrollándose junto al plan estratégico de Data.
 
-Hay 5 cosas que te sabrás al dedillo: el plan estratégico de Data, los diseños de la arquitectura (AWS+GCP), el ciclo MLOps, nuestros modelos de datos y los modelos en producción.
+Hay 5 cosas que te sabrás al dedillo: **el plan estratégico de Data, los diseños de la arquitectura (AWS+GCP), el ciclo MLOps, nuestros modelos de datos y los modelos en producción**.
 
 Te tendrás que mojar 🌊: participar en la mejora del plan estratégico y añadir ideas al backlog es parte de tu responsabilidad. No son un producto sencillo y hay retos en todas partes que requieren soluciones ingeniosas.
 
 Como parte de tu proceso de aprendizaje habrás tenido varias sesiones de pair programming, habrás revisado el código existente y ya habrás acabado tus primeras tareas para ayudar a introducirte en el trabajo de equipo.
 
-Habrás tenido al menos 4 “Data Offtopics”, que es la reunión semanal donde el grupo se conoce un poco más, reforzando su relación y compartiendo conocimiento. Es probable (p < .01 -quieren por igual a frecuentistas y bayesianos, no te preocupes-) que hayas jugado al [SpaceTeam](https://spaceteam.ca/) y te hayas tenido que presentar.
+Habrás tenido al menos 4 “**Data Offtopics**”, que es la reunión semanal donde el grupo se conoce un poco más, reforzando su relación y compartiendo conocimiento. Es probable (p < .01 -quieren por igual a frecuentistas y bayesianos, no te preocupes-) que hayas jugado al [SpaceTeam](https://spaceteam.ca/) y te hayas tenido que presentar.
 
 Si te interesa podrás asistir a los workshops internos. El próximo lo imparte su CDO sobre diseño y ejecución de productos basados en IA.
 
@@ -49,7 +49,7 @@ Ya estarás muy integrado/a en el equipo y tendrás un contacto cercano con los 
 
 Tendrás una visión mucho más clara de hacia dónde se dirige Aplazame y como el equipo de Data ayuda a remar en esa dirección 🚣. Podrás explicarle a cualquier otra persona el porqué de cada decisión que se ha tomado y el diseño de cada uno de los artefactos software desarrollados por el equipo.
 
-Estarás ejecutando tareas más avanzadas y de cierta complejidad con autonomía y siendo dueño del éxito de estas. Evitan en la medida de lo posible la visión túnel. Saben dónde encaja cada cosa que hacen y con quién deben trabajar para llegar a buen puerto.
+**Estarás ejecutando tareas más avanzadas y de cierta complejidad con autonomía** y siendo dueño del éxito de estas. Evitan en la medida de lo posible la visión túnel. Saben dónde encaja cada cosa que hacen y con quién deben trabajar para llegar a buen puerto.
 
 Despliegues automáticos de los modelos entrenados, manejo bayesiano de muestras censuradas, modelos de decisión en tiempo real, A/B testing con multi-armed bandits y detección de anomalías son algunos de los retos que estarás resolviendo.
 
@@ -62,7 +62,7 @@ Despliegues automáticos de los modelos entrenados, manejo bayesiano de muestras
 
 ### En 6 meses...
 
-Al mejorar tu comprensión del producto y su estrategia tendrás una participación mucho más profunda en el roadmap. Algunas de las tareas que estés desarrollando probablemente las hayas propuesto tú como mejoras al plan del 2021. Además de hablar con los stakeholders de otros equipos que te ayudarán a que lleguen a buen puerto. No damos puntada sin hilo ;)
+Al mejorar tu comprensión del producto y su estrategia **tendrás una participación mucho más profunda en el roadmap**. Algunas de las tareas que estés desarrollando probablemente las hayas propuesto tú como mejoras al plan del 2021. Además de hablar con los stakeholders de otros equipos que te ayudarán a que lleguen a buen puerto. No damos puntada sin hilo ;)
 
 Tendrás confianza y fluidez en el equipo como para trabajar en perfecta sincronía, apoyaros en tareas y trabajar asíncronamente sin problemas.
 
