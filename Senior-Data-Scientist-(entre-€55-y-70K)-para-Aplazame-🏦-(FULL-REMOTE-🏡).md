@@ -6,7 +6,7 @@ Uno de los pilares del área de Data es el desarrollo de un innovador sistema de
 
 >
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Burn%20Credit%20Card%20-%20Aplazame.gif" alt="Burn Credit Card" width="70%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Burn%20Credit%20Card%20-%20Aplazame.gif" alt="Burn Credit Card" width="60%"></img>
 <br>
 <br>
 
@@ -54,7 +54,7 @@ Estarás ejecutando tareas más avanzadas y de cierta complejidad con autonomía
 Despliegues automáticos de los modelos entrenados, manejo bayesiano de muestras censuradas, modelos de decisión en tiempo real, A/B testing con multi-armed bandits y detección de anomalías son algunos de los retos que estarás resolviendo.
 
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/row%20team%20Aplazame.gif" alt="HDiv Geek Cat" width="85%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/row%20team%20Aplazame.gif" alt="HDiv Geek Cat" width="75%"></img>
 <br>
 <br>
 
