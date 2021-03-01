@@ -1,6 +1,8 @@
-Estamos gestionando en exclusiva para nuestros amigos de [MyValue](https://www.myvalue.com/index.jsp#0) un proceso de selección para encontrar a **un/a desarrollador/a JAVA que aporte talento, experiencia y “sentidiño” a un equipo que sigue creciendo.**
+Estamos gestionando en exclusiva para nuestros amigos de [MyValue](https://www.myvalue.com/index.jsp#0) un (otro) proceso de selección para encontrar a **un/a desarrollador/a JAVA que aporte talento, experiencia y “sentidiño” a un equipo que sigue creciendo.**
 
 Constituida en 2015, esta empresa de Fintech es líder en su nicho de mercado y está creciendo como un martillo pilón AÑO TRAS AÑO. Es el momento de que el equipo dé un paso adelante a nivel técnico, buscando mantener (y mejorar) la calidad del código y de las buenas prácticas. 
+
+MyValue es una empresa de producto, que cuida el código y a sus empleados, y con los pies en la tierra. Dan mucha libertad para crecer y te animan a salir de tu zona de confort para solucionar problemas que veas claros sin tener que pasar el permiso de varias personas. Han implantado además el remoto en sus procesos y tienen claro que cuando vuelva la normalidad no tendrán un modelo de presencialismo.
 
 Nosotros os acompañaremos durante el proceso y nos aseguraremos de que sea lo más cómodo posible para vosotros. Afrontando todas las entrevistas con toda la información y que así podáis brillar. 
 
