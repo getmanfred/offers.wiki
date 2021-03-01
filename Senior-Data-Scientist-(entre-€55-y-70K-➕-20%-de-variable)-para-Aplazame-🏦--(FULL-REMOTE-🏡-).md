@@ -15,9 +15,9 @@ Uno de los pilares del área de Data es el desarrollo de un innovador sistema de
 
 Disfrutar de tu trabajo como Senior Data Scientist con un equipo de 9 personas - aunque tienen previsto ser 12 en unos meses - en un ambiente genial, con retos interesantes y un entorno que fomenta el aprendizaje y la curiosidad. Eso es lo más importante, pero hay mucho más;
 
-Como Senior Data Scientist resolverás problemas complejos como modelos de fraude y riesgo en tiempo real, combinados con toma de decisiones secuencial, optimización de fuentes de datos externas, A/B testing con multi-armed bandits, entrenamiento con datos censurados, detección de anomalías o sistemas de recomendación.
+Como Senior Data Scientist **resolverás problemas complejos como modelos de fraude y riesgo en tiempo real**, combinados con toma de decisiones secuencial, optimización de fuentes de datos externas, A/B testing con multi-armed bandits, entrenamiento con datos censurados, detección de anomalías o sistemas de recomendación.
 
-Además, estarás rodeado/a de muchos otros retos como el despliegue de una plataforma MLOps, el mantenimiento y gobierno de su analítica (bien hecho), transformación data-driven de la compañía y el diseño de productos user-friendly data-powered. En el equipo tienen una visión del [conocimiento en forma de T](https://en.wikipedia.org/wiki/T-shaped_skills), así que además de ser un/a especialista entenderás y participarás también en otras disciplinas y otros equipos como Ingeniería, Producto o Legal. Si sientes curiosidad por algo en concreto, podrás desarrollarla en Aplazame.
+Además, **estarás rodeado/a de muchos otros retos** como el despliegue de una plataforma MLOps, el mantenimiento y gobierno de su analítica (bien hecho), transformación data-driven de la compañía y el diseño de productos user-friendly data-powered. En el equipo tienen una visión del [conocimiento en forma de T](https://en.wikipedia.org/wiki/T-shaped_skills), así que además de ser un/a especialista entenderás y participarás también en otras disciplinas y otros equipos como Ingeniería, Producto o Legal. Si sientes curiosidad por algo en concreto, podrás desarrollarlo en Aplazame.
 
 Tu día a día consistirá en:
 * **Investigación de mejoras de los modelos existente**: propuesta de hipótesis, investigación y conclusiones *accionables* son su ABC.
