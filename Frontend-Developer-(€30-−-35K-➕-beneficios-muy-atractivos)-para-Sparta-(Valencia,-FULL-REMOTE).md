@@ -117,7 +117,7 @@ Y sería todo un plus si:
 
 ## Qué ofrecen
 
-*   **Salario €30-33K.**
+*   **Salario €30-35K.**
 *   Posibilidad de obtener algún tipo de participación de la compañía.
 *   Presupuesto para coworking / oficina.
 *   Clases de inglés.
