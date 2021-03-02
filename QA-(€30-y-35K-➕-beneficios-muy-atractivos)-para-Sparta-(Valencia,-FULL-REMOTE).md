@@ -1,3 +1,6 @@
+>PROCESO FINALIZADO CON ÉXITO. Sparta ya tiene no uno, sino DOS QA :)
+***
+
 Nuestros amigos de [Sparta](https://spartacommodities.com) nos han pedido que les ayudemos a completar el Dream Team que necesitan para construir la plataforma que tienen entre manos: un **B2B SaaS de trading de commodities**.
 
 Este año **van a crecer como equipo**, asi que si lo que te gusta es el [Backend](https://github.com/getmanfred/offers/wiki/Backend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE)) o el [Frontend](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-33K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE)), **¡También te buscan!**
