@@ -125,13 +125,12 @@ Lo primero es lo primero, y a **nivel personal** quieren que quien se una al equ
 
 A **nivel profesional**:
 
-* Certificaciones de Google & Facebook Ads
+* Experiencia en Google & Facebook Ads
 
 * Dominar:
 * * Adwords
 * * Power Editor & Business Manager
-* * Data Studio
-* * Excel
+* Soltura con Data Studio y Excel
 
 * Dominio en set up de cuentas a nivel facturación, píxeles de conversión, audiencias, generación de códigos, etc.
 * Conocimientos de las diferentes estrategias de atribución
