@@ -20,11 +20,11 @@ Si te interesa esta oportunidad, nosotros te guiaremos a través de todo el proc
 ### En 1 mes...
 
 
-El equipo te habrá recibido con los brazos abiertos 🤜🤛
+El equipo te habrá recibido con los brazos abiertos (presencial o virtualmente hablando, It's up to u) 🤜🤛
 
 Habrás aterrizado suavemente y ya conocerás a todos los que van a ser tus compañeros en esta nueva aventura. Además, se encargarán de que tu período de onboarding sirva para que tengas todas las herramientas listas y estés a tope cuanto antes.
 
-Hbrás empezado a meterte en las tripas del proyecto.
+Habrás empezado a meterte en las tripas del proyecto.
 
 
 ### En 3 meses...
@@ -81,9 +81,9 @@ No son amigos de calentar la silla, tú serás dueño/a de tu tiempo y de tu tra
 
 ## Dónde lo harás
 
-Tienen sus oficinas en pleno centro de Madrid, Paseo del General Martinez Campos, 41. Durante la situación actual están yendo a la oficina 1 día por semana, guardando todas las medidas y haciéndolo con total seguridad.
+Podrás hacerlo desde donde quieras en un **modelo 100% remoto.**
 
-Cuando todo vuelva a la normalidad, les gusta verse aunque son muy flexibles con el trabajo remoto, podrás trabajar desde donde quieras 3 días a la semana sin problema y, si en algún momento tienes alguna necesidad especial, no problem :)
+Si por el contrario, eres animal de oficina, tienen su cuartel general en pleno centro de Madrid, Paseo del General Martinez Campos, 41. Durante la situación actual están yendo a la oficina 1 día por semana, guardando todas las medidas y haciéndolo con total seguridad.
 
 
 ## Qué piden
@@ -93,6 +93,8 @@ Serás el/la Lead de Backend, es decir, tendrás que _Leadear_ y _backendear_ ;)
 **Llevas al menos 4 - 5 años trabajando en el backend** de productos que se han montado con criterio, ¿a qué nos referimos con esto?:
 
 Estás más que acostumbrado/a a trabajar utilizando **buenas prácticas de código,** dominas el testing automatizado, valoras mucho cosas como el código bien escrito, la integración continua, etc.
+
+Valoran mucho la **orientación a producto**, por lo que si ya has trabajado así, mejor que mejor.
 
 **Eres capaz de resolver problemas complejos desde arquitectura a implementación**, con independencia, aunque siempre busques feedback constructivo sobre tus planteamientos.
 
@@ -116,4 +118,4 @@ Has trabajado anteriormente con **Node / Typescript**  y te sientes cómodo/a de
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente escríbeme a jose@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Cobee ¡Graciñas!
+Si ya eres manfredita, simplemente escríbeme a jose@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Cobee_Dic20_LeadBack&offer=Backend%20Lead%20at%20Cobee&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Cobee ¡Graciñas!
