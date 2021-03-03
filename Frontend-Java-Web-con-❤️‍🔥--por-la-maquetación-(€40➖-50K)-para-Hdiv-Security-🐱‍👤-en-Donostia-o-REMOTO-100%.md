@@ -1,6 +1,6 @@
 ¿Cuántas veces has visto startups que han despegado, se han asentado en el mercado y son de lo más top? ¿Cuántas de esas veces has pensado que te hubiera encantado formar parte de un proyecto similar desde sus inicios? Esta puede ser tu oportunidad. 🍦
 
-Estamos gestionando en exclusiva para nuestros amigos de [Hdiv Security](https://hdivsecurity.com/) un proceso de selección para encontrar a **un/a Senior Frontender** con sólidos conocimientos de diseño y maquetación (y dominio de librerías gráficas).  Es tu oportunidad de unirte a un proyecto-cohete: son **proveedores líderes de software de seguridad y una de las más importantes firmas en el mercado de las tecnologías IAST** (Interactive Application Security Testing) **y RASP** (Runtime Application Self Protection) por sus productos rápidos de implementar y su cobertura completa sobre las principales amenazas.
+Estamos gestionando en exclusiva para nuestros amigos de [Hdiv Security](https://hdivsecurity.com/) un proceso de selección para encontrar a **un/a Senior Frontender** con sólidos conocimientos de maquetación y Javascript (y que "JSP" no le suene a chino). Es tu oportunidad de unirte a un proyecto-cohete: son **proveedores líderes de software de seguridad y una de las más importantes firmas en el mercado de las tecnologías IAST** (Interactive Application Security Testing) **y RASP** (Runtime Application Self Protection) por sus productos rápidos de implementar y su cobertura completa sobre las principales amenazas.
 
 La compañía, ubicada en San Sebastián, está considerada pionera desde 2016 en el software de autoprotección. Actualmente, se integra con proveedores líderes de software comercial como Oracle, Spring (Pivotal) o Microsoft. La empresa cumple con los estándares establecidos por las agencias de ciberseguridad europeas y norteamericanas. 
 
@@ -15,21 +15,20 @@ Si te interesa esta oportunidad, ¡haznos un ping! Te guiaremos a través de tod
 
 ## Qué harás
 
-Lo primero y lo más importante: buscan a alguien inconformista y apasionado/a por su trabajo. Alguien que traiga a Hdiv su experiencia y expertise en el mundo del Frontend, **especialmente que sea un/a crack maquetando y tenga experiencia en UX/UI**.
+Lo primero y lo más importante: buscan a alguien inconformista y apasionado/a por su trabajo. Alguien que traiga a Hdiv su experiencia y expertise en el mundo del Frontend -Java Web-, **especialmente que sea un/a crack maquetando y tenga experiencia con JS**.
 
 En HDiv se dedican a la seguridad del ‘software’, aplicaciones web y APIs. Tienen dos productos diferentes: uno para detectar vulnerabilidades de seguridad en el ‘software’ y otro que protege ese ‘software’ para que los sistemas estén securizados y poder automatizar esa seguridad sin que dependa de la acción directa de las personas. Para ello hacen usos de agentes en diferentes lenguajes de programación y proveen de una consola SaaS que muestra toda la información y configuración en un entorno gráfico amigable. Es aquí donde estará tu cometido. 
 
-Actualmente colaboran en esta parte con una empresa externa de Service Design que les apoya con tareas de UX en la parte más visual de su producto, Su intención es que lideres esta área y, como persona de referencia en ella, **tengas libertad para tomar decisiones estratégicas que lleven a la compañía al siguiente nivel**. 
+Actualmente colaboran en esta parte con una empresa externa de Service Design que les apoya con tareas de UX en la parte más visual de su producto, su intención es que seas el enlace entre ell@s y el equipo de desarrollo Java. Tu cometido será liderar la parte de front internamente y, como persona de referencia en ella, **tengas libertad para tomar decisiones estratégicas que lleven a la compañía al siguiente nivel**, haciendo de enlace con esta empresa. 
 
 ¿Cuáles serán tus principales funciones? 
-* Definir e **implementación de la guía de estilo** tanto de la consola SaaS de la parte de producto como la web corporativa
 * **Maquetar** en HTML, CSS, JavaScript, guía de estilo y demás elementos gráficos
-* **Desarrollar componentes gráficos reutilizables**
 * **Integrar las funcionalidades** desarrolladas por el equipo de backend
 * Programar **funcionalidades gráficas avanzadas** haciendo uso de librerías y utilidades Javascript
+* **Desarrollar componentes gráficos reutilizables**
 * Implementar y automatizar los **tests de la capa de presentación**.
-* **Liderar** internamente el proyecto de UX y Service Design subcontratado a un proveedor externo.
-
+* **Implementación de la guía de estilo** corporativa en colaboración con la empresa colaboradora.
+* **Liderar** la parte front internamente y hacer de enlace con el proveedor externo encargado del proyecto de UX y Service Design.
 
 ### En 1 mes...
 
@@ -49,8 +48,6 @@ Irás asumiendo tareas y responsabilidades de forma progresiva, llevando el cont
 <img src="https://github.com/getmanfred/offers/blob/master/images/Hdiv%20Cat%20II.gif" alt="HDiv Geek Cat" width="50%"></img>
 <br>
 <br>
-
-
 
 ### En 6 meses...
 
@@ -108,17 +105,17 @@ Cada trimestre, eso sí, se juntan para conocerse, comer juntos, hacer diferente
 Buscan a una persona apasionada y comprometida. Con ganas de aportar valor en base a sus conocimientos y competencias adquiridas en su experiencia previa. En particular buscan alguien con:
 * Al menos 5 años de experiencia en el área de Front-end.
 * Sólidos Conocimientos de Maquetación en HTML y CSS.
-* Custom properties en CSS
-* SaSS y/o PostCSS
-* Conocimientos de UX/UI
-* Experiencia en la definición de Design Systems y/o Style Guides.
-* Conocimientos de JavaScript.
-* Experiencia en librerías de visualización de datos como D3JS. 
+> * Custom properties en CSS
+> * SaSS y/o PostCSS
 * Conocimiento (al menos, básicos) de tecnologías Java web: Servlets, JSPs, Spring MVC, Thymeleaf
+* Conocimientos de JavaScript. 
 * Conocimientos de herramientas de empaquetado web como Grunt, gulp, webpack.
 
 Si aparte de los requisitos anteriores puedes aportar algunos de los siguientes, conseguirás kudos muy valiosos para posicionarte en la pole por el puesto:
+* Experiencia en librerías de visualización de datos como D3JS.
 * Se valorará experiencia Billboard (o su precedente C3), Vega,...
+* Conocimientos de UX/UI
+* Experiencia en la definición de Design Systems y/o Style Guides.
 * Conocimiento en frameworks de JavaScript como Angular o React
 
 Si no cumples con todo al 100%, pero tienes claro que podrías cuadrar con el puesto, no dudes en pegarle un toque a nuestro compañero Juanan (juanan@getmanfred.com).
