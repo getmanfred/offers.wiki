@@ -1,4 +1,4 @@
-Lo que nos gusta a nosotros un Inbound Marketing bien hecho, y vamos y conocemos a la agencia definitiva, [Solid](https://www.solidteam.es/), a quienes estamos ayudando a encontrar una persona que se una al equipo y les ayude a crecer como solo ellos saben **tomando el timón de su propio plan de marketing:)**
+Lo que nos gusta a nosotros un Inbound Marketing bien hecho, y vamos y conocemos a la agencia definitiva, [Solid](https://www.solidteam.es/), a quienes estamos ayudando a encontrar una persona que se una al equipo y les ayude a crecer como solo ellos saben **tomando el timón de su propio plan de marketing :)**
 
 Nacieron hace 2 años y desde entonces se han **especializado en ayudar a sus clientes a crecer a través del inbound marketing**, haciendo que los leads aumenten no sólo en número, sino también en calidad, implantando además las herramientas digitales adecuadas para que los equipos de ventas puedan trabajar de la manera más eficiente.
 
