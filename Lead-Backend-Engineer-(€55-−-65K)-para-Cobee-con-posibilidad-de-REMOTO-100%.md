@@ -2,9 +2,9 @@ Nuestros amigos de [Cobee](https://cobee.io/) nos han pedido que les echemos un 
 
 Cobee es la startup española que está revolucionando la gestión de los beneficios para empleados. Ganadores del **BBVA Open Talent 2019**, la mayor competición de startups fintech a nivel mundial y del **CNP Start**, ya están trabajando con **más de un centenar de compañías** nacionales e internacionales, como Telefónica o Glovo.
 
-Si te interesa esta oportunidad, nosotros te guiaremos a través de todo el proceso, además de informarte de las distintas fases y darte feedback constante para asegurarnos de que puedas BRILLAR y tener éxito :)
+Si te interesa esta oportunidad, nosotros te guiaremos a través de todo el proceso, además de informarte de las distintas fases y darte feedback constante y el empujón que necesitas para subirte a este COHETE :)
 
-![](https://github.com/getmanfred/offers/blob/master/images/Cobee_intro.gif)
+![Cobee](https://github.com/getmanfred/offers/blob/master/images/Cobee_intro2.gif)
 
 ## Qué harás
 
