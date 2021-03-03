@@ -30,7 +30,7 @@ Tendrás un **onboarding personalizado de bienvenida** en el que charlarás con 
 
 **Tendrás un itinerario de formación** que incluye certificados en HubSpot y Google Analytics, si no los tienes ya. Asistirás como oyente a reuniones con cliente y status internos. Conocerás quiénes serán todos tus compañeros, a qué se dedica cada uno, dónde encontrar la documentación de cada cosa y cuál es el proceso de trabajo de cada tipo de proyecto. 
 
-Empezarás a rodar, ¿por dónde? Primero, **repasaréis juntos el plan de marketing y escucharán atentos tu feedback**. Empezarás a adueñarte de las redes sociales de Solid para ir calentando a la audiencia y coger el tono en el que quieren expresarse. Meterás mano a la página web de Solid para hacer pequeños ajustes y entender cómo se gestiona el blog y la base de datos de contactos (con HubSpot). Y para terminar de entrar en materia pondrás en marcha una primera campaña de Google Ads muy segmentada ¡WOW!
+Empezarás a rodar, ¿por dónde? Primero, **repasaréis juntos el plan de marketing y escucharán atentos tu feedback**. Empezarás a adueñarte de las redes sociales de Solid para ir calentando a la audiencia y coger el tono en el que quieren expresarse. Meterás mano a la página web de Solid para hacer pequeños ajustes y entender cómo se gestiona el blog y la base de datos de contactos (con HubSpot). Y para terminar de entrar en materia pondrás en marcha una primera campaña de Google Ads muy segmentada. ¡Yeeeha!
 
 
 ### En 3 meses...
