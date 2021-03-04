@@ -108,8 +108,8 @@ Has trabajado anteriormente con **Node / Typescript**  y te sientes cómodo/a de
 *   Salario de **€55 - 65k** anuales + **stock options**.
 *   Trabajar en un equipo donde **prima la calidad de código**, buenas prácticas y mejora continua.
 *   **Horario 100% flexible**: puedes entrar en cualquier momento hasta las 10:00 (hora de la daily), parar para comer lo que necesites, etc.
-*   **Teletrabajo**: días de teletrabajo fijos a la semana (ahora mismo 4 por la situación, después la idea es que sean 2/3).
-*   Tener **los mejores beneficios del mercado** con Cobee: 45% de descuento en comidas, transporte, formación, guardería, seguros de salud y mucho más..
+*   **Teletrabajo**: Podrás trabajar en un modelo 100% remoto si lo deseas. También podrás ir a la oficina y hacerlo codo con codo con tus compis en Madrid ;)
+*   Tener **los mejores beneficios del mercado** con Cobee: El paquete de beneficios de Cobee puede rondar los **¡¡5.000€ ANUALES!!** 
 *   Oficina muy bien situada (General Martinez Campos).
 *   Muy buen ambiente de trabajo. Sabemos que suena a topicazo pero es que... tienen MUY BUEN AMBIENTE DE TRABAJO.
 *   **MacBook Pro última generación** como herramienta de trabajo.
