@@ -1,3 +1,7 @@
+Esta es la segunda posición que llevamos con el equipo de Producto de Nextail, así que tendrás un manfredita dentro que te echará un cable con lo que necesites :)
+
+***
+
 Solucionar mediante la tecnología problemas de grandes dimensiones y complejos es siempre un reto técnico interesante. [Nextail](https://nextail.co/) lleva más de un un lustro construyendo un producto que sume datos y predicción al retail y su logística. Un sector que mueve miles de millones al año. 
 
 Constituida a finales de 2014 y habiendo crecido de cuatro a 100 empleados en este tiempo, la naturaleza de los problemas relacionados con datos que afrontan en Nextail han evolucionado (y lo seguirán haciendo) a la misma velocidad. 2021 será un año de crecimiento, tienen objetivos de crecimiento y para eso necesitarán un producto robusto.
