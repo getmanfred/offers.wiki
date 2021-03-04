@@ -1,4 +1,4 @@
-Esta es la segunda posición que llevamos con el equipo de Producto de Nextail, así que tendrás un manfredita dentro que te echará un cable con lo que necesites :)
+> Esta es la segunda posición que llevamos con el equipo de Producto de Nextail, así que tendrás un manfredita dentro que te echará un cable con lo que necesites :)
 
 ***
 
