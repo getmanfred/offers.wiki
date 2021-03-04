@@ -1,8 +1,8 @@
-Solucionar mediante la tecnología problemas de grandes dimensiones y complejos es siempre un reto técnico interesante. [Nextail](https://nextail.co/) lleva un lustro construyendo un producto que sume datos y predicción al retail y su logística. Un sector que mueve miles de millones al año. 
+Solucionar mediante la tecnología problemas de grandes dimensiones y complejos es siempre un reto técnico interesante. [Nextail](https://nextail.co/) lleva más de un un lustro construyendo un producto que sume datos y predicción al retail y su logística. Un sector que mueve miles de millones al año. 
 
 Constituida a finales de 2014 y habiendo crecido de cuatro a 100 empleados en este tiempo, la naturaleza de los problemas relacionados con datos que afrontan en Nextail han evolucionado (y lo seguirán haciendo) a la misma velocidad. 2021 será un año de crecimiento, tienen objetivos de crecimiento y para eso necesitarán un producto robusto.
 
-Nextail y Manfred ya han sido compañeros de viaje, no es el primer proceso que trabajamos codo con codo. En este caso volvemos a reforzar el equipo de Producto, enfocados en producto interno. Un puesto de puro producto con proyección y un reto para crecer desde el minuto 1. 
+Nextail y Manfred ya han sido compañeros de viaje, no es el primer proceso que trabajamos codo con codo. En este caso volvemos a reforzar el equipo de Producto, enfocados en producto interno. **Un puesto de puro producto con proyección y un reto para crecer desde el minuto 1.**
 
 En Manfred pondremos todo de nuestra parte para que el proceso sea lo más ágil y justo posible. Estaremos ahí para contarte los pasos del mismo, ayudarte con tus dudas y aportar consejos para que saques todo tu potencial.
 
