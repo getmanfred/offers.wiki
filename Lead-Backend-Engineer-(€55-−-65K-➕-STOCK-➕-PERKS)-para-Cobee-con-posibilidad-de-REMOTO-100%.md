@@ -8,10 +8,10 @@ Si te interesa esta oportunidad, nosotros te guiaremos a través de todo el proc
 
 ## Qué harás
 
-🚀 Cobee está en un **momento muy dulce**, ese punto en que una startup ya no es una desconocida para el mercado, funciona y tiene músculo financiero para hacer cosas MUY chulas, pero todavía queda muchísimo por construir;
+🚀 Cobee está en un **momento muy dulce**, ese punto en que una startup ya no es una desconocida para el mercado, funciona y tiene músculo financiero para hacer cosas MUY chulas, pero todavía queda muchísimo por construir:
 
 *   Ahora mismo se enfrentan al reto de la expansión internacional y quieren que seas uno/a de los/las facilitadores/as de este proceso.
-*   Por supuesto, tienen mil nuevos desarrollos por delante. Trabajan con NodeJS, Gitlab CI/CD, Docker, Rect, React Native, MongoDB y PostgreSQL.
+*   Por supuesto, tienen mil nuevos desarrollos por delante. Trabajan con NodeJS, Gitlab CI/CD, Docker, React, React Native, MongoDB y PostgreSQL.
 *   Buscan establecer las bases de buena ingeniería: buenas prácticas, calidad de código.
 *   Equilibrio entre alta calidad y time-to-market. Aunque la balanza, siendo una compañía de producto, se inclina siempre hacia la calidad.
 *   Definir APIs públicas o externas de los servicios.
@@ -38,7 +38,7 @@ Estarás revisando y aprobando reviews funcionales.
 
 ### En 6 meses...
 
-🛰 Tendrás una visión a más alto nivel de toda la base de código: frontend, test e2e, pipelines de despliegue, infraestructura... Aunque no te encargues de estas partes, será necesario que lo conozcas.
+🛰 Tendrás una visión a más alto nivel de toda la base de código: frontend, test e2e, pipelines de despliegue, infraestructura... Aunque no te encargues de estas partes, será necesario que las conozcas.
 
 Parte de tu tiempo (en torno a un 20%, por poner una cifra) discurrirá mentorizando y haciendo las veces de lead para el equipo.
 
@@ -65,7 +65,7 @@ En Cobee ya son 10 seres humanos (8 tech y 2 de producto). Les gustan los perfil
 *   [Daniel Olea](https://www.linkedin.com/in/danieloleamartin/) (CTO) Apasionado de la calidad del código, su corazón bombea sangre de ingeniero de software.
 *   [Borja Torán](https://www.linkedin.com/in/borja-tor%C3%A1n-61077289/) (Senior Backend) Apasionado de la tecnología y el negocio, lleva desde el inicio del proyecto, siempre dispuesto a ayudar a conocer cómo está todo montado.
 *   [Victor Parra](https://www.linkedin.com/in/victorparracant/) (Senior Frontend) La navaja suiza, front, apps, antes también se metía por el back, gran ojo para el UI / UX… to be continued.
-*   [Francisco Sucre](https://www.linkedin.com/in/franciscosucre/) (Senior Backend) le mola devops e infra y la calidad del software.
+*   [Francisco Sucre](https://www.linkedin.com/in/franciscosucre/) (Senior Backend) le molan DevOps e infra y la calidad del software.
 *   [Ernesto Pino](https://www.linkedin.com/in/ernestopino/) (Senior PM)  Gran PM que vela por el producto y el foco del equipo.
 *   [Kate Moscoso](https://www.linkedin.com/in/katherin-moscoso/?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAA3X0cUB4fygMxZznOJxGUihZiymDYCqNmc) (Senior Backend) Apasionada por los tests.
 
