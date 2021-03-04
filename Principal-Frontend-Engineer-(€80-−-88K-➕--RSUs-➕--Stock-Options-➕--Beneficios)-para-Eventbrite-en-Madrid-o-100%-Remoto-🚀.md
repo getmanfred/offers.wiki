@@ -5,7 +5,7 @@ Por eso estamos ayudando a su equipo a crecer con un puesto de **Principal Front
 
 Después de su desembarco en España con la compra de Ticketea e integración de su equipo, han reforzado su apuesta con unas tremendas oficinas en el Paseo de la Habana de Madrid y una decidida inversión por hacer crecer el equipo técnico aquí. 
 
-Por eso, de sus más de 600 empleados, una buena parte de ellos tienen acento español, aunque tengan oficinas en Irlanda, Australia, USA o UK. Quieren que la recuperación del mercado siga de la mano con esta estrategia.
+Por eso, de sus más de 600 empleados, una buena parte de ellos tiene acento español, aunque tengan oficinas en Irlanda, Australia, USA o UK. Quieren que la recuperación del mercado siga de la mano con esta estrategia.
 
 Si quieres aplicar al proceso, desde Manfred estaremos encantados de ayudarte con todo, tu aplicación, resolviendo todas las preguntas que tengas y dándote un apoyo cercano durante todo el proceso. Buscamos procesos de selección ágiles, justos y transparentes.
 
@@ -37,12 +37,12 @@ Desde el primer día, Eventbrite tiene preparado un onboarding donde tendrás un
 
 ### En 3 meses...
 
-Estarás completamente integrado en Eventbrite, participando en el día del equipo, en decisiones técnicas tanto de producto como de la forma de trabajar en el área front. Se espera de ti que empieces a participar en actividades con un impacto más allá de tu equipo, como el comité de arquitectura
+Estarás completamente integrado/a en Eventbrite, participando en el día del equipo, en decisiones técnicas tanto de producto como de la forma de trabajar en el área de Front. Se espera de ti que empieces a participar en actividades con un impacto más allá de tu equipo, como el comité de arquitectura
 
 
 ### En 6 meses...
 
-Aunque el foco de tu trabajo sigue siendo tu equipo. **Un principal en EB tiene un rol muy importante en la estrategia técnica**, motivo por el cual se espera que seas parte activa en el comité de arquitectura, mentorizando a otros equipos dentro de tu área, participando en entrevistas y contribuyendo a incrementar la excelencia técnica en Eventbrite.
+Aunque el foco de tu trabajo sigue siendo tu equipo. **Un/a principal en EB tiene un rol muy importante en la estrategia técnica**, motivo por el cual se espera que seas parte activa en el comité de arquitectura, mentorizando a otros equipos dentro de tu área, participando en entrevistas y contribuyendo a incrementar la excelencia técnica en Eventbrite.
 
 
 ## Cómo lo harás
@@ -113,8 +113,8 @@ Para ir a por el 10…
 *   Has trabajado antes en un entorno de producto con equipos grandes de ingeniería.
 *   Has trabajado con Webpack, Gulp, Grunt y Yarn.
 *   Conoces técnicas de diseño visual (_spacing, typography, color_)
-*   Estás familiarizado con frameworks como Django, Express, Rails o Node.js.
-*   Estás familiarizado con entornos contenerizados e integración contínua con Jenkins.
+*   Estás familiarizado/a con frameworks como Django, Express, Rails o Node.js.
+*   Estás familiarizado/a con entornos contenerizados e integración contínua con Jenkins.
 *   Conoces Typescript.
 *   Has trabajado con bases de datos relacionales (MySQL, PostgreSQL, MSSQL…)
 
@@ -143,4 +143,4 @@ Para ir a por el 10…
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend Principal en Eventbrite ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Eventbrite_Mar21_PrincipalFront&offer=Principal%20Frontend%20Engineer%20at%20Eventbrite&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend Principal en Eventbrite ¡Graciñas!
