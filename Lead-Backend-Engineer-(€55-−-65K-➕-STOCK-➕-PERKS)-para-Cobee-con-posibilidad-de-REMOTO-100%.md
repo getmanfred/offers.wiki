@@ -113,7 +113,7 @@ Has trabajado anteriormente con **Node / Typescript**  y te sientes cómodo/a de
 *   Oficina muy bien situada (General Martinez Campos).
 *   Muy buen ambiente de trabajo. Sabemos que suena a topicazo pero es que... tienen MUY BUEN AMBIENTE DE TRABAJO.
 *   **MacBook Pro última generación** como herramienta de trabajo.
-*   **Además: **De cara a 2021 se están planteando meter un presupuesto individual para formación y organizar eventos y charlas tech.
+*   **Además:** De cara a 2021 se están planteando meter un presupuesto individual para formación y organizar eventos y charlas tech.
 
 ## ¿Cómo aplico?
 
