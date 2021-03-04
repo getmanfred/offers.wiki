@@ -62,7 +62,7 @@ Además, liderarás con el ejemplo esa cultura de producto que aporte visibilida
 
 El equipo está formado por decenas de personas preparadas para llevar Nextail al próximo nivel, tendrás cerca de 85 compañeros con los que escalar un producto robusto y útil. En concreto el equipo de producto está formado por diseñadores, varios Product Manager y la VP de producto, Blanca Lanaspa. 
 
-¿Pero con quién haré magia? ¿Con quién haré el producto brillar y tenga la calidad que Nextail entrega a sus clientes? Los equipos de desarrollo de producto de Nextail suelen estar formados por un product manager (tu), unos 3 desarrolladores y, en ocasiones, una persona de UX/UI.
+¿Pero con quién harás magia? ¿Con quién harás el producto brillar y tenga la calidad que Nextail entrega a sus clientes? Los equipos de desarrollo de producto de Nextail suelen estar formados por un product manager (tú), unos 3 desarrolladores y, en ocasiones, una persona de UX/UI.
 
 Para que te hagas una idea de con quién trabajarías, aquí te dejamos una pequeña intro:
 
@@ -91,7 +91,7 @@ Sentidiño, que decimos en Manfred :D
 
 **Trabajan 100% en remoto desde los inicios de la empresa.** Trabajarás desde donde más te guste, siempre y cuando tengas una buena conexión a Internet, un perk que hoy en día cobra más valor que nunca. 
 
-En Nextail tienen una oficina en Madrid, al lado de Nuevos Ministerios, a la que se puede acudir siempre que se quiera. Actualmente está abierta con ciertas restricciones, pero si no tienes un sitio cómodo en casa para trabajar, serás más que bien recibido en la oficina, por descontado cumpliendo todas las médicas sanitarias.
+En Nextail tienen una oficina en Madrid, al lado de Nuevos Ministerios, a la que se puede acudir siempre que se quiera. Actualmente está abierta con ciertas restricciones, pero si no tienes un sitio cómodo en casa para trabajar, serás más que bien recibido/a en la oficina, por descontado cumpliendo todas las médicas sanitarias.
 
 Si te unes a Nextail, has de tener en cuenta que para ellos un Product Manager tiene que tener mucha interacción con otros compañeros y departamentos. Por ello, se vuelve necesario asistir de vez en cuando a la oficina, para reuniones o eventos presenciales.
 
