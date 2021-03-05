@@ -26,9 +26,11 @@ Actualmente colaboran en esta parte con una empresa externa de Service Design qu
 * **Integrar las funcionalidades** desarrolladas por el equipo de backend
 * Programar **funcionalidades gráficas avanzadas** haciendo uso de librerías y utilidades Javascript
 * **Desarrollar componentes gráficos reutilizables**
+* Programación de JSPs
 * Implementar y automatizar los **tests de la capa de presentación**.
 * **Implementación de la guía de estilo** corporativa en colaboración con la empresa colaboradora.
 * **Liderar** la parte front internamente y hacer de enlace con el proveedor externo encargado del proyecto de UX y Service Design.
+
 
 ### En 1 mes...
 
@@ -107,16 +109,17 @@ Buscan a una persona apasionada y comprometida. Con ganas de aportar valor en ba
 * Sólidos Conocimientos de Maquetación en HTML y CSS.
 > * Custom properties en CSS
 > * SaSS y/o PostCSS
-* Conocimiento (al menos, básicos) de tecnologías Java web: Servlets, JSPs, Spring MVC, Thymeleaf
-* Conocimientos de JavaScript. 
+* Sólidos conocimientos de programación en Javascript y librerías de javascript
+> * Experiencia en librerías de visualización de datos como D3JS.
+> * Se valorará experiencia Billboard (o su precedente C3), Vega,...
+* Conocimiento (al menos, básicos) idealmente de tecnologías Java web (Servlets, JSPs, Spring MVC, Thymeleaf) o de algún framework server side MVC similar en otras plataformas (.NET, Ruby, PHP, etc.).
 * Conocimientos de herramientas de empaquetado web como Grunt, gulp, webpack.
 
 Si aparte de los requisitos anteriores puedes aportar algunos de los siguientes, conseguirás kudos muy valiosos para posicionarte en la pole por el puesto:
-* Experiencia en librerías de visualización de datos como D3JS.
-* Se valorará experiencia Billboard (o su precedente C3), Vega,...
+* Conocimiento en frameworks de JavaScript como Angular o React
 * Conocimientos de UX/UI
 * Experiencia en la definición de Design Systems y/o Style Guides.
-* Conocimiento en frameworks de JavaScript como Angular o React
+
 
 Si no cumples con todo al 100%, pero tienes claro que podrías cuadrar con el puesto, no dudes en pegarle un toque a nuestro compañero Juanan (juanan@getmanfred.com).
 
