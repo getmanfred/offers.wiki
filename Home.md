@@ -22,6 +22,8 @@
 
 # Backend
 
+
+* [Staff Engineer (a partir de 80k ➕ Perks) en Personio  🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Staff-Engineer-(a-partir-de-80k-%E2%9E%95-Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
 * [Lead Backend Engineer (a partir de 70k ➕ Perks) en Personio  🧑‍🤝‍🧑 ( 🏠 Remote)](https://github.com/getmanfred/offers/wiki/Lead-Backend-Engineer-(a-partir-de-70k-%E2%9E%95-Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(-%F0%9F%8F%A0-Remote))
 * [Senior Laravel Developer (€45 − 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Senior-Laravel-Developer-(%E2%82%AC45-%E2%88%92-50K)-para-Addentra-(Guadalajara))
 * [Senior Backend Developer (€40−50K) para BIPI 🚘 (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC40%E2%88%9250K)-para-BIPI-%F0%9F%9A%98-(FULL-REMOTE-%F0%9F%8F%A1))
