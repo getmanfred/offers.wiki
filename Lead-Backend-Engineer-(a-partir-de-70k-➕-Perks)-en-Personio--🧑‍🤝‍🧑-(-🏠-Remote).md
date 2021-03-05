@@ -91,7 +91,7 @@ La cultura de ingeniería y producto está basada en los valores de la empresa:
 
 **#Ownership** - “You build it you run it” - cada uno del equipo asume la responsabilidad completa para cualquier tarea o proyecto. Nos hacemos responsables de buscar soluciones. 
 
-**#Transparency** Durante el All Team semanal toda la empresa informa de todas las novedades del producto, estrategia, resultados y cualquier tema relevante. Además,  tienen un comité de empleados - employee advisory board - para representar los intereses de los empleados y dar feedback a los líderes sobre cambios de estrategia y temas más operativos.
+**#Transparency** - Durante el All Team semanal toda la empresa informa de todas las novedades del producto, estrategia, resultados y cualquier tema relevante. Además,  tienen un comité de empleados - employee advisory board - para representar los intereses de los empleados y dar feedback a los líderes sobre cambios de estrategia y temas más operativos.
 
 **#Teamspirit** - Podrás hacer pair programming, la cultura de los equipos es trabajar conjuntamente en tareas y el programa de mentoring son solo algunos de los ejemplos para el trabajo en equipo.
 
@@ -196,6 +196,6 @@ En Personio tienen un equipo de _shempions_, ya no solo técnicamente, sino adem
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente escríbeme a raul.cotrina@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Personio_Feb21_LeadBack&offer=Lead%20Backend%20Engineer%20at%20Personio&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Lead Backend Engineer en Personio  ¡Graciñas!
+Si ya eres manfredita, simplemente escríbeme a raul.cotrina@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Personio_Marz21_Staff&offer=Staff%20Engineer%20at%20Personio&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Lead Backend Engineer en Personio  ¡Graciñas!
 
 
