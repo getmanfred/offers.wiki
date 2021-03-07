@@ -178,7 +178,7 @@ Por encima de todo, valoran que cumplas con los valores del equipo:
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente escríbeme a raul.cotrina@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](
-https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Personio_Marz21_Staff&offer=Staff%20Engineer%20at%20Personio&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Staff Engineer en Personio  ¡Graciñas!
+Si ya eres manfredita, simplemente escríbeme a leo@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](
+https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Personio_Marz21_Staff&offer=Staff%20Engineer%20at%20Personio&scoutname=Leo&scoutmail=leo%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Staff Engineer en Personio  ¡Graciñas!
 
 
