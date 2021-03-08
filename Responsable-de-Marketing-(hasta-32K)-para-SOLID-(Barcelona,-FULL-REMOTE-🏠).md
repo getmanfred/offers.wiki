@@ -114,5 +114,5 @@ Si tienes dudas, no dudes en escribir a marina@getmanfred.com y presentar tu can
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=SOLID_Feb21_Marketing&offer=Marketing%20SOLID&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Paid Media Specialist para Opositatest ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=SOLID_Feb21_Marketing&offer=Marketing%20SOLID&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Marketing en SOLID ¡Graciñas!
 
