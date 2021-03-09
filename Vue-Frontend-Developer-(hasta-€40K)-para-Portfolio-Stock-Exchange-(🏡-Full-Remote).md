@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Portfolio Stock Exchange ya tiene a su nuevo Developer :)
+
+***
+
 Volvemos a la carga con nuestros amigos de [Portfolio Stock Exchange](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC50K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote)), pero esta vez lo hacemos para ayudarles a encontrar dos posiciones. En esta nos vamos a centrar en la de **Frontend Developer** pero si te interesa, puedes echarle un vistazo a la de [SRE/DevOps](https://github.com/getmanfred/offers/wiki/SRE%7CDevOps-(hasta-%E2%82%AC40K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote)).
 
 
