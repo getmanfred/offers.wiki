@@ -64,9 +64,7 @@ El equipo de Nevian Sistemas está compuesto actualmente por 3 personas:
 
 [Cristian González](https://www.linkedin.com/in/cristiangl/) Coordina y apoya al resto del equipo. Cuando el tiempo se lo permite, programa backends en Java.
 
-![Pablo](https://github.com/getmanfred/offers/blob/master/images/NEVIAN%20SISTEMAS/Nevian_Pablo.png)
-![Eduardo](https://github.com/getmanfred/offers/blob/master/images/NEVIAN%20SISTEMAS/Nevian_Eduardo.png)
-![Cristian](https://github.com/getmanfred/offers/blob/master/images/NEVIAN%20SISTEMAS/Nevian_Cristian.png)
+![Equipo](https://github.com/getmanfred/offers/blob/master/images/Nevian_Team.jpg)
 
 ## Cuándo lo harás
 
