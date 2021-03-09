@@ -45,7 +45,7 @@
 # Frontend
 
 
-* [Frontend Team Lead Engineering (€55 − 65K) en Packlink (🏠 Remote)](https://github.com/getmanfred/offers/wiki/QA-Team-Lead-Engineering-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(Madrid--%F0%9F%8F%A1-Full-Remote))
+* [Frontend Team Lead Engineering (€55 − 65K) en Packlink (🏠 Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Team-Lead-Engineering-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(%F0%9F%8F%A0-Remote))
 * [Frontend Developer con ❤️ por la maquetación (€40➖ 50K) para Hdiv Security 🐱‍👤 en Donostia o REMOTO 100%](https://github.com/getmanfred/offers/wiki/Frontend-Developer-con-%E2%9D%A4--por-la-maquetaci%C3%B3n-(%E2%82%AC40%E2%9E%96-50K)-para-Hdiv-Security-%F0%9F%90%B1%E2%80%8D%F0%9F%91%A4-en-Donostia-o-REMOTO-100%25)
 * [Vue Frontend Developer (hasta €40K) para Portfolio Stock Exchange (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Vue-Frontend-Developer-(hasta-%E2%82%AC40K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote))
 * [Frontend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
