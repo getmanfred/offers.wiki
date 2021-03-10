@@ -1,3 +1,5 @@
+>> FINALIZADO
+
 Más allá de una oferta de trabajo, una auténtica experiencia vital y toda una aventura profesional. [Sngular](https://sngular.com/) está buscando un/a Head of Technology que lidere la nueva oficina que montaron a principios de 2020 en Singapur. Pero, ¿qué es Sngular?
 
 Sngular es el grupo de servicios informáticos al que pertenece Manfred. Cuenta con más de 600 empleados, filiales y participadas en España, México, Estados Unidos y -ahora- SINGAPUR; y ha desarrollado con éxito más de 500 proyectos para 60 clientes.
