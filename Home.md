@@ -74,10 +74,6 @@
 # Sales
 
 # C Level
-
-* [Head of Technology (entre $175 y $225k PERKS) para Sngular en Singapur 🥢](https://github.com/getmanfred/offers/wiki/Head-of-Technology-(entre-$175%E2%9E%96225K-%E2%9E%95-PERKS)-para-Sngular-Singapur-%F0%9F%A5%A2)
-
-
 # Advocate
 # Support
 
@@ -337,6 +333,7 @@
 
 ## C Level
 
+* FINALIZADO [Head of Technology (entre $175 y $225k PERKS) para Sngular en Singapur 🥢](https://github.com/getmanfred/offers/wiki/Head-of-Technology-(entre-$175%E2%9E%96225K-%E2%9E%95-PERKS)-para-Sngular-Singapur-%F0%9F%A5%A2)
 * FINALIZADO [CTO (€90−115K) para Tangelo Games 🕹️ (Barcelona)](https://github.com/getmanfred/offers/wiki/CTO-(%E2%82%AC90%E2%88%92115K)-para-Tangelo-Games-%F0%9F%95%B9%EF%B8%8F-(Barcelona))
 * FINALIZADO [CTO (60.000€ ➕ acciones) para Boatjump (Valencia)](https://github.com/getmanfred/offers/wiki/CTO-(60.000%E2%82%AC-%E2%9E%95-acciones)-para-Boatjump-(Valencia))
 * FINALIZADO [CTO (entre 40 y 60.000€) con trabajo en remoto para Palco4 (Las Rozas, Madrid)](https://github.com/getmanfred/offers/wiki/CTO-(entre-40-y-60.000%E2%82%AC)-con-trabajo-en-remoto-para-Palco4-(Las-Rozas,-Madrid))
