@@ -76,6 +76,26 @@ Antes de CoverWallet fue el **CTO de Kelisto** o **Justlanded** </td>
 <td width="50%">Javier es el VP de Software Development en Coverwallet, se encarga principalmente de asegurar la escalabilidad de los equipos y el éxito de los proyectos poniendo foco en metodologías y procesos.
 
 Antes de Coverwallet fue **Team manager en Facebook**, **profesor adjunto** en la Universidad Internacional de Valencia (VIU) y **Co-founder & CTO** de **Bookitit**.</td>
+
+<table cellspacing="0" cellpadding="0">
+  <tr>
+  <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/Coverwallet_Irene.png" width="75%" alt="Hanzo Team"></td>
+    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/Coverwallet_Esperanza.png" width="75%" alt="Hanzo Team"></td>
+  </tr>
+  <tr>
+    <td>Irene - Salesforce Tech Lead - Madrid</td>
+<td>Esperanza Amaya-González - Frontend Developer - Madrid</td>
+  </tr>
+<tr>
+    <td width="50%"> Sus responsabilidades son asegurar que Salesforce sea una plataforma robusta y escalable a la par que gestionar los proyectos relacionados con el área de mejora de la eficiencia para los agentes que acceden a la plataforma ¡¡y se le da de maravilla!!.
+
+Anteriormente trabajó como **Salesforce Tech Lead en BQ**.
+ </td>
+<td width="50%">Esperanza es Frontend Developer en CoverWallet y trabaja en la creación de una nueva plataforma para la gestión de información y usuarios mediante microservicios, automatizando la personalización para nuevas instancias.
+Además de developer, es **epidemióloga**, y antes de pasarse a la programación trabajaba en investigación oncológica.
+.</td>
+</table>
+
 </table>
 
 <table cellspacing="0" cellpadding="0">
@@ -112,6 +132,18 @@ Antes de CoverWallet trabajó como senior software developer en **Enalquiler** o
 <td width="50%">Daniel es Data Science leader en CoverWallet y actualmente está centrado en la creación de modelos predictivos para estimación de precios o recomendaciones de productos.
 
 Antes de CoverWallet trabajó como senior Data Scientist en **Cabify**</td>
+</table>
+<table cellspacing="50" cellpadding="50">
+  <tr>
+  <td width="30%"><img src="https://github.com/getmanfred/offers/blob/master/images/Coverwallet%20Sara.png" width="35%" alt="Hanzo Team"></td>
+  </tr>
+    <td>Sara Lerma Sánchez - Junior Software Engineer - Valencia</td>
+<tr>
+    <td width="50%"> Sara es Fullstack Developer en Coverwallet. Le encanta pelearse con el back y el front, aunque ahora está más centrada en la parte de backend para garantizar la eficiencia y estabilidad de los sistemas que dan soporte a las necesidades de los usuarios de CoverWallet.
+
+Llegó a la compañía como becaria de excelencia, especializada en hardware/Iot.
+
+ </td>
 </table>
 
 
