@@ -29,7 +29,6 @@
 * [Senior Backend Developer (€40−50K) para BIPI 🚘 (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC40%E2%88%9250K)-para-BIPI-%F0%9F%9A%98-(FULL-REMOTE-%F0%9F%8F%A1))
 * [Java Developer (€35 ➖ 40K) para TEVA 🏡 en Madrid con Remoto 40%➖60% after COVID](https://github.com/getmanfred/offers/wiki/Java-Developer-(%E2%82%AC35-%E2%9E%96-40K)-para-TEVA-%F0%9F%8F%A1-en-Madrid-con-Remoto-40%25%E2%9E%9660%25-after-COVID)
 * [Senior JAVA Developer (entre €45 y 50K) para MyValue (Madrid (Alcorcón) 🏡 Remote 60➖80% after COVID)](https://github.com/getmanfred/offers/wiki/Senior-JAVA-Developer-(entre-%E2%82%AC45-y-50K)-para-MyValue-(Madrid-(Alcorc%C3%B3n)-%F0%9F%8F%A1-Remote-60%E2%9E%9680%25-after-COVID))
-* [Backend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
 * [Senior Backend Engineer (€55 − 70k   Perks) en Personio  🧑‍🤝‍🧑 ( 🏠 Remote)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(%E2%82%AC55-%E2%88%92-70k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(-%F0%9F%8F%A0-Remote))
 * [Medior Java Developer (€35-45k) en Darwinex (Madrid) 👨‍💻](https://github.com/getmanfred/offers/wiki/Medior-Java-Developer-(%E2%82%AC35-%E2%88%92-45k)-en-Darwinex-(Madrid)-%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB)
 * [Senior Java Backend Developer (€30−37K) para Corunet (A Coruña 🌊 con Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9237K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A-con-Remoto))
@@ -128,6 +127,8 @@
 
 ## Backend
 
+* FINALIZADO [Kotlin−JAVA Developer (entre 40 y 45.000€ ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Kotlin%E2%88%92JAVA-Developer-(entre-40-y-45.000%E2%82%AC-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
+* FINALIZADO [Backend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
 * FINALIZADO [Prestashop Developer (entre €35 y 40K ➕ Perks) para Tot-em (Madrid 🏡 Remote)](https://github.com/getmanfred/offers/wiki/Prestashop-Developer-(entre-%E2%82%AC35-y-40K-%E2%9E%95-Perks)-para-Tot%E2%9E%96em-(Madrid-%F0%9F%8F%A1-Remote))
 * FINALIZADO [Senior PHP Developer (entre €40 − 45K ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Developer-(entre-%E2%82%AC40-%E2%88%92-45K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
