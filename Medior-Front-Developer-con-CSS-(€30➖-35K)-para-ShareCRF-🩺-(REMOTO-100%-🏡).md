@@ -44,7 +44,7 @@ Conocerás a todos tus compañeros, a qué se dedica cada uno, comprenderás el 
 Cada vez entenderás más partes de la arquitectura y podrás acometer desarrollos más ambiciosos y menos acotados. **Empezarás a ser consciente de la complejidad del producto y a encontrarte relativamente cómodo dentro de ella**.
 
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Complexity%20ShareCRF.gif" alt="Complesity ShareCRF" width="50%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Complexity%20ShareCRF.gif" alt="Complesity ShareCRF" width="60%"></img>
 <br>
 <br>
 
