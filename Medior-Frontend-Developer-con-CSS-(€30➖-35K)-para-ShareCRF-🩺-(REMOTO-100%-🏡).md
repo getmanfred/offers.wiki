@@ -5,7 +5,7 @@
 <br>
 <br>
 
-Estamos gestionando en exclusiva para nuestros amigos de ShareCRF un proceso de selección para encontrar a un/a Medior Frontend Developer que no le haga ascos al CSS y que sea capaz de crecer al ritmo que lo está haciendo la propia empresa.  
+Estamos gestionando en exclusiva para nuestros amigos de **ShareCRF** un proceso de selección para encontrar a **un/a Medior Frontend Developer** que no le haga ascos al CSS y que sea capaz de crecer al ritmo que lo está haciendo la propia empresa.  
 
 [ShareCRF](https://www.sharecrf.com/es) es un SaaS especializado en la captura de los datos de las investigaciones clínicas. Seguro que durante la pandemia has oído temas como “ensayo clínico de la vacuna de XXX”, bien, nuestro software se encarga de recoger los datos clínicos de los pacientes que intervienen en los ensayos para poder estudiar los resultados del ensayo. 
 
