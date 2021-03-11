@@ -89,7 +89,7 @@ El equipo de ShareCRF está compuesto actualmente por 7 personas (con el objetiv
 Los **viernes** siempre cierran los portátiles a las 15:00, al igual que los meses de verano, (**julio y agosto**), quien quiera, puede hacer horario intensivo y tener la tardes libres para irse a la piscina o donde le plazca.
 
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/pool%20ShareCRF.gif" alt="Pool ShareCRF" width="85%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/pool%20ShareCRF.gif" alt="Pool ShareCRF" width="70%"></img>
 <br>
 <br>
 
