@@ -85,7 +85,7 @@ Antes de Coverwallet fue **Team manager en Facebook**, **profesor adjunto** en l
     <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/coverwallet_teamMember4.png" width="75%" alt="Hanzo Team"></td>
   </tr>
   <tr>
-    <td>Andrea Carrozo - Senior Backend - Valencia</td>
+    <td>Andrea Carrozzo - Senior Backend - Valencia</td>
 <td>Abel Bendana Nuñez - Senior Salesforce - Madrid</td>
   </tr>
 <tr>
