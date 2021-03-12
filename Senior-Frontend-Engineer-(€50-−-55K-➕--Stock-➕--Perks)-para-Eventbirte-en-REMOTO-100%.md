@@ -116,7 +116,7 @@ Para ir a por el 10…
 
 ## Qué ofrecen
 
-*   Salario bruto anual de 50-55K€
+*   Salario bruto anual de €50-55K
 *   RSUs (_Restricted Stock Units_) de la compañía, que refuerza la teoría de que en Eventbrite quieren que todos sus empleados además sean owners de Eventbrite.
 *   Stock options.
 *   Tienen posiblemente el mejor paquete de beneficios con el que hemos tratado:
