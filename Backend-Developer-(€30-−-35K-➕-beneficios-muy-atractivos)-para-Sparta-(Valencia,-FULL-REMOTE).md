@@ -75,6 +75,8 @@ El CEO y el COO son los que tienen la experiencia sobre el mercado y lo que los 
 Trabajar en una startup en una etapa temprana, muy temprana… Significa que todo tu esfuerzo va a tener mucho más impacto y vas a aprender mucho más. Con lo que vas a disfrutar de más libertad en tu día a día, pero también más responsabilidad. Además, al ser remoto te podrás beneficiar de una mejor calidad de vida. Vas a estar rodeado de desarrolladores con muchísima experiencia y justo en un momento que va a marcar el futuro de la compañía en negocio, producto e ingeniería.
 
 
+Son un equipo equilibrado con gran experiencia y muy bien engrasado  ❤️‍🔥
+
 Siguen sumando, pero, ya forman parte del equipo:
 
 *   [Felipe Elink](https://www.linkedin.com/in/felipe-elink-schuurman/) (CEO) - Más de 15 años de experiencia en trading de petróleo, particularmente en gasolinas y biocarburantes en **_BP_** y **_Gunvor_** **(el cuarto mayor trading de petróleo del mundo)**. Español, casado y con 3 hijos.
@@ -84,6 +86,12 @@ Siguen sumando, pero, ya forman parte del equipo:
 *   [Pablo Gómez](https://www.linkedin.com/in/pablogomezgomez/) (PM) - Más de 15 años de experiencia en puestos técnicos y de gestión de proyectos, Pablo es el gestor del tiempo en Sparta. Hace de Scrum master, de director de orquesta y de product manager al mismo tiempo, facilitando el trabajo al resto y manteniendo fija la dirección del barco de producto.
 *   [Kevin Zarzycki](https://www.linkedin.com/in/kevin-zarzycki-szymanski-577731140/) (Software engineer) - Kevin es uno de los componentes del equipo de backend. Con 4 años de experiencia como programador, ha sido clave en el desarrollo de la parte más algorítmica del producto de Sparta. 
 *   [Lidia Cambón](https://www.linkedin.com/in/msshanh/) (Designer) - Con más de 10 años de experiencia como ilustradora y diseñadora, Lidia es la responsable de que sus aplicaciones luzcan perfectas mientras sigue las guidelines de cada plataforma para mantener a los programadores contentos :).
+* [Laura Fernández](https://www.linkedin.com/in/laura-fernandez-pomar/) (QA) - Con más de tres años de experiencia en QA, y producto. Laura es la responsable, durante todo el flujo del diseño y desarrollo, de mantener la calidad en el producto.
+* [Luis Mas](https://www.linkedin.com/in/luismasserral/) (Senior Frontend) - Más de 10 años de experiencia como ingeniero de Frontend, Luis es nuestro crack en react. Implementador y maquetador del producto de Sparta. Es el que da la cara del producto y dirige el equipo de Front.
+
+[Kevin Zarzycki](https://www.linkedin.com/in/kevin-zarzycki-szymanski-577731140/), [Matias Molleja](https://www.linkedin.com/in/matias-molleja-41b04533/), [ Javier Bauset](https://www.linkedin.com/in/javier-bauset/) y [Asier Serrano](https://www.linkedin.com/in/asier-serrano-aramburu-262b921a1/) completan su alineación de lujo para llevar a cabo los productos de Sparta.
+
+**Entre ellos hay varios _manfreditas_ de pro.. y en breve, más** 😉
 
 ## Cuándo lo harás
 
