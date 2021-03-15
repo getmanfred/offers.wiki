@@ -13,7 +13,7 @@ Pero… ¿Qué hacen es su día a día?
 - Crean Interfaces amigables y dashboards ejecutivos que permiten un mejor seguimiento de la información
 - Identifican oportunidades y proponen planes de acción específicos para aprovecharlas
 
-![Hanzo](https://github.com/getmanfred/offers/blob/master/images/Inteliens/image1.gif)
+<center>https://github.com/getmanfred/offers/blob/master/images/Inteliens/image1.gif</center>
 
 Inteliens ha construido una importante cartera de clientes entre los que se encuentran empresas españolas y multinacionales, empresas de servicios y fabricantes de bienes de consumo, empresas públicas y privadas y la Administración del Estado.
 
@@ -59,7 +59,7 @@ Cada vez entenderás más partes de la arquitectura y podrás acometer desarroll
 
 Te sentirás cómodo/a moviéndote por toda la arquitectura y serás capaz de proponer soluciones completas a los problemas planteados. Estarás haciendo grandes proyectos mano a mano con el resto del equipo.
 
-![Hanzo](https://github.com/getmanfred/offers/blob/master/images/Inteliens/image2.gif)
+![Inteliens](https://github.com/getmanfred/offers/blob/master/images/Inteliens/image2.gif)
 
 ## Cómo lo harás
 
@@ -83,7 +83,7 @@ El equipo de tecnología de Inteliens está compuesto por 7 personas, con distin
     <td>Luis Miguel Vázquez Tirado</td>
   </tr>
 <tr>
-    <td width="50%">CHead of Technology. Sus habilidades personales, unidas a su experiencia profesional, son los grandes activos de Nacho, con contrastada capacidad para liderar un equipo tan cualificado y tan multidisciplinar como es nuestra unidad de Tecnología. Es nuestro corazón como empresa.</td>
+    <td width="50%">Head of Technology. Sus habilidades personales, unidas a su experiencia profesional, son los grandes activos de Nacho, con contrastada capacidad para liderar un equipo tan cualificado y tan multidisciplinar como es nuestra unidad de Tecnología. Es nuestro corazón como empresa.</td>
 <td width="50%">Technical Leader. Dilatada experiencia formando equipos. Con su alta especialización técnica, Luismi es un motivador nato, empujando siempre al equipo a más. En su día a día busca que la entrega sea de buena calidad, cuestionando siempre la mejor forma de hacerlo.</td>
 
 <table cellspacing="0" cellpadding="0">
@@ -143,3 +143,5 @@ Y si además cumples los siguientes requisitos sería la repera 🍐.
 Para aplicar, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Inteliens_Marzo21_FullStackEngineer&offer=Full-Stack%20Engineer%20en%20Inteliens&scoutname=Leo&scoutmail=leo%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Full-Stack Engineer en Inteliens.
 
 Este proceso está gestionado por [Leo](https://www.getmanfred.com/leo-se-une-a-manfred/), así que, si tienes cualquier pregunta, no dudes en contactarle en leo@getmanfred.com :)
+
+**!Graciñas!**
