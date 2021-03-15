@@ -74,12 +74,12 @@ Tienen una estructura muy horizontal y una cultura muy fresca. La comunicación 
 Trabajan en equipo, y quieren que las siguientes incorporaciones sigan manteniendo ese buen ambiente que tienen.
 
 Su filosofía de aprendizaje funciona en ambos sentidos, creen fervientemente que pueden aprender mucho de los demás, pero también les gusta compartir sus conocimientos y aportar un granito de arena a la comunidad.
-<table cellspacing="0" cellpadding="0">
-  <tr>
-    <td width="50%"><img src="https://github.com/getmanfred/offers/blob/master/images/Inteliens/Formaci%C3%B3n%205.jpg" width="100%" alt="Inteliens Team"></td>
-    <td width="50%"><https://github.com/getmanfred/offers/blob/master/images/Inteliens/IMG_1438.JPG" width="100%" alt="Inteliens Team"></td>
-  </tr>
-</table>
+
+
+<p align="center">
+ <img src="https://github.com/getmanfred/offers/blob/master/images/Inteliens/Formaci%C3%B3n%205.jpg" width="100%" alt="Inteliens Team">
+</p>
+
 
 ## Con quién lo harás
 
