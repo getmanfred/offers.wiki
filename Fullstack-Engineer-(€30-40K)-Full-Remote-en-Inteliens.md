@@ -2,9 +2,9 @@ Inteliens es la compañía líder en la prestación de servicios de inteligencia
 
 Se encuentran en pleno proceso de expansión internacional y en la actualidad cuentan con sedes en Madrid y México, desde donde dan servicio a clientes de España, Portugal, Italia, Francia y México.  
 Están inmersos en un proceso de cambio que les permita afrontar en los próximos años importantes retos de negocio, y para ello, creen fundamental reforzar el área de Tecnología. 💪
-No sólo se busca dotarse de nuevos recursos para que se dé respuesta rápida y eficaz a las necesidades tecnológicas actuales de la compañía, sino que además el fin último perseguido es que dicho departamento convierta las posibilidades que ofrece el uso inteligente de las tecnologías de la información en nuevas oportunidades de negocio, de forma que en el medio plazo el departamento se convierta en un centro de ingresos más dentro de la compañía. Wooooow! 😮 Suena bien eh?
+No sólo se busca dotarse de nuevos recursos para que se dé respuesta rápida y eficaz a las necesidades tecnológicas actuales de la compañía, sino que además el fin último perseguido es que dicho departamento convierta las posibilidades que ofrece el uso inteligente de las tecnologías de la información en nuevas oportunidades de negocio, de forma que en el medio plazo el departamento se convierta en un centro de ingresos más dentro de la compañía. Wooooow! 😮  Suena bien eh?
 
-Además no solo se centran en el desempeño de las funciones asignadas, sino que consideran especialmente, aquellas aportaciones que les permitan innovar o mejorar su trabajo, tanto con relación a los clientes como con respecto a la organización interna.
+Además, no solo se centran en el desempeño de las funciones asignadas, sino que consideran especialmente, aquellas aportaciones que les permitan innovar o mejorar su trabajo, tanto con relación a los clientes como con respecto a la organización interna.
 
 Pero… ¿Qué hacen es su día a día?
 
@@ -37,7 +37,7 @@ En cuanto a buenas prácticas, intentan no ser dogmáticos. Siempre buscan un eq
 
 Su cloud está montado principalmente en AWS, siempre buscando que los servicios sean auto-escalables.
 
-Guay, ¿pero cuál será mi día a día? Tus funciones más frecuentemente serán…
+Guay, pero ¿cuál será mi día a día? Tus funciones más frecuentemente serán…
 
 - Crearás servicios web basados en APIs REST que conecten diversas aplicaciones back-end/front-end entre sí.
 - Crearás productos preparados para ser escalables, y que tengan en cuenta la concurrencia en un entorno cloud.
