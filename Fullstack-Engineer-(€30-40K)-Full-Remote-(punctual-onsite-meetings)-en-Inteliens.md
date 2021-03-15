@@ -1,23 +1,23 @@
-Inteliens es la compañía líder en la prestación de servicios de inteligencia competitiva (¿mandé? Analítica de industrias, negocio, estrategia… 😉) e investigación de mercados que ofrece sus servicios a las principales marcas financieras, aseguradoras, energéticas y telcos entre otros sectores.
+[Inteliens](https://www.inteliens.com/) es la compañía líder en la prestación de servicios de inteligencia competitiva (¿mandé? Analítica de industrias, negocio, estrategia… 😉) e investigación de mercados que ofrece sus servicios a las principales marcas financieras, aseguradoras, energéticas y telcos entre otros sectores.
 
 Se encuentran en pleno proceso de expansión internacional y en la actualidad cuentan con sedes en Madrid y México, desde donde dan servicio a clientes de España, Portugal, Italia, Francia y México.  
+
 Están inmersos en un proceso de cambio que les permita afrontar en los próximos años importantes retos de negocio, y para ello, creen fundamental reforzar el área de Tecnología. 💪
-No sólo se busca dotarse de nuevos recursos para que se dé respuesta rápida y eficaz a las necesidades tecnológicas actuales de la compañía, sino que además el fin último perseguido es que dicho departamento convierta las posibilidades que ofrece el uso inteligente de las tecnologías de la información en nuevas oportunidades de negocio, de forma que en el medio plazo el departamento se convierta en un centro de ingresos más dentro de la compañía. Wooooow! 😮  Suena bien eh?
+
+No sólo se busca dotarse de nuevos recursos para que se dé respuesta rápida y eficaz a las necesidades tecnológicas actuales de la compañía, sino que además el fin último perseguido es que dicho departamento **convierta las posibilidades que ofrece el uso inteligente de las tecnologías de la información en nuevas oportunidades de negocio**, de forma que en el medio plazo el departamento se convierta en un centro de ingresos más dentro de la compañía. Wooooow! 😮  Suena bien eh?
 
 Además, no solo se centran en el desempeño de las funciones asignadas, sino que consideran especialmente, aquellas aportaciones que les permitan innovar o mejorar su trabajo, tanto con relación a los clientes como con respecto a la organización interna.
 
 Pero… ¿Qué hacen es su día a día?
 
-- Diseñan metodologías de recogida de información, y sistemas de monitorización e integración de información
-- Analizan la información para identificar correlaciones y determinar las variables que mejor explican los resultados, para poder actuar sobre ellas
-- Crean Interfaces amigables y dashboards ejecutivos que permiten un mejor seguimiento de la información
-- Identifican oportunidades y proponen planes de acción específicos para aprovecharlas
+- Diseñan metodologías de **recogida de información, y sistemas de monitorización e integración de información.**
+- **Analizan la información** para identificar correlaciones y determinar las variables que mejor explican los resultados, para poder actuar sobre ellas
+- **Crean Interfaces amigables y dashboards ejecutivos** que permiten un mejor seguimiento de la información
+- **Identifican oportunidades** y proponen planes de acción específicos para aprovecharlas
 
-<p> </p>
 <p align="center">
   <img src="https://github.com/getmanfred/offers/blob/master/images/Inteliens/image1.gif">
 </p>
-<p> </p> 
 
 Inteliens ha construido una importante cartera de clientes entre los que se encuentran empresas españolas y multinacionales, empresas de servicios y fabricantes de bienes de consumo, empresas públicas y privadas y la Administración del Estado.
 
@@ -40,12 +40,12 @@ Su cloud está montado principalmente en AWS, siempre buscando que los servicios
 
 Guay, pero ¿cuál será mi día a día? Tus funciones más frecuentemente serán…
 
-- Crearás servicios web basados en APIs REST que conecten diversas aplicaciones back-end/front-end entre sí.
-- Crearás productos preparados para ser escalables, y que tengan en cuenta la concurrencia en un entorno cloud.
-- Trabajarás buscando siempre el buen rendimiento y optimización de los procesos que permitan un mayor número de peticiones concurrentes a los servicios.
-- Implementar soluciones de calidad, participando en todo el ciclo de vida del software desarrollado
-- Velar por que se cumplan las buenas prácticas. Para ello se espera que seas capaz de integrar una cultura de testing como TDD o BDD.
-- Entender y ser capaz de transmitir al equipo la importancia de utilizar buenas prácticas a la hora de diseñar el software e implementarlo.
+- **Crearás servicios web basados en APIs REST** que conecten diversas aplicaciones back-end/front-end entre sí.
+- Crearás productos preparados para ser **escalables, y que tengan en cuenta la concurrencia en un entorno cloud.**
+- Trabajarás buscando siempre el buen rendimiento y optimización de los procesos que permitan un **mayor número de peticiones concurrentes** a los servicios.
+- Implementar soluciones de **calidad**, participando en todo el ciclo de vida del software desarrollado
+- **Velar por que se cumplan las buenas prácticas.** Para ello se espera que seas capaz de integrar una **cultura de testing** como TDD o BDD.
+- Entender y ser capaz de transmitir al equipo la importancia de utilizar **buenas prácticas a la hora de diseñar el software e implementarlo.**
 
 Como ves, otra cosa no, pero en Inteliens no te vas a aburrir 🤗.
 
@@ -63,8 +63,9 @@ Cada vez entenderás más partes de la arquitectura y podrás acometer desarroll
 
 Te sentirás cómodo/a moviéndote por toda la arquitectura y serás capaz de proponer soluciones completas a los problemas planteados. Estarás haciendo grandes proyectos mano a mano con el resto del equipo.
 
-![Inteliens](https://github.com/getmanfred/offers/blob/master/images/Inteliens/image2.gif)
-
+<p align="center">
+  <img src="https://github.com/getmanfred/offers/blob/master/images/Inteliens/image2.gif">
+</p>
 ## Cómo lo harás
 
 Tienen una estructura muy horizontal y una cultura muy fresca. La comunicación para ellos es muy importante y fomentan que todo el mundo pueda dar siempre su opinión constructiva, ¡aquí no te encontrarás barreras!
@@ -108,7 +109,7 @@ El equipo de tecnología de Inteliens está compuesto por 7 personas, con distin
 
 ## Cuándo lo harás
 
-El horario es flexible. Se mantiene un horario base en el que se suele estar más disponible y a partir de ahí cubrir por delante o por detrás el horario hasta cumplir la jornada laboral -40 horas- es cosa tuya 😉
+**El horario es flexible.** Se mantiene un horario base en el que se suele estar más disponible y a partir de ahí cubrir por delante o por detrás el horario hasta cumplir la jornada laboral -40 horas- es cosa tuya 😉
 
 De lunes a jueves su horario base es de 10:00 a 17:00 mientras que los viernes es tan solo por la mañana, siendo de 10:00 a 14:00. Durante los meses de julio y agosto hay jornada intensiva de lunes a viernes de 8:00 a 15:00 horas. 🏝
 
@@ -116,18 +117,18 @@ De lunes a jueves su horario base es de 10:00 a 17:00 mientras que los viernes e
 
 La sede central se encuentra situada en Madrid, en la calle Valenzuela, 8, 3º izquierda. Muy cerca de la Puerta de Alcalá y del Retiro. 
 
-Combinarás trabajo en remoto con trabajo presencial, en aquellos momentos en los que se acuerde con el equipo que es necesario un punto de contacto presencial (reuniones de equipo, arranques de proyectos, evaluación de sprints, actividades sociales…).  ¡Lo mejor de los dos mundos!
+**Combinarás trabajo en remoto con trabajo presencial**, en aquellos momentos en los que se acuerde con el equipo que es necesario un punto de contacto presencial (reuniones de equipo, arranques de proyectos, evaluación de sprints, actividades sociales…).  **¡Lo mejor de los dos mundos!**
 
 
 ## Qué piden
 
 Para unirte a este equipazo, están buscando gente que cumpla los siguientes requisitos.
-- Tener al menos 3 años de experiencia en desarrollo de software, en especial de aplicaciones web.
-- Amplia experiencia en Ruby, Python o Javascript.
-- Amar las buenas prácticas y tener experiencia trabajando con CI, revisiones de código y despliegues automatizados a producción.
-- Experiencia con plataformas cloud, independientemente de cual (AWS, Google Cloud, etc)
+- **Tener al menos 3 años de experiencia en desarrollo de software, en especial de aplicaciones web.**
+- Amplia experiencia en **Ruby, Python o Javascript.**
+- **Amar las buenas prácticas** y tener experiencia trabajando con CI, revisiones de código y despliegues automatizados a producción.
+- **Experiencia con plataformas cloud**, independientemente de cual (AWS, Google Cloud, etc)
 
-Y si además cumples los siguientes requisitos sería la repera 🍐.
+Y si además cumples los siguientes requisitos sería la **repera** 🍐.
 - Inglés - Nivel medio.
 - Metodologías de desarrollo ágiles (SCRUM, Kanban, etc).
 - Experiencia en React o Vue.js
@@ -136,10 +137,10 @@ Y si además cumples los siguientes requisitos sería la repera 🍐.
 ## Qué ofrecen
 
 - Salario entre €30-40K
-- Combinando trabajo en remoto con trabajo presencial en la oficina, previa coordinación entre el equipo. Con flexibilidad horaria.
-- Cumplido un año en Ingeliens, entrarás en la política de retribución variable de la compañía, aspirando hasta un 20% de retribución adicional al año
-- Un ambiente de formación continua, tanto interna con workshops, charlas, como externa teniendo la posibilidad de asistir a formaciones u obtener certificaciones.
-- Muy buen ambiente de trabajo, en el propio equipo de tecnología y entre las distintas unidades de negocio de Inteliens.
+- **Combinando trabajo en remoto con trabajo presencial en la oficina**, previa coordinación entre el equipo. Con flexibilidad horaria.
+- Cumplido un año en Inteliens, entrarás en la política de **retribución variable de la compañía, aspirando hasta un 20% de retribución adicional al año.**
+- **Un ambiente de formación continua**, tanto interna con workshops, charlas, como externa teniendo la posibilidad de asistir a formaciones u obtener certificaciones.
+- **Muy buen ambiente de trabajo**, en el propio equipo de tecnología y entre las distintas unidades de negocio de Inteliens.
 
 
 ## ¿Cómo aplico?
