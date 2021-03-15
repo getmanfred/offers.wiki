@@ -13,7 +13,7 @@ Pero… ¿Qué hacen es su día a día?
 - Crean Interfaces amigables y dashboards ejecutivos que permiten un mejor seguimiento de la información
 - Identifican oportunidades y proponen planes de acción específicos para aprovecharlas
 
-<center>https://github.com/getmanfred/offers/blob/master/images/Inteliens/image1.gif</center>
+<center><img src="https://github.com/getmanfred/offers/blob/master/images/Inteliens/image1.gif"></img></center>
 
 Inteliens ha construido una importante cartera de clientes entre los que se encuentran empresas españolas y multinacionales, empresas de servicios y fabricantes de bienes de consumo, empresas públicas y privadas y la Administración del Estado.
 
