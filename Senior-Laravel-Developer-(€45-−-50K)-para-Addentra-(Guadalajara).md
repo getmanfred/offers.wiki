@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO
+
+***
+
 Empezamos el año ayudando de nuevo a nuestros amigos de [Addentra](https://github.com/getmanfred/offers/wiki/Engineer-manager-(hasta-60K-y-hasta-15K-de-variable)-para-Addentra-(Guadalajara)) a encontrar a su nueva piedra filosofal,  **un/a Senior Laravel Developer** que llegue para hacer su magia y ayude a construir un nuevo roadmap de cero. 
 
 ![magic](https://github.com/getmanfred/offers/blob/master/images/magic.gif)
