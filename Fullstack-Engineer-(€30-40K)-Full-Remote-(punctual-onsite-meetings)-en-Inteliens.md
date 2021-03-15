@@ -77,7 +77,7 @@ Su filosofía de aprendizaje funciona en ambos sentidos, creen fervientemente qu
 
 
 <p align="center">
- <img src="https://github.com/getmanfred/offers/blob/master/images/Inteliens/Formaci%C3%B3n%205.jpg" width="100%" alt="Inteliens Team">
+ <img src="https://github.com/getmanfred/offers/blob/master/images/Inteliens/Formaci%C3%B3n%205.jpg" width="50%" alt="Inteliens Team">
 </p>
 
 
