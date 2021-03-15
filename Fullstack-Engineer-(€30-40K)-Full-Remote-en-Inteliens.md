@@ -13,8 +13,8 @@ Pero… ¿Qué hacen es su día a día?
 - Crean Interfaces amigables y dashboards ejecutivos que permiten un mejor seguimiento de la información
 - Identifican oportunidades y proponen planes de acción específicos para aprovecharlas
 
- <p align="center" style="margin-top:100px; margin-bottom:100px">
-  <img src="https://github.com/getmanfred/offers/blob/master/images/Inteliens/image1.gif">
+<p align="center">
+  <img style="margin-top:100px; margin-bottom:100px" src="https://github.com/getmanfred/offers/blob/master/images/Inteliens/image1.gif">
 </p>
  
 
