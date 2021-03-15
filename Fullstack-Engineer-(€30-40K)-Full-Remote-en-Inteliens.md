@@ -14,7 +14,7 @@ Pero… ¿Qué hacen es su día a día?
 - Identifican oportunidades y proponen planes de acción específicos para aprovecharlas
 
  
-<div style="display:table-cell; vertical-align:middle; text-align:center">
+<div style="display: block;margin-left: auto; margin-right: auto; width: 50%;">
 <img src="https://github.com/getmanfred/offers/blob/master/images/Inteliens/image1.gif">
 </div>
 
