@@ -144,9 +144,9 @@ Y si además cumples los siguientes requisitos sería la **repera** 🍐.
 ## Qué ofrecen
 
 - Salario entre €30-40K
-- **Combinando trabajo en remoto con trabajo presencial en la oficina**, previa coordinación entre el equipo. Con flexibilidad horaria.
 - Cumplido un año en Inteliens, entrarás en la política de **retribución variable de la compañía, aspirando hasta un 20% de retribución adicional al año.**
-- 25 días de vacaciones (23 + nochebuena + fin de año). Además, con la permanencia en la empresa vas obteniendo días extra, con lo cuándo lleves 3 años con ellos ampliaras el número de días de vacaciones.
+- **Combinando trabajo en remoto con trabajo presencial en la oficina**, previa coordinación entre el equipo. Con flexibilidad horaria.
+- **25 días de vacaciones** (23 + nochebuena + fin de año). Además, con la permanencia en la empresa vas obteniendo días extra, con lo cuándo lleves 3 años con ellos ampliaras el número de días de vacaciones.
 - **Un ambiente de formación continua**, tanto interna con workshops, charlas, como externa teniendo la posibilidad de asistir a formaciones u obtener certificaciones.
 - **Muy buen ambiente de trabajo**, en el propio equipo de tecnología y entre las distintas unidades de negocio de Inteliens.
 
