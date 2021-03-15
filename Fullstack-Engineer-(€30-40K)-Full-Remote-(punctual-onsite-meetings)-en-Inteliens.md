@@ -66,6 +66,7 @@ Te sentirás cómodo/a moviéndote por toda la arquitectura y serás capaz de pr
 <p align="center">
   <img src="https://github.com/getmanfred/offers/blob/master/images/Inteliens/image2.gif">
 </p>
+
 ## Cómo lo harás
 
 Tienen una estructura muy horizontal y una cultura muy fresca. La comunicación para ellos es muy importante y fomentan que todo el mundo pueda dar siempre su opinión constructiva, ¡aquí no te encontrarás barreras!
