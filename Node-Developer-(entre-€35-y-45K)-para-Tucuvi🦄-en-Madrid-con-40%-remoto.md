@@ -4,9 +4,11 @@ Este año pasado llegó a nosotros para cambiar nuestras vidas… Pero también 
  
 Su misión es garantizar que todas las personas mayores y pacientes crónicos reciban los cuidados que necesitan cuando los necesitan. Para ello, han desarrollado a Lola, una cuidadora virtual capaz de mantener conversaciones inteligentes con los pacientes mediante llamadas de teléfono. A través de algoritmos de NLP, ayudan a que los pacientes estén y se sientan mejor cuidados, y a que los profesionales tomen mejores decisiones.
 
-[![Video Presentación](https://github.com/getmanfred/offers/blob/master/images/Tucuvi/ceo2.PNG)](https://www.youtube.com/watch?v=ldwvl3NBvzc)
+**¿Tienes experiencia desarrollando en Node.js?  ¿Quieres formar parte de una empresa que está cambiando el mundo?** 🦄 Si es así, sabes que tienes que seguir leyendo.
+
+[![Video Presentación](https://github.com/getmanfred/offers/blob/master/images/Tucuvi/Group%201.jpg)](https://www.youtube.com/watch?v=ldwvl3NBvzc)
  
-**¿Tienes experiencia desarrollando en Node.js?  ¿Quieres formar parte de una empresa que está cambiando el mundo?** 🦄 Si es así, sabes que tienes que seguir leyendo ⬇️
+
 
 ## Qué harás
 
