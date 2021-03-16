@@ -36,7 +36,7 @@ Buscan un perfil técnico, alguien con **habilidades para liderar y tratar con p
 *   Son un equipo, así que cuando encuentres un problema, tendrás que compartirlo con los demás y buscar una solución de manera conjunta.
 *   **Aportarás** ideas, conceptos y tecnologías al equipo.
 *   Evangelizarás y fomentarás los estándares de **calidad**, participando en las revisiones de código y decisiones técnicas ⚔ ️.
-*   **Crecerás **y hacer crecer a tu equipo en Packlink.
+*   **Crecerás** y hacer crecer a tu equipo en Packlink.
 *   Trabajarás con el resto de ingenieros/as en el equipo para llevar la tecnología de Packlink al siguiente nivel: aplicar buenas prácticas, promover la excelencia 
 
 ### En 1 mes…
