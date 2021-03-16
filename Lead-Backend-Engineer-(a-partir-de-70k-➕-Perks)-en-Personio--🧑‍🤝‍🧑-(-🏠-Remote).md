@@ -179,7 +179,7 @@ En Personio tienen un equipo de _shempions_, ya no solo técnicamente, sino adem
 ## Qué ofrecen
 
 *   💸 Salario: **a partir de 70k+** 
-*   Flexibilidad de horarios y posibilidad de teletrabajar 🏡. Durante este periodo todos nuestros empleados están trabajando en remoto y en el futuro habrá la posibilidad de trabajar varios días en remoto.
+*   Flexibilidad de horarios y teletrabajo 🏡.
 *   26 + 2 días de vacaciones (24 y 31 de diciembre para que puedas pasar las navidades más tranquilo/a). 
 *   1 día para formación + Personio Impact Day`s - puedes dedicar un día al año en un proyecto social de tu elección.
 *   Facilidades para los papis. Si tu hij@ 🧒 se pone malit@ tendrás días extra (5 por cada hijo) para poder cuidarlos.
