@@ -4,9 +4,7 @@ Estamos buscando para el equipo de [Payvision](https://www.payvision.com/) a un/
 
 Payvision es una compañía de producto. **Una pasarela de pago online que opera con 150 divisas y proporciona servicios de análisis de riesgo de cobros en más de 40 países** y llamar la atención de ING que [compró la compañía](https://www.ing.com/Newsroom/All-news/Press-releases/ING-completes-acquisition-of-majority-stake-in-Payvision.htm). ¡WOW!
 
-¡Son una maravilla de equipo! Os van a encantar ❤️
-
-Os los hemos presentado mas veces, porque trabajar con ellos es una maravilla pero, ¿qué mejor que un video para ponerles cara? 
+Os los hemos presentado mas veces, porque trabajar con ellos es una maravilla pero, ¿qué mejor que un video para ponerles cara? ¡Son una maravilla de equipo! Os van a encantar ❤️
 
 [![Video-payvision](https://github.com/getmanfred/offers/blob/master/images/payvision-video-v.jpg)](https://www.youtube.com/watch?v=JXLDA54xq1c)
 
