@@ -2,7 +2,7 @@ De los creadores de _[El .NETero indomable](https://github.com/getmanfred/offers
 
 Estamos buscando para el equipo de [Payvision](https://www.payvision.com/) a un/a **Backend developer enamorado de Node y la POO** que les ayude a seguir creciendo el producto y evolucionando hacia nuevos mercados.
 
-Payvision es una compañía de producto. **Una pasarela de pago online** que opera con 150 divisas y proporciona servicios de análisis de riesgo de cobros en más de 40 países y llamar la atención de ING que [compró la compañía](https://www.ing.com/Newsroom/All-news/Press-releases/ING-completes-acquisition-of-majority-stake-in-Payvision.htm). ¡WOW!
+Payvision es una compañía de producto. **Una pasarela de pago online que opera con 150 divisas y proporciona servicios de análisis de riesgo de cobros en más de 40 países** y llamar la atención de ING que [compró la compañía](https://www.ing.com/Newsroom/All-news/Press-releases/ING-completes-acquisition-of-majority-stake-in-Payvision.htm). ¡WOW!
 
 ¡Son una maravilla de equipo! Os van a encantar ❤️
 
