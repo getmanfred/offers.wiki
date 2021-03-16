@@ -44,6 +44,7 @@ Payvision tiene el equipo de desarrollo dividido entre Amsterdam y Madrid, así 
 El desarrollo se gestiona con **metodologías ágiles**, así que, tendrás _daily stand-ups_ y retrospectivas, pero más allá de los ritos, lo importante es el objetivo: calidad en el código. ¿Por qué? Porque es una compañía de producto y los _marrones_ no se los come cliente alguno sino el propio equipo de desarrollo. Para evitar esos _marrones_, te vas a encontrar Integración Continua y Testing como si no hubiera mañana.
 
 Por cierto, el _core_ de negocio está desarrollado en .NET y JavaScript porque también hay NodeJS y Angular 😍
+![Awesome](https://github.com/getmanfred/offers/blob/master/images/payvision-nodeJS.gif)
 
 ## Con quién lo  harás
 
@@ -65,7 +66,6 @@ Enamorado de JavaScript y todas sus variantes, se unió a Payvision en búsqueda
 
 **Tienen horario flexible** de(de 7.30-10:00 a 16:30-19:00 y los viernes hasta las 15:00, todos sabemos que cuanto antes empiece el fin de semana ¡Mejor!. Ah, y **podrás trabajar desde tu casa dos días a la semana**.
 
-![Awesome](https://github.com/getmanfred/offers/blob/master/images/payvision-nodeJS.gif)
 
 ## Dónde lo harás
 
@@ -91,21 +91,22 @@ Si tienes interés o experiencia con arquitecturas distribuidas y escalables, pu
 
 ## Qué ofrecen
 
-* Salario: entre €30 y 40K a los _mediors_, y €40-50K a los más _seniors_.
+* Salario: entre €30 y 40K a los mediors y €40-50K a los más seniors.
 * Clases de inglés gratuitas
-* Plaza de parking o abono transporte desde el primer día
+* **2 días de Teletrabajo** a la semana, al menos de momento ;)
 * Ayuda económica para obtener certificaciones
 * Permisos para asistir a eventos técnicos
 * Presupuesto para comprar libros técnicos o registrarte en sitios de formación online
 * Tarjeta de comida
+* **Tarjeta de transporte o plaza de aparcamiento**
 * Seguro Médico
 * Retribución flexible con cheque guardería 👶
 * Oficina chula (lo hemos comprobado, porque la hemos visitado) con café/te/fruta a cascoporro.
-* 2 Eventos de Team Building 😍
+* 2 Eventos de Team Building al año 😍
 * 25 días de Vacaciones
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, péganos un toque. Si aún no lo eres, puedes convertirte en _un@ di noi_ simplemente rellenando [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de  NodeJS Developer Payvision** ¡Graciñas!
+Si ya eres manfredita, péganos un toque. Si aún no lo eres, puedes convertirte en _un@ di noi_ simplemente rellenando [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Payvision_MAR21_Backend-Node&offer=Payvision%20Backend-Node%20-%20Marzo21&scoutname=Marina&scoutmail=marina%40getmanfred.com). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de  Backend NodeJS Developer Payvision** ¡Graciñas!
 
-Este proceso esta gestionado por [Marina](https://twitter.com/MinaMRP) y [David](https://twitter.com/david_bonilla), así que, si tienes cualquier pregunta, no dudes en contactarles :)
+Este proceso esta gestionado por [Marina](https://twitter.com/MinaMRP) así que, si tienes cualquier pregunta, no dudes en contactarle :)
