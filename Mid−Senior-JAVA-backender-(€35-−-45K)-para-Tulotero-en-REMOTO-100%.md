@@ -131,8 +131,7 @@ Como esto es algo amplio, hemos querido aterrizar bien a la persona ideal:
 *   Recomendable experiencia trabajando con la **nube pública** (si es AWS ¡mejor que mejor!)
 *   Eres capaz de autogestionar tu tiempo y tu trabajo.
 
-### 
-Qué ofrecen 
+## Qué ofrecen 
 
 *   Rango salarial de **€35 - 45k bruto** anual según valía
 *   400€ por guardia
