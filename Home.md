@@ -52,10 +52,9 @@
 * [Principal Frontend Engineer (€80 − 88K ➕ RSUs ➕ Stock Options ➕ Beneficios) para Eventbrite en Madrid o 100% Remoto 🚀](https://github.com/getmanfred/offers/wiki/Principal-Frontend-Engineer-(%E2%82%AC80-%E2%88%92-88K-%E2%9E%95--RSUs-%E2%9E%95--Stock-Options-%E2%9E%95--Beneficios)-para-Eventbrite-en-Madrid-o-100%25-Remoto-%F0%9F%9A%80)
 
 # Full-Stack
-
+* [Fullstack Engineer (€30 − 40K) Full Remote (punctual onsite meetings) en Inteliens](https://github.com/getmanfred/offers/wiki/Fullstack-Engineer-(%E2%82%AC30--%E2%88%92--40K)-Full-Remote-(punctual-onsite-meetings)-en-Inteliens)
 
 # Data
-
 * [Senior Data Scientist (entre €55 y 70K ➕ 20% de variable) para Aplazame 🏦 (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Data-Scientist-(entre-%E2%82%AC55-y-70K-%E2%9E%95-20%25-de-variable)-para-Aplazame-%F0%9F%8F%A6--(FULL-REMOTE-%F0%9F%8F%A1-))
 * [Data Engineer (€55 − 60k) para  CoverWallet (Madrid, Sevilla o Valencia | 🏡 Remote 60% after COVID)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC55-%E2%88%92-60k)-para--CoverWallet-(Madrid,-Sevilla-o-Valencia-%7C--%F0%9F%8F%A1-Remote-40%25-after-COVID))
 *  [Data Engineer (Hasta €55K ➕ Phantom Stocks) para Clarity.ai en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Data-Engineer-(Hasta-%E2%82%AC55K-%E2%9E%95--Phantom-Stocks)-para-Clarity.ai-en-REMOTO-100%25)
