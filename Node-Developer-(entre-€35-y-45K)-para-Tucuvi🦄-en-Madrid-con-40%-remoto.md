@@ -6,7 +6,9 @@ Su misión es garantizar que todas las personas mayores y pacientes crónicos re
 
 **¿Tienes experiencia desarrollando en Node.js?  ¿Quieres formar parte de una empresa que está cambiando el mundo?** 🦄 Si es así, sabes que tienes que seguir leyendo.
 
-<center>[![Video Presentación](https://github.com/getmanfred/offers/blob/master/images/Tucuvi/Group%201.jpg)](https://www.youtube.com/watch?v=ldwvl3NBvzc)</center>
+<p style="text-align:center">
+[![Video Presentación](https://github.com/getmanfred/offers/blob/master/images/Tucuvi/Group%201.jpg)](https://www.youtube.com/watch?v=ldwvl3NBvzc)
+</p>
  
 
 
