@@ -95,7 +95,7 @@ El onboarding está pensado para que no tengas que ver cara a cara a nadie pero 
 Por pedir que no quede. **Hemos hecho la lista de los Reyes Magos**, pero ¿Cuántas veces nos han dejado algo que no esperábamos y ha acabado siendo lo que más ilusión nos ha hecho?
 
 *   Experiencia trabajando con los clásicos **HTML5 y CSS3**, además llevas tiempo peleándote con JS y últimamente lo has hecho con **ES6**.
-*   **Trabajan con React, **pero como la cosa no va de conocer un framework en concreto, lo que esperan es que hayas trabajado con alguno de los frameworks modernos de JS en el front.
+*   **Trabajan con React**, pero como la cosa no va de conocer un framework en concreto, lo que esperan es que hayas trabajado con alguno de los frameworks modernos de JS en el front.
 *   Experiencia con herramientas de continuous integration como CircleCI, Jenkins, etc.
 *   Eventbrite aboga por las cosas bien hechas, pero sin volvernos locos con los tiempos. **Sabes manejar el balance calidad/tiempo de entrega/coste.**
 *   Entiendes cual es el valor entre construir y comprar.
