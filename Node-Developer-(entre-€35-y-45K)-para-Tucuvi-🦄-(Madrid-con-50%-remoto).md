@@ -13,7 +13,7 @@ Su misión es garantizar que todas las personas mayores y pacientes crónicos re
 
 Junto con el resto del equipo, te encargarás de seguir desarrollando y haciendo posible que Lola llegue a todos aquellos que lo necesitan. Son **políglotas en lenguajes de programación (Python y Node.js), en bases de datos (SQL y NoSQL) y en patrones de arquitectura** (EventSourcing, Microservicios, Serverless, APIs, Queues…), sacando el máximo partido a cada tecnología.
 
-**La infraestructura principal, Dialog Manager, corre dockerizada sobre AWS.** Recibe cientos de llamadas telefónicas diarias, y es la responsable de gestionar la concurrencia de ambas, a la vez que interactúa con el Asistente Virtual (Lola) para ofrecer una conversación lo más fluida posible. También **se apoyan en servicios de Google Cloud Platform (Storage, Google Cloud Functions, Firestore), y utilizan GitLab para control de versiones.**
+**La infraestructura principal, Dialog Manager, corre dockerizada sobre AWS.** Recibe cientos de llamadas telefónicas diarias, y es la responsable de gestionar la concurrencia de las mismas, a la vez que interactúa con el Asistente Virtual (Lola) para ofrecer una conversación lo más fluida posible. También **se apoyan en servicios de Google Cloud Platform (Storage, Google Cloud Functions, Firestore), y utilizan GitLab para control de versiones.**
 
 Como Node developer, te contamos algunas de las funciones que harás en tu día a día:
 
