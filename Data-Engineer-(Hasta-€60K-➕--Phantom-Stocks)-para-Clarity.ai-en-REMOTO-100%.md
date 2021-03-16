@@ -109,7 +109,7 @@ El equipo de Data Engineer de Clarity tiene un rumbo claro y tantas ideas como m
 
 Además de y un equipo en los que podrás absorber como una esponja sin importar tus años de experiencia y uno de los proyectos con un mayor impacto potencial a nivel mundial del momento (Sabemos que esto puede sonar a venta de humo al por mayor pero... **¡¡Es que lo es!!**
 
-*   **Salario máximo de €55K bruto anual** + **_Phantom Stocks_**. 
+*   **Salario de €55 - 60K bruto anual** + **_Phantom Stocks_**. 
 
     Por supuesto, no se cierran a nada, si tienes un **perfil más senior** y crees que tienes mucho que aportar, estarán encantados de conocerte. Pasa lo mismo a la inversa, **si no llegas a los requisitos pero estás en el buen camino**, también hay un hueco para ti en Clarity :)
 
