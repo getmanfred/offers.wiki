@@ -100,7 +100,7 @@ Packlink tiene sus oficinas en Madrid, muy céntricas, [cerca de la estación de
 
 ## Qué piden
 
-Para ser un puesto tan exigente, no se han vuelto locos en sus requisitos:
+A pesar de ser un puesto potente, no se han vuelto locos con los requisitos:
 
 *   Que tengas, por lo menos, **seis años de experiencia** profesional en el mundo del software.
 *   Experiencia con frameworks Javascript orientados a componentes como React, VueJs o Angular2+.
