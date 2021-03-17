@@ -62,7 +62,7 @@ Enamorado de JavaScript y todas sus variantes, se unió a Payvision en búsqueda
 
 ## Cuándo lo harás
 
-**Tienen horario flexible** de(de 7.30-10:00 a 16:30-19:00 y los viernes hasta las 15:00, todos sabemos que cuanto antes empiece el fin de semana ¡Mejor!. Ah, y **podrás trabajar desde tu casa dos días a la semana**.
+**Tienen horario flexible**(de 7.30-10:00 a 16:30-19:00 y los viernes hasta las 15:00, todos sabemos que cuanto antes empiece el fin de semana ¡Mejor!. Ah, y **podrás trabajar desde tu casa dos días a la semana**.
 
 
 ## Dónde lo harás
@@ -75,7 +75,7 @@ Además, si vives por Avenida de America, Hortaleza o Nuevos ministerios tienen 
 
 También te digo, cuando llegues a la oficina, no querrás salir de allí. Tienen **café del bueno esperándote y juegos en las zonas de descanso** para poder desconectar cuando haga falta con tus compañeros :) 
 
-Tienen la oficina abierta pero con el COVID **están todos teletrabajando desde casa y asi será hasta que la vuelta sea 100% segura.** En Payvision las personas son lo primero.
+Tienen la oficina abierta pero con el COVID **están la mayoría trabajando desde casa y asi será hasta que la vuelta sea 100% segura.** En Payvision las personas son lo primero.
 
 Cuando la pandemia llegó a nuestras vidas, en Payvision tenian dos días de remoto a la semana pero como les conocemos y sabemos que siempre van introduciendo mejoras para los equipos, seguro que cuando todo pase hay novedades ;)
 
@@ -83,7 +83,7 @@ Cuando la pandemia llegó a nuestras vidas, en Payvision tenian dos días de rem
 
 ## Qué piden
 
-Al menos **2 años de experiencia con NodeJS**. Buscan a quien haya ganado la batalla con JavaScript en el lado del servidor pero que se mueva con soltura con frameworks como Angular, React o Vue en el Front. Eso sí, consideran más importante conocer las buenas prácticas de ingeniería que la sintaxis de un lenguaje.
+Buscan a alguien **muy experimentado en desarrollo backend (si es C# será amor a primera vista) y que controle el mundo de NodeJS**. Buscan a quien haya ganado la batalla con JavaScript en el lado del servidor. Eso sí, consideran más importante conocer las buenas prácticas de ingeniería que la sintaxis de un lenguaje.
 
 Si tienes interés o experiencia con arquitecturas distribuidas y escalables, pues mejor que mejor.
 
