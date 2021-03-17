@@ -6,7 +6,7 @@ Payvision es una compañía de producto. **Una pasarela de pago online que opera
 
 Os los hemos presentado mas veces, porque trabajar con ellos es una maravilla pero, ¿qué mejor que un video para ponerles cara? ¡Son una maravilla de equipo! Os van a encantar ❤️
 
-[![Video-payvision](https://github.com/getmanfred/offers/blob/master/images/Payvision/Payvision_video.png)](https://www.youtube.com/watch?v=QpBPiWphsFc&t=3s)
+[![Video-payvision](https://github.com/getmanfred/offers/blob/master/images/Payvision/Payvision_video.jpg)](https://www.youtube.com/watch?v=QpBPiWphsFc&t=3s)
 
 ## Qué harás
 
