@@ -99,7 +99,7 @@ En Honest tienen **horario flexible**, para ellos tiene mucha más importancia c
 
 ## Dónde lo harás
 
-¿Dónde te gustaría hacerlo, 🏝️ o ⛰️? Está en tus manos (y en las de la tecnología que te provea una buena conexión). Tienen mentalidad de empresa full-remote, pre-covid y post-covid. Aun así y por circunstancias de la vida, casi todo el equipo actual reside en Madrid capital. 
+**¿Dónde te gustaría hacerlo, 🏝️ o ⛰️?** Está en tus manos (y en las de la tecnología que te provea una buena conexión). Tienen mentalidad de empresa full-remote, pre-covid y post-covid. Aun así y por circunstancias de la vida, casi todo el equipo actual reside en Madrid capital. 
 
 A medida que vayan creciendo, buscarán iniciativas que satisfagan las necesidades de lobos esteparios y ñus gregarios :-)
 
@@ -108,11 +108,11 @@ A medida que vayan creciendo, buscarán iniciativas que satisfagan las necesidad
 
 Están buscando a una persona **curiosa, con inquietudes y que le guste plantearse el por qué de las cosas**. Si atendemos al apartado técnico, les gustaría alguien que disponga de las siguientes competencias:
 
-* Amplia experiencia en la creación de productos digitales, especialmente en entornos web, y con procesos de diseño centrados en las personas (los usuarios).
-* Amplia experiencia en todos los aspectos de la maquetación HTML/CSS para aplicaciones de gran escala, incluyendo herramientas, buenas prácticas y metodologías.
-* El stack de Honest es en Rails, así que la familiaridad con sus procesos de integración de front es un plus (aunque no es imprescindible) 
-* Sobre JS, prefieren conocimiento sólido de “Vanilla JS” a experiencia limitada con un framework concreto, y sobre todo la capacidad de evaluar y decidir sobre las necesidades concretas para las necesidades del momento actual y su evolución futura.
-* Esperan conocimientos, curiosidad, interés y capacidad de liderar la toma de decisiones en: testing, monitorización, rendimiento y escalabilidad, internacionalización, accesibilidad y evaluación de nuevas prácticas y herramientas de todo lo relacionado con la capa de frontend.
+* Amplia experiencia en la **creación de productos digitales, especialmente en entornos web**, y con procesos de diseño centrados en las personas (los usuarios).
+* Amplia experiencia en todos los aspectos de la **maquetación HTML/CSS para aplicaciones de gran escala**, incluyendo herramientas, buenas prácticas y metodologías.
+* El stack de Honest es en **Rails**, así que la familiaridad con sus procesos de integración de front es un plus (aunque no es imprescindible) 
+* Sobre JS, prefieren **conocimiento sólido de “Vanilla JS”** a experiencia limitada con un framework concreto, y sobre todo la capacidad de evaluar y decidir sobre las necesidades concretas para las necesidades del momento actual y su evolución futura.
+* Esperan conocimientos, curiosidad, interés y capacidad de **liderar la toma de decisiones** en: testing, monitorización, rendimiento y escalabilidad, internacionalización, accesibilidad y evaluación de nuevas prácticas y herramientas de todo lo relacionado con la capa de frontend.
 
 De forma transversal, serán claves la capacidad de **comunicación y colaboración con el resto del equipo**.
 
@@ -121,7 +121,7 @@ De forma transversal, serán claves la capacidad de **comunicación y colaboraci
 
 * 💸 Salario entre **€50 y 60K**.
 * 🏡  Posibilidad de trabajar en **remoto 100%**, con un horario flexible y compatible con la vida.
-* 💼 ESOP: plan accionarial (phantom shares) incluidas. 
+* 💼 ESOP: **plan accionarial** (phantom shares) incluidas. 
 * 🤗 **Entorno de trabajo dinámico**, lleno de curiosidad intelectual y los retos adecuados para usarla.  
 
 
