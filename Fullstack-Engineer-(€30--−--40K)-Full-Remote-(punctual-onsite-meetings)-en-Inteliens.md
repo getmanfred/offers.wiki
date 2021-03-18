@@ -130,16 +130,16 @@ La sede central se encuentra situada en Madrid, en la calle Valenzuela, 8, 3º i
 ## Qué piden
 
 Para unirte a este equipazo, están buscando gente que cumpla los siguientes requisitos.
+- Carrera de ingeniería informática.
 - **Tener al menos 3 años de experiencia en desarrollo de software, en especial de aplicaciones web.**
 - Amplia experiencia en **Ruby, Python o Javascript.**
+- Experiencia en React o Vue.js
 - **Amar las buenas prácticas** y tener experiencia trabajando con CI, revisiones de código y despliegues automatizados a producción.
 - **Experiencia con plataformas cloud**, independientemente de cual (AWS, Google Cloud, etc)
 
 Y si además cumples los siguientes requisitos sería la **repera** 🍐.
 - Inglés - Nivel medio.
 - Metodologías de desarrollo ágiles (SCRUM, Kanban, etc).
-- Experiencia en React o Vue.js
-
 
 ## Qué ofrecen
 
