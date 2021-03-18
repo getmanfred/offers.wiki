@@ -123,4 +123,4 @@ A nivel personal:
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente escríbeme jose@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de iOS en Inqbarna ¡Graciñas!
+Si te gustaría saber más sobre la posición, nosotros solo les estamos echando una mano a que se difunda la palabra, pero puedes escribirles directamente para que te cuenten más nacho.sanchez@inqbarna.com o sergi.hernanz@inqbarna.com y lo harán encantados :)
