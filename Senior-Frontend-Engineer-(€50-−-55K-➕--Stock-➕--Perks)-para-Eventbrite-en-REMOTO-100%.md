@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO
+
+***
+
 Ahora más que nunca valoramos las experiencias sociales, todos esos eventos que antes veíamos como normales y que ahora echamos de menos. Desde los meetups para compartir batallas y aprender hasta los conciertos y exposiciones. Como sociedad estamos viendo la luz al final del túnel y Eventbrite quiere seguir mejorando todo alrededor de un evento con la mejor tecnología, pero sobre todo, las mejores personas en su equipo.
 
 Por eso estamos ayudando a su equipo a crecer con un puesto de **Senior Frontend Engineer** que les ayude a avanzar hacia su objetivo: construir la plataforma mundial para experiencias en directo.
