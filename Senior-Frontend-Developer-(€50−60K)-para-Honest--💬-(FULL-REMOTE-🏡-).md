@@ -17,7 +17,7 @@ Si aún te quedan dudas, te recomiendo que leas este [POST](https://medium.com/@
 
 >
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Any%20Doubts%20Honest.gif" alt="Any Doubts?" width="70%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Question%20Honest.gif" alt="Any Doubts?" width="70%"></img>
 <br>
 <br>
 
