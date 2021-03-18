@@ -128,7 +128,7 @@
 
 ## Backend
 
-FINALIZADO * [Medior Java Developer (€35-45k) en Darwinex (Madrid) 👨‍💻](https://github.com/getmanfred/offers/wiki/Medior-Java-Developer-(%E2%82%AC35-%E2%88%92-45k)-en-Darwinex-(Madrid)-%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB)
+* FINALIZADO [Medior Java Developer (€35-45k) en Darwinex (Madrid) 👨‍💻](https://github.com/getmanfred/offers/wiki/Medior-Java-Developer-(%E2%82%AC35-%E2%88%92-45k)-en-Darwinex-(Madrid)-%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB)
 * FINALIZADO [Senior Laravel Developer (€45 − 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Senior-Laravel-Developer-(%E2%82%AC45-%E2%88%92-50K)-para-Addentra-(Guadalajara))
 * FINALIZADO [Kotlin−JAVA Developer (entre 40 y 45.000€ ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Kotlin%E2%88%92JAVA-Developer-(entre-40-y-45.000%E2%82%AC-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * FINALIZADO [Prestashop Developer (entre €35 y 40K ➕ Perks) para Tot-em (Madrid 🏡 Remote)](https://github.com/getmanfred/offers/wiki/Prestashop-Developer-(entre-%E2%82%AC35-y-40K-%E2%9E%95-Perks)-para-Tot%E2%9E%96em-(Madrid-%F0%9F%8F%A1-Remote))
