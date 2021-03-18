@@ -122,7 +122,7 @@ Y sería todo un plus si:
 *   Presupuesto para coworking / oficina.
 *   Clases de inglés.
 *   **Horario flexible**, aunque deberás coincidir con el resto del equipo al menos cuatro horas de trabajo.
-*   22 días de vacaciones.
+*   23 días de vacaciones.
 *   Presupuesto para formación.
 
 
