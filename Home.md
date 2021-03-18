@@ -19,6 +19,7 @@
 * [Mobile Developer (€43 − 46K) para Playtomic 🎾  (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Mobile-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE--(Madrid-o-FULL-REMOTE))
 * [Lead Mobile Engineer (€55 − 65K) para Cobee en Madrid con Remoto 100%](https://github.com/getmanfred/offers/wiki/Lead-Mobile-Engineer-(%E2%82%AC55-%E2%88%92-65K)-para-Cobee-en-Madrid-o-REMOTO-100%25)
 * [Senior Mobile Engineer con React Native (€45 − 55K) − 100% Remote en Mr.Milú](https://github.com/getmanfred/offers/wiki/Senior-Mobile-Engineer-con-React-Native-(%E2%82%AC45-%E2%88%92-55K)-%E2%88%92-100%25-Remote-en-Mr.Mil%C3%BA)
+* [Junior iOS Developer 🤳 (€25 − 30K) para Inqbarna en Barcelona o Remoto 100% 🌏](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-🤳-(€25-%E2%88%92-30K)-para-Inqbarna-en-Barcelona-o-Remoto-100%25-🌏)
 
 # Backend
 
@@ -124,7 +125,6 @@
 * FINALIZADO [Medior iOS Developer para Corporalabs en Madrid ➖Remote friendly➖ (€40 ➖ 45K)](https://github.com/getmanfred/offers/wiki/Medior-iOS-Developer-para-Corporalabs-en-Madrid-➖Remote-friendly➖-(€40-➖-45K))
 * FINALIZADO [FULL REMOTE iOS Developer (entre €35 y 37K) para Passporter App](https://github.com/getmanfred/offers/wiki/FULL-REMOTE-iOS-Developer-(entre-€35-y-37K)-para-Passporter-App)
 * FINALIZADO [Senior Android Developer (entre 45 y 50.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Senior-Android-Developer-(entre-45-y-50.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
-* FINALIZADO [Junior iOS Developer 🤳 (€25 − 30K) para Inqbarna en Barcelona o Remoto 100% 🌏](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-🤳-(€25-%E2%88%92-30K)-para-Inqbarna-en-Barcelona-o-Remoto-100%25-🌏)
 
 ## Backend
 
