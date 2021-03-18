@@ -59,7 +59,7 @@
 
 # Data
 * [Senior Data Scientist (entre €55 y 70K ➕ 20% de variable) para Aplazame 🏦 (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Data-Scientist-(entre-%E2%82%AC55-y-70K-%E2%9E%95-20%25-de-variable)-para-Aplazame-%F0%9F%8F%A6--(FULL-REMOTE-%F0%9F%8F%A1-))
-* [Data Engineer (€55 − 60k) para  CoverWallet (Madrid, Sevilla o Valencia | 🏡 Remote 60% after COVID)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC55-%E2%88%92-60k)-para--CoverWallet-(Madrid,-Sevilla-o-Valencia-%7C--%F0%9F%8F%A1-Remote-40%25-after-COVID))
+* [Data Engineer (€55 − 60k) para  CoverWallet (Madrid, Sevilla o Valencia | 🏡 Remote 40% after COVID)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC55-%E2%88%92-60k)-para--CoverWallet-(Madrid,-Sevilla-o-Valencia-%7C--%F0%9F%8F%A1-Remote-40%25-after-COVID))
 *  [Data Engineer (Hasta €60K ➕ Phantom Stocks) para Clarity.ai en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Data-Engineer-(Hasta-%E2%82%AC60K-%E2%9E%95--Phantom-Stocks)-para-Clarity.ai-en-REMOTO-100%25)
 
 # Product
