@@ -170,6 +170,6 @@ Cierto es, que igual que piden, también ofrecen muuuuucho y muyu bueno, para mu
 ## 
 ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=AplAazame_Mar21_DataScientist&offer=Senior%20Data%20Scientist%20at%20Aplazame&scoutname=Juanan&scoutmail=juanan%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Data Scientist para Aplazame ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Aplazame_Mar21_DataScientist&offer=Senior%20Data%20Scientist%20at%20Aplazame&scoutname=Juanan&scoutmail=juanan%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Data Scientist para Aplazame ¡Graciñas!
 
 Este proceso está gestionado por [Juanan](https://twitter.com/jadrior), así que, si tienes cualquier pregunta, no dudes en contactarle en juanan@getmanfred.com :)
