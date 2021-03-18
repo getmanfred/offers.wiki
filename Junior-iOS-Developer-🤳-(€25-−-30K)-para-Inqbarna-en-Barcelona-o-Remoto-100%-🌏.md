@@ -1,6 +1,3 @@
-> PROCESO CERRADO
-***
-
 Estamos gestionando en exclusiva para nuestros amigos de [Inqbarna](http://inqbarna.com) un proceso de selección para encontrar un unicornio, pero Junior: un/a iOS Developer para seguir haciendo crecer **un proyecto que lleva 11 años montando algunas de las apps nativas más AWESÓMICAS que puedes encontrar.**
 
 Inqbarna, constituida en 2009, fue LA PRIMERA empresa española dedicada al desarrollo de apps. 😯
