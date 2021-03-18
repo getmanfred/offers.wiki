@@ -46,6 +46,7 @@
 
 # Frontend
 
+* [Senior Frontend Developer (€50−60K) para Honest  💬 (FULL REMOTE 🏡 )](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC50%E2%88%9260K)-para-Honest--%F0%9F%92%AC-(FULL-REMOTE-%F0%9F%8F%A1-))
 * [Medior Frontend Developer con CSS (€30➖ 35K) para ShareCRF 🩺 (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-con-CSS-(%E2%82%AC30%E2%9E%96-35K)-para-ShareCRF-%F0%9F%A9%BA-(REMOTO-100%25-%F0%9F%8F%A1))
 * [Frontend Team Lead (€55 − 65K) en Packlink (🏠 Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Team-Lead-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(%F0%9F%8F%A0-Remote))
 * [Frontend Developer con ❤️ por la maquetación (€40➖ 50K) para Hdiv Security 🐱‍👤 en Donostia o REMOTO 100%](https://github.com/getmanfred/offers/wiki/Frontend-Developer-con-%E2%9D%A4--por-la-maquetaci%C3%B3n-(%E2%82%AC40%E2%9E%96-50K)-para-Hdiv-Security-%F0%9F%90%B1%E2%80%8D%F0%9F%91%A4-en-Donostia-o-REMOTO-100%25)
