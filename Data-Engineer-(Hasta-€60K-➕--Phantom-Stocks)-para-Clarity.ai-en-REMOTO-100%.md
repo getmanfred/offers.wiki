@@ -113,7 +113,7 @@ Además de y un equipo en los que podrás absorber como una esponja sin importar
 
     Por supuesto, no se cierran a nada, si tienes un **perfil más senior** y crees que tienes mucho que aportar, estarán encantados de conocerte. Pasa lo mismo a la inversa, **si no llegas a los requisitos pero estás en el buen camino**, también hay un hueco para ti en Clarity :)
 
-*   **Flexibilidad total **en cuanto a horarios y autogestión del tiempo y **Trabajo 100% remoto** con opción de ir a una oficina con un buen rollo increíble (una vez mejore la situación actual).
+*   **Flexibilidad total** en cuanto a horarios y autogestión del tiempo y **Trabajo 100% remoto** con opción de ir a una oficina con un buen rollo increíble (una vez mejore la situación actual).
 *   **600€ al año para que continúes formándote** como mejor consideres.
 *   **Seguro médico** para ti y tu familia.
 *   **Deporte en equipo** (pádel, yoga y entrenamientos personales).
