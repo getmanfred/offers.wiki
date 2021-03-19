@@ -42,7 +42,7 @@ La metodología de trabajo cambia con el crecimiento del equipo y la empresa, pe
 **Te habrás familiarizado con la empresa, las prácticas de desarrollo y la plataforma**; habrás despejado las dudas fundamentales y empezado a sentir como tuya toda la capa de frontend: lo que hay, lo que viene y lo que querrás cambiar en cuanto tengas oportunidad.
 
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/One%20month%20Honest.gif" alt="One Month" width="75%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Onboarding%20Honest.gif" alt="One Month" width="75%"></img>
 <br>
 <br>
 
@@ -74,7 +74,7 @@ Para ello usan herramientas como Discord, Jira y Github que facilitan la colabor
 Pero su foco lo tienen puesto en crear las condiciones para que cada persona pueda sentirse a gusto y en un entorno ideal que le permita aportar todo el potencial que tiene de la manera más natural posible.
 
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Paradise%20Honest.gif" alt="Paradise" width="80%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Honest%203.gif" alt="Paradise" width="80%"></img>
 <br>
 <br>
 
