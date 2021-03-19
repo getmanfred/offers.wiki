@@ -1,3 +1,6 @@
+> PROCESO PAUSADO. Hemos recibido más de 70 candidaturas para el puesto, ¡muchísimas gracias a todos/as! No podemos atender a más candidaturas si queremos hacerlo con la profesionalidad y el cariño que siempre tratamos de tener con cada manfredita, aunque corramos el riesgo de dejar fuera a alguien que pueda encajar muy bien. Lo más importante ahora es daros respuesta lo antes posible, ¡en ellos estamos! :sweat_smile:
+***
+
 Teniendo en cuenta que nos pasamos más de la mitad de nuestra vida adulta trabajando, en Manfred creemos que **todo el mundo merece un trabajo que le guste** y nuestra misión es ayudarles a conseguirlo.
 
 Bajo este lema, llevamos ya más de 2 años y cientos de procesos de selección cerrados con éxito y lo que es aún más importante para nosotros, con la mayor transparencia posible. Cada día seguimos luchando por hacer las cosas bien, con cariño, eficiencia y diseñando nuestro propio camino mientras lo recorremos.
