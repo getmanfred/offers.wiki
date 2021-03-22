@@ -20,7 +20,7 @@ Si aplicas a esta oferta, desde Manfred te contaremos todos los detalles del pro
 
 Te unirás a un equipo que busca crecer rápidamente y sustituir varios de los servicios que tiene externalizados para poder hacerlo todo in-house. Hacerte con el producto y poner todo para seguir escalando será tu prioridad ahora mismo.
 
-**Te encargarás de supervisar y potenciar un eCommerce que facturó más de 12 millones de euros en 2020, asegurando el continuo desarrollo y proponiendo mejoras y novedades. **Uno de los retos más importantes que tendrás será participar en la internalización del equipo de desarrollo. Para ello será necesario integrar nuevos miembros en el departamento y serás clave para decidir sobre el talento a incorporar en dicho equipo. ¿No te parece suficiente? También habrá que evaluar, proponer e integrar su Magento con un ERP. ¿Te atreves?
+**Te encargarás de supervisar y potenciar un eCommerce que facturó más de 12 millones de euros en 2020, asegurando el continuo desarrollo y proponiendo mejoras y novedades.** Uno de los retos más importantes que tendrás será participar en la internalización del equipo de desarrollo. Para ello será necesario integrar nuevos miembros en el departamento y serás clave para decidir sobre el talento a incorporar en dicho equipo. ¿No te parece suficiente? También habrá que evaluar, proponer e integrar su Magento con un ERP. ¿Te atreves?
 
 **La infraestructura dispone de 9 frontales independientes, uno para cada país en los que actualmente tiene mayor presencia su eCommerce**, (y los que vendrán). Además, tiene un backend único de gestión, que dispone de un amplio ecosistema de módulos, tanto de terceros como de desarrollo a medida. Es una señora tienda, con cosas para mejorar pero una gran base. 
 
@@ -62,7 +62,7 @@ Tienen una estructura horizontal y una cultura fresca. La comunicación para ell
 
 El trato personalizado siempre ha sido una de sus principales preocupaciones, por lo que Mi Tienda de Arte abre todos los canales de comunicación posibles con sus clientes para atender cuantas demandas, consultas y dudas surjan, poniendo a disposición todo su equipo humano.
 
-Su canal de comunicación principal es Slack y lo tienen configurado para que todo el equipo participe y saque lo máximo al respecto. Trabajan en equipo, y quieren que las siguientes incorporaciones sigan manteniendo ese buen ambiente que tienen. Para Mi Tienda de Arte la cultura es algo tan importante como las habilidades técnicas,
+Su canal de comunicación principal es Slack y lo tienen configurado para que todo el equipo participe y saque lo máximo al respecto. Trabajan en equipo, y quieren que las siguientes incorporaciones sigan manteniendo ese buen ambiente que tienen. **Para Mi Tienda de Arte la cultura es algo tan importante como las habilidades técnicas.**
 
 Su filosofía de aprendizaje funciona en ambos sentidos, creen fervientemente que  todos podemos aprender mucho de los demás y buscan esa retroalimentación en todos los contactos
 
@@ -87,15 +87,15 @@ En tiempos de COVID y con todas nuestras rutinas cambiadas, somos conscientes qu
 
 ## Dónde lo harás
 
-La sede central la tienen en León, pero tu posición será 100% remota, por lo que mientras te asegures que tienes buena conexión, podrás trabajar desde los Alpes ⛰️ o desde la furgo que te hayas comprado este año 🚌. Eso sí, esta posición está pensada para un/a profesional basada en España. 
+La sede central la tienen en León, pero **tu posición será 100% remota**, por lo que mientras te asegures que tienes buena conexión, podrás trabajar desde los Alpes ⛰️ o desde la furgo que te hayas comprado este año 🚌. Tendrás libertad y flexibilidad. Eso sí, esta posición está pensada para un/a profesional basada en España. 
 
 
 ## Qué piden
 
 Los requisitos para este puesto son:
 
-*   Tener una base equivalente a **2 años de experiencia** trabajando como desarrollador/a en Magento, especialmente la versión 2. 
-    *   Por supuesto, te será muy útil tener experiencia con algún framework de **PHP (Laravel, Symfony…)** pero tienen muy claro que la diferencia entre Magento 1 y 2 es importante. 
+*   Tener una base equivalente a **2 años de experiencia** trabajando como desarrollador/a en **Magento**, especialmente la versión 2. 
+    *   Por supuesto, te será muy útil tener experiencia con algún framework de PHP (Laravel, Symfony…) pero tienen muy claro que la diferencia entre Magento 1 y 2 es importante. 
 *   Profundos conocimientos de **bases de datos relacionales** (SQL Server, MySQL…).
 *   Experiencia trabajando en equipos que despliegan en servidores cloud. 
     *   El equipo de SysAdmin llevará gran parte de este peso pero unos mínimos conocimientos de la estructura de un hosting y de cloud te serán imprescindibles en el día a día.
@@ -116,7 +116,7 @@ Valorarán si además tienes experiencia en alguno de estos puntos:
 
 ## Qué ofrecen
 
-*   💸 Banda salarial de €35-45K.
+*   💸 **Banda salarial de €35-45K**.
 *   🏡 Trabajo 100% remoto, con un horario flexible y compatible con tu vida 
 *   🤓 Formación y soporte en todas las tareas propias de tu puesto.
 *   ⛰️ Posibilidad de crecer en un proyecto propio lleno de retos. 
@@ -124,4 +124,4 @@ Valorarán si además tienes experiencia en alguno de estos puntos:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escríbeme a yago@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=MiTiendaDeArte_MAR21_Magento_Developer&offer=Magento%20Developer%20at%20MiTiendaDeArte&scoutname=Yago&scoutmail=yago%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Magento Developer para Mi Tienda de Arte. 
+Si ya eres manfredita, simplemente escríbeme a yago@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=MiTiendaDeArte_MAR21_Magento_Developer&offer=Magento%20Developer%20at%20MiTiendaDeArte&scoutname=Yago&scoutmail=yago%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Magento Developer para Mi Tienda de Arte**. 
