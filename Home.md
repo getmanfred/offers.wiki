@@ -18,7 +18,6 @@
 
 * [Mobile Developer (€43 − 46K) para Playtomic 🎾  (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Mobile-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE--(Madrid-o-FULL-REMOTE))
 * [Lead Mobile Engineer (€55 − 65K) para Cobee en Madrid con Remoto 100%](https://github.com/getmanfred/offers/wiki/Lead-Mobile-Engineer-(%E2%82%AC55-%E2%88%92-65K)-para-Cobee-en-Madrid-o-REMOTO-100%25)
-* [Senior Mobile Engineer con React Native (€45 − 55K) − 100% Remote en Mr.Milú](https://github.com/getmanfred/offers/wiki/Senior-Mobile-Engineer-con-React-Native-(%E2%82%AC45-%E2%88%92-55K)-%E2%88%92-100%25-Remote-en-Mr.Mil%C3%BA)
 * [Junior iOS Developer 🤳 (€25 − 30K) para Inqbarna en Barcelona o Remoto 100% 🌏](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-🤳-(€25-%E2%88%92-30K)-para-Inqbarna-en-Barcelona-o-Remoto-100%25-🌏)
 
 # Backend
@@ -39,7 +38,6 @@
 * [🌱 Java Backend Developer (€40 − 45K ➕ Perks) para Energía Independiente 🔋 Madrid con remoto parcial](https://github.com/getmanfred/offers/wiki/🌱-Java-Backend-Developer-(€40-%E2%88%92-45K-➕-Perks)-para-Energ%C3%ADa-Independiente-🔋-Madrid-con-remoto-parcial)
 *  [Lead Backend Engineer (€55 − 65K ➕ STOCK ➕ PERKS) para Cobee con posibilidad de REMOTO 100%](https://github.com/getmanfred/offers/wiki/Lead-Backend-Engineer-(%E2%82%AC55-%E2%88%92-65K-%E2%9E%95-STOCK-%E2%9E%95-PERKS)-para-Cobee-con-posibilidad-de-REMOTO-100%25)
 *  [Mid Backend Developer (€43 − 46K) para 🎾 Playtomic 🏀 en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-(€43-%E2%88%92-46K)-para-🎾-Playtomic-🏀-en-REMOTO-100%25)
-*  [Senior Drupal Engineer (€30 − 40K) − 100% Remote en Mr.Milú](https://github.com/getmanfred/offers/wiki/Senior-Drupal-Engineer-(%E2%82%AC30-%E2%88%92-40K)-%E2%88%92-100%25-Remote-en-Mr.Mil%C3%BA)
 *  [Mid−Senior JAVA backender (€35 − 45K) para Tulotero en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid%E2%88%92Senior-JAVA-backender-(%E2%82%AC35-%E2%88%92-45K)-para-Tulotero-en-REMOTO-100%25)
 *  [Lead Node Developer (€55 − 65K ➕ Perks) para Coverwallet (Madrid, Sevilla o Valencia | 🏡 Remote 40% after COVID)](https://github.com/getmanfred/offers/wiki/Lead-Node-Developer-(%E2%82%AC55-%E2%88%92-65K-%E2%9E%95--Perks)-para-Coverwallet-(Madrid,-Sevilla-o-Valencia-%7C-%F0%9F%8F%A1-Remote-40%25-after-COVID))
 
