@@ -14,7 +14,7 @@ Si te interesa esta oportunidad, ¡haznos un ping! Te guiaremos a través de tod
 
 ## Qué harás
 
-Lo primero y lo más importante: **buscan a alguien inconformista y apasionado/a por su trabajo. **Alguien que traiga a Hdiv su experiencia y expertise en el mundo del QA, idealmente con experiencia en devops y SRE.
+Lo primero y lo más importante: **buscan a alguien inconformista y apasionado/a por su trabajo**. Alguien que traiga a Hdiv su experiencia y expertise en el mundo del QA, idealmente con experiencia en devops y SRE.
 
 En Hdiv se dedican a la seguridad del ‘software’, aplicaciones web y APIs. Tienen dos productos diferentes: uno para detectar vulnerabilidades de seguridad en el ‘software’ y otro que protege ese ‘software’ para que los sistemas estén securizados y poder automatizar esa seguridad sin que dependa de la acción directa de las personas. Para ello hacen usos de agentes en diferentes lenguajes de programación y proveen de una consola que muestra toda la información y configuración en un entorno gráfico amigable. 
 
