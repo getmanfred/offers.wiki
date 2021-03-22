@@ -23,7 +23,7 @@
 # Backend
 
 * [Backend Node Developer (Hasta 50K) para Payvision 💳 (Madrid−Remoto 40% after COVID)](https://github.com/getmanfred/offers/wiki/Backend-Node-Developer-(Hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid%E2%88%92Remoto-40%25-after-COVID))
-* [Node Developer (entre €35 y 45K) para Tucuvi 🦄 (Madrid con 50% remoto)](https://github.com/getmanfred/offers/wiki/Node-Developer-(entre-%E2%82%AC35-y-45K)-para-Tucuvi-%F0%9F%A6%84-(Madrid-con-50%25-remoto))
+* [Backend Developer (entre €35 y 45K) para Tucuvi 🦄 (Madrid con 50% remoto)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(entre-%E2%82%AC35-y-45K)-para-Tucuvi-%F0%9F%A6%84-(Madrid-con-50%25-remoto)))
 * [.NET Developer (hasta 50K) para Payvision 💳 (Madrid − Remote 40% after COVID)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid-%E2%88%92-Remote-40%25-after-COVID))
 * [Backend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
 * [Staff Engineer (a partir de 80k ➕ Perks) en Personio  🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Staff-Engineer-(a-partir-de-80k-%E2%9E%95-Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
