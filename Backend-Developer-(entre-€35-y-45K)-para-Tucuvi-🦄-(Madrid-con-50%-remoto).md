@@ -4,7 +4,7 @@ Este año pasado llegó a nosotros para cambiar nuestras vidas… Pero también 
  
 Su misión es garantizar que todas las personas mayores y pacientes crónicos reciban los cuidados que necesitan cuando los necesitan. Para ello, han desarrollado a Lola, una cuidadora virtual capaz de mantener conversaciones inteligentes con los pacientes mediante llamadas de teléfono. A través de algoritmos de NLP, ayudan a que los pacientes estén y se sientan mejor cuidados, y a que los profesionales tomen mejores decisiones.
 
-**¿Tienes experiencia desarrollando en Node.js?  ¿Quieres formar parte de una empresa que está cambiando el mundo?** 🦄 Si es así, sabes que tienes que seguir leyendo.
+**¿Tienes experiencia desarrollando en JavaScript o Node.js?  ¿Quieres formar parte de una empresa que está cambiando el mundo?** 🦄 Si es así, sabes que tienes que seguir leyendo.
 
 [![Video Presentación](https://github.com/getmanfred/offers/blob/master/images/Tucuvi/Group%201.jpg)](https://www.youtube.com/watch?v=ldwvl3NBvzc)
 
@@ -37,7 +37,7 @@ También irás participando en la cultura del equipo, conocerás su sistema de _
 
 ### En 3 meses...
 
-⏩    Tendrás un buen conocimiento de gran parte de la arquitectura, y las tareas que puedes acometer cada vez serán más ambiciosas. En este punto esperamos que entiendas cómo afecta Dialog Manager a “Lola”, y que empieces a proponer mejoras que continúen haciéndola más y más humana :D
+⏩    Trabajarás mano a mano con Marcos, y gracias a esto, tendrás un buen conocimiento de gran parte de la arquitectura. En este punto, las tareas que podrás acometer cada vez serán más ambiciosas, por lo que esperan que entiendas cómo afecta Dialog Manager a “Lola”, y que empieces a proponer mejoras que continúen haciéndola más y más humana :D
 
 Empezarás a tener acceso a los servidores de producción, y serás uno/a de los responsables de que todo marche como la seda.
 
@@ -45,7 +45,7 @@ Empezarás a tener acceso a los servidores de producción, y serás uno/a de los
 
 ### En 6 meses...
 
-⏭️  Conocerás a fondo la arquitectura y, poco a poco, irás proponiendo nuevas features que la irán haciendo tuya. **Serás el/la principal responsable de Dialog Manager, desde su mantenimiento hasta el lanzamiento de nuevas features** mano a mano con el resto del equipo.
+⏭️  Conocerás a fondo la arquitectura y, poco a poco, irás proponiendo nuevas features que la irán haciendo tuya. Te convertirás en **el/la principal responsable de Dialog Manager, desde su mantenimiento hasta el lanzamiento de nuevas features** mano a mano con el resto del equipo.
 
 Como te habrás dado cuenta, en Tucuvi hay muchísimo camino por recorrer, y quieren que seas tú quien vaya cogiendo las riendas de Dialog Manager. Tanto si quieres crecer técnicamente como en tus funciones y responsabilidades, en Tucuvi ¡te están esperando!
 
@@ -95,17 +95,20 @@ La ofi la tienen en una de las zonas más bonitas del [centro de Madrid](https:/
 
 Los requisitos para este puesto son:
 
-* Tener unos **5 años de experiencia trabajando como backend con Node.js**
-* Haber trabajado con **aplicaciones de streaming de audio y/o Websockets.**
-* Conocimientos de **CI/CD y Docker.** 
+* Tener unos **3/4 años de experiencia trabajando como backend**
+* Experiencia con **Javascript** (si además conoces Nodej.js, será un plus)
 * Profundos conocimientos de **bases de datos no relacionales** (MongoDB, Firestore…).
+* Conocimientos de **CI/CD y Docker.** 
 
 Si además tienes experiencia en alguno de estos puntos, acabarán enamorados de ti 💌 antes incluso de que hayas entrado:
 
-* Experiencia trabajando con tecnologías VoIP.
-* Conocimiento de AWS (ECS, EC2)
+* Conocimiento de **AWS** (ECS, EC2)
+* **Buenas prácticas de desarrollo.** 
 * Has trabajado con algún framework de testing bajo filosofía TDD (Codeception, Behat, PHPUnit…).
+* Haber trabajado con aplicaciones de streaming de audio y/o Websockets.
+* Experiencia trabajando con tecnologías VoIP.
 * Haber trabajado en entornos Linux y entender cómo funciona todo detrás de las APIs.
+
 
 
 ## Qué ofrecen
@@ -117,12 +120,9 @@ Si además tienes experiencia en alguno de estos puntos, acabarán enamorados de
 * & Un equipo que está poniendo todas sus ganas en hacer del mundo algo mejor! .
 
 
-
-
-
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Tucuvi_Maz21_Node&offer=Node%20Developer%20at%20Tucuvi&scoutname=Marta&scoutmail=marta%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Node Developer en Tucuvi ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Tucuvi_Maz21_Node&offer=Backend%20Developer%20at%20Tucuvi&scoutname=Marta&scoutmail=marta%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Backend Developer en Tucuvi ¡Graciñas!
 
 Este proceso está gestionado por [Marta](https://www.getmanfred.com/hola-soy-marta-lora/), así que, si tienes cualquier pregunta, no dudes en contactarle en marta@getmanfred.com :)
