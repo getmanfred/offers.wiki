@@ -79,7 +79,7 @@
 
 # QA
 
-* [Lead QA Engineer(€55 − 65K) para Hdiv Security 🐱‍👤 ( REMOTO 100%)](https://github.com/getmanfred/offers/wiki/Lead-QA-Engineer(%E2%82%AC55-%E2%88%92-65K)-para-Hdiv-Security-%F0%9F%90%B1%E2%80%8D%F0%9F%91%A4-(-REMOTO-100%25))
+* [Lead QA Engineer(€55 − 65K) para Hdiv Security 🐱‍👤 ( REMOTO 100%)](https://github.com/getmanfred/offers/wiki/Lead-QA-Engineer-(%E2%82%AC55-%E2%88%92-65K)-para-Hdiv-Security-%F0%9F%90%B1%E2%80%8D%F0%9F%91%A4-(-REMOTO-100%25))
 
 # DevOps, SRE, SysAd
 
