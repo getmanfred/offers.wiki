@@ -97,13 +97,13 @@ Los requisitos para este puesto son:
 
 * Tener unos **3/4 años de experiencia trabajando como backend**
 * Experiencia con **Javascript** (si además conoces Nodej.js, será un plus)
-* Profundos conocimientos de **bases de datos no relacionales** (MongoDB, Firestore…).
+* **Buenas prácticas de desarrollo.**  
 * Conocimientos de **CI/CD y Docker.** 
 
 Si además tienes experiencia en alguno de estos puntos, acabarán enamorados de ti 💌 antes incluso de que hayas entrado:
 
-* Conocimiento de **AWS** (ECS, EC2)
-* **Buenas prácticas de desarrollo.** 
+* Experiencia trabajando en entornos cloud, **AWS** (ECS, EC2)
+* Conocimientos de **bases de datos no relacionales** (MongoDB, Firestore…).
 * Has trabajado con algún framework de testing bajo filosofía TDD (Codeception, Behat, PHPUnit…).
 * Haber trabajado con aplicaciones de streaming de audio y/o Websockets.
 * Experiencia trabajando con tecnologías VoIP.
