@@ -26,7 +26,7 @@ Te unirás a un equipo que busca crecer rápidamente y sustituir varios de los s
 
 Desarrollan con los repos de GitHub y Jenkins para sus despliegues. 
 
-Éstas serán algunas de las funciones que harás en tu día a día ;)
+Estas serán algunas de las funciones que harás en tu día a día ;)
 
 *   Serás clave en la creación y mantenimiento de servicios web basados en APIs REST que conectarán diversas aplicaciones front-end entre sí.
 *   Realizarás las operaciones necesarias del día a día que hacen que el servicio se mantenga activo y preparado para seguir creciendo.
