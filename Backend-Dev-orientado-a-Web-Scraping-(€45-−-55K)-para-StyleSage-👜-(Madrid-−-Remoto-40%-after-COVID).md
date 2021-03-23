@@ -11,7 +11,7 @@ Los co-fundadores -Jade Huang, -USA- actual CEO, y Robert Figiel -Alemania- actu
 
 >
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Fashion%203%20StyleSage.gif" alt="Fashion StyleSage" width="100%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Fashion%203%20StyleSage.gif" alt="Fashion StyleSage" width="70%"></img>
 <br>
 <br>
 
@@ -63,7 +63,7 @@ En StyleSage tienen un equipo muy compacto y versátil. Esperan que cada miembro
 Aprendizaje interno, hacen charlas internas semanales, a las que llaman “Monday Bananas”... Aunque se hacen los Jueves 😂 😂.  Verás, tiene su historia: Inicialmente eran los lunes por la tarde y alguien propuso acompañarlos de galletitas y croissants. Tras varias semanas, tenían claro que para mantener la salud del equipo había que cambiar a algo más sano, así que se pasaron a la fruta (principalmente plátanos 🍌🍌). Luego, por razones organizativas pasaron a hacer las reuniones los jueves, pero mantuvieron el nombre.
 
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Bananas%20Monday%20StyleSage.gif" alt="Banana Mondays StyleSage" width="100%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Bananas%20Monday%20StyleSage.gif" alt="Banana Mondays StyleSage" width="75%"></img>
 <br>
 <br>
 
