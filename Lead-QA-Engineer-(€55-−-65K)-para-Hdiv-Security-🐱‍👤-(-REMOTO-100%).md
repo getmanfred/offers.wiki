@@ -106,7 +106,7 @@ Si aparte de los requisitos anteriores puedes aportar algunos de los siguientes,
 
 *   Conocimientos y experiencia de programación sobre diferentes plataformas adicionales como .NET, Node, PHP o Python.
 
-Si no cumples con todo al 100%, pero tienes claro que podrías cuadrar con el puesto, no dudes en pegarle un toque a nuestro compañero Raul (rau.cotrina@getmanfred.com).
+Si no cumples con todo al 100%, pero tienes claro que podrías cuadrar con el puesto, no dudes en pegarle un toque a nuestro compañero Raul (raul.cotrina@getmanfred.com).
 
 
 ## Qué ofrecen
