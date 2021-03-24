@@ -106,7 +106,7 @@ Trimestralmente (a expensas de que termine la pandemia) se reúnen 2 o 3 días e
 
 Están buscando a una persona curiosa, que no se asuste con los desafíos y con muchas ganas de aprender y seguir creciendo profesionalmente. Si atendemos al apartado técnico, les gustaría alguien que disponga de las siguientes competencias. 
 * Tener unos **2 años de experiencia** trabajando como frontend con algún framework de **Javascript (AngularJS, Angular, React, Vue…)**.
-* Profundos conocimientos de **HTML** y CSS.
+* Profundos conocimientos de **HTML, CSS y JavaScript**
 * Conocimientos de **Responsive Web Design**.
 * Algo de experiencia con BD relacionales y SQL, ideal PostgreSQL
 * Conocimiento de Git
