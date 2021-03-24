@@ -15,7 +15,7 @@ Junto con el resto del equipo, te encargarás de seguir desarrollando y haciendo
 
 **La infraestructura principal, Dialog Manager, corre dockerizada sobre AWS.** Recibe cientos de llamadas telefónicas diarias, y es la responsable de gestionar la concurrencia de las mismas, a la vez que interactúa con el Asistente Virtual (Lola) para ofrecer una conversación lo más fluida posible. También **se apoyan en servicios de Google Cloud Platform (Storage, Google Cloud Functions, Firestore), y utilizan GitLab para control de versiones.**
 
-Como Node developer, te contamos algunas de las funciones que harás en tu día a día:
+Como backend developer, te contamos algunas de las funciones que harás en tu día a día:
 
 * **Desarrollarás código back-end teniendo en cuenta las particularidades de concurrencia y escalabilidad.**
 * Ayudarás en el **diseño e implementación de APIs** para la integración con clientes.
