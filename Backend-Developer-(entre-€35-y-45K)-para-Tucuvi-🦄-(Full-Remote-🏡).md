@@ -88,8 +88,10 @@ Los días de ofi, se puede entrar a partir de las 9.  Además, aunque son simpat
 
 ## Dónde lo harás
 
-La ofi la tienen en una de las zonas más bonitas del [centro de Madrid](https://www.google.com/maps/place/Tucuvi+Care/@40.4207073,-3.7022954,15z/data=!4m2!3m1!1s0x0:0xd7c33efdfac5c5b?sa=X&ved=2ahUKEwitwduYhKjvAhWRtHEKHScIA3cQ_BIwF3oECCcQBQ).  Aunque se puede ir todos los días, **sólo se necesita ir 2-3 días por semana (Martes - Miércoles - Jueves), y el resto se puede hacer en remoto**  ⛰️
+A día de hoy, el equipo está localizado en Madrid. Pero la posición está abierta a **100% remoto.** 
+Sólo te pedirán que los visites en Madrid, 1 ó 2 días al mes, para que así puedas estar con el equipo y tomar algún bocadillo de calamares!
 
+La ofi la tienen en una de las zonas más bonitas del [centro](https://www.google.com/maps/place/Tucuvi+Care/@40.4207073,-3.7022954,15z/data=!4m2!3m1!1s0x0:0xd7c33efdfac5c5b?sa=X&ved=2ahUKEwitwduYhKjvAhWRtHEKHScIA3cQ_BIwF3oECCcQBQ). 
 
 ## Qué piden
 
@@ -114,7 +116,7 @@ Si además tienes experiencia en alguno de estos puntos, acabarán enamorados de
 ## Qué ofrecen
 
 * 💸 Salario de entre €35 - 45k.
-* 🏡 💻 Trabajo semi-presencial, con un horario flexible y oficina en centro de Madrid.
+* 🏡 💻 Trabajo 100% remoto, con un horario flexible.
 * 🎂 Día de cumpleaños libre.
 * 🤓 Formaciones (internas dentro del equipo donde un compañero forma a los demás sobre alguna temática), asistencia a conferencias & la posibilidad de crecer un proyecto propio lleno de retos. 
 * & Un equipo que está poniendo todas sus ganas en hacer del mundo algo mejor! .
