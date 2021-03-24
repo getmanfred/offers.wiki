@@ -121,4 +121,4 @@ Si no cumples con todo al 100%, pero tienes claro que podrías cuadrar con el pu
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente escríbeme a rau.cotrina@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=HDIV_Mar21_LeadQA&offer=QA%20Team%20Lead%20at%20HDIV%20Security&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Lead QA de HDiv ¡Graciñas!
+Si ya eres manfredita, simplemente escríbeme a raul.cotrina@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=HDIV_Mar21_LeadQA&offer=QA%20Team%20Lead%20at%20HDIV%20Security&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Lead QA de HDiv ¡Graciñas!
