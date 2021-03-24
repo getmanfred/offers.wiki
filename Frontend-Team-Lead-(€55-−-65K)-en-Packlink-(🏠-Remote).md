@@ -10,7 +10,7 @@ Buscan **simplificar el proceso de envío de paquetes**, para que no tengas que 
 
 Están construyendo la MEJOR PLATAFORMA de envío tanto para usuarios como para profesionales, y están transformando un proceso de por sí complejo en una solución sencilla, ¿estás IN?
 
-El equipo de [Packlink Engineering](https://twitter.com/packlinkeng) está buscando **a un/a Frontend Team Lead Engineer para ayudar a sus desarrolladores a desplegar todo su potencial**. Esta persona va a encontrar un equipo de casi 80 ingenieros/as (y creciendo) multicultural y diverso, alrededor de 60 microservicios en producción, MÁS DE 4.4K PETICIONES por minuto, una arquitectura orientada a eventos...
+El equipo de [Packlink Engineering](https://twoptimiitter.com/packlinkeng) está buscando **a un/a Frontend Team Lead Engineer para ayudar a sus desarrolladores a desplegar todo su potencial**. Esta persona va a encontrar un equipo de casi 80 ingenieros/as (y creciendo) multicultural y diverso, alrededor de 60 microservicios en producción, MÁS DE 4.4K PETICIONES por minuto, una arquitectura orientada a eventos...
 
 Si aceptas el reto, te vamos a ayudar a que destaques en el proceso, para que vean que eres TÚ su _Frontend Team Lead Engineer_ y te mantendremos actualizado/a en todo momento.
 
@@ -30,7 +30,7 @@ Buscan un perfil técnico, alguien con **habilidades para liderar y tratar con p
 **Como ingeniero/a de software...**
 
 *   Serás el ejemplo a seguir en cuanto a **buenas prácticas** se refiere 🧹.
-*   Estará en tu mano la **optimización **de las aplicaciones.
+*   Estará en tu mano la **optimización** de las aplicaciones.
 *   Mimarás la documentación y la manera de compartir el conocimiento.
 *   **Mentorizarás** a otros/as ingenieros/as para que todo el equipo pueda seguir creciendo.
 *   Son un equipo, así que cuando encuentres un problema, tendrás que compartirlo con los demás y buscar una solución de manera conjunta.
