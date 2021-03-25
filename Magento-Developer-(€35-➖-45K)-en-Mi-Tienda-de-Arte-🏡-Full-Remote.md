@@ -77,6 +77,10 @@ El equipo de Mi Tienda de Arte está compuesto actualmente por unas 90 personas,
 *   [Guillermo García](https://www.linkedin.com/in/guillermo-garc%C3%ADa-garc%C3%ADa-50b99930/) (SEO - SEM - Analítica Web Specialist). Obsesionado del marketing y posicionamiento, lleva casi ocho años en la empresa trabajando las campañas SEO y SEM en diferentes mercados. Entre sus muchas habilidades y pasiones está la de enseñar, ya que ha sido profesor y entrenador de atletismo. 
 *   [Pedro Gatón](https://www.linkedin.com/in/pedro-gat%C3%B3n-%C3%A1lvarez-41026a31/) (Desarrollador Front End) - Publicista de carrera, apasionado del diseño y domesticador de CSS's. Casi 20 años en este mundo y aún con ganas de aprender, te volverá loco en cuanto un pixel no le cuadre.
 
+Esta es una de sus fiestas anuales, el equipo es lo primero :)
+
+![Equipo Mi Tienda Del Arte](https://github.com/getmanfred/offers/blob/master/images/MiTiendaDelArte_Equipo.jpeg)
+
 ## Cuándo lo harás
 
 Como buena empresa joven, tienen horario flexible e intensivo, tú marcas tus horarios y tus tiempos. Dispondrás de una herramienta de gestión de tiempos que te ayudará en tu organización de proyectos a corto medio y largo plazo.
