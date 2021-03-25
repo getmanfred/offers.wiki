@@ -67,11 +67,11 @@ El equipo de Parclick está compuesto actualmente por unas 11 personas. Tanto lo
 
 [Quique Torras](https://www.linkedin.com/in/enriquetorras/) (CTO) - Lleva 6 años en Parclick y muchos otros a sus espaldas en start-ups. Apasionado de la tecnología, disfruta junto con el equipo haciendo crecer a Parclick.
 
-[Álvaro Prudencio](https://www.linkedin.com/in/alvaro-prudencio/) (Tech Lead) - 
+[Álvaro Prudencio](https://www.linkedin.com/in/alvaro-prudencio/) (Tech Lead)
 
 [Javier Rodriguez](https://www.linkedin.com/in/javierrodriguezaltamirano/) (Tech Lead) - Gaditano friki con pasión por el back en general y la arquitectura de software en particular. Toca todos los palos que puede y siempre está ahí para echar un cable.
 
- - Desde el mundo del diseño y el UX se vino al lado oscuro de la programación, ahora como ingeniero de frontend lidera todo el desarrollo front de la web. ¡Un auténtico crack!
+Jesús Mendoza - Desde el mundo del diseño y el UX se vino al lado oscuro de la programación, ahora como ingeniero de frontend lidera todo el desarrollo front de la web. ¡Un auténtico crack!
 
 
 ![alt_text](https://github.com/getmanfred/offers/blob/master/images/parclick2.png)
