@@ -22,7 +22,7 @@
 
 # Backend
 
-* [Backend Developer Orientado a Web Scraping (€45 − 55K) para StyleSage 👜 (Madrid − Remoto 40% after COVID)](https://github.com/getmanfred/offers/wiki/Backend-Developer-Orientado-a-Web-Scraping-(%E2%82%AC45-%E2%88%92-55K)-para-StyleSage-%F0%9F%91%9C-(Madrid-%E2%88%92-Remoto-40%25-after-COVID))
+* [Backend Developer Orientado a Web Scraping (€45 − 55K) para StyleSage 👜 (en Madrid)](https://github.com/getmanfred/offers/wiki/Backend-Developer-Orientado-a-Web-Scraping-(%E2%82%AC45-%E2%88%92-55K)-para-StyleSage-%F0%9F%91%9C-(en-Madrid))
 * [Magento Developer (€35 ➖ 45K) en Mi Tienda de Arte 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Magento-Developer-(%E2%82%AC35-%E2%9E%96-45K)-en-Mi-Tienda-de-Arte-%F0%9F%8F%A1-Full-Remote)
 * [Backend Node Developer (Hasta 50K) para Payvision 💳 (Madrid−Remoto 40% after COVID)](https://github.com/getmanfred/offers/wiki/Backend-Node-Developer-(Hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid%E2%88%92Remoto-40%25-after-COVID))
 * [Backend Developer (entre €35 y 45K) para Tucuvi 🦄 (Full Remote 🏡)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(entre-%E2%82%AC35-y-45K)-para-Tucuvi-%F0%9F%A6%84-(Full-Remote-%F0%9F%8F%A1))
