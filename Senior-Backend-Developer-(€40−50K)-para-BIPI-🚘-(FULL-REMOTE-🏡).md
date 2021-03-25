@@ -1,3 +1,5 @@
+> PROCESO FINALIZADO CON EXITO! BIPI CARS YA TIENE, NO SOLO UNO SINO DOS BACKENDERS!! ENHORABUENA A LOS MANFREDITAS QUE SE HAN INCORPORADO A ESTA GRAN FAMILIA.
+
 Estamos gestionando en exclusiva para nuestros amigos de [BIPI](https://bipicar.com/es/es) un proceso de selección para encontrar a **un/a JS Backend Developer** para trabajar en un entorno de producto y seguir acercando a más y más personas la posibilidad de acceder de una manera sencilla y rápida al coche que necesiten en cada momento.
 
 BIPI, una start-up tecnológica en pleno crecimiento que está revolucionando el mercado del alquiler de coches en España, Francia y, PRIMICIA 🗣️, próximamente... ¡También en Italia!
