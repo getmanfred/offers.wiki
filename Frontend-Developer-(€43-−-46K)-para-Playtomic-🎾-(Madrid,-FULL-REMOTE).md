@@ -1,3 +1,7 @@
+> PROCESO PAUSADO
+***
+
+
 Estamos trabajando mano a mano con [Playtomic](https://playtomic.io/) para incorporar al equipo **un/una FRONTENDER** para seguir haciendo crecer el producto sprint a sprint 😀.
 
 Si eres deportista seguro que los conoces, pero hay mucho más detrás. Son **la aplicación y plataforma SaaS de reservas de sedes deportivas más grande de Europa**: Más de 100.000 usuarios activos con más de 3.000 pistas para reservar en 850 clubs. En España tienen el 80% del mercado del pádel, y llegan al 100% en Madrid… ¡Menudos números!
