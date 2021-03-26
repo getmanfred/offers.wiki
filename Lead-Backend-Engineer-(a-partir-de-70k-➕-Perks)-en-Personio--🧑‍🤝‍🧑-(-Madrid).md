@@ -156,7 +156,7 @@ En Personio la mayoría de los equipos empiezan entre las 8 y las 10h y terminan
 
 ## Dónde lo harás (versión remote)
 
-Formarás parte de un equipo **100% remoto** 🏠 , así que podrás trabajar desde donde quieras. Si algún día te apetece ir a conocer a otros “Personios”, siempre tendrás disponible las preciosas y recién reformadas [oficinas al lado del estadio Santiago Bernabeu](https://www.google.com/maps/place/Personio+SL/@40.4519221,-3.6928323,15z/data=!4m5!3m4!1s0x0:0x12934d213a6eabd3!8m2!3d40.4519221!4d-3.6928323) ⚽. Allí tendrás todo lo que necesites para poder trabajar de forma cómoda  y, también, desconectar en la hora de la comida o descansos: una cocina enorme con una cafetera 🔝, fruta, refrescos y algunas cervezas (nos han dicho que son muy fans de Estrella Galicia, IMPORTANTE, son gente de bien), una “silent room” por si quieres meditar, rezar o simplemente estar solo un rato, whiteboards y muchas zonas de coworking por si te apetece cambiar de aires.
+Hasta que el COVID pase todos trabajan desde casa. Esperan poder volver a las preciosas y recién reformadas [oficinas al lado del estadio Santiago Bernabeu](https://www.google.com/maps/place/Personio+SL/@40.4519221,-3.6928323,15z/data=!4m5!3m4!1s0x0:0x12934d213a6eabd3!8m2!3d40.4519221!4d-3.6928323) ⚽. Allí tendrás todo lo que necesites para poder trabajar de forma cómoda  y, también, desconectar en la hora de la comida o descansos: una cocina enorme con una cafetera 🔝, fruta, refrescos y algunas cervezas (nos han dicho que son muy fans de Estrella Galicia, IMPORTANTE, son gente de bien), una “silent room” por si quieres meditar, rezar o simplemente estar solo un rato, whiteboards y muchas zonas de coworking por si te apetece cambiar de aires.
 
 
 ![alt_text](https://github.com/getmanfred/offers/blob/master/images/personio7.jpg)
@@ -179,7 +179,7 @@ En Personio tienen un equipo de _shempions_, ya no solo técnicamente, sino adem
 ## Qué ofrecen
 
 *   💸 Salario: **a partir de 70k+** 
-*   Flexibilidad de horarios y teletrabajo 🏡.
+*   Flexibilidad de horarios y teletrabajo un par de días a la semana 🏡.
 *   26 + 2 días de vacaciones (24 y 31 de diciembre para que puedas pasar las navidades más tranquilo/a). 
 *   1 día para formación + Personio Impact Day`s - puedes dedicar un día al año en un proyecto social de tu elección.
 *   Facilidades para los papis. Si tu hij@ 🧒 se pone malit@ tendrás días extra (5 por cada hijo) para poder cuidarlos.
