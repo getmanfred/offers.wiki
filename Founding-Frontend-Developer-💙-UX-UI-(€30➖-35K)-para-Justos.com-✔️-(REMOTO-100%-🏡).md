@@ -1,21 +1,18 @@
-En esta ocasión traemos un proyecto estartapero de verdad, de los que nos molan 🙌.
+En esta ocasión traemos un proyecto estartapero de verdad, de los que nos molan 🙌. Los chicos de justos.com nos han pedido que les echemos una mano para que les ayudemos en exclusividad a encontrar a un/a Founding Frontend y a nosotros nos encantaría poder hacerlo a través de nuestra comunidad.
 
-Los chicos de justos.com nos han pedido que les echemos una mano para que les ayudemos en exclusividad a encontrar a un/a Founding Backend y a nosotros nos encantaría poder hacerlo a través de nuestra comunidad.
+También están buscando un/a Founding Backend, por si conoces a alguien que pudiese interesarle. 
 
-También están buscando un Founding Frontend, por si conoces a alguien que pudiese interesarle. 
+**¿Qué es Justos.com?**
 
-¿Qué es Justos.com?
-
-Justos crea productos de seguros más justos, más inteligentes y más humanos. 
-
-Peeeero, otra compañía dentro de un sector como el de los seguros… ¿ahí no está todo inventado ya?
+Justos crea productos de seguros más justos, más inteligentes y más humanos. Peeeero, otra compañía dentro de un sector como el de los seguros… ¿ahí no está todo inventado ya?
 
 Por lo que nos cuentan, parece ser que no. Ofrecen a sus clientes productos que recompensan el comportamiento seguro, son fáciles de entender y que se solucionan más rápido cuando las cosas no salen según lo planeado. 
-Están utilizando la ciencia de datos, telemática, diseño y una experiencia única de marca para revolucionar una industria de seguros multimillonaria, similar a lo que ha estado sucediendo en la banca minorista durante los últimos años con las famosas fintech. Su misión es ayudar a que el mundo sea más seguro y más JUSTO.
 
-Su principal mercado es Brasil en una primera etapa, pero están construyendo un equipo global y diverso de creativos, creadores, analistas y operadores. Por encima de todo, buscan jugadores de equipo que mejoren a todos los que los rodean. Su objetivo es construir relaciones a largo plazo en las que el equipo se convierta en una familia que se apoye entre sí, se ría a menudo y sepa aprender para salir reforzado de los momentos más complicados -que no nos engañemos, siempre los hay- al final eso es ayudar a establecer una base sólida en la que se sustenta una compañía para poder crecer, ¿no?.
+**Están utilizando la ciencia de datos, telemática, diseño y una experiencia única de marca para revolucionar una industria de seguros multimillonaria**, similar a lo que ha estado sucediendo en la banca minorista durante los últimos años con las famosas fintech. Su misión es ayudar a que el mundo sea más seguro y más JUSTO.
 
-Si quieres saber un poco más como nació Justos, te dejamos AQUI algo más de información.
+Su principal mercado es Brasil en una primera etapa, pero están construyendo un equipo global y diverso de creativos, creadores, analistas y operadores. Por encima de todo, buscan jugadores de equipo que mejoren a todos los que los rodean. Su objetivo es construir relaciones a largo plazo en las que el equipo se convierta en una familia que se apoye entre sí, se ría a menudo y sepa aprender para salir reforzado de los momentos más complicados -que no nos engañemos, siempre los hay- al final eso es ayudar a establecer una base sólida en la que se sustenta una compañía para poder crecer, ¿no?
+
+Si quieres saber un poco más como nació Justos, te dejamos AQUÍ algo más de información.
 
 >
 <br>
@@ -50,7 +47,7 @@ Conocerás quiénes serán todos tus compañeros, a qué se dedica cada uno, dó
 
 ### En 3 meses...
 
-Eres el responsable de tu área completamente y a estas alturas ya habrás propuesto diversas mejoras al producto.
+Serás el/la responsable de tu área completamente y a estas alturas ya habrás propuesto diversas mejoras al producto.
 
 <br>
 <img src="https://github.com/getmanfred/offers/blob/master/images/Fucking%20Master%20I%20Justos.gif" alt="Master Front Justos" width="75%"></img>
@@ -72,7 +69,7 @@ Su filosofía de aprendizaje funciona en ambos sentidos, creen fervientemente qu
 
 ## Con quién lo harás
 
-El equipo de Justos es multicultural y diverso. Nos apoyan algunos de los inversores más importantes de la región como Kaszek y otros fundadores y CEOs de algunas de las empresas más hot de Brasil y EEUU. 
+El equipo de Justos es multicultural y diverso. Nos apoyan algunos de los inversores más importantes de la región como Kaszek y otros fundadores y CEOs de algunas de las empresas más *hot* de Brasil y EE.UU. 
 
 El equipo fundador viene de India, México y España y tienen más de 25 años de experiencia en Silicon Valley creando empresas e incluso en puestos de liderazgo en Netflix, AirBnB y ClassPass. Desde la concepción, son una empresa internacional, pero con fuertes raíces en la cultura de startups del Área de la Bahía de San Francisco. Trabajarás de manera horizontal con todo el equipo, en particular el de data science liderado por Antonio y el de diseño y comercial liderado por Dhaval. Dentro del equipo de ingeniería, trabajarás principalmente con:
 
