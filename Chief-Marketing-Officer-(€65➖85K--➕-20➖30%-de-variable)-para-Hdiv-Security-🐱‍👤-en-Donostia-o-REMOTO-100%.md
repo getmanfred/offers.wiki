@@ -1,3 +1,5 @@
+>> FINALIZADO
+
 ¿Cuántas veces has visto startups que han despegado, se han asentado en el mercado y son de lo más top? ¿Cuántas de esas veces has pensado que te hubiera encantado formar parte de un proyecto similar desde sus inicios? Esta es tu oportunidad para formar parte de una startup que lleva desde 2016 en el mercado y ya está trabajando en proyectazos a nivel internacional.
 
 [Hdiv Security](https://hdivsecurity.com/) es tu oportunidad de unirte a un proyecto-cohete: son **proveedores líderes de software de seguridad y una de las más importantes firmas en el mercado de las tecnologías IAST** (Interactive Application Security Testing) **y RASP** (Runtime Application Self Protection) por sus productos rápidos de implementar y su cobertura completa sobre las principales amenazas.
