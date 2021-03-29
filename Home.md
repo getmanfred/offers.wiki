@@ -46,7 +46,6 @@
 * [Senior Frontend Developer (€50−60K) para Honest  💬 (FULL REMOTE 🏡 )](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC50%E2%88%9260K)-para-Honest--%F0%9F%92%AC-(FULL-REMOTE-%F0%9F%8F%A1-))
 * [Medior Frontend Developer con CSS (€30➖ 35K) para ShareCRF 🩺 (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-con-CSS-(%E2%82%AC30%E2%9E%96-35K)-para-ShareCRF-%F0%9F%A9%BA-(REMOTO-100%25-%F0%9F%8F%A1))
 * [Frontend Team Lead (€55 − 65K) en Packlink (🏠 Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Team-Lead-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(%F0%9F%8F%A0-Remote))
-%F0%9F%90%B1%E2%80%8D%F0%9F%91%A4-en-Donostia-o-REMOTO-100%25)
 * [Frontend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
 * [Frontend Developer (€43 − 46K) para Playtomic 🎾 (Madrid, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE-(Madrid,-FULL-REMOTE))
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
