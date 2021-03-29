@@ -84,7 +84,7 @@ Sentidiño que decimos en Manfred 😊
 
 ## Dónde lo harás
 
-**Trabajan 100% en remoto desde los inicios de la empresa 🏡. **Trabajarás desde donde más te guste, siempre y cuando tengas una buena conexión a Internet ⚡ 
+**Trabajan 100% en remoto desde los inicios de la empresa 🏡. **Trabajarás desde donde más te guste, siempre y cuando tengas una buena conexión a Internet** ⚡ 
 
 En Nextail tienen una oficina en Madrid, al lado de Nuevos Ministerios, a la que se puede acudir siempre que se quiera. Actualmente está cerrada por seguridad, pero esperan reabrirla en los próximos meses, siempre y cuando las condiciones lo permitan.
 
@@ -95,7 +95,7 @@ Como siempre, hemos decidido montar una lista con todo lo importante del puesto 
 
 Si crees que no cumples algunos de los requisitos, pero encajas bien en la oferta, ¡no dudes en escribirnos un correo!
 
-** A nivel personal:**
+**A nivel personal:**
 
 Sobre todo buscan un/a buen/a compañero/a, que sepa trabajar en equipo, enfocado/a a generar impacto en el resto de la empresa y que cuide el buen ambiente 😊. Que tengas ganas de formar parte de una organización de producto, entenderlo y aportar tus propias ideas, no solo hacer lo que pida el cliente.
 
@@ -103,7 +103,7 @@ Por otro lado, mentorizar a tus compañeros entrará dentro de tus tareas habitu
 
 Ante la duda, te animarán siempre a preguntar :)
 
-***A nivel técnico:***
+**A nivel técnico:**
 
 *   Experiencia desarrollando, desplegando y manteniendo proyectos grandes
 *   Consideras obligatorio hacer tests para crear un código mantenible
@@ -124,7 +124,7 @@ Ante la duda, te animarán siempre a preguntar :)
 
 Un puesto de esta magnitud tendrá una remuneración acorde: 
 
-*   **Salario máximo de €60K bruto anual **
+*   **Salario máximo de €60K bruto anual**
 *   **Stock Options**
 *   Guardias suaves rotatorias remuneradas aparte 
 *   Posibilidad de trabajar desde donde quieras
