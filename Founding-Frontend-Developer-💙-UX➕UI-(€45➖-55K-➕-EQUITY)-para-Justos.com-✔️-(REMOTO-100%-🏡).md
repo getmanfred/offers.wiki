@@ -1,4 +1,4 @@
-En esta ocasión traemos un proyecto estartapero de verdad, de los que nos molan 🙌. Los chicos de justos.com nos han pedido que les echemos una mano para que les ayudemos en exclusividad a encontrar a un/a Founding Frontend y a nosotros nos encantaría poder hacerlo a través de nuestra comunidad.
+En esta ocasión traemos un proyecto estartapero de verdad, de los que nos molan 🙌. Los chicos de justos.com nos han pedido que les echemos una mano para que les ayudemos en exclusividad a encontrar a **un/a Founding Frontend Developer** y a nosotros nos encantaría poder hacerlo a través de nuestra comunidad.
 
 También están buscando un/a Founding Backend, por si conoces a alguien que pudiese interesarle. 
 
