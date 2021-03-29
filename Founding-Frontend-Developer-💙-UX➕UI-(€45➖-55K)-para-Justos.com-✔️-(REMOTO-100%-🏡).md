@@ -4,15 +4,15 @@ También están buscando un/a Founding Backend, por si conoces a alguien que pud
 
 **¿Qué es Justos.com?**
 
-Justos crea productos de seguros más justos, más inteligentes y más humanos. Peeeero, otra compañía dentro de un sector como el de los seguros… ¿ahí no está todo inventado ya?
+Justos crea productos de seguros más justos, más inteligentes y más humanos. Peeeero, otra compañía dentro de un sector como el de los seguros…🤔 ¿ahí no está todo inventado ya?
 
-Por lo que nos cuentan, parece ser que no. Ofrecen a sus clientes productos que recompensan el comportamiento seguro, son fáciles de entender y que se solucionan más rápido cuando las cosas no salen según lo planeado. 
+Por lo que nos cuentan, parece ser que no. Ofrecen a sus clientes, productos que recompensan el comportamiento seguro, son fáciles de entender y resuelven cualquier contratiempo de una forma ágil gracias a una plataforma cargada de automatizaciones. 
 
 **Están utilizando la ciencia de datos, telemática, diseño y una experiencia única de marca para revolucionar una industria de seguros multimillonaria**, similar a lo que ha estado sucediendo en la banca minorista durante los últimos años con las famosas fintech. Su misión es ayudar a que el mundo sea más seguro y más JUSTO.
 
-Su principal mercado es Brasil en una primera etapa, pero están construyendo un equipo global y diverso de creativos, creadores, analistas y operadores. Por encima de todo, buscan jugadores de equipo que mejoren a todos los que los rodean. Su objetivo es construir relaciones a largo plazo en las que el equipo se convierta en una familia que se apoye entre sí, se ría a menudo y sepa aprender para salir reforzado de los momentos más complicados -que no nos engañemos, siempre los hay- al final eso es ayudar a establecer una base sólida en la que se sustenta una compañía para poder crecer, ¿no?
+Su principal mercado en esta primera etapa es Brasil, pero están construyendo un equipo global y diverso de creativos, builders, analistas y operadores. Por encima de todo, buscan jugadores de equipo que mejoren a todos los que los rodean. Su objetivo es construir relaciones a largo plazo en las que el equipo se convierta en una familia que se apoye entre sí, se ría a menudo y sepa aprender para salir reforzado de los momentos más complicados -que no nos engañemos, siempre los hay- al final eso es ayudar a establecer una base sólida en la que se sustenta una compañía para poder crecer, ¿no?
 
-Si quieres saber un poco más como nació Justos, te dejamos AQUÍ algo más de información.
+Si quieres saber un poco más como nació Justos, te dejamos [AQUÍ](https://www.notion.so/The-Origin-Story-6d378d8595f0418da26b435314f35232) algo más de información.
 
 >
 <br>
@@ -29,13 +29,13 @@ Junto con el resto del equipo, te encargarás de seguir desarrollando y mejorand
 La infra la tienen montada en AWS con todos los servicios a nivel PaaS, y desarrollan con los repos de GitHub y CI/CD. 
 
 En la parte Front serás la piedra angular desde la que se irá conformando un equipo. Te comentamos algunas de las funciones que harás en tu día a día ;)
-* Como responsable de esta parte, elegirías el framework adecuado para la empresa y comenzarás desarrollando las primeras piezas que compondrán el FrontEnd
-* Optimizarás todos los servicios frontend para máxima velocidad y escalabilidad.
-* Colaborarás con los desarrolladores de back-end y el equipo de diseño y otros miembros del equipo para integrar elementos orientados al usuario con la lógica del lado del servidor
-* Contribuirás a la definición del sistema de diseño
+* Como responsable de esta parte, **elegirías el framework adecuado para su producto** y comenzarás desarrollando las primeras piezas que compondrán el FrontEnd
+* **Optimizarás todos los servicios frontend** para máxima velocidad y escalabilidad.
+* **Colaborarás** con los desarrolladores de back-end y el equipo de diseño y otros miembros del equipo para integrar elementos orientados al usuario con la lógica del lado del servidor
+* Contribuirás a la definición del **sistema de diseño**
 * Mantendrás la coherencia de la marca en todo el diseño web y aplicaciones.
-* Realizarás pruebas de IU para optimizar el rendimiento y la UX
-* Crearás códigos y bibliotecas reutilizables para uso futuro
+* Realizarás **pruebas** de **IU** para optimizar el rendimiento y la **UX**
+* Crearás **códigos y bibliotecas reutilizables** para uso futuro
 
 En cuanto a buenas prácticas, intentan no ser dogmáticos pero creen mucho en el testing y pruebas automatizadas. Van refactorizando cuando lo demanda el equipo y juegan con el concepto de deuda técnica. Hay que entender que hay veces que hay que tener en cuenta la calidad y mantenibilidad del código y otras el time-to-market. Entre todo el equipo intentan encontrar el equilibrio que triunfe :).
 
@@ -50,7 +50,7 @@ Conocerás quiénes serán todos tus compañeros, a qué se dedica cada uno, dó
 Serás el/la responsable de tu área completamente y a estas alturas ya habrás propuesto diversas mejoras al producto.
 
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Fucking%20Master%20I%20Justos.gif" alt="Master Front Justos" width="75%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Fucking%20Master%20I%20Justos.gif" alt="Master Front Justos" width="60%"></img>
 <br>
 <br>
 
