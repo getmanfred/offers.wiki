@@ -1,4 +1,6 @@
+> PROCESO FINALIZADO CON ÉXITO. Sparta ya tiene su nuevo Developer :)
 
+***
 
 Nuestros amigos de [Sparta](https://spartacommodities.com) nos han pedido que les ayudemos a completar el Dream Team que necesitan para construir la plataforma que tienen entre manos: un **B2B SaaS de trading de commodities**.
 
