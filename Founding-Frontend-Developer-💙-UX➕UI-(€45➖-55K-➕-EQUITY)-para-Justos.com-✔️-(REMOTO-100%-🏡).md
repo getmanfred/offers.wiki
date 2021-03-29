@@ -41,13 +41,13 @@ En cuanto a buenas prácticas, intentan no ser dogmáticos pero creen mucho en e
 
 ### En 1 mes...
 
-Es una startup que avanza rápido así que no solo ya habrás asimilado todas las horas de formación del proceso de onboarding y entenderás todo lo necesario a la arquitectura, modelo de datos y glosario interno, sino que ya estarás haciendo tus primeros pull requests. 
+Es una startup que avanza rápido así que no solo ya habrás asimilado todas las horas de formación del proceso de onboarding y entenderás todo lo necesario a la arquitectura, modelo de datos y glosario interno, sino que **ya estarás haciendo tus primeros pull requests**. 
 
-Conocerás quiénes serán todos tus compañeros, a qué se dedica cada uno, dónde encontrar la documentación de cada cosa y cuál es el proceso de desarrollo con todas sus convenciones. Participarás en la cultura del equipo, empezarás a hacer las primeras contribuciones y a disfrutar de un proyecto que desde el comienzo trabaja con TDD.
+Conocerás quiénes serán todos tus compañeros, a qué se dedica cada uno, dónde encontrar la documentación de cada cosa y cuál es el proceso de desarrollo con todas sus convenciones. Participarás en la cultura del equipo, **empezarás a hacer las primeras contribuciones y a disfrutar de un proyecto que desde el comienzo trabaja con TDD**.
 
 ### En 3 meses...
 
-Serás el/la responsable de tu área completamente y a estas alturas ya habrás propuesto diversas mejoras al producto.
+**Serás el/la responsable de tu área completamente** y a estas alturas ya habrás propuesto diversas mejoras al producto.
 
 <br>
 <img src="https://github.com/getmanfred/offers/blob/master/images/Fucking%20Master%20I%20Justos.gif" alt="Master Front Justos" width="60%"></img>
@@ -56,23 +56,24 @@ Serás el/la responsable de tu área completamente y a estas alturas ya habrás 
 
 ### En 6 meses...
 
-Te sentirás muy cómodo/a moviéndote por toda la arquitectura y serás capaz de proponer soluciones completas a los problemas planteados y de identificar áreas de oportunidad y crecimiento. Estarás haciendo grandes proyectos mano a mano con el resto del equipo.
+Te sentirás muy cómodo/a moviéndote por toda la arquitectura y **serás capaz de proponer soluciones completas a los problemas planteados** y de identificar áreas de oportunidad y crecimiento. Estarás haciendo grandes proyectos mano a mano con el resto del equipo.
 
 ## Cómo lo harás
 
-Tienen una estructura muy horizontal y una cultura muy fresca. La comunicación para ellos es muy importante y fomentan que todo el mundo pueda dar siempre su opinión constructiva, ¡aquí no te encontrarás barreras! 
+Tienen una **estructura muy horizontal** y una cultura muy fresca. La comunicación para ellos es muy importante y fomentan que todo el mundo pueda dar siempre su opinión constructiva, ¡aquí no te encontrarás barreras! 
 
-Trabajan en equipo, y quieren que las siguientes incorporaciones sigan manteniendo ese buen rollito que tienen. 
+**Trabajan en equipo**, y quieren que las siguientes incorporaciones sigan manteniendo ese buen rollito que tienen. 
 
-Su filosofía de aprendizaje funciona en ambos sentidos, creen fervientemente que pueden aprender mucho de los demás, pero también les gusta compartir sus conocimientos y aportar un granito de arena a la comunidad. 
+Su filosofía de aprendizaje funciona en ambos sentidos, creen fervientemente que pueden aprender mucho de los demás, pero también **les gusta compartir sus conocimientos y aportar un granito de arena a la comunidad**. 
 
 
 ## Con quién lo harás
 
 El equipo de Justos es multicultural y diverso. Nos apoyan algunos de los inversores más importantes de la región como Kaszek y otros fundadores y CEOs de algunas de las empresas más *hot* de Brasil y EE.UU. 
 
-El equipo fundador viene de India, México y España y tienen más de 25 años de experiencia en Silicon Valley creando empresas e incluso en puestos de liderazgo en Netflix, AirBnB y ClassPass. Desde la concepción, son una empresa internacional, pero con fuertes raíces en la cultura de startups del Área de la Bahía de San Francisco. Trabajarás de manera horizontal con todo el equipo, en particular el de data science liderado por Antonio y el de diseño y comercial liderado por Dhaval. Dentro del equipo de ingeniería, trabajarás principalmente con:
+**El equipo fundador viene de India, México y España y tienen más de 25 años de experiencia en Silicon Valley creando empresas e incluso en puestos de liderazgo en Netflix, AirBnB y ClassPass**. Desde la concepción, son una empresa internacional, pero con fuertes raíces en la cultura de startups del Área de la Bahía de San Francisco. Trabajarás de manera horizontal con todo el equipo, en particular el de data science liderado por Antonio y el de diseño y comercial liderado por Dhaval. 
 
+Dentro del equipo de ingeniería, trabajarás principalmente con:
 * [Jorge Soto](https://www.linkedin.com/in/smjorge/) (CTO). Lleva el timón de todo el producto de Justos y es el gran garante de la CULTURA. Se asegura de que Justos llega alto mientras se disfruta del camino.
 * [Matias de Carli](https://www.linkedin.com/in/matiasdecarli/) (Founding SW Architect). Entre APIs, bases de datos y microservicios  hace que Justos vuele. 
 * [Bruno da Silva](https://www.linkedin.com/in/bruno-da-silva-pinto-8b170a50/) (Founding mobile engineer). Apasionado de la tecnología y android. 
