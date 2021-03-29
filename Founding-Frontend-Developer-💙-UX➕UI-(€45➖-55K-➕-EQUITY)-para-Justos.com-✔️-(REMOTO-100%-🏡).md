@@ -107,10 +107,10 @@ Los requisitos para el puesto de frontend son:
 
 
 Valorarán si además tienes experiencia en alguno de estos puntos:
-* Experiencia en el uso de Flutter.
-* Experiencia en el uso de Figma
-* Has trabajado bajo un modelo de integración continua con revisiones de código y despliegues automatizados a producción (Docker, Vagrant, Jenkins, TravisCI, CircleCI, Github Actions).
-* Has trabajado con algún framework de testing bajo filosofía TDD.
+* Experiencia en el uso de **Flutter**.
+* Experiencia en el uso de **Figma**
+* Has trabajado bajo un modelo de **integración continua con revisiones de código y despliegues automatizados a producción** (Docker, Vagrant, Jenkins, TravisCI, CircleCI, Github Actions).
+* Has trabajado con algún **framework de testing bajo filosofía TDD**.
 * Estás familiarizado/a con metodologías de desarrollo ágiles (SCRUM, Kanban…)
 
 
