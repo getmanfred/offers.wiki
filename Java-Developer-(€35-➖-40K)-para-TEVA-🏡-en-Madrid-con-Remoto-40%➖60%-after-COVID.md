@@ -1,3 +1,8 @@
+>
+PROCESO FINALIZADO CON ÉXITO ;)
+
+***
+
 ¿Estás al tanto de la polémica de los «youtubers andorranos»? ¿Crees que los impuestos son un robo? No, no es necesario que respondas, no te preocupes 😏. 
 
 **TEVA transforma impuestos, contribuciones, tasas, alcabalas y gravámenes en maravillosas soluciones de gestión de la movilidad, control de accesos de vehículos a zonas restringidas, lectura de placas de matrículas…** **En fin, cosas de Smart Cities🏙️**. Y es que sus clientes son las administraciones públicas de cualquier tamaño. Te sentirás como un Robin Hood del siglo XXI, transformando el dinero de los impuestos arrebatados a los indefensos ciudadanos en prístinas ciudades de aires serranos. Con atascos, sí, pero de coches ECO.
