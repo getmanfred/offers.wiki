@@ -32,20 +32,23 @@ Dependiendo de tus características y gustos, encontrarás el encaje perfecto en
 
 ### En 1 mes...
 
+Durante las primeras semanas tendrás diferentes presentaciones con los diferentes managers para que tengas una idea general de cómo está estructurada la compañía. Tu manager te introducirá a tu puesto y poco a poco irás conociendo las tareas de tu día a día. Comenzarás a conocer los objetivos de tu equipo así como empezar a entender las dinámicas del día a día con los equipos de tecnología y resto de stakeholders.
 
-Durante las primeras semanas tendrás diferentes presentaciones con los diferentes managers para que tengas una idea general de cómo está estructurada la compañía. Tu manager te introducirá a tu puesto y poco a poco irás conociendo las tareas de tu día a día. Comenzarás a conocer los objetivos de tu equipo y Tribu así como empezar a entender las dinámicas del día a día (dailys, retros, thinkings, stand ups, meta-scrums, etc…)
-
-Para que tus inicios sean lo más sencillos posibles tendrás 2 buddies. Uno de ellos será de otro departamento, y será quien te enseñe todos los truquitos de la compañía. Tu otro buddy será técnico/a, alguien de tu propio equipo, que te ayudará en todo lo que necesites con tus proyectos.
+Para que tus inicios sean lo más sencillos posibles tendrás 2 buddies. Uno de ellos será de otro departamento, y será quien te enseñe todos los truquitos de la compañía. Tu otro buddy será alguien de tu propio equipo, que te ayudará en todo lo que necesites con tus proyectos.
 
 
 ### En 3 meses...
 
-A los 3 meses también tendrás definidos tus objetivos, los cuales se alinearán con tu equipo. Esto será esencial para tu crecimiento dentro de la empresa. Tendrás un 1:1 recurrente con tu manager para revisarlos y así que tengas la tranquilidad de conocer feedback de primera mano sobre tu progresión en la empresa.
+Cada vez entenderás mejor su producto y su modelo operativo . Empezarás a tener más ownership sobre tu área de acción y pilotar pequeños proyectos. A los 3 meses también tendrás definidos tus objetivos, los cuales se alinearán con tu equipo. Esto será esencial para tu crecimiento dentro de la empresa. 
+
+Tendrás un 1:1 recurrente con tu manager para revisarlos y así que tengas la tranquilidad de conocer feedback de primera mano sobre tu progresión en la empresa.
 
 
 ### En 6 meses...
 
-En CoverWallet los objetivos se planifican cada cuatrimestre así que ya habrás tenido oportunidad de formar parte de las reuniones de planificación del roadmap. Tendrás una idea clara de hacia dónde va la empresa y de la mano de tu manager, podrás ver dónde tu trabajo tendrá más impacto.
+Te sentirás cómodo/a dentro de tu área del producto, bien sea un programa específico (un vertical del negocio) o bien un área específica del producto. Pilotarás las reuniones con tus principales stakeholders y serás responsable de las métricas más importantes del producto. Te encargarás de que los equipos estén alineados con los objetivos del negocio e impulsarás propuestas para mejorar los problemas de sus clientes. 
+
+En CoverWallet los objetivos se planifican cada trimestre así que ya habrás tenido oportunidad de formar parte de las reuniones de planificación del roadmap. Tendrás una idea clara de hacia dónde va la empresa y de la mano de tu manager, podrás ver dónde tu trabajo tendrá más impacto.
 
 
 ![PM_GIF_CoverWallet](https://github.com/getmanfred/offers/blob/master/images/Coverwallet_Product_Manager_PM.gif)
