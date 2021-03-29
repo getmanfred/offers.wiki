@@ -61,7 +61,9 @@ Uno de los principales assets del equipo es una **cultura de trabajo muy horizon
 ## Con quién lo  harás
 
 
-El equipo de Aragon Labs está compuesto actualmente por unas 12 personas. Te presentamos a varios, pero, **¿Quieres conocerlos al dedillo a todos?** Ellos mismos se presentan [aquí](https://aragon.org/blog/meet-the-vocdoni-team) :)
+El equipo de Aragon Labs está compuesto actualmente por unas 12 personas. Te presentamos a varios, pero, **¿Quieres conocer al dedillo a todos los que aparecen en la foto?** Ellos mismos se presentan [aquí](https://aragon.org/blog/meet-the-vocdoni-team) :)
+
+![Team Vocdoni](https://github.com/getmanfred/offers/blob/master/images/Vocdoni/Team_Vocdoni.png)
 
 [Xavier Vives](https://www.linkedin.com/in/xavivives/) -Co-fundador, líder de producto: Cofundador de Vocdoni y siempre pendiente de que todo funcione a la perfección. Idealista y activo, su background le da una visión para llevar la estrategia de producto con el foco siempre en el objetivo.
 
@@ -73,7 +75,7 @@ El equipo de Aragon Labs está compuesto actualmente por unas 12 personas. Te pr
 
 Jordi Pinyana Paga - Developer: Al cargo del desarrollo de Vochain, el primer blockchain para el procesamiento y contabilización de las papeletas usando Golang. Además de su trabajo con Vocdoni, es profesor de blockchain en la Universidad Politécnica de Cataluña, ¡alguien con quien hablar y aprender de su experiencia!.
 
-![Team Vocdoni](https://github.com/getmanfred/offers/blob/master/images/Vocdoni/VocdoniTeam.png)
+
 
 ## Cuándo lo harás
 
