@@ -2,7 +2,7 @@ Solucionar mediante la tecnología problemas complejos y de grandes dimensiones 
 
 Constituida a finales de 2014 y habiendo crecido de cuatro a 100 empleados en este tiempo, la naturaleza de los problemas relacionados con datos que afrontan en Nextail han evolucionado (y lo seguirán haciendo) a la misma velocidad. 
 
-Después de reforzar su equipo con dos manfreditas - un [Data Engineer](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC55K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote) y una Engineering Manager -, buscan un/a **Backend con experiencia en Java** que se asegure de que uno de sus motores matemáticos reciba la remodelación que se merece.** **Una persona con fuerte base técnica y conocimientos de arquitectura que se encargue de sentar las bases para una capa de Java capaz de servir a clientes cada vez más grandes, a un número creciente de squads, y al resto de departamentos en la etapa de crecimiento que se encuentran 🧑‍🚀.
+Después de reforzar su equipo con dos manfreditas un [Data Engineer](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC55K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote) y una [Engineering Manager](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote), buscan un/a **Backend con experiencia en Java** que se asegure de que uno de sus motores matemáticos reciba la remodelación que se merece. **Una persona con fuerte base técnica y conocimientos de arquitectura** que se encargue de sentar las bases para una capa de Java capaz de servir a clientes cada vez más grandes, a un número creciente de squads, y al resto de departamentos en la etapa de crecimiento que se encuentran 🧑‍🚀.
 
 Nextail tiene una política de igualdad de oportunidades. Están comprometidos con ofrecer igualdad de oportunidades independientemente de raza, color, ascendencia, religión, sexo, nacionalidad, orientación sexual, ciudadanía, estado matrimonial, diversidad funcional, o identificación de género 🌎.   
 
@@ -16,7 +16,7 @@ Formarás parte del equipo de desarrollo, participando en el día a día  funcio
 
 Además, como desarrollador/a trabajarás con distintos departamentos relacionados, como producto, para conseguir que la colaboración sea siempre lo más fluida posible. También tendrás la oportunidad de influenciar la dirección técnica y de producto al mismo nivel que el resto de miembros del equipo, apoyando a los Tech Leads: los principales responsables de estas decisiones.
 
-El objetivo del squad en su conjunto seguirá siendo** **el desarrollo funcional en uno de los grandes pasos de la empresa en el corto plazo: la creación y evolución del módulo de Reorder. 
+El objetivo del squad en su conjunto seguirá siendo el desarrollo funcional en uno de los grandes pasos de la empresa en el corto plazo: la creación y evolución del módulo de Reorder. 
 
 
 ### En 1 mes...
@@ -84,7 +84,7 @@ Sentidiño que decimos en Manfred 😊
 
 ## Dónde lo harás
 
-**Trabajan 100% en remoto desde los inicios de la empresa 🏡. **Trabajarás desde donde más te guste, siempre y cuando tengas una buena conexión a Internet** ⚡ 
+**Trabajan 100% en remoto** desde los inicios de la empresa 🏡. **Trabajarás desde donde más te guste, siempre y cuando tengas una buena conexión a Internet** ⚡ 
 
 En Nextail tienen una oficina en Madrid, al lado de Nuevos Ministerios, a la que se puede acudir siempre que se quiera. Actualmente está cerrada por seguridad, pero esperan reabrirla en los próximos meses, siempre y cuando las condiciones lo permitan.
 
