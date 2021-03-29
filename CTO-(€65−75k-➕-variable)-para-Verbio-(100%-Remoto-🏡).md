@@ -82,12 +82,12 @@ Pero **por delante de todo, en Verbio,  están las personas**. Aunque hayan crec
 
 En tu día a día interactuarás con todo el equipo de tecnología de Verbio, formado por unas 40 personas entre Phd’s, ingenieros de desarrollo y lingüistas computacionales. Ellos serán tu equipo principal:
 
-* [Carles Laparra](https://www.linkedin.com/in/carlos-laparra-04127823/) | Head of Professional Services Delivery Team
-* [Sergio Serrano](https://www.linkedin.com/in/sergio-serrano-revuelto/) | Technical Engineer
-* [Jordi Adell](https://www.linkedin.com/in/jordiadell/) | Rearch & Development Engineer
+* [Carles Laparra](https://www.linkedin.com/in/carlos-laparra-04127823/) | Head of Presales & Delivery Teams
+* [Sergio Serrano](https://www.linkedin.com/in/sergio-serrano-revuelto/) |  Technical Delivery Lead
+* [Jordi Adell](https://www.linkedin.com/in/jordiadell/) | Platform & Infrastructure Manager
 * [Jaume Padrell](https://www.linkedin.com/in/jaume-padrell/) | Chief Scientific Officer
 * [Lluis Formiga](https://www.linkedin.com/in/llu%C3%ADs-formiga-fanals-61241b53/) | Cognitive Principal
-* [Carlos Quintana](https://www.linkedin.com/in/carlos-quintana-bl%C3%A1zquiz-6a5a881b0/) | Technical Engineer
+* [Carlos Quintana](https://www.linkedin.com/in/carlos-quintana-bl%C3%A1zquiz-6a5a881b0/) | Engineering Lead
 
 Además **formarás parte del Steering Committee de la compañía, liderando la estrategia de la compañía y tomando decisiones estratégicas a nivel global.**
 
