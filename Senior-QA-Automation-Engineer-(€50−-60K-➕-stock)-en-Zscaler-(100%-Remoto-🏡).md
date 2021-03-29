@@ -103,7 +103,7 @@ Trabajarás junto a un equipo de 12 personas de 5 nacionalidades diferentes, tra
 
 ![Zscaler Team](https://github.com/getmanfred/offers/blob/master/images/Zscaler_team2.jpg)
 
-    El equipo en la última reunión de _Team Building_
+    El equipo en la última reunión de Team Building
 
 
 ## Cuándo lo harás
