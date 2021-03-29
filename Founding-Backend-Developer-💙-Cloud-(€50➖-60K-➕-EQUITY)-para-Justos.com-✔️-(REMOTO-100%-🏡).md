@@ -107,11 +107,11 @@ Si les gustaría que una vez al mes puedas pasarte por Madrid y estar con el equ
 * Haber trabajado en **entornos Linux** y entender cómo funciona todo detrás de las APIs.
 
 Valorarán si además tienes experiencia en alguno de estos puntos:
-* Experiencia en el uso de Javascript en back-end sobre NodeJS.
-* Conocimientos de data warehouse (Redshift).
-* Has trabajado bajo un modelo de integración continua con revisiones de código y despliegues automatizados a producción (Docker, Vagrant, Jenkins, TravisCI, CircleCI, Github Actions).
-* Has trabajado con algún framework de testing bajo filosofía TDD.
-* Experiencia en la definición de APIs RESTful.
+* Experiencia en el uso de **Javascript en back-end sobre NodeJS**.
+* Conocimientos de data warehouse (**Redshift**).
+* Has trabajado bajo un modelo de **integración continua con revisiones de código y despliegues automatizados** a producción (Docker, Vagrant, Jenkins, TravisCI, CircleCI, Github Actions).
+* Has trabajado con algún **framework de testing bajo filosofía TDD**.
+* Experiencia en la **definición de APIs RESTful**.
 * Estás familiarizado/a con metodologías de desarrollo ágiles (SCRUM, Kanban…).
 
 Si no cumples con todo al 100%, pero tienes claro que podrías cuadrar con el puesto, no dudes en pegarle un toque a nuestro compañero Juanan (juanan@getmanfred.com).
