@@ -22,6 +22,7 @@
 
 # Backend
 
+* [Founding Backend Developer 💙 Cloud (€50➖ 60K ➕ EQUITY) para Justos.com ✔️ (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Founding-Backend-Developer-%F0%9F%92%99-Cloud-(%E2%82%AC50%E2%9E%96-60K-%E2%9E%95-EQUITY)-para-Justos.com-%E2%9C%94%EF%B8%8F-(REMOTO-100%25-%F0%9F%8F%A1))
 * [Backend Developer Orientado a Web Scraping (€45 − 55K) para StyleSage 👜 (en Madrid)](https://github.com/getmanfred/offers/wiki/Backend-Developer-Orientado-a-Web-Scraping-(%E2%82%AC45-%E2%88%92-55K)-para-StyleSage-%F0%9F%91%9C-(en-Madrid))
 * [Magento Developer (€35 ➖ 45K) en Mi Tienda de Arte 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Magento-Developer-(%E2%82%AC35-%E2%9E%96-45K)-en-Mi-Tienda-de-Arte-%F0%9F%8F%A1-Full-Remote)
 * [Backend Node Developer (Hasta 50K) para Payvision 💳 (Madrid−Remoto 40% after COVID)](https://github.com/getmanfred/offers/wiki/Backend-Node-Developer-(Hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid%E2%88%92Remoto-40%25-after-COVID))
@@ -43,6 +44,7 @@
 
 # Frontend
 
+* [Founding Frontend Developer 💙 UX➕UI (€45➖ 55K ➕ EQUITY) para Justos.com ✔️ (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Founding-Frontend-Developer-%F0%9F%92%99-UX%E2%9E%95UI-(%E2%82%AC45%E2%9E%96-55K-%E2%9E%95-EQUITY)-para-Justos.com-%E2%9C%94%EF%B8%8F-(REMOTO-100%25-%F0%9F%8F%A1))
 * [Senior Frontend Developer (€50−60K) para Honest  💬 (FULL REMOTE 🏡 )](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC50%E2%88%9260K)-para-Honest--%F0%9F%92%AC-(FULL-REMOTE-%F0%9F%8F%A1-))
 * [Medior Frontend Developer con CSS (€30➖ 35K) para ShareCRF 🩺 (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-con-CSS-(%E2%82%AC30%E2%9E%96-35K)-para-ShareCRF-%F0%9F%A9%BA-(REMOTO-100%25-%F0%9F%8F%A1))
 * [Frontend Team Lead (€55 − 65K) en Packlink (🏠 Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Team-Lead-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(%F0%9F%8F%A0-Remote))
