@@ -1,3 +1,5 @@
+>> FINALIZADO
+
 ¿Cuántas veces has visto startups que han despegado, se han asentado en el mercado y son de lo más top? ¿Cuántas de esas veces has pensado que te hubiera encantado formar parte de un proyecto similar desde sus inicios? Esta puede ser tu oportunidad. 🍦
 
 Estamos gestionando en exclusiva para nuestros amigos de [Hdiv Security](https://hdivsecurity.com/) un proceso de selección para encontrar a **un/a Senior Frontend Developer** con sólidos conocimientos de JS y maquetación (y que "JSP" no le suene a chino). Es tu oportunidad de unirte a un proyecto-cohete: son **proveedores líderes de software de seguridad y una de las más importantes firmas en el mercado de las tecnologías IAST** (Interactive Application Security Testing) **y RASP** (Runtime Application Self Protection) por sus productos rápidos de implementar y su cobertura completa sobre las principales amenazas.
