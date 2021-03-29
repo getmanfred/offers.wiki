@@ -100,9 +100,9 @@ Si les gustaría que una vez al mes puedas pasarte por Madrid y estar con el equ
 Los requisitos para el puesto de frontend son:
 * Tener unos **5 años de experiencia** trabajando como frontend con algún framework de **Javascript**.
 * Profundos conocimientos de **experiencia de usuario** 
-* Excelentes habilidades en gestión de proyectos y tiempo. Conocimientos creando timelines y estimando actividades, ordenando prioridades
-* Dominio del inglés verbal y escrito
-* Conocimiento de integración con backend y APIs
+* Excelentes habilidades en gestión de proyectos y tiempo. **Conocimientos creando timelines y estimando actividades, ordenando prioridades**
+* Dominio del **inglés** verbal y escrito
+* Conocimiento de **integración con backend** y APIs
 
 
 Valorarán si además tienes experiencia en alguno de estos puntos:
@@ -117,9 +117,9 @@ Si no cumples con todo al 100%, pero tienes claro que podrías cuadrar con el pu
 
 ## Qué ofrecen
 
-* 💸 Salario entre 45-55k € (la oferta puede incluir parte de equity)
-* 💼 Stock option plan con vesting a 4 años 
-* 🏡 Trabajo 100% remoto 
+* 💸 Salario entre **€45-55K** (la oferta contemplará opción con y sin equity)
+* 💼 **Stock option plan** con vesting a 4 años 
+* 🏡 **Trabajo 100% remoto** 
 * 🩺 Retribución flexible: seguro médico, cheques restaurante, transporte, guardería y formación.
 * 🚀 Por último, pero no menos importante, la oportunidad de sumarte a una empresa en etapa temprana con alto potencial de crecimiento y un muy buen ambiente de trabajo en un equipo de apasionados por la tecnología. 
 
