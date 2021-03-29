@@ -48,7 +48,7 @@
 * [Senior Frontend Developer (€50−60K) para Honest  💬 (FULL REMOTE 🏡 )](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC50%E2%88%9260K)-para-Honest--%F0%9F%92%AC-(FULL-REMOTE-%F0%9F%8F%A1-))
 * [Medior Frontend Developer con CSS (€30➖ 35K) para ShareCRF 🩺 (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-con-CSS-(%E2%82%AC30%E2%9E%96-35K)-para-ShareCRF-%F0%9F%A9%BA-(REMOTO-100%25-%F0%9F%8F%A1))
 * [Frontend Team Lead (€55 − 65K) en Packlink (🏠 Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Team-Lead-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(%F0%9F%8F%A0-Remote))
-* [Frontend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
+
 * [Frontend Developer (€43 − 46K) para Playtomic 🎾 (Madrid, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE-(Madrid,-FULL-REMOTE))
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 * [Principal Frontend Engineer (€80 − 88K ➕ RSUs ➕ Stock Options ➕ Beneficios) para Eventbrite en Madrid o 100% Remoto 🚀](https://github.com/getmanfred/offers/wiki/Principal-Frontend-Engineer-(%E2%82%AC80-%E2%88%92-88K-%E2%9E%95--RSUs-%E2%9E%95--Stock-Options-%E2%9E%95--Beneficios)-para-Eventbrite-en-Madrid-o-100%25-Remoto-%F0%9F%9A%80)
@@ -239,6 +239,7 @@
 
 ## Frontend
 
+* FINALIZADO [Frontend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
 * FINALIZADO [Frontend Developer con ❤️ por la maquetación (€40➖ 50K) para Hdiv Security 🐱‍👤 en Donostia o REMOTO 100%](https://github.com/getmanfred/offers/wiki/Frontend-Developer-con-%E2%9D%A4--por-la-maquetaci%C3%B3n-(%E2%82%AC40%E2%9E%96-50K)-para-Hdiv-Security-%F0%9F%90%B1%E2%80%8D%F0%9F%91%A4-en-Donostia-o-REMOTO-100%25))
 * FINALIZADO [Vue Frontend Developer (hasta €40K) para Portfolio Stock Exchange (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Vue-Frontend-Developer-(hasta-%E2%82%AC40K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Frontend Developer (entre €30 − 35k) en Soluble Studio (Barcelona   🏠 Full Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(entre-%E2%82%AC30-%E2%88%92-35k)-en-Soluble-Studio-(Barcelona---%F0%9F%8F%A0-Full-Remote))
