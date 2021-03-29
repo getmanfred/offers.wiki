@@ -1,4 +1,4 @@
-En este 2021 volvemos de nuevo a Valencia, y como no, lo hacemos de forma exclusiva con nuestros amigos de **[*Zscaler*](https://www.zscaler.com/),** esta vez para ayudarlos en la búsqueda de un nuevo **Senior QA Automation Engineer** que quiera unirse a su equipo.  Para los que no lo recuerden, ya hemos llevado [algunas posiciones](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-%E2%88%92-(%E2%82%AC70K-%E2%88%92-90K-%E2%9E%95-$80K-stock)-en-Zscaler-en-Valencia-%F0%9F%8C%8A) con ellos, y [tenemos manfreditas](https://www.linkedin.com/in/josemiguelmtnzcarrasco/) que nos han contado cómo es trabajar en Zscaler desde dentro: 
+En este 2021 volvemos de nuevo a Valencia, y como no, lo hacemos de forma exclusiva con nuestros amigos de **[*Zscaler*](https://www.zscaler.com/),** esta vez para ayudarlos en la búsqueda de un/a nuevo/a **Senior QA Automation Engineer** que quiera unirse a su equipo.  Para los que no lo recuerden, ya hemos llevado [algunas posiciones](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-%E2%88%92-(%E2%82%AC70K-%E2%88%92-90K-%E2%9E%95-$80K-stock)-en-Zscaler-en-Valencia-%F0%9F%8C%8A) con ellos, y [tenemos manfreditas](https://www.linkedin.com/in/josemiguelmtnzcarrasco/) que nos han contado cómo es trabajar en Zscaler desde dentro: 
 
 _“Tras más de diez años trabajando en Londres, volver a Valencia para unirme a Zscaler ha sido de lo mejor de este año tan peculiar._
 
@@ -46,7 +46,7 @@ Conocerás a los compañeros del equipo, lo que hace cada departamento, los reto
 
 Tus tareas ya están definidas y claras. Ya estás familiarizándote con las funcionalidades del producto.
 
-**Estás totalmente involucrado en la mejora continua de la calidad del software** y lo haces integrado con el resto de áreas de desarrollo.
+**Estarás totalmente involucrado/a en la mejora continua de la calidad del software** y lo haces integrado con el resto de áreas de desarrollo.
  
 Estas programando ya para automatizar, formando partes de las charlas sobre análisis de características para desarrollar y contribuyes a ellos desde perspectiva de QA, diseñas casos de pruebas, las automatizadas y verás cómo ha evolucionado la característica desde su inicio. 
 
