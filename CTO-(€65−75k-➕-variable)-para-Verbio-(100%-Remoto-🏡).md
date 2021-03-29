@@ -7,7 +7,7 @@ Durante estos 20 años, en Verbio han sido pioneros en el mundo de la IA, encarg
 
 Les apasiona la creación de tecnologías de inteligencia artificial de voz para desarrollar soluciones de seguridad y conversaciones de voz que impulsen la mejora de la experiencia del cliente y reduzcan los costos operativos en el centro de contacto.
 
-[![Video Presentación de Zscaler](https://github.com/getmanfred/offers/blob/master/images/Verbio/Captura.PNG)](https://youtu.be/2LOe7glGj8U)
+[![Video Presentación de Verbio](https://github.com/getmanfred/offers/blob/master/images/Verbio/Captura.PNG)](https://www.youtube.com/watch?v=frbfUhFS6dc)
 
 ## Qué harás
 
