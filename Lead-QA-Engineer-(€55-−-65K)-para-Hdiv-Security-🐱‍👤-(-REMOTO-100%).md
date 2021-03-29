@@ -1,3 +1,5 @@
+>> FINALIZADO
+
 Seguro que estás deseando embarcarte en un proyecto interesante, algo motivador y que tenga proyección internacional. Hay muchas startups que te lo pueden ofrecer, pero no todas aportan estabilidad y un equipo de cracks donde poder ofrecer todo tu potencial. Veamos qué te parece lo que hoy te traemos... 🍦
 
 Estamos gestionando en exclusiva para nuestros amigos de [Hdiv Security](https://hdivsecurity.com/) un proceso de selección para encontrar a un/a Lead QA. Es tu oportunidad de unirte a un proyecto-cohete: **son proveedores líderes de software de seguridad** y una de las más importantes firmas en el mercado de las tecnologías IAST (Interactive Application Security Testing) y RASP (Runtime Application Self Protection) por sus productos rápidos de implementar y su cobertura completa sobre las principales amenazas.
