@@ -79,7 +79,8 @@
 
 
 # QA
-
+* [Senior QA Automation Engineer (€50− 60K ➕ stock) en Zscaler (100% Remoto 🏡)
+](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(%E2%82%AC50%E2%88%92-60K-%E2%9E%95-stock)-en-Zscaler-(100%25-Remoto-%F0%9F%8F%A1))
 
 # DevOps, SRE, SysAd
 
