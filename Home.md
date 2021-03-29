@@ -75,6 +75,8 @@
 # Sales
 
 # C Level
+* [CTO (€65−75k ➕ variable) para Verbio (100% Remoto 🏡)](https://github.com/getmanfred/offers/wiki/CTO-(%E2%82%AC65%E2%88%9275k-%E2%9E%95-variable)-para-Verbio-(100%25-Remoto-%F0%9F%8F%A1))
+
 # Advocate
 # Support
 
