@@ -73,10 +73,10 @@ El equipo de Justos es multicultural y diverso. Nos apoyan algunos de los invers
 
 El equipo fundador viene de India, México y España y tienen más de 25 años de experiencia en Silicon Valley creando empresas e incluso en puestos de liderazgo en Netflix, AirBnB y ClassPass. Desde la concepción, son una empresa internacional, pero con fuertes raíces en la cultura de startups del Área de la Bahía de San Francisco. Trabajarás de manera horizontal con todo el equipo, en particular el de data science liderado por Antonio y el de diseño y comercial liderado por Dhaval. Dentro del equipo de ingeniería, trabajarás principalmente con:
 
-* Jorge Soto (CTO). Lleva el timón de todo el producto de Justos y es el gran garante de la CULTURA. Se asegura de que Justos llega alto mientras se disfruta del camino.
-* Matias de Carli (Founding SW Architect). Entre APIs, bases de datos y microservicios  hace que Justos vuele. 
-* Bruno da Silva (Founding mobile engineer). Apasionado de la tecnología y android. 
-* Rodrigo Santos (Founding mobile engineer). Obsesionado con facilitarle la vida al usuario, y gran detallista del UX.
+* [Jorge Soto](https://www.linkedin.com/in/smjorge/) (CTO). Lleva el timón de todo el producto de Justos y es el gran garante de la CULTURA. Se asegura de que Justos llega alto mientras se disfruta del camino.
+* [Matias de Carli](https://www.linkedin.com/in/matiasdecarli/) (Founding SW Architect). Entre APIs, bases de datos y microservicios  hace que Justos vuele. 
+* [Bruno da Silva](https://www.linkedin.com/in/bruno-da-silva-pinto-8b170a50/) (Founding mobile engineer). Apasionado de la tecnología y android. 
+* [Rodrigo Santos](https://www.linkedin.com/in/rodrigo-de-sousa-santos/) (Founding mobile engineer). Obsesionado con facilitarle la vida al usuario, y gran detallista del UX.
 
 ## Cuándo lo harás
 
@@ -86,6 +86,11 @@ El equipo fundador viene de India, México y España y tienen más de 25 años d
 ## Dónde lo harás
 
 Están ubicados en São Paulo y Madrid. Pero esta posición es 100% remota dentro de España, por lo que, mientras te asegures que tienes buena conexión, **podrás trabajar desde la sierra nevada ⛰️ o desde la furgo que te hayas comprado este año 🚌.**
+
+<br>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Camper%20Van%20Justos.gif" alt="Camper Van Justos" width="60%"></img>
+<br>
+<br>
 
 Si les gustaría que una vez al mes puedas pasarte por Madrid y estar con el equipo trabajando codo con codo.
 
