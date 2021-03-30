@@ -109,7 +109,7 @@ Trabajarás junto a un equipo de 12 personas de 5 nacionalidades diferentes, tra
 ## Cuándo lo harás
 
 
-No tienen un horario fijo de trabajo. Su filosofía es que los **miembros del equipo sean autónomos, manteniendo una buena comunicación** siempre. Hay que estar disponible cuando se te necesite, y esperan que mantengas tus compromisos con el equipo. **Es un trabajo remoto**, puedes trabajar desde la oficina de Valencia, pero si lo prefieres, **podrás trabajar desde tu casa**.
+No tienen un horario fijo de trabajo. Su filosofía es que los **miembros del equipo sean autónomos, manteniendo una buena comunicación** siempre solo te piden que estés disponible cuando se te necesite, y esperan que mantengas tus compromisos con el equipo. 
 
 
 ## Dónde lo harás
