@@ -116,7 +116,7 @@ No tienen un horario fijo de trabajo. Su filosofía es que los **miembros del eq
 
 **La posición es 100% remota.** Sólo te pedirán que de forma puntual, vayas a Valencia a sentarte con el resto del equipo y tomar alguna paella. 🥘
 
-La mayoría del equipo está en Valencia. Tienen unas ofis muy molonas en el coworking [*Wayco Ruzafa*] (https://coworkingruzafa.wayco.es/), un espacio que primero estuvo destinado a los Cines Goya, después de 50 años pasó a ser la Librería Crisol, y hoy, totalmente reformado, es uno de los mejores coworkings de todo Valencia.
+La mayoría del equipo está en Valencia. Tienen unas ofis muy molonas en el coworking [*Wayco Ruzafa*](https://coworkingruzafa.wayco.es/), un espacio que primero estuvo destinado a los Cines Goya, después de 50 años pasó a ser la Librería Crisol, y hoy, totalmente reformado, es uno de los mejores coworkings de todo Valencia.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/zscaler_office.jpg)
 
