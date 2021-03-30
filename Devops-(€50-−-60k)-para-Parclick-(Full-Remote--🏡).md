@@ -74,7 +74,6 @@ El equipo de Parclick está compuesto actualmente por unas 11 personas. Tanto lo
 Jesús Mendoza - Desde el mundo del diseño y el UX se vino al lado oscuro de la programación, ahora como ingeniero de frontend lidera todo el desarrollo front de la web. ¡Un auténtico crack!
 
 
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/parclick2.png)
 
 ## Cuándo lo harás
 
