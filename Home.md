@@ -38,7 +38,6 @@
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [🌱 Java Backend Developer (€40 − 45K ➕ Perks) para Energía Independiente 🔋 Madrid con remoto parcial](https://github.com/getmanfred/offers/wiki/🌱-Java-Backend-Developer-(€40-%E2%88%92-45K-➕-Perks)-para-Energ%C3%ADa-Independiente-🔋-Madrid-con-remoto-parcial)
 *  [Lead Backend Engineer (€55 − 65K ➕ STOCK ➕ PERKS) para Cobee con posibilidad de REMOTO 100%](https://github.com/getmanfred/offers/wiki/Lead-Backend-Engineer-(%E2%82%AC55-%E2%88%92-65K-%E2%9E%95-STOCK-%E2%9E%95-PERKS)-para-Cobee-con-posibilidad-de-REMOTO-100%25)
-*  [Mid Backend Developer (€43 − 46K) para 🎾 Playtomic 🏀 en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-(€43-%E2%88%92-46K)-para-🎾-Playtomic-🏀-en-REMOTO-100%25)
 *  [Mid−Senior JAVA backender (€35 − 45K) para Tulotero en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid%E2%88%92Senior-JAVA-backender-(%E2%82%AC35-%E2%88%92-45K)-para-Tulotero-en-REMOTO-100%25)
 *  [Lead Node Developer (€55 − 65K ➕ Perks) para Coverwallet (Madrid, Sevilla o Valencia | 🏡 Remote 40% after COVID)](https://github.com/getmanfred/offers/wiki/Lead-Node-Developer-(%E2%82%AC55-%E2%88%92-65K-%E2%9E%95--Perks)-para-Coverwallet-(Madrid,-Sevilla-o-Valencia-%7C-%F0%9F%8F%A1-Remote-40%25-after-COVID))
 
@@ -236,6 +235,7 @@
 * FINALIZADO [Backoffice Tech Lead (entre €45 − 55K) en Ninety Nine (Remoto Ok 🏡)](https://github.com/getmanfred/offers/wiki/Backoffice-Tech-Lead-(entre-€45-%E2%88%92-55K)-en-Ninety-Nine-(Remoto-Ok-🏡))
 * FINALIZADO [Software Architect (€45 − 50K) para EI Energía Independiente en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Software-Architect-(€45-%E2%88%92-50K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
 * FINALIZADO [Node De₿eloper (€51 − 60K) para Turinlabs (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Node-De₿eloper-(€51-%E2%88%92-60K)-para-Turinlabs-(FULL-REMOTE-🏡))
+* FINALIZADO [Mid Backend Developer (€43 − 46K) para 🎾 Playtomic 🏀 en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-(€43-%E2%88%92-46K)-para-🎾-Playtomic-🏀-en-REMOTO-100%25)
 
 ## Frontend
 
