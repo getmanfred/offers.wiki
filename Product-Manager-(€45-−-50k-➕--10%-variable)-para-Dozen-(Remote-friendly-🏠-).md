@@ -21,7 +21,7 @@ Para que entiendas el roadmap que tienen en mente, te contamos algunas de tus fu
 * **Analizarás la necesidad de negocio y optimizarás los procesos.** De esta forma conseguirás mejorar y **proponer nuevos marcos metodológicos y herramientas.**
 * Crearás manuales y toda la documentación interna necesaria.
 
-El rol de Product Manager tiene un papel fundamental para que cualquier empresa de producto siga funcionando. Por tanto, **también te coordinarás con los diferentes equipos de Dozen para así analizar sus necesidades, así como, con proveedores externos, con los que trabajan, estrechando lazos con el equipo externo de desarrollo y UX/UI con el que estarás en contacto continuo.**
+**El Product Manager es una pieza fundamental** para que cualquier empresa de producto siga funcionando. Por tanto, **te coordinarás con los diferentes equipos de Dozen para analizar sus necesidades, con proveedores externos para ayudar a estrechar lazos y con UX/UI con el que estarás en contacto continuo.**
 
 # En 1 mes...
 Habrás completado el período de inmersión en el mundo de la inversión en startups y el capital riesgo.
