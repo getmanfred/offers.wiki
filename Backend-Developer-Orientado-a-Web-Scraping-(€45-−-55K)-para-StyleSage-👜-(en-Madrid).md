@@ -168,7 +168,6 @@ Kudos para quien además aporte conocimientos en cualquiera de las siguientes á
 * Ansible
 * JIRA (automatización, API)
 * MongoDB
-* RabbitMQ
 
 Si no cumples con todo al 100%, pero tienes claro que podrías cuadrar con el puesto, no dudes en pegarle un toque a nuestro compañero Juanan (juanan@getmanfred.com).
 
