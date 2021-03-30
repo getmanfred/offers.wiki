@@ -62,6 +62,7 @@
 
 # Product
 
+*[Senior Product Manager (€45 − 60K ➕ Perks ➕ Bonus) en CoverWallet (Madrid, Sevilla o Valencia | 🏡 Remote 40% after COVID)](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(%E2%82%AC45-%E2%88%92-60K-%E2%9E%95-Perks-%E2%9E%95-Bonus)-en-CoverWallet-(Madrid,-Sevilla-o-Valencia-%7C-%F0%9F%8F%A1-Remote-40%25-after-COVID))
 * [Product Manager (hasta 90K − Contractor) para Vocdoni (FULL REMOTE 🏠)](https://github.com/getmanfred/offers/wiki/Product-Manager-(hasta-90K-%E2%88%92-Contractor)-para-Vocdoni-(FULL-REMOTE-%F0%9F%8F%A0))
 * [Product Manager 2nd position (entre €43 y 50K ➕ Stock Options ➕ Perks ➕ Bonus) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Product-Manager-2nd-position-(entre-%E2%82%AC43-y-50K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 
