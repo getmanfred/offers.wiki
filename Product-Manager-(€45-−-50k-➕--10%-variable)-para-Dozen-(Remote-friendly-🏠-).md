@@ -2,7 +2,7 @@
 
 Nacida en el seno de Inveready, una de las principales gestoras de Venture Capital españolas, **[*Dozen investments*](https://dozeninvestments.com/) trabaja día a día por y para canalizar parte del patrimonio de sus inversores hacia startups de alto potencial de crecimiento.**
 
-¿Cómo? **A través de la metodología _crowdequity_ .** _¿What?_  _Crowdequity_  es una forma de financiación colectiva con la que cualquier persona puede convertirse en inversor de una empresa. Así, las compañías no pagan intereses y el inversor obtiene beneficios dependiendo del éxito o fracaso de la empresa.
+¿Cómo? **A través de la metodología _crowdequity_.** _¿What?_  _Crowdequity_  es una forma de financiación colectiva con la que cualquier persona puede convertirse en inversor de una empresa. Así, las compañías no pagan intereses y el inversor obtiene beneficios dependiendo del éxito o fracaso de la empresa.
 
 Su experiencia les avala. Hasta la fecha, han invertido desde The Crowd Angel más de 22M de _jeroclos_ en más de 50 startups españolas de éxito como Glovo, Buguroo… 🤯
 
