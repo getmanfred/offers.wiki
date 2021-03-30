@@ -12,7 +12,7 @@ Su experiencia les avala. Hasta la fecha, han invertido desde The Crowd Angel m�
 ## Qué harás
 El equipo de Dozen ha llegado hasta aquí, gracias a su producto principal. Una plataforma de inversión con un sinfín de funcionalidades.  **Zoho CRM, es el cerebro de todo.** Alrededor de Zoho, tienen muchas herramientas (Signaturit, LemonWay, Pipedrive...), algunas ya están totalmente integradas y otras a medias. Aquí es donde te necesitan. 
 
-Hasta ahora, el rol de Product Manager, lo estaba llevando a cabo Joaquim, socio de Dozen Investments. **Necesitan incorporar un/a Product Manager, que trabaje mano a mano con Joaquim, y que se encargue de recoger las necesidades de negocio y siga evolucionando su producto.** 
+El Product Manager de Dozen hasta ahora ha sido Joaquim, uno de los socios, en solitario. Pero **llegados a este punto, necesitan incorporar un/a Product Manager, que trabaje mano a mano con él, y que se encargue de recoger las necesidades de negocio y siga evolucionando su producto.** 
 
 Para que entiendas el roadmap que tienen en mente, te contamos algunas de tus funciones en el día a día:
 
