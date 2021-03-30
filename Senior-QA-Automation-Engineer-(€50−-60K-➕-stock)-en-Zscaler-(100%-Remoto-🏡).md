@@ -109,12 +109,12 @@ Trabajarás junto a un equipo de 12 personas de 5 nacionalidades diferentes, tra
 ## Cuándo lo harás
 
 
-No tienen un horario fijo de trabajo. Su filosofía es que los **miembros del equipo sean autónomos, manteniendo una buena comunicación** siempre solo te piden que estés disponible cuando se te necesite, y esperan que mantengas tus compromisos con el equipo. 
+No tienen un horario fijo de trabajo. Su filosofía es que los **miembros del equipo sean autónomos, manteniendo una buena comunicación** siempre. Solo te pedirán que estés disponible cuando se te necesite, y esperan que mantengas tus compromisos con el equipo. 
 
 
 ## Dónde lo harás
 
-**La posición es 100% remota.** Sólo te pedirán que de forma puntual, vayas a Valencia a sentarte con el resto del equipo y tomar alguna paella. 🥘
+**La posición es 100% remota.** Te invitarán a Valencia de forma puntual, para sentarte con el resto del equipo y tomar alguna paella. 🥘
 
 La mayoría del equipo está en Valencia. Tienen unas ofis muy molonas en el coworking [*Wayco Ruzafa*](https://coworkingruzafa.wayco.es/), un espacio que primero estuvo destinado a los Cines Goya, después de 50 años pasó a ser la Librería Crisol, y hoy, totalmente reformado, es uno de los mejores coworkings de todo Valencia.
 
