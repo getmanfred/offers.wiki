@@ -18,7 +18,7 @@ Para ello, Vocdoni ha creado una plataforma que puede usarse desde smartphones. 
 
 ## Qué harás
 
-Te integrarás en **un equipo donde todos reman todas en la misma dirección siguiendo el backlog que tú mismo irás definiendo** :)
+Te integrarás en **un equipo donde todos/as reman en la misma dirección siguiendo el backlog que tú mismo irás definiendo** :)
 
 **Tu día a día girará entorno a ese product backlog, creándolo, dándole forma y estando muy pendiente de él** para definir la hoja de ruta a seguir para resolver los problemas existentes, siempre apoyándote en la información de los usuarios tanto cualitativa como cuantitativa. Serás la persona que priorice qué tareas han de entrar en cada Sprint para que todo tenga un sentido global aportando el máximo valor al producto. De esta forma podrás **coordinar los ciclos de lanzamiento con el equipo para que las desviaciones sean mínimas**.
 
@@ -115,7 +115,7 @@ Como todo suma y en este apasionado equipo más, valorarán mucho si:
 * Eres una mente ágil para buscar soluciones y validarlas rápidamente ante los problemas, pensando out of the box si es necesario
 * Te sientes **cómodo en un ambiente Start-up**, dinámico, autónomo y descentralizado. ¿Te mueves bien en la ambigüedad?
 * Capaz de priorizar y no perder el foco. 
-* **Trabajas agusto entre hojas de cálculo y herramientas de análisis** (igual hasta algo de SQL) porque sabes que los mejores embajadores para descubrir oportunidades, identificar problemas y mejorar el rendimiento son los datos :)
+* **Trabajas a gusto entre hojas de cálculo y herramientas de análisis** (igual hasta algo de SQL) porque sabes que los mejores embajadores para descubrir oportunidades, identificar problemas y mejorar el rendimiento son los datos :)
 * **Valoras la investigación cualitativa para encontrar necesidades** y que el producto sea intuitivo y fácil de usar
 * Simplificar problemas complejos y transformar grandes cantidades de información en ideas y estrategias claras.
 
@@ -126,9 +126,8 @@ Y si tienes experiencia en campos como business intelligence, product design, cr
 * 💸Incorporación en Plan de Incentivos de la empresa en caso de superar período de prueba de un 20% del salario por cumplimiento de objetivos.
 * 🏡 Trabajo 100% remoto, con un horario flexible y compatible con la vida (35h / semana).
 * 🤓 Career Plan: plan de crecimiento y formación para que crezcas como profesional. 
-* Por último, pero no menos importante, un muy buen ambiente de trabajo en un equipo de apasionados por la tecnología.una cuota 
-
+* Por último, pero no menos importante, un muy buen ambiente de trabajo en un equipo de apasionados por la tecnología
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, este proceso lo lleva marina, asi que escribela a marina@getmanfred.com . Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Vocdoni_Mar21_Product_Manager&offer=Product%20Manager%20Vocdoni&scoutname=Marina&scoutmail=marina%40getmanfred.com.) **Por favor, indica en tu "Dream Job" que aplicas para el puesto Product Mananger en Vocdoni** ¡Graciñas!
+Si ya eres manfredita, este proceso lo lleva marina, así que escríbela a marina@getmanfred.com . Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Vocdoni_Mar21_Product_Manager&offer=Product%20Manager%20Vocdoni&scoutname=Marina&scoutmail=marina%40getmanfred.com.) **Por favor, indica en tu "Dream Job" que aplicas para el puesto Product Mananger en Vocdoni** ¡Graciñas!
 
