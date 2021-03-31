@@ -38,7 +38,6 @@
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [🌱 Java Backend Developer (€40 − 45K ➕ Perks) para Energía Independiente 🔋 Madrid con remoto parcial](https://github.com/getmanfred/offers/wiki/🌱-Java-Backend-Developer-(€40-%E2%88%92-45K-➕-Perks)-para-Energ%C3%ADa-Independiente-🔋-Madrid-con-remoto-parcial)
 *  [Lead Backend Engineer (€55 − 65K ➕ STOCK ➕ PERKS) para Cobee con posibilidad de REMOTO 100%](https://github.com/getmanfred/offers/wiki/Lead-Backend-Engineer-(%E2%82%AC55-%E2%88%92-65K-%E2%9E%95-STOCK-%E2%9E%95-PERKS)-para-Cobee-con-posibilidad-de-REMOTO-100%25)
-*  [Mid−Senior JAVA backender (€35 − 45K) para Tulotero en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid%E2%88%92Senior-JAVA-backender-(%E2%82%AC35-%E2%88%92-45K)-para-Tulotero-en-REMOTO-100%25)
 *  [Lead Node Developer (€55 − 65K ➕ Perks) para Coverwallet (Madrid, Sevilla o Valencia | 🏡 Remote 40% after COVID)](https://github.com/getmanfred/offers/wiki/Lead-Node-Developer-(%E2%82%AC55-%E2%88%92-65K-%E2%9E%95--Perks)-para-Coverwallet-(Madrid,-Sevilla-o-Valencia-%7C-%F0%9F%8F%A1-Remote-40%25-after-COVID))
 
 # Frontend
@@ -188,6 +187,7 @@
 * FINALIZADO [Backend Developer (hasta €40K) para WideEyes (Barcelona)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(hasta-40K)-para-WideEyes-(Barcelona%E2%88%92Remoto-80%25))
 * FINALIZADO [NodeJS Senior Developer (entre 40 y 50K) para Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/NodeJS-Senior-Developer-(entre-40-y-50K)-para-Addentra-(Guadalajara))
 * FINALIZADO [Node Developer (Hasta 50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/Node-Developer-(Hasta-50K)-para-Payvision-(Madrid))
+*  FINALIZADO [Mid−Senior JAVA backender (€35 − 45K) para Tulotero en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid%E2%88%92Senior-JAVA-backender-(%E2%82%AC35-%E2%88%92-45K)-para-Tulotero-en-REMOTO-100%25)
 * FINALIZADO [.NET Developer (entre €30K y €50K) para Payvision (Madrid)](https://github.com/getmanfred/offers/wiki/.NET-Developer)
 * FINALIZADO [Senior Backend Engineer (30 40K) en Valencia para Homyspace 🏘️](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(entre-30-y-40K)-en-Valencia-para-Homyspace-%F0%9F%8F%98%EF%B8%8F)
 * FINALIZADO [Ruby Developer (hasta 42.000€ ➕ perks) para Badi (Barcelona)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(hasta-42.000%E2%82%AC-%E2%9E%95-perks)-para-Badi-(Barcelona))
