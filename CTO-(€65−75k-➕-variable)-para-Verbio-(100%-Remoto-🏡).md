@@ -43,6 +43,8 @@ Te sentarás con todos los equipos de desarrollo de producto así como con los e
 
 Se estará empezando a ver el efecto de tus decisiones, y una de las áreas donde habrás tenido mayor impacto será en la de devops, habiendo conseguido una frecuencia de releases a clientes  muy superior a la actual. Otro de los puntos importantes es definir e implementar los sistemas de monitorización que todos los productos de Verbio deberían tener.
 
+Habrás conocido el stack tecnológico de Verbio: que algoritmos de inteligencia artificial usan, protocolos de comunicaciones, streaming en tiempo real, front-ends, sistemas de gestión de usuarios, bases de datos para entrenamiento de modelos, etc. Esto te permitirá tomar decisiones para mejorar la eficiencia del software y la colaboración entre equipos.
+
 Asimismo, habrás participado en la **definición de los perfiles necesarios y el proceso de selección de algunos nuevos componentes de tu equipo.** Actualmente los equipos de producto y proyectos están formados por unas 40 personas aproximadamente, pero se espera que terminen el año siendo unos 10-15 más en el equipo técnico. Aquí tu visión y aporte en cuanto a temas de hiring será crucial. 
 
 A nivel de compañía, uno de los objetivos que tendrás, será **empezar a implementar métricas y OKRs** en los equipos, lo que permitirá que los mismos empiecen tener mucha más capacidad de decisión y responsabilidad sobre su trabajo.
