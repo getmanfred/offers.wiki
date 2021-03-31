@@ -129,5 +129,5 @@ Y si tienes experiencia en campos como business intelligence, product design, cr
 * Por último, pero no menos importante, un muy buen ambiente de trabajo en un equipo de apasionados por la tecnología
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, este proceso lo lleva marina, así que escríbela a marina@getmanfred.com . Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Vocdoni_Mar21_Product_Manager&offer=Product%20Manager%20Vocdoni&scoutname=Marina&scoutmail=marina%40getmanfred.com.) **Por favor, indica en tu "Dream Job" que aplicas para el puesto Product Mananger en Vocdoni** ¡Graciñas!
+Si ya eres manfredita, este proceso lo lleva Marina, así que escríbela a marina@getmanfred.com . Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Vocdoni_Mar21_Product_Manager&offer=Product%20Manager%20Vocdoni&scoutname=Marina&scoutmail=marina%40getmanfred.com.) **Por favor, indica en tu "Dream Job" que aplicas para el puesto Product Mananger en Vocdoni** ¡Graciñas!
 
