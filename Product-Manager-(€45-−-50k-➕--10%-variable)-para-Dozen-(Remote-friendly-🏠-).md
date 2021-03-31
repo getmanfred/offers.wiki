@@ -88,7 +88,7 @@ Sumarás muchos puntos, si además:
 
 # Qué ofrecen
 * 💸 Salario €45 - 50K + 10% de variable. 
-* 🏡 Trabajo remoto. Solo requerirán visitas puntuales a la ofi de Valencia. 
+* 🏡 Trabajo remoto. Solo requerirán visitas puntuales a la ofi de Barcelona. 
 * 🤓 Posibilidad de promoción interna. 
 
 # ¿Cómo aplico?
