@@ -1,3 +1,6 @@
+> El proceso de Tulotero ha finalizado con éxito :)
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [Tulotero](https://tulotero.es/) un proceso de selección para encontrar a un/a **Mid - Senior Backender** preparado/a para aprender y aportar conocimientos. Que tenga una muy **buena base de JAVA** con la que seguir sumando a un equipo pequeño, compenetrado y 100% remoto. Suena bien, ¿verdad?
 
 TuLotero es la compañía española que ha conseguido meter una innovación brutal en la forma en que las personas interactúan con la lotería (Euromillones, Primitiva, etc.) aportando diferentes modalidades o funcionalidades como peñas, grupos de amigos, grandes comunidades que colaboran, etc. 
