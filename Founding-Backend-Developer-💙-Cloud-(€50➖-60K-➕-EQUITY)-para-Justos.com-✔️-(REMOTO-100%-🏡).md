@@ -77,6 +77,8 @@ Dentro del equipo de ingeniería, trabajarás principalmente con:
 * [Matias de Carli](https://www.linkedin.com/in/matiasdecarli/) (Founding SW Architect). Entre APIs, bases de datos y microservicios  hace que Justos vuele. 
 * [Bruno da Silva](https://www.linkedin.com/in/bruno-da-silva-pinto-8b170a50/) (Founding mobile engineer). Apasionado de la tecnología y android. 
 * [Rodrigo Santos](https://www.linkedin.com/in/rodrigo-de-sousa-santos/) (Founding mobile engineer). Obsesionado con facilitarle la vida al usuario, y gran detallista del UX.
+* [Dhaval Chadha](https://www.linkedin.com/in/dhavalchadha/) (CEO). Es cofundador de Justos y lidera la visión de la empresa. Se encarga principalmente de estrategia de mercado, producto y crecimiento.
+* [Antonio Molins](https://www.linkedin.com/in/amolins/) (Chief Data Scientist). Es cofundador de Justos y lidera todo lo que tiene que ver con datos, algoritmos y modelos predictivos. Fue uno de los [speakers de tarugo conf 2019](https://tarugoconf.onestic.com/speaker/antonio-molins/) así que es un viejo conocido de nuestra comunidad.
 
 ## Cuándo lo harás
 
