@@ -2,7 +2,7 @@
 
 Nos han pedido nuestra ayuda para integrar al equipo un **Junior Backender** con ganas de comerse el mundo.
 
-BTW, también buscan un [Junior Frontender con React](https://github.com/getmanfred/offers/wiki/Junior-Frontender-(%E2%82%AC20-%E2%88%92-30K-%E2%9E%95--Equity)-para-Satoshi's-games-en-Remoto-100%25).
+**¡¡Por cierto!!**, también buscan un [Junior Frontender con React](https://github.com/getmanfred/offers/wiki/Junior-Frontender-(%E2%82%AC20-%E2%88%92-30K-%E2%9E%95--Equity)-para-Satoshi's-games-en-Remoto-100%25).
 
 Para ponerte en contexto, [Satoshis Games](https://satoshis.games/) es una startup fundada en 2018 con el objetivo de liderar la aplicación de tecnologías descentralizadas (fundamentalmente ₿lockchain) a la industria del gaming. 
 
