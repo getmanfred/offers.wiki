@@ -34,8 +34,8 @@ Reportarás al CEO (Carlos Roldán, @carlosroldanx), una de las personas más re
 
 Trabajarás dentro de un stack MERN y les gustan los microservicios y componentizar al máximo para reutilizar código y servicios en distintos proyectos.
 
-Verás cómo se crean los productos criptograming y con qué tipo de empresas interactuamos a través del COO (Carlos Borlado), quien se encarga de las operaciones necesarias para construir los productos, y del  equipo de marketing liderado con nuestro CMO (Alfredo Bárcena), una de las personas con más conocimiento del sector gaming en Europa.
-Contarás con la opinión de nuestro board de advisors, que comprende emprendedores de éxito españoles y ejecutivos de lideres mundiales del desarrollo Bitcoin
+Verás cómo se crean los productos criptograming y con qué tipo de empresas interactúan a través del COO (Carlos Borlado), quien se encarga de las operaciones necesarias para construir los productos, y del  equipo de marketing liderado por su CMO (Alfredo Bárcena), una de las personas con más conocimiento del sector gaming en Europa.
+Contarás con la opinión del board de advisors, que comprende emprendedores de éxito españoles y ejecutivos de lideres mundiales del desarrollo Bitcoin
 
 
 ### En 1 mes...
@@ -104,4 +104,4 @@ Si quieres conseguir el 10/10:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escribe a [jose@getmanfred.com](mailto:jose@getmanfred.com) que es quien está llevando este proceso. Si aún no lo eres, sólo tienes que rellenar[ este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Satoshis_Abr21_JuniorBack&offer=Junior%20Backender%20at%20Satoshis%20Games&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Satoshi’s Games ¡Graciñas!
+Si ya eres manfredita, simplemente escribe a [jose@getmanfred.com](mailto:jose@getmanfred.com) que es quien está llevando este proceso. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Satoshis_Abr21_JuniorBack&offer=Junior%20Backender%20at%20Satoshis%20Games&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Satoshi’s Games ¡Graciñas!
