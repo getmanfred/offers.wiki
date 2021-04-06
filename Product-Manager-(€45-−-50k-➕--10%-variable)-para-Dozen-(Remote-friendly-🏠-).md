@@ -69,7 +69,9 @@ El equipo de **Dozen Investments** está compuesto por **16 personas** distribui
 ![Dozen team](https://github.com/getmanfred/offers/blob/master/images/Dozen/Dozen_team.png)
 
 # Dónde lo harás
-Su centro de operaciones está en el [*centro de Barcelona*]( https://www.google.com/maps/place/C.+del+Consejo+de+Ciento,+413,+08009+Barcelona/@41.3956054,2.1717391,15z/data=!4m13!1m7!3m6!1s0x12a4a2eed36b0a01:0x5e346409c4bc5344!2sC.+del+Consejo+de+Ciento,+413,+08009+Barcelona!3b1!8m2!3d41.3957803!4d2.1715403!3m4!1s0x12a4a2eed36b0a01:0x5e346409c4bc5344!8m2!3d41.3957803!4d2.1715403) . **¡Son _remotefriendly!_ 🌏**  Por lo que podrás trabajar desde casa siempre que quieras. Eso sÍ, quieren poder verse en la oficina al menos un par de veces al mes. De esta forma no te perderás ningún detalle importante ^^
+Aunque su centro de operaciones está en el [*centro de Barcelona*]( https://www.google.com/maps/place/C.+del+Consejo+de+Ciento,+413,+08009+Barcelona/@41.3956054,2.1717391,15z/data=!4m13!1m7!3m6!1s0x12a4a2eed36b0a01:0x5e346409c4bc5344!2sC.+del+Consejo+de+Ciento,+413,+08009+Barcelona!3b1!8m2!3d41.3957803!4d2.1715403!3m4!1s0x12a4a2eed36b0a01:0x5e346409c4bc5344!8m2!3d41.3957803!4d2.1715403) , **¡Son _remotefriendly!_ 🌏** .
+
+Podrás trabajar desde casa siempre que quieras, sólo te pedirán que te pases por la oficina al menos un par de veces al mes. De esta forma no te perderás ningún detalle importante ^^
 
 # Cuando lo harás
 **No tendrás un horario rígido.** Gran parte del equipo distribuye su horario de lunes a jueves entre las 9:00 y las 19:00 reservando una hora u hora y media para la comida. Y los viernes de 9:00 a 15:00 para que el finde empiece antes. 
