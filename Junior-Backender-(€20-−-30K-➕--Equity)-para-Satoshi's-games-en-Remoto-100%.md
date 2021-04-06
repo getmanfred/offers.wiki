@@ -68,7 +68,7 @@ Te unirás a un equipo innovador y con mucha fuerza donde reman todos hacia el m
 
 
 
-*   [Carlos Roldán](https://www.linkedin.com/in/whiteyhat/), CEO. Emprendedor y referente internacional en desarrollo sobre Lightning y Bitcoin. 6 años en la industria cripto, evangelizador de Lightning Network y . Ingeniero informático + IA.
+*   [Carlos Roldán](https://www.linkedin.com/in/whiteyhat/), CEO. Emprendedor y referente internacional en desarrollo sobre Lightning y Bitcoin. 6 años en la industria cripto, evangelizador de Lightning Network. Ingeniero informático + IA.
 *   [Alfredo Bárcena](https://www.linkedin.com/in/alfredo-barcena-23a9b415/), CMO. 20 años en la industria IT y 15 en gaming. Fundador y CEO de IDC Games, publisher lider en Europa. Licenciado en Marketing y Desarrollador
 *   [Carlos Borlado](https://www.linkedin.com/in/carlos-borlado-5b833011/), COO. 20 años combinando emprendimientos + trabajo en áreas I+D e Innovación sobre empresas desde startups hasta multinacionales. COO Satoshis Games. Físico.
 *   [Daniel Brinca](https://www.linkedin.com/in/danielbrinca/), Game lead developer. 18 años desarrollando videojuegos de alta calidad, con enorme visión tecnológica y empresario del sector estudios de videojuegos. Ingeniero informático
