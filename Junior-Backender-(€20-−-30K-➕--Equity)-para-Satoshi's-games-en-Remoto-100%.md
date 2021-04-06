@@ -15,15 +15,15 @@ Buscan incorporar una persona junior al equipo, con al menos un año de experien
 
 ## Historia de la compañía
 
-Tras desarrollar en 2019 la primera plataforma de gaming con micro pagos en bitcoin como prueba de concepto ([https://play.satoshis.games/](https://play.satoshis.games/)), la empresa empieza a ganar sus primeras medallas. Teniendo éxito rotundo en varios hackathons internacionales y recibiendo su primera inversión de fondos de US y personalidades del mundo criptográfico para avanzar en la creación de producto. Aquí arranca todo. 
+Tras desarrollar en 2019 la primera plataforma de gaming con micro pagos en bitcoin como prueba de concepto ([https://play.satoshis.games/](https://play.satoshis.games/)), la empresa empieza a ganar sus primeras medallas. Teniendo éxito rotundo en varios hackathons internacionales, reciben su primera inversión de fondos de EEU.UUy personalidades del mundo criptográfico para avanzar en la creación de producto. Aquí arranca todo. 
 
-Comienza entonces el desarrollo de Light Nite, un Battle Royale estilo Fornite nativo en Bitcoin, que permite el uso de in-game rewards, pagos y retiradas en bitcoin. Posteriormente sella una alianza con Blockstream, líder de desarrollo sobre esta blockchain, es invitado a formar parte de la Federación de Liquid (sidechain de Bitcoin) y co-desarrolla el primer sistema de tokenización de assets de juegos sobre Liquid. Light Nite ([https://lightnite.io](https://lightnite.io/)) lanza un prototipo en Abril de 2020 que incluye un store y un explorador de assets tokenizados, y continúa con su desarrollo vendiendo pre-orders y assets. 
+Comienza entonces el desarrollo de Light Nite, un Battle Royale estilo Fornite nativo en Bitcoin, que permite el uso de _in-game rewards_, pagos y retiradas en bitcoin. Posteriormente sellan una alianza con Blockstream, líder de desarrollo sobre blockchain, son invitados a formar parte de la Federación de Liquid (sidechain de Bitcoin) y co-desarrollan el primer sistema de tokenización de assets de juegos sobre Liquid. Se lanza en abril de 2020 un prototipo de Light Nite ([https://lightnite.io](https://lightnite.io/)) que incluye un store y un explorador de assets tokenizados, y continúa con su desarrollo vendiendo pre-orders y assets. 
 
-En paralelo, como si toda esta locura fuera poco, la empresa comienza el desarrollo de Elixir ([https://elixir.app](https://elixir.app)), el Steam de los videojuegos en Bitcoin, que vuelve a ser reconocido con 1er premio en hackathon de devpost y se perfila como la primera plataforma en aportar SDK de integración de micropagos y tokenización, y poder dar capacidad de distribución a este tipo de juegos que son baneados en las Plataformas tradicionales. Elixir lanza un primer prototipo en Diciembre y planea tener un centenar de juegos Tier3 a lo largo de este 2021.
+En paralelo, como si toda esta locura fuera poco, la empresa comienza el desarrollo de Elixir ([https://elixir.app](https://elixir.app)), el Steam de los videojuegos en Bitcoin, que vuelve a ser reconocido con 1er premio en el hackathon de devpost y se perfila como la primera plataforma en aportar SDK de integración de micropagos y tokenización, y poder dar capacidad de distribución a este tipo de juegos que son _baneados_ en las plataformas tradicionales. Se lanza un primer prototipo de Elixir en diciembre y planea tener un centenar de juegos Tier3 a lo largo de este 2021.
 
 Satoshis Games está diseñando el modelo de interacción gamer - developer del futuro, con un nuevo concepto de ultra-movilidad que aporta libertad a los jugadores para vender o intercambiar sus assets con facilidad y gestionar todos sus juegos y assets sin la intervención de publishers o distribuidores. Al mismo tiempo, ofrece a developers y publishers importantes ventajas económicas y de seguridad contra mercados negros, además de contacto directo con sus usuarios.
 
-La compañía cuenta con la mayor parte de sus recursos en España, y con sociedades en nuestro país y en US para atender su principal mercado comercial y de inversión. En este momento cuenta con un equipo de 10 personas, entre ellos 5 desarrolladores que cubren las áreas de blockchain y parcialmente el área de desarrollo web.
+La compañía cuenta con la mayor parte de sus recursos en España, y con sociedades en nuestro país y en EE.UU. para atender su principal mercado comercial y de inversión. En este momento cuenta con un equipo de 10 personas, entre ellos 5 desarrolladores que cubren las áreas de blockchain y parcialmente el área de desarrollo web.
 
 
 ## Qué harás
@@ -34,15 +34,15 @@ Para esta posición están priorizando la actitud y las ganas de formar parte de
 
 Reportarás al CEO (Carlos Roldán, @carlosroldanx), una de las personas más reconocidas a nivel mundial en Lightning Network y Bitcoin y de quien podrás aprender mucho, en una estructura completamente plana y descentralizada, con acceso continuo y directo al resto del equipo.
 
-Trabajarás dentro de un stack MERN y les gustan los microservicios y componentizar al máximo para reutilizar código y servicios en distintos proyectos.
+Trabajarás dentro de un stack MERN, les gustan los microservicios y componentizar al máximo para reutilizar código y servicios en distintos proyectos.
 
 Verás cómo se crean los productos criptograming y con qué tipo de empresas interactúan a través del COO (Carlos Borlado), quien se encarga de las operaciones necesarias para construir los productos, y del  equipo de marketing liderado por su CMO (Alfredo Bárcena), una de las personas con más conocimiento del sector gaming en Europa.
-Contarás con la opinión del board de advisors, que comprende emprendedores de éxito españoles y ejecutivos de lideres mundiales del desarrollo Bitcoin
+Contarás con la opinión del board de advisors, que comprende emprendedores de éxito españoles y ejecutivos de líderes mundiales del desarrollo Bitcoin
 
 
 ### En 1 mes...
 
-Te han recibido con los brazos abiertos, con una cita pendiente post COVID, donde podréis desvirtualizaros, poneros cara e iros a tomar algo.
+Te habrán recibido con los brazos abiertos, con una cita pendiente post COVID donde podréis desvirtualizaros, poneros cara e iros a tomar algo.
 
 Conocerás a todas las personas que conforman la empresa y los dos principales proyectos, [Elixir](https://elixir.app) y [LightNite](https://lightnite.io), lo que hace cada miembro del equipo, los retos técnicos y de negocio y tendrás una primera idea de tus responsabilidades. 
 
