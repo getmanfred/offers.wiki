@@ -1,3 +1,5 @@
+>> NO SE ADMITEN MÁS CANDIDATURAS
+
 Solucionar mediante la tecnología problemas complejos y de grandes dimensiones es siempre un reto técnico interesante. [Nextail](https://nextail.co/) lleva más de un lustro construyendo un producto que sume datos y **predicción al retail y toda su logística**. Un sector que mueve miles de millones al año. 
 
 Constituida a finales de 2014 y habiendo crecido de cuatro a 100 empleados en este tiempo, la naturaleza de los problemas relacionados con datos que afrontan en Nextail han evolucionado (y lo seguirán haciendo) a la misma velocidad. 
