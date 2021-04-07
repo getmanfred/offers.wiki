@@ -1,3 +1,7 @@
+NEVIAN YA TIENE A SUS SYSADMIN ^^
+***
+>
+
 Administradores de sistemas, sysadmins, sysops, ya sabemos que no publicamos muchas posiciones de sistemas _es algo que nos preguntáis bastante_ así que _attention attention_…a lo que os contamos: 
 
 Hemos hablado con [Nevian Sistemas](http://www.nevian.eu/), una consultora boutique de tecnología asentada en Vigo que lleva más de 15 años aportando su granito de arena para mejorar la productividad de las empresas con las que trabaja. Tienen como **misión**, empoderar, preparar y dar formación contínua a sus equipos para que así vayan alineados con su **visión**, ser una empresa disruptiva por mantenerse siempre al día y así asesorar lo mejor, que no siempre tiene que ser lo último, a sus clientes. 
