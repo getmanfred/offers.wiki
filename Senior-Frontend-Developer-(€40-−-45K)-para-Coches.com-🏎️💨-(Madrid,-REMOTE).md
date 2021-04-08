@@ -177,4 +177,4 @@ Valorarán mucho si sumamos:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](hhttps://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=CochesCom_Abr21_SeniorFront&offer=Senior%20Frontend%20Coches.com&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Frontend en Coches.com ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=CochesCom_Abr21_SeniorFront&offer=Senior%20Frontend%20Coches.com&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Frontend en Coches.com ¡Graciñas!
