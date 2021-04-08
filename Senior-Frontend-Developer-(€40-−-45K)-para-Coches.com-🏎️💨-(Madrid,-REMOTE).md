@@ -23,9 +23,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 Formarás parte del equipo técnico para participar desde el primer momento en la toma de decisiones de los desarrollos que tienen esperando para darles cariño. **Tu experiencia y tus ideas siempre se tendrán en cuenta**, y confeccionarás con el resto del equipo la mejor solución. 
 
-Pertenecerás a un pequeño equipo transversal a todo el producto,  el cual estará **focalizado en una serie de stories para mejorar la experiencia de usuario** en alguna línea de negocio.
-
-A medida que esas stories lleguen a su fin, **irás rotando a otros equipos**. Os repartiréis las tareas de backlog para que el trabajo salga como equipo, aportando todos y aprendiendo unos de otros.
+Te integrarás en uno de los Squads y tu día a dia será junto a un backend, una persona de UX y un product manager. Juntos os repartiréis las tareas de backlog para que el trabajo salga como equipo, aportando todos y aprendiendo unos de otros.
 
 Su ecosistema tecnológico esta formado por mas de 20webapps y como te imaginarás ¡Hay de todo! 
 
@@ -50,7 +48,7 @@ Muy probablemente ya hayas hecho unas cuantas PR, te habrán hecho y habrás hec
 
 ### En 3 meses...
 
-No tendrás miedo a nada pasados 12 sprints. Muy probablemente hayas tocado varias líneas de negocio, o sino, estarás a punto de saltar a otro equipo ad-hoc, para conocer “más mundo” de su ecosistema.
+No tendrás miedo a nada pasados 12 sprints. Muy probablemente hayas tocado varias líneas de negocio y te habrás sumergido completamente en los retos que hay por delante.
 
 
 
@@ -71,7 +69,7 @@ Se organizan utilizando **Scrum, con sprints de 2 semanas**, donde focalizan sus
 
 Verás que son muy detallistas, y creen que su éxito en las plannings son en dedicar todo el tiempo necesario para que las stories estén muy claras y alineadas a todos los implicados. Así que para ellos los backlog groomings (BG) y sprint plannings son la mejor herramienta para este fin.
 
-Estarás **integrado en un equipo pequeño (2-4 pers)**. Lo bueno de esto es que desde el minuto 1 aportarás muchísimo  y verás todo de cerca, la mejor manera de aprender :). Las _stories_ comienzan con esos BG, donde si te gusta dar rienda suelta a cómo afrontar nuevos retos, ahí tendrás tu tiempo de gloria.
+Estarás **integrado en un equipo pequeño (5 personas)**. Lo bueno de esto es que desde el minuto 1 aportarás muchísimo  y verás todo de cerca, la mejor manera de aprender :). Las _stories_ comienzan con esos BG, donde si te gusta dar rienda suelta a cómo afrontar nuevos retos, ahí tendrás tu tiempo de gloria.
 
 Luego, en tu dia a dia, estarás inmerso en una de esas stories que has analizado con el resto de tu equipo, y ya tocará remangarse y desarrollar, **harás PR para que te revisen tu código, y revisarás las PR de otros compañeros**. También somos pair-programming friendly, así que cuando lo necesites, seguro que tienes a alguien para poder hacer un mano-a-mano. 
 
@@ -81,15 +79,17 @@ De esta forma, con muy pocas semanas estarás acostumbrado a su forma de trabaja
 
 Son un equipazo de unas **12 personas, y ellos mismos se van a presentar** :)
 
+*   [Raúl](https://www.linkedin.com/in/raul-alonso-moreno-59194146/) (VP Manager) - Madrileño de nacimiento, charro de adopción. A nivel profesional me gusta el 80% de las cosas que aparecen en la bio de mis compañeros, pero lo que más me gusta es disfrutar del trabajo...ya que hay que trabajar por lo menos pasarlo bien. A nivel personal, también disfruto de las cosas típicas; viajar, deporte, cerveza… igual soy una persona muy normal  ;)
 
 *   [Diaz](https://www.linkedin.com/in/david-d%C3%ADaz-garc%C3%ADa-bb3593a3/) (Tech Lead) – Torrejonero de toda la vida. Mi principal hobby es investigar y probar todo lo que se me pasa por la cabeza. Aunque estoy a full time como developer hay un poco de SysAdmin dentro de mí. Disfruto jugando con el SEO y analizar el comportamiento inesperado de Google. Soy afortunado de trabajar en un equipo donde se puede discutir a muerte y acto seguido nos damos un abrazo.
 
-*   [Raúl](https://www.linkedin.com/in/raul-alonso-moreno-59194146/) (VP Manager) - Madrileño de nacimiento, charro de adopción. A nivel profesional me gusta el 80% de las cosas que aparecen en la bio de mis compañeros, pero lo que más me gusta es disfrutar del trabajo...ya que hay que trabajar por lo menos pasarlo bien. A nivel personal, también disfruto de las cosas típicas; viajar, deporte, cerveza… igual soy una persona muy normal  ;)
 
 *   [Irene](https://www.linkedin.com/in/ireneparrilladiaz/) (Head of Frontend) - Soy una madrileña aficionada a la cocina, y en especial a la repostería, hago la carrot cake con más estilo, si cabe, que el CSS de coches.com 
 Estoy muy comprometida con la perfección y el detalle, por algo estoy en el lado Front del equipo de los Tekis, no se me escapa un pixel. Soy muy positiva y celebro cualquier logro por pequeño que sea. Adoro viajar, siempre estoy pensando en el próximo destino. Me encanta trabajar en equipo y aprender de mis compis cada día, a los que adoro, que más que compis somos una familia <3
 
-*   [Alex](https://www.linkedin.com/in/alejandro-ortiz-bautista-650ab5114/) (Frontend developer) - Nací pegado a un balón de baloncesto, y más de dos décadas después no me he despegado de ella. Me declaro fan de los festivales en verano, de hacer km por carretera, y de perderme en ciudades que no conozco. Mi pasión por el deporte me hizo convertirme en fisioterapeuta, hasta que descubrí mi verdadera vocación: programar. Desde entonces, la terapia manual se la hago al DOM. Seguir aprendiendo como forma de vida, aunque con este equipo eso es fácil.
+*   [Patri](https://www.linkedin.com/in/patriciagarciaf/) (Frontend developer) - Madrileña, desarrollada frontend en los últimos tiempos  y madre enloquecida, aunque no suelo dar voces por casa… cambio las cosas de sitio en tu habitación para que no las encuentres, y luego poder ir yo y encontrarlas. 
+Me gustan las novelas negras de crímenes, los cachorritos, la cerveza súper fría y el vino en su punto. Y por nada del mundo dejo pasar un día sin votar el niko-niko. 
+Siempre dispuesta a echar una mano, aunque no en mudanzas.;)
 
 *   [Celaá](https://www.linkedin.com/in/davidcelaa/) (Back-end Developer) – Software gardener a tiempo completo, cuido de mis tomateras tanto como de mis clases y últimamente, hasta de los tests.
 Curioso tecnológicamente cual oso polar y fan de las expresiones regulares desde que vi q era la única manera de representar las mil variantes de mi apellido: Cela+á?
@@ -122,12 +122,12 @@ La teoría es que tienen un horario y jornada laboral de 9:00 a 18:00 y viernes 
 Las oficinas están en todo el centro de Madrid, literal. Al lado del Apple Store de Sol ([Calle Alcalá 4](https://www.google.es/maps/place/Calle+de+Alcal%C3%A1,+4,+28014+Madrid/@40.4170383,-3.7039591,17z/data=!3m1!4b1!4m5!3m4!1s0xd422880bf2962bd:0xb181cd09820def93!8m2!3d40.4170383!4d-3.7017704?hl=es)). Va a ser muy difícil que no te venga bien :D
 
 
-Gracias a que todo el equipo lo practica de forma habitual, que hoy estén todos recluidos en sus casas, es una mera anécdota para ellos. Aunque nunca te van a pedir que vayas todos los días a la oficina, sí quieren verse y poder hacer ciertas reuniones _face to face_!
+Gracias a que todo el equipo teletrabaja de forma habitual, que hoy estén todos recluidos en sus casas, es una mera anécdota para ellos. Aunque nunca te van a pedir que vayas todos los días a la oficina, sí quieren verse y poder hacer ciertas reuniones _face to face_!
 
 
 ## Qué piden
 
-Buscan **proactividad a tope, predisposición a ver, aprender y por supuesto enseña**r cualquier cosa 🤓. Superimportante.. ¡que te guste trabajar en equipo!
+Buscan **proactividad a tope, predisposición a ver, aprender y por supuesto enseñar** cualquier cosa 🤓. Superimportante.. ¡que te guste trabajar en equipo!
 
 
 Requisitos:
@@ -138,8 +138,7 @@ Requisitos:
 * Conocimientos practicos de **preprocesadores de CSS**: SCSS,SASS o LESS
 * Estar familiarizado con herramientas de automatizacion como Gulp y Webpack
 * Que estés acostumbrado a moverte entre _branches_ porque GIT es un básico en el día a día.
-* Que te enamore el código ordenado 🥰
-* Que no tengas miedo a bucear en librerias de JS para manipular el DOM y enriquecer las maquetas
+* Que te enamore el código ordenado y seas una persona detallista y con buena actitud 🥰
 
 
 Valorarán mucho si sumamos:
