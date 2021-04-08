@@ -46,6 +46,9 @@ Te sentirás cómodo/a moviéndote por toda la arquitectura y serás capaz de pr
 
 En CoverWallet los objetivos se planifican cada cuatrimestre así que ya habrás tenido oportunidad de formar parte de las reuniones de planificación del roadmap. Tendrás una idea clara de hacia dónde va la empresa y de la mano de tu manager, podrás ver dónde tu trabajo tendrá más impacto.
 
+En este momento ya tienes una visión panorámica del alcance del proyecto en el que estás, esto es solo el principio.
+
+![](https://github.com/getmanfred/offers/blob/master/images/Coverwallet_6month.gif)
 
 ## Cómo lo harás
 
@@ -169,31 +172,23 @@ En CoverWallet les gusta hacer piña, así que han implementado un modelo mixto:
 
 Hemos repasado con ellos los puntos clave en los que se van a fijar para la posición de Lead de Node y creemos que no hay nada descabellado o que no tenga sentido:
 
-*   A partir de 5 años de experiencia en desarrollo backend en los que te has centrado sobre todo en JS y llevas al menos 3 con Node.js.
-*   Experiencia en diseño y desarrollo de microservicios y RESTful APIs
-*   Has trabajado en entornos con arquitectura dirigida a eventos. Conoces Docker y alguna plataforma Cloud a nivel de despliegue (ellos trabajan con GCP)
-*   Igual que ellos, te gusta hacer las cosas bien y estás acostumbrado a trabajar siguiendo buenas prácticas. Testing e integración continua forman parte de tu día a día.
+*   5 años de experiencia en desarrollo backend, **te has pegado mucho con Javascript** y llevas en torno a 3 con **Node.js.**
+*   Experiencia en **desarrollo de microservicios** y RESTful APIs
+*   Has trabajado en entornos con arquitectura dirigida a eventos. Conoces **Docker** y alguna plataforma Cloud a nivel de despliegue (ellos trabajan con **GCP**)
+*   Igual que al resto del equipo de CoverWallet, te gusta hacer las cosas bien y estás acostumbrado a trabajar siguiendo **buenas prácticas**. **Testing e integración continua** forman parte de tu día a día.
 *   Conocimientos de bases de datos SQL y NoSQL (PostgreSQL, MongoDB, Redis,...).
-*   Te gustan los retos y te adaptas a trabajar en un equipo dinámico
 *   Disfrutas aprendiendo y contribuyendo a compartir conocimiento, sigues absorbiendo como una esponja y además eres capaz de mentorizar a compañeros más junior.
 *   CoverWallet es una empresa internacional, el inglés será el idioma de tu día a día
-
-Valorarán si además tienes experiencia en alguno de estos puntos:
-
-
-*   Se valorará que tengas side-projects donde hayas demostrado tu buen hacer en esas tecnologías que quizás tu día a día no te permite.
-*   Conocimientos de otros lenguajes y frameworks (ruby, elixir, python, react...).
-*   ¿Te gusta mantenerte en contacto con la comunidad, estás al tanto de los eventos, meet-ups, etc.
 
 
 ## Qué ofrecen
 
-*   💸 Salario de 55-65k.
-*   Bonus Anual del 20 % sobre el salario base.
+*   💸 Salario bruto anual de **€55-65k**.
+*   **Bonus Anual del 20%** sobre el salario base.
+*   1500€ anuales como **bonus de formación.**
 *   Seguro médico.
 *   Retribución flexible (cheques restaurante, transporte y guardería).
-*   1500 € bonus formación.
-*    Ambiente internacional y multicultural (+ de 23 nacionalidades!)
+*   Trabajar en un ambiente internacional y multicultural (¡**Más de 23 nacionalidades**!)
 
 
 ## ¿Cómo aplico?
