@@ -1,4 +1,4 @@
-> PROCESO PAUSADO
+> PROCESO FINALIZADO. Playtomic ya tiene su developer
 ***
 
 
