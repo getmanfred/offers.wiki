@@ -1,13 +1,15 @@
 
-Nuestros amigos de [Coches.com](https://www.coches.com/) quieren expandir nuevos horizontes, plantear nuevos retos y por ello nos han pedido que les echemos una mano buscando a su Kit: un/a **Senior Frontend Developer** 🏎️💨 que quiera sumarse a este gran equipo que han formado y crecer con ellos.
+Nuestros amigos de [Coches.com](https://www.coches.com/) quieren expandir nuevos horizontes, plantear nuevos retos y por ello nos han pedido que les echemos una mano buscando a su Kit: un **Senior Frontend Developer** 🏎️💨 que quiera sumarse a este gran equipo que han formado y crecer con ellos.
 
-**Llevan más de 10 años trabajando en este "pequeño" proyecto** de coches.com. Realmente su ecosistema tecnológico está formado por más de 20 webapps donde hay de todo. Diversidad a tope :) Hay zonas que están para mirarlas de reojo (aunque están trabajando en ello), pero todos los nuevos proyectos son tope de gama: con tareas totalmente automatizadas con Gulp, metodología de CSS hiper implantada, un layout construído por ellos mismos y adaptado 100% a sus necesidades, con sus propios tipos de iconos, etc. Vamos, precioso de mirar ;)
+**Llevan más de 10 años trabajando en este "pequeño" proyecto** de coches.com. Realmente su ecosistema tecnológico está formado por más de 20 webapps donde hay de todo. Diversidad a tope :) Hay zonas que están para mirarlas de reojo (aunque estamos trabajando en ello), pero todos los nuevos proyectos son tope de gama: con tareas totalmente automatizadas con Gulp, metodología de CSS hiper implantada, un layout construído por ellos mismos y adaptado 100% a sus necesidades, con sus propios tipos de iconos, etc. Vamos, precioso de mirar ;)
 
 Lo bueno que tienen y que les diferencia de otras empresas es que en coches.com **trabajan en un producto propio y lo hacen evolucionar a medida que quieren y necesitan.**
 
 Cuentan con un equipazo de Marketing-Producto-UX-UI brutal, donde nacen esas ideas locas y geniales que les diferencia de la competencia. Y desde técnico no iba a ser menos y aportan su granito de arena para hacerlo realidad, siempre haciendo que el desarrollo salga con la mejor calidad posible.
 
+
 Han formado un equipazo que a día de hoy **más que compañeros de trabajo se consideran amigos**. Les mola un montón el ambiente que han formado entre todos, y sinceramente, les mola ir a currar porque están rodeados de tíos y tías que son la leche, con un grado de cohesión y afinidad brutal.
+
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
@@ -23,7 +25,7 @@ Pertenecerás a un pequeño equipo transversal a todo el producto,  el cual esta
 
 A medida que esas stories lleguen a su fin, **irás rotando a otros equipos**. Os repartiréis las tareas de backlog para que el trabajo salga como equipo, aportando todos y aprendiendo unos de otros.
 
-Su ecosistema tecnológico esta formado por mas de 20webapps y como te imaginarás, ¡hay de todo! 
+Su ecosistema tecnológico esta formado por mas de 20webapps y como te imaginarás ¡Hay de todo! 
 
 Con esto en mente, si que **todo lo nuevo que se desarrolla** es bien diferente ¿Cómo?
 
@@ -54,7 +56,7 @@ No tendrás miedo a nada pasados 12 sprints. Muy probablemente hayas tocado vari
 
 Pasado medio año, serás una persona que se sepa al dedo todos los protocolos, estándares, y forma de trabajar del equipo. Seguirás aportando tanto valor como desde el primer dia en la toma de decisiones de las nuevas features que salgan.
 
-Y lo mejor de todo, que **cada día seguramente hayas aprendido algo nuevo**, ¡y todo lo que te quedará por ver y conocer!
+Y lo mejor de todo, que **cada día seguramente hayas aprendido algo nuevo y podido enseñar cosas a tus compañeros**, y todo lo que te quedará por ver y conocer!
 
 
 <p align="center">
@@ -67,9 +69,9 @@ Se organizan utilizando **Scrum, con sprints de 2 semanas**, donde focalizan sus
 
 Verás que son muy detallistas, y creen que su éxito en las plannings son en dedicar todo el tiempo necesario para que las stories estén muy claras y alineadas a todos los implicados. Así que para ellos los backlog groomings (BG) y sprint plannings son la mejor herramienta para este fin.
 
-Estarás **integrado/a en un equipo pequeño (2-4 pers)**. Lo bueno de esto es que desde el minuto 1 aportarás muchísimo  y verás todo de cerca, la mejor manera de aprender :). Las _stories_ comienzan con esos BG, donde si te gusta dar rienda suelta a cómo afrontar nuevos retos, ahí tendrás tu tiempo de gloria.
+Estarás **integrado en un equipo pequeño (2-4 pers)**. Lo bueno de esto es que desde el minuto 1 aportarás muchísimo  y verás todo de cerca, la mejor manera de aprender :). Las _stories_ comienzan con esos BG, donde si te gusta dar rienda suelta a cómo afrontar nuevos retos, ahí tendrás tu tiempo de gloria.
 
-Luego, en tu día a día, estarás inmerso/a en una de esas stories que has analizado con el resto de tu equipo, y ya tocará remangarse y desarrollar, **harás PR para que te revisen tu código, y revisarás las PR de otros compañeros**. También son _pair-programming-friendly_, así que cuando lo necesites, seguro que tienes a alguien para poder hacer un mano-a-mano. 
+Luego, en tu dia a dia, estarás inmerso en una de esas stories que has analizado con el resto de tu equipo, y ya tocará remangarse y desarrollar, **harás PR para que te revisen tu código, y revisarás las PR de otros compañeros**. También somos pair-programming friendly, así que cuando lo necesites, seguro que tienes a alguien para poder hacer un mano-a-mano. 
 
 De esta forma, con muy pocas semanas estarás acostumbrado a su forma de trabajar sin darte cuenta.
 
@@ -78,7 +80,7 @@ De esta forma, con muy pocas semanas estarás acostumbrado a su forma de trabaja
 Son un equipazo de unas **12 personas, y ellos mismos se van a presentar** :)
 
 
-*   [Díaz](https://www.linkedin.com/in/david-d%C3%ADaz-garc%C3%ADa-bb3593a3/) (Tech Lead) – Torrejonero de toda la vida. Mi principal hobby es investigar y probar todo lo que se me pasa por la cabeza. Aunque estoy a full time como developer hay un poco de SysAdmin dentro de mí. Disfruto jugando con el SEO y analizar el comportamiento inesperado de Google. Soy afortunado de trabajar en un equipo donde se puede discutir a muerte y acto seguido nos damos un abrazo.
+*   [Diaz](https://www.linkedin.com/in/david-d%C3%ADaz-garc%C3%ADa-bb3593a3/) (Tech Lead) – Torrejonero de toda la vida. Mi principal hobby es investigar y probar todo lo que se me pasa por la cabeza. Aunque estoy a full time como developer hay un poco de SysAdmin dentro de mí. Disfruto jugando con el SEO y analizar el comportamiento inesperado de Google. Soy afortunado de trabajar en un equipo donde se puede discutir a muerte y acto seguido nos damos un abrazo.
 
 *   [Raúl](https://www.linkedin.com/in/raul-alonso-moreno-59194146/) (VP Manager) - Madrileño de nacimiento, charro de adopción. A nivel profesional me gusta el 80% de las cosas que aparecen en la bio de mis compañeros, pero lo que más me gusta es disfrutar del trabajo...ya que hay que trabajar por lo menos pasarlo bien. A nivel personal, también disfruto de las cosas típicas; viajar, deporte, cerveza… igual soy una persona muy normal  ;)
 
@@ -110,7 +112,7 @@ Soy amante de los deportes de bar y de la música de siglos pasados.Como dice el
 
 ## Cuándo lo harás
 
-La teoría es que tienen un horario y jornada laboral de 9:00 a 18:00 y viernes de 8:00 a 15:00, pero luego cada uno adapta esas horas a sus circunstancias. Están muy concienciados de la necesidad de una **flexibilidad horaria**. Apuestan por la conciliación y para ellos no sólo es una frase bonita, sino una realidad.
+La teoría es que tienen un horario y jornada laboral de 9:00 a 18:00 y viernes de 8:00 a 15:00. Luego cada uno adapta esas horas a sus circunstancias. Están muy concienciados de la necesidad de una **flexibilidad horaria**. Apuestan por la conciliación y para ellos no sólo es una frase bonita, sino una realidad.
 
 Y respecto al teletrabajo: Gracias a que todo el equipo lo practica de forma habitual, que hoy estén todos recluidos en sus casas, es una mera anécdota para ellos.
 
@@ -119,7 +121,7 @@ Y respecto al teletrabajo: Gracias a que todo el equipo lo practica de forma hab
 
 Las oficinas están en todo el centro de Madrid, literal. Al lado del Apple Store de Sol ([Calle Alcalá 4](https://www.google.es/maps/place/Calle+de+Alcal%C3%A1,+4,+28014+Madrid/@40.4170383,-3.7039591,17z/data=!3m1!4b1!4m5!3m4!1s0xd422880bf2962bd:0xb181cd09820def93!8m2!3d40.4170383!4d-3.7017704?hl=es)). Va a ser muy difícil que no te venga bien :D
 
-Ahora mismo están todos en remoto y aunque nunca te van a pedir que vayas todos los días a la oficina, sí quieren verse y poder hacer ciertas reuniones _face to face_!
+Ahora mismo están todos en remoto y aunque nunca te van a pedir que vayas todos los días a la oficina, si quieren verse y poder hacer ciertas reuniones _face to face_!
 
 
 ## Qué piden
@@ -129,10 +131,10 @@ Buscan **proactividad a tope, predisposición a ver, aprender y por supuesto ens
 
 Requisitos:
 
-* **3 o 4 años desarrollando Front**.
-* Bases sólidas de ** vanilla JavaScript y ES6**. Actualmente no tienen implementado ningún framework, trabajan con JS orientado a componentes _made in coches.com_
+* **3 ó 4 años desarrollando Front**.
+* Bases sólidas de **vanilla JavaScript y ES6**. Actualmente no tienen implementado ningún framework, trabajan con JS orientado a componentes _made in coches.com_
 * Experiencia en maquetación responsive y estar acostumbrado a trabajar con _Layouts y Media Queries_.
-* Conocimientos practicos de **preprocesadores de CSS**: SCSS, SASS o LESS
+* Conocimientos practicos de **preprocesadores de CSS**: SCSS,SASS o LESS
 * Estar familiarizado con herramientas de automatizacion como Gulp y Webpack
 * Que estés acostumbrado a moverte entre _branches_ porque GIT es un básico en el día a día.
 * Que te enamore el código ordenado 🥰
@@ -151,12 +153,12 @@ Valorarán mucho si sumamos:
 
 🚫🤣 Y ahora viene el lado malo de esta oferta. ¿Qué es lo que NO están buscando? 🚫🤣
 * Que seas una persona siesa, ceniza, desaboría ... Son un equipo super _friendly_, y quieren que estés en esa onda de buen rollo y positividad.
-* Que los chistes malos te den dolor de cabeza. Hay muchos durante todo el dia, mejor que estés acostumbrado/a.
+* Que los chistes malos te den dolor de cabeza. Hay muchos durante todo el dia, mejor que estés acostumbrado.
 * Que no cierres las puertas a tu paso. Tenemos un jefe que tiene TOC con las puertas abiertas (sobre todo la de la cocina), así que mejor que vengas con eso aprendido de casa XDDD.
-* Te considerarán “_Superhero_” si programas en Windows, pero lo sienten mucho porque tienen incompatibilidades con ciertas partes de los procesos, así que debes adaptarte al mundo linuxero o mac’ero.
+* Consideran que “_You’re a Superhero_” si programas en Windows, pero lo sienten mucho porque tienen incompatibilidades con ciertas partes de los procesos, así que debes adaptarte al mundo linuxero o mac’ero.
 * Hacer horas extra de manera sistemática.
-* Decir que la tortilla de patatas está mejor sin cebolla. Lo de la piña en la pizza, por desgracia, se les pasó realizar el filtro en anteriores selecciones y ya tienen en el equipo a compis a los que les gusta ;P
-* No apuntarse a las cañas o refrescos de vez en cuando. Su centro de culto es el bar, si pudieran, harían las retros dentro de uno. Si te gusta socializar, seguro que encajas.
+* Decir que la tortilla de patatas está mejor sin cebolla. Lo de la piña en la pizza, por desgracia, se nos pasó realizar el filtro en anteriores selecciones y ya tenemos en el equipo a compis a los que les gusta ;P
+* No apuntarse a las cañas o refrescos de vez en cuando. Nuestro centro de culto es el bar, si pudiéramos, haríamos las retros dentro de uno. Si te gusta socializar, seguro que encajas.
 * Y por supuesto: no estar constantemente aprendiendo nuevas tecnologías o metodologías.
 
 
@@ -167,10 +169,10 @@ Valorarán mucho si sumamos:
 * **Horario flexible**
 * **Teletrabajo:** of course!
 * Oficinas en todo el centro de Madrid, literal. En plena puerta del Sol 😍
-* **Formación**: ¡Siempre! 🤓 No solo se apuntan a cursos y saraos tecnológicos (_we love commitConf_) si no que ya tienen el ojo puesto en **formar al equipo en React**
+* **Formación**: Siempre! 🤓 No solo se apuntan a cursos y saraos tecnológicos (_we love commitConf_) si no que ya tienen el ojo puesto en **formar al equipo en React**
 * Clases de inglés gratuitas, se dan por las tardes y el día depende de tu level :D
 
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](hhttps://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=CochesCom_Abr21_SeniorFront&offer=Senior%20Frontend%20Coches.com&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend en Coches.com ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](hhttps://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=CochesCom_Abr21_SeniorFront&offer=Senior%20Frontend%20Coches.com&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Frontend en Coches.com ¡Graciñas!
