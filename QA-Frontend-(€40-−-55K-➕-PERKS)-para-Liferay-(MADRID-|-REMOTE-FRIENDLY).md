@@ -11,7 +11,7 @@ Tenían un objetivo simple, de los que tienen _sentidiño_: crear tecnología ú
 
 Su compromiso con este objetivo les ha llevado de organizar reuniones de empresa en las mesas de picnic de la iglesia a abrir oficinas en todo el mundo, desde ser solamente un código abierto a construir una plataforma de experiencia digital líder; y de ser puros técnicos a líderes de negocio dedicados a generar un impacto positivo en el mundo.
 
-Son una empresa de software diversa y multicultural con empleados alrededor de todo el mundo, y una gran [comunidad](https://liferay.dev/) de desarrolladores. No serían la empresa que son sin las diversas opiniones, experiencias e historias de nuestra gente. Creen que las personas son inherentemente valiosas y que alguien bien ubicado puede tener un impacto medible en la organización en su conjunto. Están realmente agradecidos por el [equipo](https://www.youtube.com/watch?v=2EPZxIC5ogU&t=8s) dedicado, hábil y "nerd" que tenemos.
+Son una empresa de software diversa y multicultural con empleados alrededor de todo el mundo, y una gran [comunidad](https://liferay.dev/) de desarrolladores. No serían la empresa que son sin las diversas opiniones, experiencias e historias de su gente. Creen que las personas son inherentemente valiosas y que alguien bien ubicado puede tener un impacto medible en la organización en su conjunto. Están realmente agradecidos por el [equipo](https://www.youtube.com/watch?v=2EPZxIC5ogU&t=8s) dedicado, hábil y "nerd" que tenemos.
 
 Nuestro producto insignia es Liferay Digital Experience Platform (DXP), con el cual compañías como Barclays, o Coach usan para construir magníficas experiencias web para sus clientes y empleados.
 
@@ -23,9 +23,9 @@ Para cumplir su misión, sus valores les guían en su visión “greater-than-pr
 *   Grow and Get Better - Crecer y mejorar
 *   Produce Excellence - Producir excelencia
 
-Como ejemplo, ofrecen a los empleados 5 días libres para hacer voluntariado en aquellas organizaciones sin fines de lucro, y además donamos una parte de nuestros beneficios a muchas organizaciones de todo el mundo cada año.
+Como ejemplo, ofrecen a los empleados 5 días libres para hacer voluntariado en aquellas organizaciones sin fines de lucro, y además donan una parte de sus beneficios a muchas organizaciones de todo el mundo cada año.
 
-¡Ah! Y son una empresa de fundación propia, lo que les da la libertad completa para trabajar en lo que les parezca que da más valor a nuestros clientes y comunidades.
+¡Ah! Y son una empresa de fundación propia, lo que les da la libertad completa para trabajar en lo que les parezca que da más valor a sus clientes y comunidades.
 
 ## Qué harás
 
