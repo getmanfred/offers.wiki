@@ -122,7 +122,7 @@ La teoría es que tienen un horario y jornada laboral de 9:00 a 18:00 y viernes 
 Las oficinas están en todo el centro de Madrid, literal. Al lado del Apple Store de Sol ([Calle Alcalá 4](https://www.google.es/maps/place/Calle+de+Alcal%C3%A1,+4,+28014+Madrid/@40.4170383,-3.7039591,17z/data=!3m1!4b1!4m5!3m4!1s0xd422880bf2962bd:0xb181cd09820def93!8m2!3d40.4170383!4d-3.7017704?hl=es)). Va a ser muy difícil que no te venga bien :D
 
 
-Gracias a que todo el equipo lo practica de forma habitual, que hoy estén todos recluidos en sus casas, es una mera anécdota para ellos. Aunque nunca te van a pedir que vayas todos los días a la oficina, si quieren verse y poder hacer ciertas reuniones _face to face_!
+Gracias a que todo el equipo lo practica de forma habitual, que hoy estén todos recluidos en sus casas, es una mera anécdota para ellos. Aunque nunca te van a pedir que vayas todos los días a la oficina, sí quieren verse y poder hacer ciertas reuniones _face to face_!
 
 
 ## Qué piden
