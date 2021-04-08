@@ -5,6 +5,10 @@ Nuestros amigos de [Coches.com](https://www.coches.com/) quieren expandir nuevos
 
 Lo bueno que tienen y que les diferencia de otras empresas es que en coches.com **trabajan en un producto propio y lo hacen evolucionar a medida que quieren y necesitan.**
 
+<p align="center">
+<img src="https://github.com/getmanfred/offers/blob/master/images/CochesCom_Front2.gif" />
+</p>
+
 Cuentan con un equipazo de Marketing-Producto-UX-UI brutal, donde nacen esas ideas locas y geniales que les diferencia de la competencia. Y desde técnico no iba a ser menos y aportan su granito de arena para hacerlo realidad, siempre haciendo que el desarrollo salga con la mejor calidad posible.
 
 
@@ -13,9 +17,7 @@ Han formado un equipazo que a día de hoy **más que compañeros de trabajo se c
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
-<p align="center">
-<img src="https://github.com/getmanfred/offers/blob/master/images/CochesCom_Front2.gif" />
-</p>
+
 
 ## Qué harás
 
