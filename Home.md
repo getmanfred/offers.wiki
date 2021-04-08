@@ -42,6 +42,7 @@
 
 # Frontend
 
+* [Senior Frontend Developer (€40 − 45K) para Coches.com 🏎️💨 (Madrid, REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid,-REMOTE))
 * [Founding Frontend Developer 💙 UX➕UI (€45➖ 55K ➕ EQUITY) para Justos.com ✔️ (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Founding-Frontend-Developer-%F0%9F%92%99-UX%E2%9E%95UI-(%E2%82%AC45%E2%9E%96-55K-%E2%9E%95-EQUITY)-para-Justos.com-%E2%9C%94%EF%B8%8F-(REMOTO-100%25-%F0%9F%8F%A1))
 * [Senior Frontend Developer (€50−60K) para Honest  💬 (FULL REMOTE 🏡 )](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC50%E2%88%9260K)-para-Honest--%F0%9F%92%AC-(FULL-REMOTE-%F0%9F%8F%A1-))
 * [Medior Frontend Developer con CSS (€30➖ 35K) para ShareCRF 🩺 (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-con-CSS-(%E2%82%AC30%E2%9E%96-35K)-para-ShareCRF-%F0%9F%A9%BA-(REMOTO-100%25-%F0%9F%8F%A1))
