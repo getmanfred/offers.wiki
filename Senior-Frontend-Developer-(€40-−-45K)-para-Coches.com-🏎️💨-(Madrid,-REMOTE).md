@@ -56,7 +56,7 @@ No tendrás miedo a nada pasados 12 sprints. Muy probablemente hayas tocado vari
 
 Pasado medio año, serás una persona que se sepa al dedo todos los protocolos, estándares, y forma de trabajar del equipo. Seguirás aportando tanto valor como desde el primer dia en la toma de decisiones de las nuevas features que salgan.
 
-Y lo mejor de todo, que **cada día seguramente hayas aprendido algo nuevo**, y todo lo que te quedará por ver y conocer!
+Y lo mejor de todo, que **cada día seguramente hayas aprendido algo nuevo y podido enseñar cosas a tus compañeros**, y todo lo que te quedará por ver y conocer!
 
 
 <p align="center">
@@ -132,7 +132,7 @@ Buscan **proactividad a tope, predisposición a ver, aprender y por supuesto ens
 Requisitos:
 
 * **3 ó 4 años desarrollando Front**.
-* Bases sólidas de ** vanilla JavaScript y ES6**. Actualmente no tienen implementado ningún framework, trabajan con JS orientado a componentes _made in coches.com_
+* Bases sólidas de **vanilla JavaScript y ES6**. Actualmente no tienen implementado ningún framework, trabajan con JS orientado a componentes _made in coches.com_
 * Experiencia en maquetación responsive y estar acostumbrado a trabajar con _Layouts y Media Queries_.
 * Conocimientos practicos de **preprocesadores de CSS**: SCSS,SASS o LESS
 * Estar familiarizado con herramientas de automatizacion como Gulp y Webpack
