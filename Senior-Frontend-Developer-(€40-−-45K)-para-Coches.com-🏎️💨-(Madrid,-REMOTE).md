@@ -116,14 +116,13 @@ Soy amante de los deportes de bar y de la música de siglos pasados.Como dice el
 
 La teoría es que tienen un horario y jornada laboral de 9:00 a 18:00 y viernes de 8:00 a 15:00. Luego cada uno adapta esas horas a sus circunstancias. Están muy concienciados de la necesidad de una **flexibilidad horaria**. Apuestan por la conciliación y para ellos no sólo es una frase bonita, sino una realidad.
 
-Y respecto al teletrabajo: Gracias a que todo el equipo lo practica de forma habitual, que hoy estén todos recluidos en sus casas, es una mera anécdota para ellos.
-
 
 ## Dónde lo harás
 
 Las oficinas están en todo el centro de Madrid, literal. Al lado del Apple Store de Sol ([Calle Alcalá 4](https://www.google.es/maps/place/Calle+de+Alcal%C3%A1,+4,+28014+Madrid/@40.4170383,-3.7039591,17z/data=!3m1!4b1!4m5!3m4!1s0xd422880bf2962bd:0xb181cd09820def93!8m2!3d40.4170383!4d-3.7017704?hl=es)). Va a ser muy difícil que no te venga bien :D
 
-Ahora mismo están todos en remoto y aunque nunca te van a pedir que vayas todos los días a la oficina, si quieren verse y poder hacer ciertas reuniones _face to face_!
+
+Gracias a que todo el equipo lo practica de forma habitual, que hoy estén todos recluidos en sus casas, es una mera anécdota para ellos. Aunque nunca te van a pedir que vayas todos los días a la oficina, si quieren verse y poder hacer ciertas reuniones _face to face_!
 
 
 ## Qué piden
