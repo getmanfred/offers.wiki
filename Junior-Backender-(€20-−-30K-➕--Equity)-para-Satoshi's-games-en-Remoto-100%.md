@@ -1,3 +1,10 @@
+>
+**ACTUALIZACIÓN 8 Abr**
+
+Debido al gran interés en la posición hemos parado el proceso para avanzar con las candidaturas ya presentadas, no queremos hacer invertir tiempo innecesariamente a nadie, gracias por entenderlo :)
+
+***
+
 ¡Satoshi’s Games no para de crecer!🚀. 
 
 Nos han pedido nuestra ayuda para integrar al equipo un **Junior Backender** con ganas de comerse el mundo.
