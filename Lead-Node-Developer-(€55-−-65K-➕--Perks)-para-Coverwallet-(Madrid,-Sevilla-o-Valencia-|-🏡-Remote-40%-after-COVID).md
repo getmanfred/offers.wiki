@@ -6,10 +6,10 @@ Ofrecen un servicio simple, rápido y eficaz: En un periodo de 24-48 horas asegu
 
 En esa capacidad de ofrecer un servicio en tan poco tiempo y de dar muchas posibilidades a los clientes es donde nace el reto tecnológico que CoverWallet te quiere proponer. Se integran con muchos terceros para ofrecer el producto al usuario final.
 
-En resumen, buscan a un/a enamorado/a del desarrollo web… ¿Serás tú?
+En resumen, buscan a un/a enamorado/a del desarrollo que quiera ponerse al frente de un equipo en una compañía con ganas de hacer bien las cosas, suena bien, ¿no?.
 
 
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/CowerWallet_gif1.gif)
+![Coverwallet](https://github.com/getmanfred/offers/blob/master/images/Coverwallet_Intronew.gif)
 
 ## Qué harás
 
