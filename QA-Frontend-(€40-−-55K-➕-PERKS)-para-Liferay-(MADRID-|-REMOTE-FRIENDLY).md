@@ -7,13 +7,13 @@ Liferay fue fundada por unos pocos ingenieros de software, la madre de uno y un 
 ![alt_text](https://github.com/getmanfred/offers/blob/master/images/liferay_gif.gif)
 
 
-Tenían un objetivo simple, de los que tienen _sentidiño_: crear tecnología útil que beneficie a clientes, _partners _y empleados, y construir una organización que ayude a otros a alcanzar su máximo potencial.
+Tenían un objetivo simple, de los que tienen _sentidiño_: crear tecnología útil que beneficie a clientes, _partners_ y empleados, y construir una organización que ayude a otros a alcanzar su máximo potencial.
 
-Su compromiso con este objetivo les ha llevado de organizar reuniones de empresa en las mesas de picnic de la iglesia a abrir oficinas en todo el mundo, desde ser solamente un código abierto a construir una plataforma de experiencia digital líder; y de ser puros técnicos a líderes de negocio dedicados a generar un impacto positivo en el mundo.
+Su compromiso con este objetivo les ha llevado de organizar reuniones de empresa en las mesas de picnic de la iglesia a abrir oficinas en todo el mundo, desde ser solamente una herramienta de código abierto a construir una plataforma de experiencia digital líder; y de ser puros técnicos a líderes de negocio dedicados a generar un impacto positivo en el mundo.
 
-Son una empresa de software diversa y multicultural con empleados alrededor de todo el mundo, y una gran [comunidad](https://liferay.dev/) de desarrolladores. No serían la empresa que son sin las diversas opiniones, experiencias e historias de su gente. Creen que las personas son inherentemente valiosas y que alguien bien ubicado puede tener un impacto medible en la organización en su conjunto. Están realmente agradecidos por el [equipo](https://www.youtube.com/watch?v=2EPZxIC5ogU&t=8s) dedicado, hábil y "nerd" que tenemos.
+Son una empresa de software diversa y multicultural con empleados alrededor de todo el mundo, y una gran [comunidad](https://liferay.dev/) de desarrolladores. No serían la empresa que son sin las diversas opiniones, experiencias e historias de su gente. Creen que las personas son inherentemente valiosas y que alguien bien ubicado puede tener un impacto medible en la organización en su conjunto. Están realmente agradecidos por el [equipo](https://www.youtube.com/watch?v=2EPZxIC5ogU&t=8s) dedicado, hábil y "nerd" que tienen.
 
-Nuestro producto insignia es Liferay Digital Experience Platform (DXP), con el cual compañías como Barclays, o Coach usan para construir magníficas experiencias web para sus clientes y empleados.
+Su producto insignia es Liferay Digital Experience Platform (DXP), con el cual cientos de compañías contruyen magníficas experiencias web para sus clientes y empleados.
 
 Para cumplir su misión, sus valores les guían en su visión “greater-than-profit”:
 
@@ -44,21 +44,21 @@ El equipo de Infraestructura Frontend de Liferay da herramientas a todos los equ
 
 Habrás intentado asimilar todas las horas de formación del proceso de _onboarding_. Te habrás dado cuenta de que no has retenido casi nada, sólo unos cuantos punteros importantes que te permitirán tirar del hilo y hacer cualquier tarea que te propongan.
 
-Conocerás a tu equipo, al _Global QA Guild_ y a tu _QA Guild local_, y habrás comenzado a comprender cuál es la estructura del _Liferay portal _y de los otros repositorios que mantenemos, sus complejidades, y cada uno de los componentes que lo componen, relacionados con tu equipo.
+Conocerás a tu equipo, al _Global QA Guild_ y a tu _QA Guild local_, y habrás comenzado a comprender cuál es la estructura del _Liferay portal_ y de los otros repositorios que mantenemos, sus complejidades, y cada uno de los componentes que lo componen, relacionados con tu equipo.
 
-Esto te permitirá saber en qué vas a trabajar, y las nuevas funcionalidades, para ayudarte a definir y planificar las primeras pruebas.
+Esto te permitirá saber en qué vas a trabajar para ayudarte a definir y planificar las primeras pruebas.
 
-Siempre tendrás un diálogo 👋 constante con todo el equipo de desarrollo donde resolverás todas las dudas técnicas que surjan, y también se incorporarán a las reuniones del equipo de QA.
+Siempre tendrás un diálogo 👋 constante con todo el equipo de desarrollo donde resolverás todas las dudas técnicas que surjan. Los equipos están muy cohesionados, por lo que desarrollo también se incorporarán a las reuniones del equipo de QA.
 
 
 ### En 3 meses...
 
-Te sentirás completamente integrado, habrás escrito las primeras pruebas (automatizadas y manuales) en el _Liferay portal _y en los otros repositorios que mantienen, obteniendo los resultados de las pruebas 🧪, analizando el _CI_ cuando falla la prueba. Con esto, conocerás mejor cómo funciona el _Liferay portal _y de los otros repositorios, entendiendo la dinámica de trabajo entre las diferentes funcionalidades para así entender correctamente cómo funcionan los componentes de tu equipo.
+Te sentirás completamente integrado, habrás escrito las primeras pruebas (automatizadas y manuales) en el _Liferay portal_ y en los otros repositorios que mantienen, obteniendo los resultados de las pruebas 🧪, analizando el _CI_ cuando falla la prueba. Con esto, conocerás mejor cómo funciona el _Liferay portal_  y los demás repositorios. Conocerás la dinámica de trabajo entre las diferentes funcionalidades para así entender correctamente cómo funcionan los componentes de tu equipo.
 
 
 ### En 6 meses...
 
-Conocerás el _Liferay portal _y los otros repositorios, aunque probablemente no como la palma de tu mano… ¡Pero los componentes relacionados con tu equipo sí! Habrás establecido y trabajado con muchas pruebas automatizadas para cada función, así como una estructura de pruebas específica para los casos de uso que no se pueden automatizar.
+Conocerás el _Liferay portal_ y los otros repositorios, aunque probablemente no como la palma de tu mano… ¡Pero los componentes relacionados con tu equipo sí! Habrás establecido y trabajado con muchas pruebas automatizadas para cada función, así como una estructura de pruebas específica para los casos de uso que no se pueden automatizar.
 
 Trabajará con los _bug thresholds 🐛_ y métricas para ayudarles a tomar alguna acción para prevenir problemas futuros o _bugs_, y harás análisis de la causa raíz, para identificar cuándo se introdujo algún error (cuando sea posible hacerlo); harás _coaching_ y ayudarás a tu equipo con el _mindset_ de QA, para prevenir los _bugs_, trabajando en un modo proactivo más que reactivo.
 
@@ -104,7 +104,7 @@ Estos son algunos de los compis con los que trabajarás en tu día a día:
 *   [John Co](https://www.linkedin.com/in/john-co-5a719952/) y Summer Zhang - Son los QAs de tu equipo, ellos serán tu apoyo en el día a día.
 *   [Chema Balsas](https://www.linkedin.com/in/jbalsas/) - Él es el director del equipo de Infraestructura Frontend.
 
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/EquipoLiferay_2019.jpg)
+![alt_text](https://github.com/getmanfred/offers/blob/master/images/EquipoLiferay_2019.png)
 
 ## Cuándo lo harás
 
