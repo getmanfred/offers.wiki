@@ -1,18 +1,19 @@
 
 Nuestros amigos de [Coches.com](https://www.coches.com/) quieren expandir nuevos horizontes, plantear nuevos retos y por ello nos han pedido que les echemos una mano buscando a su Kit: un **Senior Frontend Developer** 🏎️💨 que quiera sumarse a este gran equipo que han formado y crecer con ellos.
 
-**Llevan más de 10 años trabajando en este "pequeño" proyecto** de coches.com. Realmente su ecosistema tecnológico está formado por más de 20 webapps donde hay de todo. Diversidad a tope :) Hay zonas que están para mirarlas de reojo (aunque estamos trabajando en ello), pero todos los nuevos proyectos son tope de gama: con tareas totalmente automatizadas con Gulp, metodología de CSS hiper implantada, un layout construído por ellos mismos y adaptado 100% a sus necesidades, con sus propios tipos de iconos, etc. Vamos, precioso de mirar ;)
+**Llevan más de 10 años trabajando en este "pequeño" proyecto** de coches.com. Realmente su ecosistema tecnológico está formado por más de 20 webapps donde hay de todo. Diversidad a tope :) Hay zonas que están para mirarlas de reojo (aunque están trabajando en ello), pero hay otras preciosas de mirar ;)
 
-Lo bueno que tienen y que les diferencia de otras empresas es que en coches.com **trabajan en un producto propio y lo hacen evolucionar a medida que quieren y necesitan.**
+¿Todo es bonito? no te voy a engañar, ejem: lidiamos con código legacy a menudo (y quien diga que eso no lo hace en su día a día...), pero nuestra misión es reducirlo al máximo para enviarlo a otra dimensión.
+
+Lo bueno que tienen y que les diferencia de otras empresas es que en coches.com **trabajan en un producto propio y lo hacen evolucionar a medida que quieren y necesitan.** Siempre como equipo, a dia de hoy más que compañeros de trabajo se consideran amigos. Les mola un montón el ambiente que han formado entre todos, y sinceramente, les mola ir a currar porque están rodeados de tíos y tías que son la leche, con un grado de cohesión y afinidad brutal.
 
 <p align="center">
 <img src="https://github.com/getmanfred/offers/blob/master/images/CochesCom_Front2.gif" />
 </p>
 
-Cuentan con un equipazo de Marketing-Producto-UX-UI brutal, donde nacen esas ideas locas y geniales que les diferencia de la competencia. Y desde técnico no iba a ser menos y aportan su granito de arena para hacerlo realidad, siempre haciendo que el desarrollo salga con la mejor calidad posible.
 
+Cuentan con **un equipazo que ha conseguido ganar premios nacionales e internacionales**. El último hace un mes fue estar en el top 50 de Startups de producto y estrategia digital en España.
 
-Han formado un equipazo que a día de hoy **más que compañeros de trabajo se consideran amigos**. Les mola un montón el ambiente que han formado entre todos, y sinceramente, les mola ir a currar porque están rodeados de tíos y tías que son la leche, con un grado de cohesión y afinidad brutal.
 
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
@@ -35,12 +36,12 @@ Con esto en mente, si que **todo lo nuevo que se desarrolla** es bien diferente 
 * Su propio tipo de iconos
 * Layout propio y adaptado a sus necesidades, etc.
 
-Son un equipo con muchas ganas y entre otros retos, quieren abrir el melón de implementar React <3
+Son un equipo con muchas ganas y entre otros retos, quieren abrir el melón de implantar React <3
 
 
 ### En 1 mes...
 
-Habrás completado tu proceso de onboarding, de la mano de un mentor del equipo. Ya tendrás completamente configurado los principales entornos de desarrollo, y **te habrás empapado de su forma de trabajar y organización**.
+Habrás completado tu proceso de onboarding, de la mano de tu responsable de equipo. Ya tendrás completamente configurado los principales entornos de desarrollo, y **te habrás empapado de su forma de trabajar y organización**.
 
 Muy probablemente ya hayas hecho unas cuantas PR, te habrán hecho y habrás hecho reviews, y por qué no, seguramente hayas subido a producción.
 
@@ -48,7 +49,7 @@ Muy probablemente ya hayas hecho unas cuantas PR, te habrán hecho y habrás hec
 
 ### En 3 meses...
 
-No tendrás miedo a nada pasados 12 sprints. Muy probablemente hayas tocado varias líneas de negocio y te habrás sumergido completamente en los retos que hay por delante.
+No tendrás miedo a nada pasados 12 sprints. Muy probablemente hayas tocado ya varias cosas de tu squad/línea de negocio y te habrás sumergido completamente en los retos que hay por delante.
 
 
 
@@ -65,19 +66,19 @@ Y lo mejor de todo, que **cada día seguramente hayas aprendido algo nuevo y pod
 
 ## Cómo lo harás
 
-Se organizan utilizando **Scrum, con sprints de 2 semanas**, donde focalizan sus esfuerzos en dar el mayor valor posible al usuario en cada uno de los sprints.
+Se organizan utilizando **metodologías agiles, con sprints de 2 semanas**, donde focalizan sus esfuerzos en aportar el mayor valor posible al usuario en cada uno de los sprints.
 
-Verás que son muy detallistas, y creen que su éxito en las plannings son en dedicar todo el tiempo necesario para que las stories estén muy claras y alineadas a todos los implicados. Así que para ellos los backlog groomings (BG) y sprint plannings son la mejor herramienta para este fin.
+Verás que son muy detallistas, y creen que su éxito en las plannings son en dedicar todo el tiempo necesario para que las stories estén muy claras y alineadas a todos los implicados. Así que para ellos los backlog groomings (BG) y sprint plannings (SP) son la mejor herramienta para este fin.
 
 Estarás **integrado en un equipo pequeño (5 personas)**. Lo bueno de esto es que desde el minuto 1 aportarás muchísimo  y verás todo de cerca, la mejor manera de aprender :). Las _stories_ comienzan con esos BG, donde si te gusta dar rienda suelta a cómo afrontar nuevos retos, ahí tendrás tu tiempo de gloria.
 
-Luego, en tu dia a dia, estarás inmerso en una de esas stories que has analizado con el resto de tu equipo, y ya tocará remangarse y desarrollar, **harás PR para que te revisen tu código, y revisarás las PR de otros compañeros**. También somos pair-programming friendly, así que cuando lo necesites, seguro que tienes a alguien para poder hacer un mano-a-mano. 
+Luego, en tu dia a dia, estarás inmerso en una de esas stories que has analizado, y ya tocará remangarse y desarrollar, **harás PR para que te revisen tu código, y revisarás las PR de otros compañeros**. También somos pair-programming friendly, así que cuando lo necesites, seguro que tienes a alguien para poder hacer un mano-a-mano. 
 
 De esta forma, con muy pocas semanas estarás acostumbrado a su forma de trabajar sin darte cuenta.
 
 ## Con quién lo harás
 
-Son un equipazo de unas **12 personas, y ellos mismos se van a presentar** :)
+Son un equipazo de unas **17 personas, y ellos mismos se van a presentar** :)
 
 *   [Raúl](https://www.linkedin.com/in/raul-alonso-moreno-59194146/) (VP Manager) - Madrileño de nacimiento, charro de adopción. A nivel profesional me gusta el 80% de las cosas que aparecen en la bio de mis compañeros, pero lo que más me gusta es disfrutar del trabajo...ya que hay que trabajar por lo menos pasarlo bien. A nivel personal, también disfruto de las cosas típicas; viajar, deporte, cerveza… igual soy una persona muy normal  ;)
 
@@ -111,6 +112,8 @@ Soy amante de los deportes de bar y de la música de siglos pasados.Como dice el
 
 ![Coches.com team](https://github.com/getmanfred/offers/blob/master/images/Cochescomteam.jpg)
 
+Esta foto se les ha quedado anticuada debido al COVID :( ahora ya somos casi casi 20 tekis!
+
 
 ## Cuándo lo harás
 
@@ -122,7 +125,9 @@ La teoría es que tienen un horario y jornada laboral de 9:00 a 18:00 y viernes 
 Las oficinas están en todo el centro de Madrid, literal. Al lado del Apple Store de Sol ([Calle Alcalá 4](https://www.google.es/maps/place/Calle+de+Alcal%C3%A1,+4,+28014+Madrid/@40.4170383,-3.7039591,17z/data=!3m1!4b1!4m5!3m4!1s0xd422880bf2962bd:0xb181cd09820def93!8m2!3d40.4170383!4d-3.7017704?hl=es)). Va a ser muy difícil que no te venga bien :D
 
 
-Gracias a que todo el equipo teletrabaja de forma habitual, que hoy estén todos recluidos en sus casas, es una mera anécdota para ellos. Aunque nunca te van a pedir que vayas todos los días a la oficina, sí quieren verse y poder hacer ciertas reuniones _face to face_!
+Gracias a que todo el equipo lo practicaba de forma habitual cuando se necesitaba desde antes de la pandemia, que hoy estén todos recluidos en sus casas es una mera anécdota para ellos. Eso sí, ¡se echan mucho de menos!
+
+Aunque nunca te van a pedir que vayas todos los días a la oficina, sí quieren verse y poder hacer ciertas reuniones _face to face_!
 
 
 ## Qué piden
@@ -134,32 +139,34 @@ Requisitos:
 
 * **3 ó 4 años desarrollando Front**.
 * Bases sólidas de **vanilla JavaScript y ES6**. Actualmente no tienen implementado ningún framework, trabajan con JS orientado a componentes _made in coches.com_
-* Experiencia en maquetación responsive y estar acostumbrado a trabajar con _Layouts y Media Queries_.
-* Conocimientos practicos de **preprocesadores de CSS**: SCSS,SASS o LESS
-* Estar familiarizado con herramientas de automatizacion como Gulp y Webpack
+* Experiencia en responsive web design y estar acostumbrado a trabajar con _Layouts y Media Queries_ es vital.
+* Dominio de **preprocesadores de CSS**: ellos usan SCSS.
+* Estar familiarizado con herramientas de automatizacion o empaquetado como Gulp y Webpack
 * Que estés acostumbrado a moverte entre _branches_ porque GIT es un básico en el día a día.
-* Que te enamore el código ordenado y seas una persona detallista y con buena actitud 🥰
+* Que te enamore el código ordenado y seas una persona detallista, perfeccionista y con buena actitud 🥰
 
 
 Valorarán mucho si sumamos:
 
-* Haber trabajado con **metodología Agile**. Ellos utilizan Scrum, y siempre están dispuestos a aprender de alguien que les ayude a mejorar procesos.
+* React es el futuro de coches.com asi que todos los conocimientos son ➕.
 * Que conozcas Node y su gestor de paquetes npm
-* Conocimientos de **metodologias de CSS** porque con ellos vas a desarrollarlos 😉 Aplican BEM para las nomenclaturas de las clases y SMACSS en la organización de las carpetas.
-* **React** es el futuro de Coches.com asi que todos los conocimientos son ➕
+* Conocimientos de testing: están algo peces en el tema del testing en Frontend, así que si los puedes aportar tu sabiduría, ideal.
+* Conocimientos de **metodologias de CSS** porque con ellos vas a desarrollarlos 😉 Aplican BEM para el naming  de las clases y SMACSS en la organización de las carpetas.
 * Conocimientos en diseño web y usabilidad.
+* Habilidad para ver los requisitos con un ojo crítico, proponer soluciones y resolver de forma rápida y eficiente los problemas que surjan.
 * Si conoces Twig, el motor de plantillas para PHP que separa el código HTML, ¡te hacemos la ola!
 
 
 🚫🤣 Y ahora viene el lado malo de esta oferta. ¿Qué es lo que NO están buscando? 🚫🤣
-* Que seas una persona siesa, ceniza, desaboría ... Son un equipo super _friendly_, y quieren que estés en esa onda de buen rollo y positividad.
-* Que los chistes malos te den dolor de cabeza. Hay muchos durante todo el dia, mejor que estés acostumbrado.
-* Que no cierres las puertas a tu paso. Tenemos un jefe que tiene TOC con las puertas abiertas (sobre todo la de la cocina), así que mejor que vengas con eso aprendido de casa XDDD.
-* Consideran que “_You’re a Superhero_” si programas en Windows, pero lo sienten mucho porque tienen incompatibilidades con ciertas partes de los procesos, así que debes adaptarte al mundo linuxero o mac’ero.
+* Que seas una persona siesa, ceniza, desaboría… Son un equipo de compañeros y compañeras con alto nivel técnico, cómico, humano, divino y como no se cansan de repetir; muy humildes.
+* Que sufras con los chistes malos. Hay muchos durante todo el día, mejor que estés acostumbrad@.
+* Que no cierres las puertas a tu paso. Tienen un jefe que tiene TOC con las puertas abiertas (sobre todo la de la cocina), así que mejor que vengas con eso aprendido de casa.
+* Consideramos que “You’re a Superhero” si programas en Windows 😑, pero tenemos incompatibilidades con ciertas partes de los procesos, así que deberías adaptarte al mundo linuxero o mac’ero, tú eliges.
 * Hacer horas extra de manera sistemática.
-* Decir que la tortilla de patatas está mejor sin cebolla. Lo de la piña en la pizza, por desgracia, se nos pasó realizar el filtro en anteriores selecciones y ya tenemos en el equipo a compis a los que les gusta ;P
-* No apuntarse a las cañas o refrescos de vez en cuando. Nuestro centro de culto es el bar, si pudiéramos, haríamos las retros dentro de uno. Si te gusta socializar, seguro que encajas.
+* Decir que la tortilla de patatas está mejor sin cebolla, o ellos te dirían también la asquerosidad de meter piña en la pizza... pero se les pasó realizar este filtro en anteriores selecciones y ya tienen compis que padecen esa enfermedad.
+* No apuntarse a las cañas (o refrescos) alguna vez. Su centro de culto es/era (pre COVID) el bar, si pudieran, harían las retros dentro de uno. Si te gusta socializar, seguro que encajas.
 * Y por supuesto: no estar constantemente aprendiendo nuevas tecnologías o metodologías.
+
 
 
 ## Qué ofrecen
@@ -169,7 +176,7 @@ Valorarán mucho si sumamos:
 * **Horario flexible**
 * **Teletrabajo:** of course!
 * Oficinas en todo el centro de Madrid, literal. En plena puerta del Sol 😍
-* **Formación**: Siempre! 🤓 No solo se apuntan a cursos y saraos tecnológicos (_we love commitConf_) si no que ya tienen el ojo puesto en **formar al equipo en React**
+* **Formación**: Siempre! 🤓 Quieren seguir mejorando en lo que hacen, por lo que intentan apuntarse a cursos y saraos tecnológicos (we love Commit Conf), hacen katas y meetups entre ellos que alimentan sus ganas de superarse.
 * Clases de inglés gratuitas, se dan por las tardes y el día depende de tu level :D
 
 
