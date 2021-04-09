@@ -77,6 +77,7 @@ Te unirás a un equipo innovador y con mucha fuerza donde reman todos hacia el m
 *   [Alfredo Bárcena](https://www.linkedin.com/in/alfredo-barcena-23a9b415/), CMO. 20 años en la industria IT y 15 en gaming. Fundador y CEO de IDC Games, publisher lider en Europa. Licenciado en Marketing y Desarrollador
 *   [Carlos Borlado](https://www.linkedin.com/in/carlos-borlado-5b833011/), COO. 20 años combinando emprendimientos + trabajo en áreas I+D e Innovación sobre empresas desde startups hasta multinacionales. COO Satoshis Games. Físico.
 *   [Daniel Brinca](https://www.linkedin.com/in/danielbrinca/), Game lead developer. 18 años desarrollando videojuegos de alta calidad, con enorme visión tecnológica y empresario del sector estudios de videojuegos. Ingeniero informático
+*   Daniel Estévez, lead Frontend Developer. Desarrollador super-experimentado en MEARN y habilidades de diseño aunque con amplias capacidades de full stack. Gran conocimiento metodológico de desarrollo. Ingeniero Informático.
 *   Enrique Jiménez, Javi Ortiz y Jorge Rega son magníficos desarrolladores Full stack que han puesto los cimientos de nuestra Plataforma Elixir y llegado hasta la beta que lanzamos en breve
 *   El equipo de artistas y modeladores formado por Diego Velázquez y Ahmed Alnoamany, responsables de los diseños y videos que están enamorando a clientes y colaboradores
 
@@ -92,12 +93,10 @@ De todas formas, sus oficinas están en *SPACES Rio (Madrid)*, donde podréis ha
 
 ## Qué piden
 
-*   Tienes en torno a  un año de experiencia con estas tecnologías y quieres seguir en el camino de **Javascript y React.js**
-*   Inglés. Necesitan a alguien que se maneje con soltura en este idioma.
+*   Fundamentalmente React, JS, HTML / CSS. 
+*   Idealmente Typescript,  Styled-components, Electron, Cypress
 
-Si quieres conseguir el 10/10:
-
-*   Sumará puntos si en tu tiempo libre o de forma profesional has tocado Typescript,  Styled-components, Electron, Cypress.
+Si además tienes experiencia en algunas de las tecnologías de su stack de back, ¡mucho mejor! Utilizan Node.js, Express.js, GraphQL, MongoDB y Docker.
 
 
 ## Qué ofrecen
