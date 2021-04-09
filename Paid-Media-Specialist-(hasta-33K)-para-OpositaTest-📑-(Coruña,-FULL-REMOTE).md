@@ -1,4 +1,5 @@
 > PROCESO FINALIZADO CON ÉXITO. Opositatest ya tiene a su Especialista :)
+***
 
 Vamos de la mano en esta aventura de nuestros amigos de [OpositaTest](https://www.opositatest.com/), ganadores en 2018 de la aceleradora SeedRocket y ganadores en 2019 del premio Emprendedor XXI en Galicia,están buscando sumar a un/a **especialista en PPC - SEM** de cara a reforzar su equipo de marketing y aumentar el conocimiento de una marca que ya está revolucionando el sector de las oposiciones y el de la preparación de exámenes tipo test.
 
