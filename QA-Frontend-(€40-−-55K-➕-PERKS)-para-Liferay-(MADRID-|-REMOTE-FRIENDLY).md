@@ -104,7 +104,7 @@ Estos son algunos de los compis con los que trabajarás en tu día a día:
 *   [John Co](https://www.linkedin.com/in/john-co-5a719952/) y Summer Zhang - Son los QAs de tu equipo, ellos serán tu apoyo en el día a día.
 *   [Chema Balsas](https://www.linkedin.com/in/jbalsas/) - Él es el director del equipo de Infraestructura Frontend.
 
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/liferay_team_esp.jpg)
+![alt_text](https://github.com/getmanfred/offers/blob/master/images/EquipoLiferay_2019.jpg)
 
 ## Cuándo lo harás
 
@@ -117,7 +117,7 @@ Liferay goza de una flexibilidad magnífica que permite que la gente, además de
 La oficina de España se encuentra en Madrid. Durante la pandemia están trabajando completamente en remoto, ¡pero algún día volverán! Y tendrán un modelo de trabajo híbrido (remoto + oficina) y muy flexible y adaptado a cada necesidad. ¡Trabajadores 100% remotos basados en España son bienvenidos igualmente!
 
 
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/liferay_office.jpg)
+![alt_text](https://github.com/getmanfred/offers/blob/master/images/liferay_office2.jpg)
 
 ## Qué piden
 
