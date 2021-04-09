@@ -137,7 +137,7 @@ Los requisitos del puesto son:
 
 ## Qué ofrecen
 
-*   💸 Salario de entre €40k-55K.
+*   💸 Salario de entre €40k-52K.
 *   Programa de bonus anual en función del rendimiento de la compañía
 *   2 beneficios sociales a elegir de estos 2 grupos:
     *   Seguro médico, abono transporte o plaza de parking en la oficina.
