@@ -1,11 +1,9 @@
 
 Nuestros amigos de [Coches.com](https://www.coches.com/) quieren expandir nuevos horizontes, plantear nuevos retos y por ello nos han pedido que les echemos una mano buscando a su Kit: un **Senior Frontend Developer** 🏎️💨 que quiera sumarse a este gran equipo que han formado y crecer con ellos.
 
-**Llevan más de 10 años trabajando en este "pequeño" proyecto** de coches.com. Realmente su ecosistema tecnológico está formado por más de 20 webapps donde hay de todo. Diversidad a tope :) Hay zonas que están para mirarlas de reojo (aunque están trabajando en ello), pero hay otras preciosas de mirar ;)
+**Llevan más de 10 años trabajando en este "pequeño" proyecto** de coches.com. Realmente su ecosistema tecnológico está formado por más de 20 webapps donde hay de todo. Diversidad a tope :) Hay zonas que están para mirarlas de reojo (aunque están trabajando en ello, su misión es reducirlo al máximo para enviarlo a otra dimensión), pero hay otras preciosas de mirar ;)
 
-¿Todo es bonito? no te voy a engañar, ejem: lidiamos con código legacy a menudo (y quien diga que eso no lo hace en su día a día...), pero nuestra misión es reducirlo al máximo para enviarlo a otra dimensión.
-
-Lo bueno que tienen y que les diferencia de otras empresas es que en coches.com **trabajan en un producto propio y lo hacen evolucionar a medida que quieren y necesitan.** Siempre como equipo, a dia de hoy más que compañeros de trabajo se consideran amigos. Les mola un montón el ambiente que han formado entre todos, y sinceramente, les mola ir a currar porque están rodeados de tíos y tías que son la leche, con un grado de cohesión y afinidad brutal.
+Lo bueno que tienen y que les diferencia de otras empresas es que en coches.com **trabajan en un producto propio y lo hacen evolucionar a medida que quieren y necesitan.** Trabajan siempre como equipo, a dia de hoy más que compañeros de trabajo se consideran amigos. Les mola un montón el ambiente que han formado entre todos, y sinceramente, les mola ir a currar porque están rodeados de tíos y tías que son la leche, con un grado de cohesión y afinidad brutal.
 
 <p align="center">
 <img src="https://github.com/getmanfred/offers/blob/master/images/CochesCom_Front2.gif" />
@@ -24,7 +22,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 Formarás parte del equipo técnico para participar desde el primer momento en la toma de decisiones de los desarrollos que tienen esperando para darles cariño. **Tu experiencia y tus ideas siempre se tendrán en cuenta**, y confeccionarás con el resto del equipo la mejor solución. 
 
-Te integrarás en uno de los Squads y tu día a dia será junto a un backend, una persona de UX y un product manager. Juntos os repartiréis las tareas de backlog para que el trabajo salga como equipo, aportando todos y aprendiendo unos de otros.
+Te integrarás como **Frontend en uno de sus squads formado por Product Manager, UX y Backends**. Juntos os repartiréis las tareas de backlog para que el trabajo salga como equipo, aportando todos y aprendiendo unos de otros.
 
 Su ecosistema tecnológico esta formado por mas de 20webapps y como te imaginarás ¡Hay de todo! 
 
@@ -57,7 +55,7 @@ No tendrás miedo a nada pasados 12 sprints. Muy probablemente hayas tocado ya v
 
 Pasado medio año, serás una persona que se sepa al dedo todos los protocolos, estándares, y forma de trabajar del equipo. Seguirás aportando tanto valor como desde el primer dia en la toma de decisiones de las nuevas features que salgan.
 
-Y lo mejor de todo, que **cada día seguramente hayas aprendido algo nuevo y podido enseñar cosas a tus compañeros**, y todo lo que te quedará por ver y conocer!
+Y lo mejor de todo, que **cada día seguramente hayas aprendido algo nuevo y podido enseñar cosas a tus compañeros**.
 
 
 <p align="center">
@@ -68,11 +66,11 @@ Y lo mejor de todo, que **cada día seguramente hayas aprendido algo nuevo y pod
 
 Se organizan utilizando **metodologías agiles, con sprints de 2 semanas**, donde focalizan sus esfuerzos en aportar el mayor valor posible al usuario en cada uno de los sprints.
 
-Verás que son muy detallistas, y creen que su éxito en las plannings son en dedicar todo el tiempo necesario para que las stories estén muy claras y alineadas a todos los implicados. Así que para ellos los backlog groomings (BG) y sprint plannings (SP) son la mejor herramienta para este fin.
+Verás que son muy detallistas, y creen que su éxito en las plannings es dedicar todo el tiempo necesario para que las stories estén muy claras y alineadas a todos los implicados. Así que para ellos los backlog groomings (BG) y sprint plannings (SP) son la mejor herramienta para este fin.
 
-Estarás **integrado en un equipo pequeño (5 personas)**. Lo bueno de esto es que desde el minuto 1 aportarás muchísimo  y verás todo de cerca, la mejor manera de aprender :). Las _stories_ comienzan con esos BG, donde si te gusta dar rienda suelta a cómo afrontar nuevos retos, ahí tendrás tu tiempo de gloria.
+Estarás **integrado en un equipo de 5 personas**. Lo bueno de esto es que desde el minuto 1 aportarás muchísimo  y verás todo de cerca, la mejor manera de aprender :). Las _stories_ comienzan con esos BG, donde si te gusta dar rienda suelta a cómo afrontar nuevos retos, ahí tendrás tu tiempo de gloria.
 
-Luego, en tu dia a dia, estarás inmerso en una de esas stories que has analizado, y ya tocará remangarse y desarrollar, **harás PR para que te revisen tu código, y revisarás las PR de otros compañeros**. También somos pair-programming friendly, así que cuando lo necesites, seguro que tienes a alguien para poder hacer un mano-a-mano. 
+Luego, en tu dia a dia, estarás inmerso en una de esas stories que has analizado, y ya tocará remangarse y desarrollar, **harás PR para que te revisen tu código, y revisarás las PR de otros compañeros**. También son pair-programming friendly, así que cuando lo necesites, seguro que tienes a alguien para poder hacer un mano-a-mano. 
 
 De esta forma, con muy pocas semanas estarás acostumbrado a su forma de trabajar sin darte cuenta.
 
@@ -101,6 +99,7 @@ Por cierto, en octubre no me verás mucho por la oficina, mi cita anual con el f
 Soy amante de los deportes de bar y de la música de siglos pasados.Como dice el refrán: “A quien madruga… que me lo cuente por la tarde!!”El día de mi cumpleaños siempre ocurre algo, así que intento que pase desapercibido por el bien de la humanidad.
 
 *   [Carlos](https://www.linkedin.com/in/carlos-jimenez-040083ba/) (Backend developer) - 100% producto de Madrid. Cocinero reconvertido a informático. Lo mismo te hago un test, que una paella. Nunca olvido las fechas importantes, como cumpleaños y aniversarios. Adicto a los manolitos (croissants con mazo de mantequilla). Siempre dispuesto a una cerveza después de currar.
+
 *   [Claudio](https://www.linkedin.com/in/claudiojesussanchezcasanueva/) (Backend developer) - Más de campo que las amapolas, tiro para el monte o para debajo del agua, cerca o lejos, siempre que puedo. Software crafter. Busco hacer un código sencillo, limpio y bonito, aunque no siempre lo consiga. Meticuloso y detallista; despistado y un poco cabezota (trabajando en ello).
 
 *   [Pablo](https://www.linkedin.com/in/pablogutierrezabril/) (Backend developer) - Software farmer. Cántabro como el cocido montañés, los sobaos y las quesadas, y por si fuera poco me encantan los deportes rurales y el folclore. Soy un programador enamorado del código y de aprender, el código que más quiero es el que tiene tests.
@@ -112,7 +111,7 @@ Soy amante de los deportes de bar y de la música de siglos pasados.Como dice el
 
 ![Coches.com team](https://github.com/getmanfred/offers/blob/master/images/Cochescomteam.jpg)
 
-Esta foto se les ha quedado anticuada debido al COVID :( ahora ya somos casi casi 20 tekis!
+Esta foto se les ha quedado anticuada debido al COVID :( ahora ya son casi casi 20 tekis!
 
 
 ## Cuándo lo harás
@@ -132,7 +131,7 @@ Aunque nunca te van a pedir que vayas todos los días a la oficina, sí quieren 
 
 ## Qué piden
 
-Buscan **proactividad a tope, predisposición a ver, aprender y por supuesto enseñar** cualquier cosa 🤓. Superimportante.. ¡que te guste trabajar en equipo!
+Buscan **proactividad a tope, actitud, predisposición a ver, aprender y por supuesto enseñar** cualquier cosa 🤓. Superimportante.. ¡que te guste trabajar en equipo!
 
 
 Requisitos:
@@ -161,7 +160,7 @@ Valorarán mucho si sumamos:
 * Que seas una persona siesa, ceniza, desaboría… Son un equipo de compañeros y compañeras con alto nivel técnico, cómico, humano, divino y como no se cansan de repetir; muy humildes.
 * Que sufras con los chistes malos. Hay muchos durante todo el día, mejor que estés acostumbrad@.
 * Que no cierres las puertas a tu paso. Tienen un jefe que tiene TOC con las puertas abiertas (sobre todo la de la cocina), así que mejor que vengas con eso aprendido de casa.
-* Consideramos que “You’re a Superhero” si programas en Windows 😑, pero tenemos incompatibilidades con ciertas partes de los procesos, así que deberías adaptarte al mundo linuxero o mac’ero, tú eliges.
+* Consideramos que “You’re a Superhero” si programas en Windows 😑, pero tienen incompatibilidades con ciertas partes de los procesos, así que deberías adaptarte al mundo linuxero o mac’ero, tú eliges.
 * Hacer horas extra de manera sistemática.
 * Decir que la tortilla de patatas está mejor sin cebolla, o ellos te dirían también la asquerosidad de meter piña en la pizza... pero se les pasó realizar este filtro en anteriores selecciones y ya tienen compis que padecen esa enfermedad.
 * No apuntarse a las cañas (o refrescos) alguna vez. Su centro de culto es/era (pre COVID) el bar, si pudieran, harían las retros dentro de uno. Si te gusta socializar, seguro que encajas.
@@ -176,8 +175,8 @@ Valorarán mucho si sumamos:
 * **Horario flexible**
 * **Teletrabajo:** of course!
 * Oficinas en todo el centro de Madrid, literal. En plena puerta del Sol 😍
-* **Formación**: Siempre! 🤓 Quieren seguir mejorando en lo que hacen, por lo que intentan apuntarse a cursos y saraos tecnológicos (we love Commit Conf), hacen katas y meetups entre ellos que alimentan sus ganas de superarse.
-* Clases de inglés gratuitas, se dan por las tardes y el día depende de tu level :D
+* **Formación**: Siempre! 🤓 Quieren seguir mejorando en lo que hacen, por lo que intentan apuntarse a cursos y saraos tecnológicos (love Commit Conf), hacen katas y meetups entre ellos que alimentan sus ganas de superarse.
+* Clases de inglés gratuitas, se dan por las tardes y el día depende de tu _level_ :D
 
 
 ## ¿Cómo aplico?
