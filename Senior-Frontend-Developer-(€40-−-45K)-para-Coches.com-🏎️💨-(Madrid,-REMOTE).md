@@ -31,7 +31,7 @@ Con esto en mente, si que **todo lo nuevo que se desarrolla** es bien diferente 
 * Vanilla Javascript con componentes totalmente custom construidos con sus manitas
 * Tareas automatizadas con Gulp
 * Empaquetador como Webpack, con una metodología SCSS hiper implantada
-* Su propio tipo de iconos
+* Su propia tipografía de iconos
 * Layout propio y adaptado a sus necesidades, etc.
 
 Son un equipo con muchas ganas y entre otros retos, quieren abrir el melón de implantar React <3
