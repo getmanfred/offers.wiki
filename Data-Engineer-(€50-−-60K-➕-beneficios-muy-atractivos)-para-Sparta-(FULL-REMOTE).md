@@ -5,9 +5,8 @@ Su empeño está en automatizar, optimizar y aumentar la productividad de los tr
 
 Como ha pasado con muchas otras industrias lo primero es resolver un problema, y con el tiempo se pasa a automatizar y digitalizar tareas. Cuando uno se imagina el mundo del trading, suele pensar en múltiples pantallas con todo tipo de gráficos y tecnología punta… pero la realidad es muy distinta. La gestión de datos se hace con hojas de cálculo tradicionales (Excel), la información es intercambiada mediante correos electrónicos, con pdf o texto sin formato, no existiendo ningún tipo de automatización de procesos…
 
-
 <p align="center">
-<img src="https://github.com/getmanfred/offers/blob/master/images/Sparta/Sparta_Tech_Lead.gif" />
+<img src="https://github.com/getmanfred/offers/blob/master/images/Sparta/Sparta_Data%20_Engineer.gif" />
 </p>
 
 **Para ser buen trader hay que saber tomar decisiones y para ello debes contar con toda la información relevante** en sus manos para poder capturar oportunidades de mercado y ser más rápido que la competencia.
@@ -59,7 +58,7 @@ Habrás ayudado en el proceso de selección, a asentar el equipo y a hacer el _o
 
 
 <p align="center">
-<img src="https://github.com/getmanfred/offers/blob/master/images/Sparta/Sparta_Tech_Lead2.gif" />
+<img src="https://github.com/getmanfred/offers/blob/master/images/Sparta/Sparta_Data_Engineer_2.gif" />
 </p>
 
 ## Cómo lo harás
@@ -104,7 +103,7 @@ No obstante, tendrás un presupuesto para que puedas trabajar desde un co-workin
 
 Y, por si fuera poco, tienen intención de reunirse físicamente cada 3 meses en algún lugar, para que no sea todo virtual.
 
-<p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Sparta_backend.gif" /></p>
+<p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Sparta/Sparta_Data_Engineer_3.gif" /></p>
 
 
 ## Qué piden
