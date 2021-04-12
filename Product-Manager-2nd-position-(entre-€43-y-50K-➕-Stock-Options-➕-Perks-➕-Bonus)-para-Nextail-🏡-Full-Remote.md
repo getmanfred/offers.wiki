@@ -106,8 +106,8 @@ Como siempre, hemos decidido montar una lista con todo lo importante del puesto 
 
 Buscan proactividad, predisposición a ver y aprender cualquier cosa y, por supuesto, ¡que te guste trabajar en equipo!
 
-*   **Base teórica <span style="text-decoration:underline;">y práctica</span> como Product Manager, cuanto más extensa mejor.** Esperan de ti que tengas un know-how sobre los aspectos claves de tu posición desde dentro, no de oídas. 
-    *   Las cosas van rápido en Nextail y aunque tendrás una red de seguridad, la transición no será pausada. Necesitan una persona autónoma.
+*   **Base teórica <span style="text-decoration:underline;">y práctica</span> como Product Manager específicamente, cuanto más extensa mejor.** Esperan de ti que tengas un know-how sobre los aspectos claves de tu posición desde dentro, no de oídas. 
+    *   Las cosas van rápido en Nextail y aunque tendrás una red de seguridad, la transición no será pausada. Necesitan una persona autónoma cuanto antes.
 *   Experiencia trabajando dentro de equipos técnicos y de producto.
     *   Necesitarás una base técnica para poder “hablar el lenguaje de los desarrolladores” con mucha soltura. Así, **deberás simplificar conceptos técnicos complejos, retar al equipo técnico, estructurar las tareas y distintos problemas y priorizar sus acciones.**
 *   Un nivel de inglés alto. Muchos de los stakeholders son de habla inglesa y tendrás que negociar y convencer en ese idioma.
