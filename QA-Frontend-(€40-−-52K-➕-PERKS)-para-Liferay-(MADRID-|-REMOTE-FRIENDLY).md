@@ -1,6 +1,6 @@
 ## Introducción
 
-“Construir un negocio dinámico, hacer que la tecnología sea útil e invertir en comunidades, permite que las personas alcancen su máximo potencial para servir a los demás”. Esto es Liferay.
+“Construir un negocio dinámico, hacer que la tecnología sea útil e invertir en comunidades, permite que las personas alcancen su máximo potencial para servir a los demás”. Esto es [Liferay](https://www.liferay.com/es/).
 
 Liferay fue fundada por unos pocos ingenieros de software, la madre de uno y un futuro abogado rodeados de muebles donados en una iglesia local. 
 
