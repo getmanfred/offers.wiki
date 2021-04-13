@@ -1,5 +1,5 @@
 
-Vamos de la mano de [Sparta](https://spartacommodities.com) para hacer crecer el equipo en un momento 🔝 que les ayude a seguir construyendo y mejorando cada Sprint la plataforma que tienen entre manos y que ya ha visto la luz: un **B2B SaaS de trading de commodities**.
+No se si conoceis ya a [Sparta](https://spartacommodities.com).. puede que antes hayais leido de ellos porque estamos ayudandoles a hacer crecer el equipo para seguir mejorando mejorando cada Sprint la plataforma que tienen entre manos y que ya ha visto la luz: un **B2B SaaS de trading de commodities**. En este momento incorporando a su equipo **un/a Data Engineer**
 
 Su empeño está en automatizar, optimizar y aumentar la productividad de los traders de materias primas. Su aventura comienza en 2019 cuando **Felipe** (CEO) y **Miles** (COO) deciden dejar el mundo del trading de petróleo, con más de 35 años de experiencia a sus espaldas, cuando se dieron cuenta de que la ola de digitalización y nuevas tecnologías aún no había llegado al mercado del trading de materias primas. Con la colaboración de **Luis** (CTO) se lanzaron a la piscina y decidieron montar **Sparta**.
 
@@ -25,11 +25,11 @@ Si te interesa el reto y te ves encarando un proyectazo como este, os acompañar
 
 ## Qué harás
 
-**Sparta lanzó en diciembre su MVP y desde ahora su foco es iterar la herramienta, estabilizar la infraestructura, y empezar a organizar y utilizar todos esos datos que sólo ellos tienen en este momento.** Si estás preparado/a para afrontar el reto de trabajar en una startup que quiere cambiar el status quo, y ser el/la responsable de crear su infraestructura de datos, quieren que formes parte del equipo de figuras que están contratando.
+**Sparta lanzó en noviembre su MVP y desde ahora su foco es iterar la herramienta, estabilizar la infraestructura, y empezar a organizar y utilizar todos esos datos que sólo ellos tienen en este momento.** Si estás preparado/a para afrontar el reto de trabajar en una startup que quiere cambiar el status quo, y ser el/la responsable de crear su infraestructura de datos, quieren que formes parte del equipo de figuras que están contratando.
 
 No creen en la separación de analistas y programadores, y no definen qué es un senior por el número de años que hayas trabajado. Quieren que les ayudes en todas las dimensiones del proyecto, tu feedback será bienvenido en todos los aspectos del sistema, desde el diseño de features hasta la arquitectura, ellos confiarán en tu experiencia para decidir la mejor forma de implementar o resolver tareas.
 
-El perfil que buscan, es de una persona que ponga su experiencia en la mesa, que tenga hambre y les ayude a no cometer tantos errores porque ya los ha vivido en el pasado. Te encargarás de sentar las bases del equipo de data, encontrar las sinergias entre los datos y el producto y construir la infraestructura y organización para que sea un éxito. ¡Sin miedo de hacer algo que no haya hecho antes!
+El perfil que buscan, es de una persona que ponga su experiencia en la mesa, que tenga hambre y les ayude a mejorar. Te encargarás de sentar las ****bases del equipo de data, encontrar las sinergias entre los datos y el producto y construir la infraestructura y organización para que sea un éxito****. ¡Sin miedo de hacer algo que no haya hecho antes!
 
 * Serás **responsable, junto al CTO, de organizar la infraestructura de la parte de adquisición y tratamiento de datos** para hacer crecer el producto de Sparta.
 * Formarás parte de un grupo curtido en las trincheras como tú y con ganas de formar parte del mismo equipo. No creen en lobos solitarios, ninjas o rockstars.
@@ -108,7 +108,7 @@ Y, por si fuera poco, tienen intención de reunirse físicamente cada 3 meses en
 
 ## Qué piden
 
-El stack de Sparta va a girar entorno a Kotlin y alguna pieza de Python, haciendo fuerte hincapié en la optimización de las comunicaciones y tratamiento de datos. Y por eso, ¿qué están buscando?:
+El stack de Sparta gira entorno a Kotlin y alguna pieza de Python, haciendo fuerte hincapié en la optimización de las comunicaciones y tratamiento de datos. Y por eso, ¿qué están buscando?:
 
 * Experiencia en desarrollo con al menos un lenguaje de programación relevante como **JAVA o Python**.
 * Experiencia **seleccionando, diseñando e implementando almacenes de datos** para diferentes situaciones (Redis, Kafka, Time-based databases…)
