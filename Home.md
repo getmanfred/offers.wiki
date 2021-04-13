@@ -55,6 +55,8 @@
 * [Fullstack Engineer (€30 − 40K) Full Remote (punctual onsite meetings) en Inteliens](https://github.com/getmanfred/offers/wiki/Fullstack-Engineer-(%E2%82%AC30--%E2%88%92--40K)-Full-Remote-(punctual-onsite-meetings)-en-Inteliens)
 
 # Data
+
+* [Data Engineer (€50 − 60K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * [Senior Data Scientist (entre €55 y 70K ➕ 20% de variable) para Aplazame 🏦 (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Data-Scientist-(entre-%E2%82%AC55-y-70K-%E2%9E%95-20%25-de-variable)-para-Aplazame-%F0%9F%8F%A6--(FULL-REMOTE-%F0%9F%8F%A1-))
 * [Data Engineer (€55 − 60k) para  CoverWallet (Madrid, Sevilla o Valencia | 🏡 Remote 40% after COVID)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC55-%E2%88%92-60k)-para--CoverWallet-(Madrid,-Sevilla-o-Valencia-%7C--%F0%9F%8F%A1-Remote-40%25-after-COVID))
 *  [Data Engineer (Hasta €60K ➕ Phantom Stocks) para Clarity.ai en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Data-Engineer-(Hasta-%E2%82%AC60K-%E2%9E%95--Phantom-Stocks)-para-Clarity.ai-en-REMOTO-100%25)
@@ -72,7 +74,7 @@
 # Marketing
 
 * [Responsable de Marketing (hasta 32K) para SOLID (Barcelona, FULL REMOTE 🏠)](https://github.com/getmanfred/offers/wiki/Responsable-de-Marketing-(hasta-32K)-para-SOLID-(Barcelona,-FULL-REMOTE-%F0%9F%8F%A0))
-* [Paid Media Specialist (hasta 33K) para OpositaTest 📑 (Coruña, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Paid-Media-Specialist-(hasta-33K)-para-OpositaTest-%F0%9F%93%91-(Coru%C3%B1a,-FULL-REMOTE))
+
 
 # Sales
 
@@ -340,6 +342,7 @@
 
 ## Marketing
 
+* FINALIZADO [Paid Media Specialist (hasta 33K) para OpositaTest 📑 (Coruña, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Paid-Media-Specialist-(hasta-33K)-para-OpositaTest-%F0%9F%93%91-(Coru%C3%B1a,-FULL-REMOTE))
 * FINALIZADO [Chief Marketing Officer (€65➖85K ➕ 20➖30% de variable) para Hdiv Security 🐱‍👤 en Donostia o REMOTO 100%](https://github.com/getmanfred/offers/wiki/Chief-Marketing-Officer-(%E2%82%AC65%E2%9E%9685K--%E2%9E%95-20%E2%9E%9630%25-de-variable)-para-Hdiv-Security-%F0%9F%90%B1%E2%80%8D%F0%9F%91%A4-en-Donostia-o-REMOTO-100%25)
 * FINALIZADO [SEM Performance Lead (desde 40 a 60.000€ ➕ Equity) para Alqua (Madrid)](https://github.com/getmanfred/offers/wiki/SEM-Performance-Lead-(desde-40-a-60.000%E2%82%AC-%E2%9E%95--Equity)-para-Alqua-(Madrid))
 * FINALIZADO [Social Media Manager (entre 30 y 40.000€) para Alqua (Madrid)](https://github.com/getmanfred/offers/wiki/Social-Media-Manager-(entre-30-y-40.000%E2%82%AC)-para-Alqua-(Madrid))
