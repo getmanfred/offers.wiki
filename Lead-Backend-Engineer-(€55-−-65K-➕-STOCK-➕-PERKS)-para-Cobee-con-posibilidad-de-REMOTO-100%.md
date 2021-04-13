@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Cobee ya tiene al lead que necesitaba entre sus filas :)
+
+***
+
 Nuestros amigos de [Cobee](https://cobee.io/) nos han pedido que les echemos un cable para encontrar al siguiente miembro de su pequeña familia y es uno de esos proyectos que nos encanta arrancar 🎉. Necesitan incorporar a sus filas un/a **Lead Backend Engineer** que quiera crecer y hacer crecer al equipazo que tienen montado para seguir poniendo patas arriba el mercado.
 
 Cobee es una de esas startups que tienen una misión chula: revolucionar la gestión de los beneficios para empleados. Ganadores del **BBVA Open Talent 2019**, la mayor competición de startups fintech a nivel mundial y del **CNP Start**, ya están trabajando con **más de un centenar de compañías** nacionales e internacionales, como Telefónica o Glovo.
