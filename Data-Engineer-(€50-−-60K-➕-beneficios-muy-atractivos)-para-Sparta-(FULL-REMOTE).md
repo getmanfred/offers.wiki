@@ -1,5 +1,4 @@
-
-No se si conoceis ya a [Sparta](https://spartacommodities.com).. puede que antes hayais leido de ellos porque estamos ayudandoles a hacer crecer el equipo para seguir mejorando mejorando cada Sprint la plataforma que tienen entre manos y que ya ha visto la luz: un **B2B SaaS de trading de commodities**. En este momento incorporando a su equipo **un/a Data Engineer**
+¿Conocéis ya a [Sparta](https://spartacommodities.com)? Probablemente si porque estamos ayudandoles a hacer crecer el equipo para seguir mejorando mejorando cada Sprint la plataforma que tienen entre manos y que ya ha visto la luz: un **B2B SaaS de trading de commodities**. En este momento incorporando a su equipo **un/a Data Engineer**
 
 Su empeño está en automatizar, optimizar y aumentar la productividad de los traders de materias primas. Su aventura comienza en 2019 cuando **Felipe** (CEO) y **Miles** (COO) deciden dejar el mundo del trading de petróleo, con más de 35 años de experiencia a sus espaldas, cuando se dieron cuenta de que la ola de digitalización y nuevas tecnologías aún no había llegado al mercado del trading de materias primas. Con la colaboración de **Luis** (CTO) se lanzaron a la piscina y decidieron montar **Sparta**.
 
