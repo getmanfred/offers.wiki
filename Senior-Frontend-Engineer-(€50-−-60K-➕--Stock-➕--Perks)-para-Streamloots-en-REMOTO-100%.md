@@ -1,5 +1,5 @@
 
-Estamos gestionando en exclusiva para nuestros amigos de [Streamloots](https://www.streamloots.com/) el fichaje de un **Senior de Frontend**, una persona que añada peso técnico específico a un equipo que ha entrado en la industria del streaming para cambiar las reglas.  
+Estamos gestionando en exclusiva para nuestros amigos de [Streamloots](https://www.streamloots.com/) el fichaje de un/a **Senior de Frontend**, una persona que añada peso técnico específico a un equipo que ha entrado en la industria del streaming para cambiar las reglas.  
 
 Buscan a alguien que personifique la **combinación de la apreciación por el diseño de interfaz y visual con la capacidad de traducir esos diseños a código HTML/CSS/JS moderno, eficiente, escalable y accesible**. Trabajando en squads que integran producto y desarrollo haciendo que ambas partes trabajen de forma muy estrecha donde prima la calidad y las buenas prácticas como, sobre todo, el testing.
 
