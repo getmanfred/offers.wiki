@@ -13,7 +13,9 @@ En resumen, buscan a un/a enamorado/a del desarrollo que quiera ponerse al frent
 
 ## Qué harás
 
-**Como Node Lead Engineer serás una pieza clave del equipo de ingeniería**. Trabajarás cerca del equipo de producto, liderando la arquitectura para trasladar los requerimientos de negocio en soluciones escalables. 
+**Como Senior backender de Node.js serás una pieza clave del equipo de ingeniería**. Trabajarás cerca del equipo de producto, liderando la arquitectura para trasladar los requerimientos de negocio en soluciones escalables. 
+
+**Se pretende que la posición sirva de puente para un perfil senior a nivel técnico que quiera empezar a desarrollarse como Lead.**
 
 **¿Lead = dejar de aprender?** PARA NADA. Tendrás compañeros de los que podrás seguir aprendiendo una barbaridad, sobre todo en la parte de Ruby on Rails, Elixir y React en el front.
 
