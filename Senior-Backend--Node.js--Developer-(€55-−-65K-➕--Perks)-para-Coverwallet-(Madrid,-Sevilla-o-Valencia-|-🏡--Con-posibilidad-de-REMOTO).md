@@ -165,6 +165,8 @@ CoverWallet crece como la espuma y ya tienen tres sedes en España:
 
 En CoverWallet les gusta hacer piña, así que han implementado un modelo mixto: trabajan 3 días a la semana en la oficina y dos desde casa (o desde donde tú quieras 🚎)
 
+También podrás hacerlo en un modelo 100% remoto con visitas puntuales a la oficina para hacer updates, algún lanzamiento o simplemente comer con tus compañeros, en cualquiera de sus 3 sedes en España.
+
 ![CoverWaller](https://github.com/getmanfred/offers/blob/master/images/CoverWallet_team.jpg)
 
 
@@ -172,7 +174,7 @@ En CoverWallet les gusta hacer piña, así que han implementado un modelo mixto:
 
 Hemos repasado con ellos los puntos clave en los que se van a fijar para la posición de Lead de Node y creemos que no hay nada descabellado o que no tenga sentido:
 
-*   5 años de experiencia en desarrollo backend, **te has pegado mucho con Javascript** y llevas en torno a 3 con **Node.js.**
+*   Tienes en torno a 5 años de experiencia en desarrollo backend, **te has pegado mucho con Javascript** y llevas unos 3 con **Node.js.**
 *   Experiencia en **desarrollo de microservicios** y RESTful APIs
 *   Has trabajado en entornos con arquitectura dirigida a eventos. Conoces **Docker** y alguna plataforma Cloud a nivel de despliegue (ellos trabajan con **GCP**)
 *   Igual que al resto del equipo de CoverWallet, te gusta hacer las cosas bien y estás acostumbrado a trabajar siguiendo **buenas prácticas**. **Testing e integración continua** forman parte de tu día a día.
@@ -189,6 +191,7 @@ Hemos repasado con ellos los puntos clave en los que se van a fijar para la posi
 *   Seguro médico.
 *   Retribución flexible (cheques restaurante, transporte y guardería).
 *   Trabajar en un ambiente internacional y multicultural (¡**Más de 23 nacionalidades**!)
+*   Posibilidad de hacerlo en remoto 100%
 
 
 ## ¿Cómo aplico?
