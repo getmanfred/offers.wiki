@@ -137,7 +137,7 @@ Un puesto de esta magnitud tendrá una remuneración acorde:
 * Tienen una política de soporte al trabajo en remoto por lo que el Internet de casa y la factura del móvil corren a cuenta de la empresa, además de equipamiento para trabajar desde casa.
     *  Por supuesto contarás con un Macbook o Lenovo de alta gama a tu elección
 * 23 días de vacaciones por año
-* 2 días de desarrollo personal al año of holiday per year
+* 2 días de desarrollo personal
 
 ## ¿Cómo aplico?
 
