@@ -137,15 +137,15 @@ Ante la duda, te animarán siempre a preguntar :)
 
 Un puesto de esta magnitud tendrá una remuneración acorde: 
 
-*   **Salario máximo de €65K bruto anual**
+*   **Salario máximo de €65K bruto anual** + **Bonus de empresa** de hasta el 8,33% del salario base anual.
 *   **Stock Options**
-*   **Bonus de empresa**
 *   Guardias suaves rotatorias pagadas a parte. 
 *   Posibilidad de trabajar desde donde quieras
-*   Ticket restaurante, guardería, etc. 
-*   Podrás contratar seguro médico con ellos
-*   El ADSL o Fibra corre a cuenta de la empresa 
-*   Un Macbook o Lenovo de alta gama a tu elección
+*   Encuentros cada uno o dos meses en Madrid para no perder el contacto (cuando el mundo vuelva a la normalidad)
+* Tienen una política de soporte al trabajo en remoto por lo que el Internet de casa y la factura del móvil corren a cuenta de la empresa, además de equipamiento para trabajar desde casa.
+    *  Por supuesto contarás con un Macbook o Lenovo de alta gama a tu elección
+* 23 días de vacaciones por año
+* 2 días de desarrollo personal
 
 ## ¿Cómo aplico?
 
