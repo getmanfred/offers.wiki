@@ -130,7 +130,7 @@ Esta es su lista de deseos, pero sobre todo, algo que valoran es tener una menta
 Un puesto de esta magnitud tendrá una remuneración acorde: 
 
 *   **Banda salarial de €43-50K bruto anual + bonus por objetivos de empresa**
-    *   El bonus es hasta el 8,33% del salario base anual
+    *   El bonus es de hasta el 8,33% del salario base anual
 *   **Stock Options** 
 *   Posibilidad de trabajar desde donde quieras
 *   Encuentros cada uno o dos meses en Madrid para no perder el contacto (cuando el mundo vuelva a la normalidad)
