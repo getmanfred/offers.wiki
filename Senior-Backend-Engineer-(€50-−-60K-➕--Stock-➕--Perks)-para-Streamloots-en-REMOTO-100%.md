@@ -1,11 +1,11 @@
-Estamos gestionando en exclusiva para nuestros amigos de Streamloots el fichaje de un **Senior de Backend**, una persona que añada peso técnico específico a un equipo que ha entrado en la industria del streaming para cambiar las reglas.  
+Estamos gestionando en exclusiva para nuestros amigos de [Streamloots](https://www.streamloots.com/) el fichaje de un **Senior de Backend**, una persona que añada peso técnico específico a un equipo que ha entrado en la industria del streaming para cambiar las reglas.  
 
 Buscan a alguien que personifique la **combinación de la apreciación por el diseño de interfaz y visual con la capacidad de traducir esos diseños a código HTML/CSS/JS moderno, eficiente, escalable y accesible**. Trabajando en squads que integran producto y desarrollo haciendo que ambas partes trabajen de forma muy estrecha donde prima la calidad y las buenas prácticas como, sobre todo, el testing.
 
  \
 **¿Qué es Streamloots?**
 
-Streamloots permite a los creadores de contenido monetizar su audiencia. Esto en términos prácticos quiere decir que utilizan cofres y tarjetas como su método de monetización. Las comunidades compran interacciones con su streamer favorito a través de los cofres lo que permite, por un lado dinamizar la relación streamer - viewer y por otro, ayuda al creador de contenido a vivir de su trabajo  \
+Streamloots permite a los creadores de contenido monetizar su audiencia. ¿Cómo? utilizan cofres y tarjetas como su método de monetización. Las comunidades compran interacciones con su streamer favorito a través de los cofres lo que permite, por un lado dinamizar la relación streamer - viewer y por otro, ayuda al creador de contenido a vivir de su trabajo  \
  \
 **¿En qué momento están?** \
 Streamloots ha recibido una ronda de 5,6 millones para escalar la empresa. Con esta nueva situación, ya no es una startup, sino un scale-up. Cuenta con inversores como Bessemer(mayor inversor), el CEO de Shopify, el CEO de Yelp y el CEO de viagogo también les han acompañado en esta ronda y aventura. 
