@@ -71,6 +71,7 @@ Algunas personas del equipo de Streamloots con las que vas a interactuar en el d
  
 **[Antonio Carmona](https://www.linkedin.com/in/antonio-carmona/):** Antonio es Product Designer, cuya función es velar por la buena experiencia de la plataforma "user centered design", promoviendo buenas prácticas a nivel UX/UI y tests con usuarios. Además posee el ownership de mejorar conversión e iterar contínuamente cada pantalla clave de la plataforma. 
 
+![](https://github.com/getmanfred/offers/blob/master/images/Streamloots_party.png)
 
 ## Cuándo lo harás
 
@@ -83,7 +84,7 @@ Esperan que te sientas cómodo en un ambiente de trabajo por objetivos en el que
 
 ¿Dónde te gustaría hacerlo, 🏝️ o ⛰️? Está en tus manos (y en las de la tecnología que te provea una buena conexión). Tienen mentalidad de empresa full-remote, ya la tenían antes de que fuese algo mandatorio por la situación y seguirán teniéndola cuando todo esto pase.
 
-![](https://github.com/getmanfred/offers/blob/master/images/Streamloots%20remote.gif)
+![](https://github.com/getmanfred/offers/blob/master/images/Streamloots_zoom.png)
 
 ## Qué piden
 
