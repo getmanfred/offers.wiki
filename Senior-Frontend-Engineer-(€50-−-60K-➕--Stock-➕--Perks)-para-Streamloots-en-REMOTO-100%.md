@@ -5,7 +5,7 @@ Buscan a alguien que personifique la **combinación de la apreciación por el di
 
 **¿Qué es Streamloots?**
 
-Streamloots permite a los creadores de contenido monetizar su audiencia. Esto en términos prácticos quiere decir que utilizan cofres y tarjetas como su método de monetización. Las comunidades compran interacciones con su streamer favorito a través de los cofres lo que permite, por un lado dinamizar la relación streamer - viewer y por otro, ayuda al creador de contenido a vivir de su trabajo  
+Streamloots permite a los creadores de contenido monetizar su audiencia. ¿Cómo? utilizan cofres y tarjetas como su método de monetización. Las comunidades compran interacciones con su streamer favorito a través de los cofres lo que permite, por un lado dinamizar la relación streamer - viewer y por otro, ayuda al creador de contenido a vivir de su trabajo  
  
 **¿En qué momento están?** 
 Streamloots ha recibido una ronda de 5,6 millones para escalar la empresa. Con esta nueva situación, ya no es una startup, sino un scale-up. Cuenta con inversores como Bessemer(mayor inversor), el CEO de Shopify, el CEO de Yelp y el CEO de viagogo también les han acompañado en esta ronda y aventura. 
