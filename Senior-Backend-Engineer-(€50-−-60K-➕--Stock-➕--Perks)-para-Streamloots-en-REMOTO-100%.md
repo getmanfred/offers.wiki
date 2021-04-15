@@ -14,7 +14,7 @@ El foco ahora mismo es crecer en la parte de producto y SOBRE TODO hacerlo con s
 
 Si te interesa el proceso, desde Manfred te vamos a acompañar por las distintas fases, desde la inicial dando peso a tu candidatura, hasta el momento de un hipotético onboarding donde seguiremos afrontándolo contigo codo a codo.
 
-https://github.com/getmanfred/offers/blob/master/images/Streamloots_intro.gif
+![](https://github.com/getmanfred/offers/blob/master/images/Streamloots_intro.gif)
 
 ## Qué harás
 
