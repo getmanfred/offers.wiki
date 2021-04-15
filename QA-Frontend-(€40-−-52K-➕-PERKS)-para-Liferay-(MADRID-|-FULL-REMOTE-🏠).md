@@ -114,7 +114,9 @@ Liferay goza de una flexibilidad magnífica que permite que la gente, además de
 
 ## Dónde lo harás
 
-La oficina de España se encuentra en Madrid. Durante la pandemia están trabajando completamente en remoto, ¡pero algún día volverán! Y tendrán un modelo de trabajo híbrido (remoto + oficina) y muy flexible y adaptado a cada necesidad. ¡Trabajadores 100% remotos basados en España son bienvenidos igualmente!
+La oficina de España se encuentra en Madrid. Durante la pandemia están trabajando completamente en remoto, ¡pero algún día volverán! Y tendrán un modelo de trabajo híbrido (remoto + oficina) y muy flexible y adaptado a cada necesidad. 
+
+Por otro lado, si vives fuera de Madrid... ¡Trabajadores 100% remotos basados en España son bienvenidos igualmente!
 
 
 ![alt_text](https://github.com/getmanfred/offers/blob/master/images/liferay_office2.jpg)
