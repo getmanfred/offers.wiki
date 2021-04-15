@@ -59,7 +59,6 @@
 * [Senior Data Engineer (hasta €65K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * [Data Engineer (€50 − 60K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * [Senior Data Scientist (entre €55 y 70K ➕ 20% de variable) para Aplazame 🏦 (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Data-Scientist-(entre-%E2%82%AC55-y-70K-%E2%9E%95-20%25-de-variable)-para-Aplazame-%F0%9F%8F%A6--(FULL-REMOTE-%F0%9F%8F%A1-))
-* [Data Engineer (€55 − 60k) para  CoverWallet (Madrid, Sevilla o Valencia | 🏡 Remote 40% after COVID)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC55-%E2%88%92-60k)-para--CoverWallet-(Madrid,-Sevilla-o-Valencia-%7C--%F0%9F%8F%A1-Remote-40%25-after-COVID))
 *  [Data Engineer (Hasta €60K ➕ Phantom Stocks) para Clarity.ai en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Data-Engineer-(Hasta-%E2%82%AC60K-%E2%9E%95--Phantom-Stocks)-para-Clarity.ai-en-REMOTO-100%25)
 
 # Product
@@ -319,6 +318,7 @@
 
 ## Data
 
+* FINALIZADA [Data Engineer (€55 − 60k) para  CoverWallet (Madrid, Sevilla o Valencia | 🏡 Remote 40% after COVID)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC55-%E2%88%92-60k)-para--CoverWallet-(Madrid,-Sevilla-o-Valencia-%7C--%F0%9F%8F%A1-Remote-40%25-after-COVID))
 * FINALIZADO [Data Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Tech-Lead-(entre-€60-y-70K)-para-Smart-Protection-🌎-(Madrid-o-FULL-REMOTE))
 * FINALIZADO [Data Scientist (entre €50 y 60K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Scientist-(entre-%E2%82%AC50-y-60K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
 * FINALIZADO [Data Analyst (hasta €65K ➕ 25% Bonus ➕ Perks) para TheVentureCity 🏡 (Madrid ➖ Full Remote)](https://github.com/getmanfred/offers/wiki/Data-Analyst-(hasta-%E2%82%AC65K-%E2%9E%95-25%25-Bonus-%E2%9E%95-Perks)-para-TheVentureCity-%F0%9F%8F%A1-(Madrid--%E2%9E%96-Full-Remote))
