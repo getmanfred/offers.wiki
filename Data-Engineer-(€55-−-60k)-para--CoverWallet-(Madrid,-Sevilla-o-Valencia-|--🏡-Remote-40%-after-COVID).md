@@ -1,3 +1,5 @@
+>> COVERWALLET YA TIENE A SU NUEVO DATA ENGINEER ;)
+
 ## Introducción
 
 Nos han llamado nuestros amigos de CoverWallet para que les ayudemos a buscarles un/a Senior Data Engineer. Nos encanta este equipo y cómo trabajan, así que no hemos podido decirles que no. Te cuento un poco más sobre ellos:
