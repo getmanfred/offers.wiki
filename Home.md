@@ -94,7 +94,7 @@
 
 # DevOps, SRE, SysAd
 
-
+* [SRE (€50 − 60K) para Taiger 🐯 (100% Remoto)](https://github.com/getmanfred/offers/wiki/SRE-(%E2%82%AC50-%E2%88%92-60K)-para-Taiger-%F0%9F%90%AF-(100%25-Remoto))
 * [Devops (€50 − 60k) para Parclick (Full Remote 🏡)](https://github.com/getmanfred/offers/wiki/Devops-(%E2%82%AC50-%E2%88%92-60k)-para-Parclick-(Full-Remote--%F0%9F%8F%A1))
 * [Senior Linux SysAdmin (entre €40 y 50K) para Tulotero (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Linux-SysAdmin-(entre-%E2%82%AC40-y-50K)-para-Tulotero-(FULL-REMOTE-%F0%9F%8F%A1))
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
