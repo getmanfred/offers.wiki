@@ -1,5 +1,3 @@
->> COVERWALLET YA TIENE A SU NUEVO DATA ENGINEER ;)
-
 ## Introducción
 
 Nos han llamado nuestros amigos de CoverWallet para que les ayudemos a buscarles un/a Senior Data Engineer. Nos encanta este equipo y cómo trabajan, así que no hemos podido decirles que no. Te cuento un poco más sobre ellos:
@@ -139,18 +137,17 @@ A los/as chicos/as de CoverWallet les gusta hacer piña, así que han implementa
 
 Los requisitos para este puesto son:
 
-*   Grado en ingeniería y/o más de 5 años trabajando como ingeniero de software / datos
+*   Grado en ingeniería y/o más de 2 años trabajando como ingeniero de software / datos
 *   Conocimientos de DWH’s y, en concreto, Amazón Redshift
 *   Conocimientos de bases de datos SQL y NoSQL (PostgreSQL, MongoDB, Redis, etc.) 
-*   Alto conocimiento de Python y deseable conocer otros lenguajes como Scala, Go o Ruby.
-*   Estar habituado a trabajar con bash scripting, Docker, Kubernetes y entornos Linux.
-*   Conocimientos de AWS o GCP, o cualquier otra plataforma Cloud.
-*   Capacidad de comunicación: tanto escrita como hablado. Tendrás que participar en presentaciones 
+*   Conocimiento de Python y deseable conocer otros lenguajes como Scala, Go o Ruby.
 *   No todo es tecnología, así que se valorará casi tanto que sepas trabajar en equipos, que sepas motivarte y motivar a tus compañeros.
 *   CoverWallet es una empresa internacional, el inglés será el idioma de tu día a día
 
 Valorarán si además tienes experiencia en alguno de estos puntos:
 
+*   Estar habituado a trabajar con bash scripting, Docker, Kubernetes y entornos Linux.
+*   Conocimientos de AWS o GCP, o cualquier otra plataforma Cloud.
 *   Se valorará que tengas side-projects donde hayas demostrado tu buen hacer en esas tecnologías que quizás tu día a día no te permite.
 *   ¿Te gusta mantenerte en contacto con la comunidad, estás al tanto de los eventos y meet-ups? Cuéntaselo 😇
 
