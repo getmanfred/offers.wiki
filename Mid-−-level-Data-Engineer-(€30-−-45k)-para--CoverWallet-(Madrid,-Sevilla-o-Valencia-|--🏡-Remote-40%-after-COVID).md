@@ -1,6 +1,6 @@
 ## Introducción
 
-Nos han llamado nuestros amigos de CoverWallet para que les ayudemos a buscarles un/a Senior Data Engineer. Nos encanta este equipo y cómo trabajan, así que no hemos podido decirles que no. Te cuento un poco más sobre ellos:
+Nos han llamado nuestros amigos de CoverWallet para que les ayudemos a buscarles un/a Mid-Level Data Engineer. Nos encanta este equipo y cómo trabajan, así que no hemos podido decirles que no. Te cuento un poco más sobre ellos:
 
 CoverWallet es una plataforma online de gestión de seguros enfocada a empresas PYMES que tiene como objetivo simplificar la forma en que las empresas gestionan sus pólizas de seguros a nivel mundial. Actualmente operan en Norte América, Australia y Europa, y este mismo año desembarcan en América de Sur.
 
