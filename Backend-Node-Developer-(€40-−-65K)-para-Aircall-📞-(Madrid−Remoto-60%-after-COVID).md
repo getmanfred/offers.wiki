@@ -59,7 +59,7 @@ Tu nivel de comprensión tanto del producto como de su código será suficiente 
 Tendrás controlados todos los procesos del producto, conocerás al detalle la arquitectura, y serás un miembro clave del equipo de desarrollo.
 
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/omelet%20Aircall.gif" alt="Omelet Aircall" width="60%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/omelet%20Aircall.gif" alt="Omelet Aircall" width="45%"></img>
 <br>
 <br>
 
