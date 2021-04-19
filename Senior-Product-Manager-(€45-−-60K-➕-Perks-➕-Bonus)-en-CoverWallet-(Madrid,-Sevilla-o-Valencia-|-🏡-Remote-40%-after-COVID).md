@@ -167,7 +167,8 @@ A los/as chicos/as de CoverWallet les gusta hacer piña, así que han implementa
 
 *   💸 **Banda salarial de €45-60K**.
     *   Dependiendo de tu nivel de seniority, es posible que tengan un hueco para ti tanto por encima como por debajo, no dudes en escribir a [yago@getmanfred.com](mailto:yago@getmanfred.com) para que podamos ayudarte :)
-*   **Bonus Anual del 20% sobre el salario base.**
+*   **Bonus Anual del 15% sobre el salario base.** 
+    *  Separado en dos vertientes: objetivos de empresa (el año del COVID se cumplieron) y objetivos acordados con tu manager a principio de año. 
 *   Seguro médico.
 *   Retribución flexible (cheques restaurante, transporte y guardería).
     *   Algo que a final de año se queda en un buen pico.
