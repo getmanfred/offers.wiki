@@ -125,15 +125,15 @@ Si no cumples con todo al 100%, pero tienes claro que podrías cuadrar con el pu
 
 En Aircall tienen claro que el foco debe estar en el talento, pero es que han tirado la casa por la ventana con el siguiente paquete de beneficios...IN-CRE-Í-BLE!! 🤤🤤
 
-* 💸 Ofrecen salario competitivo: entre €40-65k -según si eres Mid o Senior
-* 💼 Paquete de Stock Options.
-* 🕔 Conciliación, flexibilidad horaria y humana.
-* 📆 25 días de vacaciones
-* 👙 Jornada intensiva los viernes y en verano
-* 🧒150 €/mes por cada hijo menor de 10 años (sin límite de hijos!!!) 
-* 🌐40€/mes en concepto de pago de Wifi mientras dure el trabajo remoto 100%, una vez se vuelva a la oficina se abona el 50% del transporte.
-* 🩺 Seguro de salud a la persona que se incorpore y su familia directa (pareja e hijos).
-* 🥡Tarjeta restaurante: 9 €/día de Lunes a Jueves.
+* 💸 Ofrecen salario competitivo: entre **€40-65k** -según nivel de seniority, [Mid o Senior]-
+* 💼 Paquete de **Stock Options**.
+* 🕔 Conciliación, **flexibilidad horaria** y humana.
+* 📆 **25 días de vacaciones**
+* 👙 **Jornada intensiva los viernes y en verano**
+* 🧒 **150€/mes por cada hijo menor de 10 años** (sin límite de hijos!!!) 
+* 🌐 **40€/mes en concepto de pago de Wifi** mientras dure el trabajo remoto 100%, una vez se vuelva a la oficina se abona el 50% del transporte.
+* 🩺 **Seguro de salud a la persona que se incorpore y su familia directa (pareja e hijos).**
+* 🥡 Tarjeta restaurante: **9 €/día de Lunes a Jueves**.
 * 🌍 Ambiente diverso e inclusivo: % masculino / femenino, distintas nacionalidades, backgrounds....
 
 ## ¿Cómo aplico?
