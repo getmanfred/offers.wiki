@@ -1,7 +1,7 @@
 
 Estamos gestionando **en exclusiva para nuestros amigos de Mindcurv** un proceso de selección para encontrar una pieza clave dentro de su equipo: un/a **Mid-Level DevOps para seguir haciendo crecer la compañía y ayudar a hacer magia en sus proyectos**.
 
-¿No conoces Mindcurv? Pues su historia es muy interesante. Mindcurv nace en España y Alemania, dos empresas independientes, que se encuentran y que tras trabajar en muchos proyectos similares y colaborar en muchos otros surge un flechazo y deciden unirse y poder llegar a más y mejores clientes.
+¿No conoces Mindcurv? Pues su historia es muy interesante. [*Mindcurv*](https://mindcurv.com/) nace en España y Alemania, dos empresas independientes, que se encuentran y que tras trabajar en muchos proyectos similares y colaborar en muchos otros surge un flechazo y deciden unirse y poder llegar a más y mejores clientes.
 A día de hoy Mindcurv **no para de crecer y ya son aproximadamente 250 personas repartidas por todo el mundo**. Sí, **es una empresa internacional 🗺**️ y es algo de lo que están orgullosos. Ayudan a sus clientes en sus procesos de transformación digital, tanto en el desarrollo de aplicaciones como en el soporte y explotación de sus sistemas.
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que **os ayudaremos a afrontarlas con todas las garantías posibles y **BRILLAR** en ellas.**
@@ -44,18 +44,18 @@ A tu llegada, trabajarás mano a mano con los cofundadores en España: Néstor, 
 Hay una gran relación personal entre todos en la empresa y una cultura muy arraigada de colaboración, compartir la información y conocimientos entre todos. Mindcurv es una empresa con una filosofía abierta, nada de oscurantismo ni rollos raros. ¿Te atreves?
 
 # Con quién lo harás
-- **Néstor González (Managing Director)** – Más de 20 años de experiencia diseñando soluciones para el mundo digital y el e-commerce en particular. Cubano y perfeccionista (¿en serio?).
-- **Carmen Cantero (Deputy Managing Director)** – Con 14 años de experiencia desarrollando plataformas digitales, ha pasado por compañías como Telefónica, Bankia y El Corte Inglés entre otras. Concejala de festejos en la empresa, si tienes ganas de pasártelo bien, hazle sólo un comentario sobre algo que celebrar y ya tienes una stakeholder para tu idea. 
+- **[*Néstor González (Managing Director)*](https://www.linkedin.com/in/nestorgonzalez/)** – Más de 20 años de experiencia diseñando soluciones para el mundo digital y el e-commerce en particular. Cubano y perfeccionista (¿en serio?).
+- **[*Carmen Cantero (Deputy Managing Director)*](https://www.linkedin.com/in/carmen-cantero-d%C3%ADaz-a2404411/)** – Con 14 años de experiencia desarrollando plataformas digitales, ha pasado por compañías como Telefónica, Bankia y El Corte Inglés entre otras. Concejala de festejos en la empresa, si tienes ganas de pasártelo bien, hazle sólo un comentario sobre algo que celebrar y ya tienes una stakeholder para tu idea. 
 
 ![MindCurv Team](https://github.com/getmanfred/offers/blob/master/images/MindCurv/TeamMincurv.png)
 
 # Cuándo lo harás
-Mindcurv es una empresa con sedes en muchos países: España, Alemania, Holanda e India. Por lo tanto, no se puede entender la compañía sin flexibilidad. No se andan con tonterías y serás tú quien gestionará tu tiempo. En Mindcurv lo importante es aportar valor y no calentar la silla.
+Mindcurv es una empresa con sedes en muchos países: España, Alemania, Holanda e India. Por lo tanto, **no se puede entender la compañía sin flexibilidad**. No se andan con tonterías y serás tú quien gestionará tu tiempo. En Mindcurv lo importante es aportar valor y no calentar la silla.
 
 # Dónde lo harás
-La empresa cuenta con sedes por medio mundo, y empleados trabajando de manera remota desde diferentes partes de España. La sede principal en España está en Madrid, y tienen unas oficinas muy chulas en Alcobendas. 
+La empresa cuenta con sedes por medio mundo, y empleados trabajando de manera remota desde diferentes partes de España 🌏 . La sede principal en España está en Madrid, y tienen unas [*oficinas muy chulas en Alcobendas*](https://www.google.com/maps/place/Mindcurv+SL/@40.52973,-3.64928,15z/data=!4m5!3m4!1s0x0:0x5dda6952dddb2671!8m2!3d40.52973!4d-3.64928). 
 
-Podrás trabajar desde casa o acudir a las oficinas siempre que lo desees. Ahora, debido al COVID teletrabajarás al 100% desde casa, pero cuando la situación se normalice, de manera puntual es normal tener que ir a visitar a clientes, tanto dentro de España como a los diferentes países donde Mindcurv opera.
+**Podrás trabajar desde casa** o acudir a las oficinas siempre que lo desees. Ahora, debido al COVID teletrabajarás al 100% desde casa, **pero cuando la situación se normalice**, de manera puntual es normal **tener que ir a visitar a clientes**, tanto dentro de España como a los diferentes países donde Mindcurv opera.
 
 ![GIF_MindCurv](https://github.com/getmanfred/offers/blob/master/images/MindCurv/From%20home.gif)
 
@@ -66,7 +66,7 @@ Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede sa
 - Administración de sistemas **Linux/Unix en infraestructuras Cloud públicas e infraestructuras OnPremise**.
 - Conocimientos de automatización y gestión de infraestructuras.
 - *Conocimientos de CI - CD*.
-- Buen dominio de *inglés*.
+- Buen dominio de **inglés**.
 
 Para ir a por el 10:
 - Jenkins.
