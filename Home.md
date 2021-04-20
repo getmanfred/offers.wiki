@@ -95,7 +95,7 @@
 ](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(%E2%82%AC50%E2%88%92-60K-%E2%9E%95-stock)-en-Zscaler-(100%25-Remoto-%F0%9F%8F%A1))
 
 # DevOps, SRE, SysAd
-
+* [Mid Level DevOps (entre €40K ➖ 50) en Mindcurv (Madrid 🌐 con Remoto)](https://github.com/getmanfred/offers/wiki/Mid-Level-DevOps-(entre-%E2%82%AC40K-%E2%9E%96--50)-en-Mindcurv-(Madrid-%F0%9F%8C%90--con-Remoto))
 * [SRE (€50 − 60K) para Taiger 🐯 (100% Remoto)](https://github.com/getmanfred/offers/wiki/SRE-(%E2%82%AC50-%E2%88%92-60K)-para-Taiger-%F0%9F%90%AF-(100%25-Remoto))
 * [Devops (€50 − 60k) para Parclick (Full Remote 🏡)](https://github.com/getmanfred/offers/wiki/Devops-(%E2%82%AC50-%E2%88%92-60k)-para-Parclick-(Full-Remote--%F0%9F%8F%A1))
 * [Senior Linux SysAdmin (entre €40 y 50K) para Tulotero (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Linux-SysAdmin-(entre-%E2%82%AC40-y-50K)-para-Tulotero-(FULL-REMOTE-%F0%9F%8F%A1))
