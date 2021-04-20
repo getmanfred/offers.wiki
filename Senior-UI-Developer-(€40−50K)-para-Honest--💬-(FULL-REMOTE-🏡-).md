@@ -127,7 +127,7 @@ De forma transversal, serán claves la capacidad de **comunicación y colaboraci
 
 ## Qué ofrecen
 
-* 💸 Salario entre **€50 y 60K**.
+* 💸 Salario entre **€40-50K**.
 * 🏡  Posibilidad de trabajar en **remoto 100%**, con un horario flexible y compatible con la vida.
 * 💼 ESOP: **plan accionarial** (phantom shares) incluidas. 
 * 🤗 **Entorno de trabajo dinámico**, lleno de curiosidad intelectual y los retos adecuados para usarla.  
