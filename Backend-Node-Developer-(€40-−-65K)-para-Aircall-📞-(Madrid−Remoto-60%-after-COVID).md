@@ -107,7 +107,7 @@ La oficina de referencia en Madrid estará en la Avenida América, en We-work.
 
 En Aircall están en pleno crecimiento y Madrid va a ser uno de sus cuarteles generales. En todo cuartel es necesario tener un buen equipo de infantería, así que necesitan alguien con muchos tiros pegados y que disponga de los siguientes requisitos técnicos:
 * Tener al menos 5 años de experiencia trabajando como **backend con algún lenguaje tipado**.
-* Experiencia amplia en el uso de Javascript en back-end sobre **NodeJS**
+* Experiencia amplia en el uso de Javascript en back-end sobre **NodeJS** (y al menos un año con Typescript)
 * Haber trabajado en **Cloud pública** (preferiblemente si es con AWS) 
 * Soltura trabajando en entornos serverless (kudos si has trabajado con Microservicios)
 * Experiencia con **APIs** (definición e integración).
@@ -133,8 +133,9 @@ En Aircall tienen claro que el foco debe estar en el talento, pero es que han ti
 * 🧒 **150€/mes por cada hijo menor de 10 años** (¡¡sin límite de hijos!!!) 
 * 🌐 **40€/mes en concepto de pago de Wifi** mientras dure el trabajo remoto 100%, una vez se vuelva a la oficina se abona el 50% del transporte.
 * 🩺 **Seguro de salud a la persona que se incorpore y su familia directa (pareja e hijos).**
-* 🥡 Tarjeta restaurante: **9 €/día de lunes a jueves**.
+* 🥡 Tarjeta restaurante: **9 €/día de lunes a jueves**.  
 * 🌍 Ambiente diverso e inclusivo: % masculino / femenino, distintas nacionalidades, backgrounds....
+
 
 ## ¿Cómo aplico?
 
