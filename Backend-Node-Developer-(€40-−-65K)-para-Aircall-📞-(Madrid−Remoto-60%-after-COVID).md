@@ -71,7 +71,7 @@ Trabajan en equipo, y quieren que las siguientes incorporaciones sigan mantenien
 
 Son agilistas pero no talibanes de ninguna metodología Agile particular, stand-up daily, Sprint planning cada dos semanas y los viernes, todo el equipo de ingeniería comparte avances interesantes para que lo vean el resto de equipos. Eso sí, a las 15h todo el mundo a disfrutar del fin de semana.
 
-Además les gusta compartir su conocimiento con la comunidad. Os dejamos un ejemplo de un [Meetup](https://youtu.be/3Wa-cyOJQ5A) donde colaboraron como ponentes hace bien poquito.
+Además les gusta compartir su conocimiento con la comunidad. Os dejamos un ejemplo de un [Meetup](https://youtu.be/3Wa-cyOJQ5A) donde colaboraron como ponentes hace bien poquito. **NO TE PIERDAS EL VIDEO, TE ACLARARÁ MUCHO SOBRE COMO TRABAJAN**
 
 ## Con quién lo harás
 
