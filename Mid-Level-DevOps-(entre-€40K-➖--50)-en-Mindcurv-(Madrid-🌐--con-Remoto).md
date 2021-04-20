@@ -2,7 +2,7 @@
 Estamos gestionando **en exclusiva para nuestros amigos de Mindcurv** un proceso de selección para encontrar una pieza clave dentro de su equipo: un/a **Mid-Level DevOps para seguir haciendo crecer la compañía y ayudar a hacer magia en sus proyectos**.
 
 ¿No conoces Mindcurv? Pues su historia es muy interesante. [*Mindcurv*](https://mindcurv.com/) nace en España y Alemania, dos empresas independientes, que se encuentran y que tras trabajar en muchos proyectos similares y colaborar en muchos otros surge un flechazo y deciden unirse y poder llegar a más y mejores clientes.
-A día de hoy Mindcurv **no para de crecer y ya son aproximadamente 250 personas repartidas por todo el mundo**. Sí, **es una empresa internacional 🗺**️ y es algo de lo que están orgullosos. Ayudan a sus clientes en sus procesos de transformación digital, tanto en el desarrollo de aplicaciones como en el soporte y explotación de sus sistemas.
+A día de hoy Mindcurv **no para de crecer y ya son aproximadamente 250 personas repartidas por todo el mundo**. Sí, **es una empresa internacional 🗺 **️ y es algo de lo que están orgullosos. Ayudan a sus clientes en sus procesos de transformación digital, tanto en el desarrollo de aplicaciones como en el soporte y explotación de sus sistemas.
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que **os ayudaremos a afrontarlas con todas las garantías posibles y **BRILLAR** en ellas.**
 
@@ -16,7 +16,7 @@ Si vamos un poco más en detalle de las que serán tus tareas, estas serán las 
 - **Automatización de despliegues**.
 - Te encargarás del **aprovisionamiento, configuración, mantenimiento de la arquitectura**, siempre **desde el punto de vista de la automatización**.
 - Ayudarás en los procesos de diseño de arquitectura. Eres un perfil “medior”, por lo que siempre tendrás apoyo en este tipo de tareas.
-- **Documentación de todos** estos procesos de los que hemos hablado 😀.
+- **Documentación de todos** estos procesos de los que hemos hablado 😀 .
 - Ser capaz de transmitir todo este conocimiento a los equipos de operaciones.
 - Ser un loco del tuning y de la mejora continua.
 - Implementación de sistemas de monitorización.
@@ -68,7 +68,7 @@ Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede sa
 - *Conocimientos de CI - CD*.
 - Buen dominio de **inglés**.
 
-Para ir a por el 10:
+**Para ir a por el 10:**
 - Jenkins.
 - Haberte pegado con aplicaciones PHP (Magento, Typo3, LAMP Stack).
 - Herramientas de monitorización (Sensu, Nagios, ELK-Stack).
