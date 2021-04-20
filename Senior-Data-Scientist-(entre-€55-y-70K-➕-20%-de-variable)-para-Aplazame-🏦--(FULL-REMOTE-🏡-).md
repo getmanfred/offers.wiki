@@ -1,3 +1,5 @@
+>> PROCESO CERRADO. NO SE ADMITEN MÁS CANDIDATURAS
+
 [Aplazame](https://aplazame.com/) es una FinTech adquirida por el grupo WiZink Bank que ofrece financiación instantánea para compras online y offline. Sin papeleo, sin letra pequeña y sin llamar a tu banco. Sólo tú con tu móvil y en cuestión de segundos.
 
 Su principal objetivo es ofrecer productos financieros simples, transparentes y justos, que permita a la gente comprar con flexibilidad. Si quieres participar en el reto que supone trabajar y aprender en una de las historias de éxito más importantes del panorama nacional, desde Manfred estamos gestionando en exclusiva para Aplazame una posición de **Senior Data Scientist con sólidos conocimientos estadísticos**, que complemente su equipo de Credit Risk. Si crees que encajas con el perfil, no pierdas la oportunidad, ¡¡queremos saber de ti!!
