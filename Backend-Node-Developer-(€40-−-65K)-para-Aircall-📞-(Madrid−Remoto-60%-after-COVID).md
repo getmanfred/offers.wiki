@@ -77,10 +77,10 @@ Además les gusta compartir su conocimiento con la comunidad. Os dejamos un ejem
 
 En Aircall te vas a encontrar un euipo humano inmejorable cargado de talento y distribuido en pequeños squads, así que como aun no tienes el tuyo asignado te vamos a presentar a los referentes técnicos que lideran estos equipos:
 
-[Pablo Martinez:](https://www.linkedin.com/in/pmartinezsserrano/) Lead Software Engineer 
-[Javier López:](https://www.linkedin.com/in/javier-lopez-moratalla/)  Lead Software Engineer 
-[Beatriz Delgado:](https://www.linkedin.com/in/beatriz-delgado-reim%C3%BAndez-3067424/) Engineering Manager
-[Robert S.:](https://www.linkedin.com/in/rsalesas/) CTO 
+* [Pablo Martinez:](https://www.linkedin.com/in/pmartinezsserrano/) Lead Software Engineer 
+* [Javier López:](https://www.linkedin.com/in/javier-lopez-moratalla/)  Lead Software Engineer 
+* [Beatriz Delgado:](https://www.linkedin.com/in/beatriz-delgado-reim%C3%BAndez-3067424/) Engineering Manager
+* [Robert S.:](https://www.linkedin.com/in/rsalesas/) CTO 
 
 
 ## Cuándo lo harás
