@@ -3,7 +3,7 @@ Estamos colaborando en exclusiva con nuestros amigos de [Aircall](https://aircal
 Aircall es un sistema telefónico moderno pensado para optimizar la gestión del centro de llamadas de sus clientes. Su aplicación se integra con múltiples sistemas de terceros (CRM, ERP,...) con el objetivo de facilitar el trabajo a los equipos de ventas y soporte. 
 El principal foco de Aircall está en la simplificación de la gestión de las llamadas independientemente del número de colaboradores, del volumen de las mismas o de la cantidad de países con los que se establecen las comunicaciones. 
 
-**Su oferta se basa en una solución de voz basada totalmente en la nube, que se integra a la perfección múltiples herramientas aportando todo el valor posible en tiempo real a los interlocutores de cada llamada**. Han recaudado **más de 00 millones desde 2015** y su base de clientes no para de crecer, siendo ya más de 6.000!!!
+**Su oferta se basa en una solución de voz basada totalmente en la nube, que se integra a la perfección múltiples herramientas aportando todo el valor posible en tiempo real a los interlocutores de cada llamada**. Han recaudado **más de 100 millones desde 2015** y su base de clientes no para de crecer, siendo ya más de 6.000!!!
 
 Disponen de equipos distribuidos repartidos por todo el mundo; París, Nueva York, Sydney, Madrid e incluso algunas ubicaciones remotas. La oficina de Madrid es bastante reciente, así que ahora hay que llenarla!! 😂 Están buscando  personas entusiastas, que estén listas para innovar y tener un impacto positivo.
 
