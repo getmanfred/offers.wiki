@@ -1,6 +1,6 @@
-Estamos gestionando en exclusiva para nuestros amigos de [Honest](https://www.honest.is/) un puestazo de **Senior de Frontend**, una persona que añada peso técnico específico a un equipo que bajo el radar está rompiendo objetivos.  
+Estamos gestionando en exclusiva para nuestros amigos de [Honest](https://www.honest.is/) un puestazo de **Senior de Frontend**, y estan buscando una persona híbrida que aporte conocimiento tanto en desarrollo JS como en la parte de diseño, así que les da igual que seas un/a programador/a de corazón con alma de diseñador/a o viceversa.  
 
-Buscamos a alguien que personifique la **combinación de la apreciación por el diseño de interfaz y visual con la capacidad de traducir esos diseños a código HTML/CSS/JS moderno**, eficiente, escalable y accesible. Trabajando en un equipo integrado de producto, se ocupará de la intersección entre los requerimientos visuales y funcionales de la interfaz y los aspectos prácticos de su integración en el stack de desarrollo.
+Buscan a alguien que personifique la **combinación de la apreciación por el diseño de interfaz y visual con la capacidad de traducir esos diseños a código HTML/CSS/JS moderno**, eficiente, escalable y accesible. Trabajando en un equipo integrado de producto, se ocupará de la intersección entre los requerimientos visuales y funcionales de la interfaz y los aspectos prácticos de su integración en el stack de desarrollo.
 
 En Honest, quieren poner la tecnología al servicio de las conversaciones entre empresas y clientes. Su foco está puesto en las conversaciones humanas, Honest amplifica las capacidades del agente de soporte para que puedan {encontrar / conseguir / saber} todo lo que necesiten mientras están hablando con sus clientes.
 
@@ -25,17 +25,21 @@ Si te interesa esta oportunidad, ¡haznos un ping! Te guiaremos a través de tod
 
 ## Qué harás
 
-Honest está construido como un [monolito](https://m.signalvnoise.com/the-majestic-monolith/) Rails (pronto en Rails 6), corriendo en Heroku. Tienen un stack muy standard, con PostgreSQL como RDBMS y Redis para cacheado y gestión de colas (vía [Sidekiq](https://sidekiq.org/)). Las vistas están hechas con [Slim](http://slim-lang.com/). Se usa el asset pipeline tradicional de Rails, aunque con el cambio a Rails 6 seguramente ya trabajarás directamente con Webpack.
-
+Honest está construido como un [monolito](https://m.signalvnoise.com/the-majestic-monolith/) Rails (pronto en Rails 6), corriendo en Heroku.
 Para los estilos se manejan con una metodología propia que construye sobre [BEM](http://getbem.com/).
 
 El stack actual JS es muy sencillo; se apoya en jQuery prácticamente solo para el manejo de eventos, con un mini framework desarrollado por ellos para encapsular los distintos  aspectos. El testing de front se realiza como tests E2E con Cypress.
 
-Entre las prioridades de front con las que te encontrarás al incorporarte están: la mencionada transición a [Webpacker](https://github.com/rails/webpacker)/Webpack, a Typescript y a [Hotwire](https://hotwire.dev/); y el añadir tests unitarios JS y mejorar la cobertura de test E2E. Naturalmente tendrás voz y voto tanto en la implementación como en la validación de que cada una de estas soluciones es la más adecuada a nuestras necesidades previstas.
+Están en plena transición a [Webpacker](https://github.com/rails/webpacker)/Webpack, a Typescript y a [Hotwire](https://hotwire.dev/); y el añadir tests unitarios JS y mejorar la cobertura de test E2E. Naturalmente tendrás voz y voto tanto en la implementación como en la validación de que cada una de estas soluciones aportando tu punto de vista en cada una de ellas. 
 
-Más allá de stack actual y desarrollos actuales y próximos, el marco estratégico inmediato del producto te llevará a supervisar formatos del front de Honest que funcionen integrados con otros productos y plataformas: te verás colaborando con UX y backend en imaginar y desarrollar un Honest que funcione en forma de sidebar de Firefox, o renderizado dentro de los UI de [Zendesk](https://develop.zendesk.com/hc/en-us/articles/360001074968-Building-a-server-side-app-Part-1-Core-concepts) o [Salesforce](https://developer.salesforce.com/docs/atlas.en-us.platform_connect.meta/platform_connect/canvas_framework_intro.htm). 
+Más allá de stack con el que trabajan y desarrollos actuales y próximos, el marco estratégico inmediato del producto te llevará a supervisar formatos del front de Honest que funcionen integrados con otros productos y plataformas: te verás colaborando con UX y backend en imaginar y desarrollar un Honest que funcione en forma de sidebar de Firefox, o renderizado dentro de los UI de [Zendesk](https://develop.zendesk.com/hc/en-us/articles/360001074968-Building-a-server-side-app-Part-1-Core-concepts) o [Salesforce](https://developer.salesforce.com/docs/atlas.en-us.platform_connect.meta/platform_connect/canvas_framework_intro.htm). 
 
-La metodología de trabajo cambia con el crecimiento del equipo y la empresa, pero siempre seguirá principios ágiles, con independencia de las herramientas concretas usadas. En la actualidad centralizan los procesos en tableros Kanban en Jira.
+Principalmente tus responsabilidades se centrarán en:
+* Traducirás los wireframes de diseño de UX / UI al código real que producirá elementos visuales de la aplicación. 
+* Trabajarás con los diseñadores de UX/UI y cerrarás la brecha entre el diseño gráfico y la implementación técnica, asumiendo un papel activo en ambos lados y definiendo cómo se ve la aplicación y cómo funciona. 
+* Serás el/la guardián/a de su documentación de frontend y guías de estilo.
+* Guiarás la estrategia a nivel de "herramientas front", desde preprocesadores, pasando por empaquetadores JS, hasta la implementación de Honest en una variedad de dispositivos y plataformas.
+* Trabajarás con un equipo de expertos pequeño y en crecimiento que sabe cómo apreciar las alegrías de una capa de interfaz moderna, accesible y eficaz.
 
 ### En 1 mes...
 
@@ -109,10 +113,14 @@ A medida que vayan creciendo, buscarán iniciativas que satisfagan las necesidad
 Están buscando a una persona **curiosa, con inquietudes y que le guste plantearse el por qué de las cosas**. Si atendemos al apartado técnico, les gustaría alguien que disponga de las siguientes competencias:
 
 * Amplia experiencia en la **creación de productos digitales, especialmente en entornos web**, y con procesos de diseño centrados en las personas (los usuarios).
-* Amplia experiencia en todos los aspectos de la **maquetación HTML/CSS para aplicaciones de gran escala**, incluyendo herramientas, buenas prácticas y metodologías.
-* El stack de Honest es en **Rails**, así que la familiaridad con sus procesos de integración de front es un plus (aunque no es imprescindible) 
+* Amplia experiencia en todos los aspectos de la **maquetación HTML/CSS**, incluyendo herramientas modernas, buenas prácticas y metodologías.
 * Sobre JS, prefieren **conocimiento sólido de “Vanilla JS”** a experiencia limitada con un framework concreto, y sobre todo la capacidad de evaluar y decidir sobre las necesidades concretas para las necesidades del momento actual y su evolución futura.
 * Esperan conocimientos, curiosidad, interés y capacidad de **liderar la toma de decisiones** en: testing, monitorización, rendimiento y escalabilidad, internacionalización, accesibilidad y evaluación de nuevas prácticas y herramientas de todo lo relacionado con la capa de frontend.
+
+Si aparte de los requisitos anteriores puedes aportar algunos de los siguientes, conseguirás kudos muy valiosos para posicionarte en la pole por el puesto:
+* El stack de Honest es en **Rails**, así que la familiaridad con sus procesos de integración de front es un plus (aunque no es imprescindible) 
+* Conocimientos de **UX/UI**
+* Experiencia en la definición de **Design Systems y/o Style Guides**.
 
 De forma transversal, serán claves la capacidad de **comunicación y colaboración con el resto del equipo**.
 
