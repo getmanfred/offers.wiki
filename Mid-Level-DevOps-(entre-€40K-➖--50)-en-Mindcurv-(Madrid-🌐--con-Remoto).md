@@ -97,7 +97,7 @@ Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede sa
 
 
 # ¿Cómo aplico?
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, **sólo tienes que [*rellenar este sencillo formulario.*]() **. Por favor**, **indica** en tu "Dream Job" **que aplicas para el puesto de Tech Lead Frontend en Mindcurv**. 
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, **sólo tienes que [*rellenar este sencillo formulario.*](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Mindcurv_Abril21_MidDevOps&offer=Mid%20Data%20Engineer%20at%20COverWallet&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com) **. Por favor**, **indica** en tu "Dream Job" **que aplicas para el puesto de Tech Lead Frontend en Mindcurv**. 
 Si lo prefieres, escríbeme a raul.cotrina@getmanfred.com y comentamos la posición, el proceso y cómo podemos ayudarte desde Manfred. _¡Graciñas!_
 
 Por supuesto, si no estás interesa@, te **estaré eternamente agradecido si compartes este documento con cualquiera que pueda estarlo** :D.
