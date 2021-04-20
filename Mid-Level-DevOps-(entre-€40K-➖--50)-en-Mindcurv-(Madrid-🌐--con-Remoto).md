@@ -4,7 +4,7 @@ Estamos gestionando **en exclusiva para nuestros amigos de Mindcurv** un proceso
 ¿No conoces Mindcurv? Pues su historia es muy interesante. [*Mindcurv*](https://mindcurv.com/) nace en España y Alemania, dos empresas independientes, que se encuentran y que tras trabajar en muchos proyectos similares y colaborar en muchos otros surge un flechazo y deciden unirse y poder llegar a más y mejores clientes.
 A día de hoy Mindcurv **no para de crecer y ya son aproximadamente 250 personas repartidas por todo el mundo**. Sí, **es una empresa internacional 🗺**️ y es algo de lo que están orgullosos. Ayudan a sus clientes en sus procesos de transformación digital, tanto en el desarrollo de aplicaciones como en el soporte y explotación de sus sistemas.
 
-Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que **os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR** en ellas.**
+Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que **os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR** en ellas.
 
 # Qué harás
 Mindcurv ha entendido que **la automatización es el camino a seguir**, por eso esta posición tiene la coletilla de _“Infrastructure Developer”._ **Tu labor será la creación de la infraestructura necesaria para que tus compañeros puedan dar lo mejor de sí. Claro, todo de manera automatizada y usando técnicas de _“Infrastructure-as-Code”_**
@@ -97,7 +97,7 @@ Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede sa
 
 
 # ¿Cómo aplico?
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, **sólo tienes que [*rellenar este sencillo formulario.*](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Mindcurv_Abril21_MidDevOps&offer=Mid%20Data%20Engineer%20at%20COverWallet&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com) **. Por favor**, **indica** en tu "Dream Job" **que aplicas para el puesto de Tech Lead Frontend en Mindcurv**. 
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, **sólo tienes que [*rellenar este sencillo formulario.*](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Mindcurv_Abril21_MidDevOps&offer=Mid%20DevOps%20at%20Mindcurv&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com)**. Por favor, **indica** en tu "Dream Job" **que aplicas para el puesto de Tech Lead Frontend en Mindcurv**. 
 Si lo prefieres, escríbeme a raul.cotrina@getmanfred.com y comentamos la posición, el proceso y cómo podemos ayudarte desde Manfred. _¡Graciñas!_
 
 Por supuesto, si no estás interesa@, te **estaré eternamente agradecido si compartes este documento con cualquiera que pueda estarlo** :D.
