@@ -3,9 +3,9 @@ Estamos colaborando en exclusiva con nuestros amigos de [Aircall](https://aircal
 Aircall es un sistema telefónico moderno pensado para optimizar la gestión del centro de llamadas de sus clientes. Su aplicación se integra con múltiples sistemas de terceros (CRM, ERP,...) con el objetivo de facilitar el trabajo a los equipos de ventas y soporte. 
 El principal foco de Aircall está en la simplificación de la gestión de las llamadas independientemente del número de colaboradores, del volumen de las mismas o de la cantidad de países con los que se establecen las comunicaciones. 
 
-**Su oferta se basa en una solución de voz basada totalmente en la nube, que se integra a la perfección múltiples herramientas aportando todo el valor posible en tiempo real a los interlocutores de cada llamada**. Han recaudado **más de 100 millones desde 2015** y su base de clientes no para de crecer, siendo ya más de 6.000!!!
+**Su oferta se basa en una solución de voz basada totalmente en la nube, que se integra a la perfección múltiples herramientas aportando todo el valor posible en tiempo real a los interlocutores de cada llamada**. Han recaudado **más de 100 millones desde 2015** y su base de clientes no para de crecer, ¡¡¡siendo ya más de 6.000!!!
 
-Disponen de equipos distribuidos repartidos por todo el mundo; París, Nueva York, Sydney, Madrid e incluso algunas ubicaciones remotas. La oficina de Madrid es bastante reciente, así que ahora hay que llenarla!! 😂 Están buscando  personas entusiastas, que estén listas para innovar y tener un impacto positivo.
+Disponen de equipos distribuidos repartidos por todo el mundo: París, Nueva York, Sydney, Madrid e incluso algunas ubicaciones remotas. La oficina de Madrid es bastante reciente, ¡¡así que ahora hay que llenarla 😂!! Están buscando  personas entusiastas, que estén listas para innovar y tener un impacto positivo.
 
 >
 <br>
@@ -13,7 +13,7 @@ Disponen de equipos distribuidos repartidos por todo el mundo; París, Nueva Yor
 <br>
 <br>
 
-Si te interesa esta oportunidad, ¡haznos un ping! Te guiaremos a través de todo el proceso para asegurarnos de que puedas BRILLAR y tener éxito :)
+Si te interesa esta oportunidad, ¡haznos un _ping_! Te guiaremos a través de todo el proceso para asegurarnos de que puedas BRILLAR y tener éxito :)
 
 ## Qué harás
 
@@ -29,12 +29,12 @@ Haciendo uso de un stack variado de tecnologías, apropiadas para cada caso y si
 Te comentamos algunas de las funciones que harás en tu día a día ;)
 * Participarás en el análisis de requisitos para ayudar a **proporcionar las soluciones técnicas** y comerciales adecuadas para sus clientes.
 * Participarás activamente en el **diseño, la arquitectura y E2E Delivery** en desarrollos claves para Aircall.
-* Programarás **código escalable y limpio** y participarás en las fases de Testing y despliegue de aplicaciones y sistemas
-* Igualmente realizarás **code reviews y refactorizaciones** eliminando deuda técnica.
+* Programarás **código escalable y limpio** y participarás en las fases de Testing y despliegue de aplicaciones y sistemas.
+* Igualmente, realizarás **code reviews y refactorizaciones** eliminando deuda técnica.
 * Ayudarás en la **optimización del rendimiento de la plataforma y el producto**, así como la monitorización en vivo del producto de Aircall -recordemos que la plataforma trabaja en real time-
 * **Mentorizarás** a los perfiles más junior y te verás involucrado/a en la toma de decisiones de producto a alto nivel.
 
-En cuanto a buenas prácticas no son “talibanes” pero lo vas a pasar mal si te suenen a chino términos tales como TDD, BDD, peer-programing y utilización de principios SOLID para hacer clean code… así que más vale que esto lo traigas de casa 😅
+En cuanto a buenas prácticas no son “súper hardcore”, pero lo vas a pasar mal si te suenen a chino términos tales como TDD, BDD, peer-programing y utilización de principios SOLID para hacer clean code… así que más vale que esto lo traigas de casa 😅.
 
 ### En 1 mes...
 
@@ -50,7 +50,7 @@ Serás también capaz de entender el backend de Aircall, tanto su código como s
 Cada vez entenderás más partes de la arquitectura y podrás acometer desarrollos más ambiciosos y menos acotados.
 Los clientes de Aircall dispondrán de funcionalidades en producción que habrán sido desarrolladas por tí, estarás dejando tu huella en el ADN del producto poco a poco.
 
-Tu nivel de comprensión tanto del producto como de su código será suficiente para entrar en discusiones profundas con el resto del equipo, ¡y convencer en algunas, incluso!
+Tu nivel de comprensión tanto del producto como de su código será suficiente para entrar en discusiones profundas con el resto del equipo, ¡e incluso convencer en algunas!
 
 
 
@@ -85,9 +85,9 @@ En Aircall te vas a encontrar un euipo humano inmejorable cargado de talento y d
 
 ## Cuándo lo harás
 
-En Aircall tienen horario flexible, y podrás decidir cuando entrar y cuando salir, pero de cara a una buena gestión de los distintos equipos y la coordinación de reuniones, recomiendan que la entrada sea entre las 8-10 de la mañana y la salida entre las 17-19.
+En Aircall tienen horario flexible, y podrás decidir cuándo entrar y cuándo salir, pero de cara a una buena gestión de los distintos equipos y la coordinación de reuniones, recomiendan que la entrada sea entre las 8-10 de la mañana y la salida entre las 17-19.
 
-Eso sí, los viernes hay jornada intensiva y **TAMBIÉN EN VERANO!!** (de 8 a15h) 🤪
+Eso sí, los viernes hay jornada intensiva, ¡¡y **TAMBIÉN EN VERANO**!! (de 8 a15h) 🤪
 
 <br>
 <img src="https://github.com/getmanfred/offers/blob/master/images/Beach%20Aircall.gif" alt="Beach Aircall" width="60%"></img>
@@ -96,7 +96,7 @@ Eso sí, los viernes hay jornada intensiva y **TAMBIÉN EN VERANO!!** (de 8 a15h
 
 ## Dónde lo harás
 
-En AIRCALL son Remote friendly pero también conocen los beneficios de que el equipo cree lazos y se vea de vez en cuando por la oficina. Eso si, de momento y hasta que el COVIDGEDOM lo permita, trabajan en retomo. 
+En AIRCALL son Remote friendly pero también conocen los beneficios de que el equipo cree lazos y se vea de vez en cuando por la oficina. Eso sí, de momento y hasta que el COVIDGEDÓN lo permita, trabajan en retomo. 
 
 Una vez acabe todo esto, les gustaría que cada uno de los equipos vayan por la oficina 2-3 días por semana y hacerlo coincidir con reuniones que el equipo pueda hacer conjuntamente, como sprint-planning, reuniones estratégicas, retrospectivas y cualquier otra reunión que el equipo considere importante.
 
@@ -123,17 +123,17 @@ Si no cumples con todo al 100%, pero tienes claro que podrías cuadrar con el pu
 
 ## Qué ofrecen
 
-En Aircall tienen claro que el foco debe estar en el talento, pero es que han tirado la casa por la ventana con el siguiente paquete de beneficios...IN-CRE-Í-BLE!! 🤤🤤
+En Aircall tienen claro que el foco debe estar en el talento, pero es que han tirado la casa por la ventana con el siguiente paquete de beneficios...¡¡IN-CRE-Í-BLE!! 🤤🤤
 
 * 💸 Ofrecen salario competitivo: entre **€40-65k** -según nivel de seniority, [Mid o Senior]-
 * 💼 Paquete de **Stock Options**.
 * 🕔 Conciliación, **flexibilidad horaria** y humana.
 * 📆 **25 días de vacaciones**
 * 👙 **Jornada intensiva los viernes y en verano**
-* 🧒 **150€/mes por cada hijo menor de 10 años** (sin límite de hijos!!!) 
+* 🧒 **150€/mes por cada hijo menor de 10 años** (¡¡sin límite de hijos!!!) 
 * 🌐 **40€/mes en concepto de pago de Wifi** mientras dure el trabajo remoto 100%, una vez se vuelva a la oficina se abona el 50% del transporte.
 * 🩺 **Seguro de salud a la persona que se incorpore y su familia directa (pareja e hijos).**
-* 🥡 Tarjeta restaurante: **9 €/día de Lunes a Jueves**.
+* 🥡 Tarjeta restaurante: **9 €/día de lunes a jueves**.
 * 🌍 Ambiente diverso e inclusivo: % masculino / femenino, distintas nacionalidades, backgrounds....
 
 ## ¿Cómo aplico?
