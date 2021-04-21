@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO.
+
+***
 
 Las mejores previsiones para [Capchase](http://capchase.com) se han roto y quieren seguir reforzando su equipo para atacar varios retos nuevos y acelerar sus planes de crecimiento. Esta startup que ya es un cohete está transformando radicalmente la financiación de las compañías SaaS al proporcionarles por adelantado el montante de los contratos que firmen llevándose a cambio una pequeña cuota.
 
