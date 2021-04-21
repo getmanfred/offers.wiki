@@ -1,3 +1,7 @@
+>> PROCESO PARADO
+
+***
+
 Este 2021 lo hemos cogido con ganas, así que volvemos a la carga para dejaros por aquí un P-U-E-S-T-A-Z-O que hemos diseñado con el equipo de Hanzo para incorporar a un **Technical Lead** cuya misión es tanto ayudar a definir y aterrizar proyectos actuales como expandir el offering técnico hacia nuevos horizontes.  
 
  ![Hanzo](https://github.com/getmanfred/offers/blob/master/images/HanzoStudio/Hanzo_toystory.gif)
