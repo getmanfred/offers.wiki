@@ -1,3 +1,7 @@
+>> PROCESO FINALIZADO ^^ Tucuvi ya tiene a su nuevo Developer
+
+***
+
 Este año pasado llegó a nosotros para cambiar nuestras vidas… Pero también ha impulsado a muchas personas a innovar y crear proyectos que impacten en la sociedad. Hoy venimos a contaros una de ellas.
 
 **[Tucuvi](https://tucuvi.com/) es una startup tecnológica que ayuda a los profesionales sanitarios a cuidar mejor de sus pacientes a través de Inteligencia Artificial y tecnología de voz**. Con este p-r-o-y-e-c-t-a-z-o, están contribuyendo al [desarrollo sostenible 3](https://www.undp.org/content/undp/es/home/sustainable-development-goals/goal-3-good-health-and-well-being.html)  y al [objetivo 9 de Inovación y Industria](https://www.un.org/sustainabledevelopment/es/infrastructure/). 
