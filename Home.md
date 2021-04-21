@@ -427,7 +427,7 @@
 * FINALIZADO [Scrum Master (hasta 35K) para PcComponentes (Granada)](https://github.com/getmanfred/offers/wiki/Scrum-Master-(hasta-35K)-para-PcComponentes-(Granada))
 
 ## Team Lead / Engineer Manager
-* FIANLIZADO [Tech Lead (entre €55 y 70K con Stock Options) para Capchase 🏡 Full Remote I 2nd position](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC55-y-70K-con-Stock-Options)-para-Capchase-%F0%9F%8F%A1-Full-Remote-%7C-2nd-position)
+* FINALIZADO [Tech Lead (entre €55 y 70K con Stock Options) para Capchase 🏡 Full Remote I 2nd position](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC55-y-70K-con-Stock-Options)-para-Capchase-%F0%9F%8F%A1-Full-Remote-%7C-2nd-position)
 * FINALIZADO [Tech Lead (€50 − 60k) en Hanzo Studio (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC50-%E2%88%92-60k)-en-Hanzo-Studio-(%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Tech Lead (hasta €55k) para Rolnik Capital Owners 📈 (Madrid Centro)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC55k)-para-Rolnik-Capital-Owners-%F0%9F%93%88-(Madrid-Centro))
 * FINALIZADO [Tech Lead (€42 − 48k) para C95 📐 (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC42-%E2%88%92-48k)-para-C95-%F0%9F%93%90-(Madrid))
