@@ -26,7 +26,6 @@
 * [Backend Developer Orientado a Web Scraping (€45 − 55K) para StyleSage 👜 (en Madrid)](https://github.com/getmanfred/offers/wiki/Backend-Developer-orientaci%C3%B3n-a-Web-Scraping-(%E2%82%AC45-%E2%88%92-55K)-para-StyleSage-%F0%9F%91%9C-(en-Madrid))
 * [Magento Developer (€35 ➖ 45K) en Mi Tienda de Arte 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Magento-Developer-(%E2%82%AC35-%E2%9E%96-45K)-en-Mi-Tienda-de-Arte-%F0%9F%8F%A1-Full-Remote)
 * [Backend Node Developer (Hasta 50K) para Payvision 💳 (Madrid−Remoto 40% after COVID)](https://github.com/getmanfred/offers/wiki/Backend-Node-Developer-(Hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid%E2%88%92Remoto-40%25-after-COVID))
-* [Backend Developer (entre €35 y 45K) para Tucuvi 🦄 (Full Remote 🏡)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(entre-%E2%82%AC35-y-45K)-para-Tucuvi-%F0%9F%A6%84-(Full-Remote-%F0%9F%8F%A1))
 * [.NET Developer (hasta 50K) para Payvision 💳 (Madrid − Remote 40% after COVID)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid-%E2%88%92-Remote-40%25-after-COVID))
 * [Backend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
 * [Staff Engineer (a partir de 80k ➕ Perks) en Personio  🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Staff-Engineer-(a-partir-de-80k-%E2%9E%95-Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
@@ -107,7 +106,6 @@
 # Team Lead / Engineer Manager
 
 * [Tech Lead (€45 - 52K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(45-%E2%88%92-52K%E2%82%AC-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
-* [Tech Lead (€50 − 60k) en Hanzo Studio (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC50-%E2%88%92-60k)-en-Hanzo-Studio-(%F0%9F%8F%A1-Full-Remote))
 * [Tech Lead (entre €55 y 70K con Stock Options) para Capchase 🏡 Full Remote I 2nd position](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC55-y-70K-con-Stock-Options)-para-Capchase-%F0%9F%8F%A1-Full-Remote-%7C-2nd-position)
 * [Development Manager (€65 − 70k ➕ Stock) en JFrog (Madrid con remoto💻)](https://github.com/getmanfred/offers/wiki/Development-Manager-(%E2%82%AC65-%E2%88%92-70k-%E2%9E%95-Stock)-en-JFrog-(Madrid-con-remoto%F0%9F%92%BB))
 * [Engineering Manager (€70 − 80k + Perks) en Personio 🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(%E2%82%AC70-%E2%88%92-80k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
@@ -140,6 +138,7 @@
 
 ## Backend
 
+* FINALIZADO [Backend Developer (entre €35 y 45K) para Tucuvi 🦄 (Full Remote 🏡)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(entre-%E2%82%AC35-y-45K)-para-Tucuvi-%F0%9F%A6%84-(Full-Remote-%F0%9F%8F%A1))
 * FINALIZADO [Senior Java Developer (hasta 60k) en Nextail (100% Remote 🏠)](https://github.com/getmanfred/offers/wiki/Senior-Java-Developer-(hasta-60k)-en-Nextail-(100%25-Remote-%F0%9F%8F%A0))
 * FINALIZADO [Java Developer (€35 ➖ 40K) para TEVA 🏡 en Madrid con Remoto 40%➖60% after COVID](https://github.com/getmanfred/offers/wiki/Java-Developer-(%E2%82%AC35-%E2%9E%96-40K)-para-TEVA-%F0%9F%8F%A1-en-Madrid-con-Remoto-40%25%E2%9E%9660%25-after-COVID)
 * FINALIZADO [Senior Backend Developer (€40−50K) para BIPI 🚘 (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC40%E2%88%9250K)-para-BIPI-%F0%9F%9A%98-(FULL-REMOTE-%F0%9F%8F%A1))
@@ -430,6 +429,7 @@
 
 ## Team Lead / Engineer Manager
 
+* FINALIZADO [Tech Lead (€50 − 60k) en Hanzo Studio (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC50-%E2%88%92-60k)-en-Hanzo-Studio-(%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Tech Lead (hasta €55k) para Rolnik Capital Owners 📈 (Madrid Centro)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC55k)-para-Rolnik-Capital-Owners-%F0%9F%93%88-(Madrid-Centro))
 * FINALIZADO [Tech Lead (€42 − 48k) para C95 📐 (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC42-%E2%88%92-48k)-para-C95-%F0%9F%93%90-(Madrid))
 * FINALIZADO [Engineering Manager (hasta €60K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(hasta-%E2%82%AC60K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
