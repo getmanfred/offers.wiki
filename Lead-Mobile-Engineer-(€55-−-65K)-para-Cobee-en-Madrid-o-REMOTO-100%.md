@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO
+
+***
+
 Nuestros amigos de [Cobee](https://cobee.io/) nos han pedido que les echemos un cable para encontrar al siguiente miembro del equipazo que están montando y es uno de esos proyectos que nos encanta arrancar 🎉. Necesitan incorporar a sus filas un/a Lead Mobile Engineer que quiera crecer para liderar esa parte del desarrollo y hacer crecer el proyecto que tienen montado para seguir poniendo patas arriba el mercado.
 
 Cobee es la startup española que está revolucionando la gestión de los beneficios para empleados. Ganadores del BBVA Open Talent 2019, la mayor competición de startups fintech a nivel mundial y del CNP Start, ya están trabajando con más de un centenar de compañías nacionales e internacionales, como Telefónica o Glovo.
