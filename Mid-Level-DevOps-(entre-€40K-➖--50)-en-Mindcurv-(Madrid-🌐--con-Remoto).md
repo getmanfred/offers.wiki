@@ -96,7 +96,7 @@ Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede sa
 - 💪 **Horario flexible**. 
 
  
-[![Video Aniversario MindCurv](https://github.com/getmanfred/offers/blob/master/images/MindCurv/mindcurv_atenas.JPG)](https://www.youtube.com/watch?v=YEDITDLqqco&t=9s)
+[![Video Aniversario MindCurv](https://github.com/getmanfred/offers/blob/master/images/MindCurv/mindcurv_atenas.JPG)](https://www.youtube.com/watch?v=UOt22OtqlNg)
 
 
 # ¿Cómo aplico?
