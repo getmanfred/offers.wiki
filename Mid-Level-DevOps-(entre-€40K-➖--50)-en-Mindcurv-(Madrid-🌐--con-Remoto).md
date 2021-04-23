@@ -2,7 +2,7 @@
 Estamos gestionando **en exclusiva para nuestros amigos de Mindcurv** un proceso de selección para encontrar una pieza clave dentro de su equipo: un/a **Mid-Level DevOps para seguir haciendo crecer la compañía y ayudar a hacer magia en sus proyectos**.
 
 ¿No conoces Mindcurv? Pues su historia es muy interesante. [*Mindcurv*](https://mindcurv.com/) nace en España y Alemania, dos empresas independientes, que se encuentran y que tras trabajar en muchos proyectos similares y colaborar en muchos otros surge un flechazo y deciden unirse y poder llegar a más y mejores clientes.
-A día de hoy Mindcurv **no para de crecer y ya son aproximadamente 250 personas repartidas por todo el mundo**. Sí, **es una empresa internacional 🗺**️ y es algo de lo que están orgullosos. Ayudan a sus clientes en sus procesos de transformación digital, tanto en el desarrollo de aplicaciones como en el soporte y explotación de sus sistemas.
+A día de hoy Mindcurv **no para de crecer y ya son aproximadamente 300 personas repartidas por todo el mundo**. Sí, **es una empresa internacional 🗺**️ y es algo de lo que están orgullosos. Ayudan a sus clientes en sus procesos de transformación digital, tanto en el desarrollo de aplicaciones como en el soporte y explotación de sus sistemas.
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que **os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR** en ellas.
 
