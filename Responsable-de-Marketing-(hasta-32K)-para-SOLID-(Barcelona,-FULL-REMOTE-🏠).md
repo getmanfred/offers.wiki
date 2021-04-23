@@ -1,4 +1,4 @@
-> PROCESO FINALIZADO CON ÉXITO :D 
+> PROCESO FINALIZADO CON ÉXITO: SOLID ya tiene su Responsable de Marketing :)
 ***
 
 
