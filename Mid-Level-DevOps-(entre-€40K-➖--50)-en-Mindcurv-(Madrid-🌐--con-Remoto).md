@@ -9,6 +9,8 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 # Qué harás
 Mindcurv ha entendido que **la automatización es el camino a seguir**, por eso esta posición tiene la coletilla de _“Infrastructure Developer”._ **Tu labor será la creación de la infraestructura necesaria para que tus compañeros puedan dar lo mejor de sí. Claro, todo de manera automatizada y usando técnicas de _“Infrastructure-as-Code”_**
 
+Están creando un equipazo de élite en la parte de infraestructura, quieren crear un ecosistema donde cada uno aporte lo mejor de sí y los conocimientos fluyan entre los miembros. Mindcurv NO es una empresa al uso, NO hace outsourcing, con lo que formarás y trabajarás de manera estable siempre con tu equipo.
+
 **Dependerás directamente del Technical Lead del proyecto en el que estés involucrado.** En Mindcurv tus opiniones y aportaciones serán tenidas muy en cuenta; cada mes se realizan reuniones técnicas donde todos pueden aportar mejoras e ideas.
 En Mindcurv se trabaja bajo metodologías ágiles, Scrum o Kanban dependiendo del proyecto. 
 
@@ -27,6 +29,7 @@ Si vamos un poco más en detalle de las que serán tus tareas, estas serán las 
 
 
 Mindcurv quiere que seas importante en todo el proceso del proyecto, por lo que estarás involucrado en todas las fases, desde la propuesta inicial hasta la implementación. 
+
 # En 1 mes...
 Entenderás cómo está estructurada la empresa y cómo funciona, los retos técnicos y de negocio. **Ya conocerás a todo el equipo y habrás hecho tus primeros pinitos**. 
 Durante el onboarding tendrás asignado un/a responsable y nuestro equipo de soporte para ayudarte con la puesta a punto. Una vez terminado el proceso de onboarding podrás evaluar cómo fue y si mejorarías alguno de los pasos o la información compartida. Tal como MindCurv nos confiesa:  “Nos gusta siempre estar en un continuo proceso de mejora, todo lo que nos ayude y nos aporte… ¡será bienvenido!”.
@@ -39,7 +42,7 @@ Ya estarás totalmente integrado en Mindcurv.
 A los seis meses ya habrás entendido a la perfección los secretos más recónditos de la compañía 🤪. Habrás participado en varios proyectos, con lo que habrás podido trabajar con gran parte de tus compañeros y ya serás esa pieza clave dentro del _team_.
 
 # Cómo lo harás
-A tu llegada, trabajarás mano a mano con los cofundadores en España: Néstor, Carmen y con otros compañeros que colaboran en la gestión técnica de los proyectos. Una vez que te integres en tu equipo, tendrás relación directa con tu Technical Lead;  alguno de los cracks de Mindcurv seguro.
+A tu llegada, trabajarás mano a mano con los cofundadores en España: Néstor, Carmen y con otros compañeros que colaboran en la gestión técnica de los proyectos. Una vez que te integres en tu equipo, tendrás relación directa con tu Technical Lead.
 
 Hay una gran relación personal entre todos en la empresa y una cultura muy arraigada de colaboración, compartir la información y conocimientos entre todos. Mindcurv es una empresa con una filosofía abierta, nada de oscurantismo ni rollos raros. ¿Te atreves?
 
