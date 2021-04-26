@@ -41,7 +41,7 @@
 
 # Frontend
 
-* [Frontend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
+* [Frontend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * [Senior Frontend Developer (€40 − 52K ➕ PERKS) para Liferay (MADRID | FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40-%E2%88%92-52K-%E2%9E%95-PERKS)-para-Liferay-(MADRID-%7C-FULL-REMOTE-%F0%9F%8F%A0))
 * [Senior Frontend Developer (€40 − 45K) para Coches.com 🏎️💨 (Madrid, REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid,-REMOTE))
 * [Founding Frontend Developer 💙 UX➕UI (€45➖ 55K ➕ EQUITY) para Justos.com ✔️ (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Founding-Frontend-Developer-%F0%9F%92%99-UX%E2%9E%95UI-(%E2%82%AC45%E2%9E%96-55K-%E2%9E%95-EQUITY)-para-Justos.com-%E2%9C%94%EF%B8%8F-(REMOTO-100%25-%F0%9F%8F%A1))
