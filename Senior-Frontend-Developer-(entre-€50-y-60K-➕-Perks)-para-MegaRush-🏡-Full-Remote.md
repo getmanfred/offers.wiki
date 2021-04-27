@@ -62,7 +62,7 @@ El equipo entero consiste en 16 personas distribuidas por Europa, cinco de ellas
 
 Mikey Klarzuk, Frontend Developer trabajando desde Polonia, con un grupo de habilidades increíbles. Adicto al deporte y gamer, con interés por el viaje y la lectura y una pasión recuperada por el desarrollo de software. Se dice que decidió cambiar la carrera de psicología por la de desarrollo de software mientras estaba de acampada en la La Gran Muralla China. 
 
-[(DJ) Dan Waller](https://www.linkedin.com/in/danielwallem/?lipi=urn%3Ali%3Apage%3Acompanies_company_people_index%3BAmnW2gGvRouQe54J7LSaYA%3D%3D), Director de Arte basado en Marbella, su ciudad natal. Se define como danés/español y es la razón por la que el producto de MegaRush luce tan bien. Dan identificará los &lt;div> desalineados a kilómetros de distancia y te los comentará, siempre con una sonrisa aunque sea un emoji. 
+[(DJ) Dan Wallem](https://www.linkedin.com/in/danielwallem/?lipi=urn%3Ali%3Apage%3Acompanies_company_people_index%3BAmnW2gGvRouQe54J7LSaYA%3D%3D), Director de Arte basado en Marbella, su ciudad natal. Se define como danés/español y es la razón por la que el producto de MegaRush luce tan bien. Dan identificará los &lt;div> desalineados a kilómetros de distancia y te los comentará, siempre con una sonrisa aunque sea un emoji. 
 
 Lisa Pulk, Head of Payments y geek del mundo de los pagos con 16 años de experiencia en la industria del iGaming. Es una adicta al fitness, pasando muchas horas fuera de casa haciendo clases de grupo de Vikingos y Valkirias y levantando pesas. Se dice que puede levantar al equipo entero de tecnología. 
 
