@@ -156,7 +156,7 @@ Valorarán si además tienes experiencia en alguno de estos puntos:
 
 ## Qué ofrece
 
-*   💸 Salario de 55-60k.
+*   💸 Salario de 40-50k.
 *   Bonus Anual del 20 % sobre el salario base
 *   Seguro médico
 *   Retribución flexible (cheques restaurante, transporte y guardería)
