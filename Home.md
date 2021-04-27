@@ -35,7 +35,6 @@
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [🌱 Java Backend Developer (€40 − 45K ➕ Perks) para Energía Independiente 🔋 Madrid con remoto parcial](https://github.com/getmanfred/offers/wiki/🌱-Java-Backend-Developer-(€40-%E2%88%92-45K-➕-Perks)-para-Energ%C3%ADa-Independiente-🔋-Madrid-con-remoto-parcial)
 *  [Lead Backend Engineer (€55 − 65K ➕ STOCK ➕ PERKS) para Cobee con posibilidad de REMOTO 100%](https://github.com/getmanfred/offers/wiki/Lead-Backend-Engineer-(%E2%82%AC55-%E2%88%92-65K-%E2%9E%95-STOCK-%E2%9E%95-PERKS)-para-Cobee-con-posibilidad-de-REMOTO-100%25)
-*  [Senior Backend Developer (€55 − 65K ➕ Perks) para Coverwallet (Madrid, Sevilla o Valencia | 🏡 Con posibilidad de REMOTO)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC55-%E2%88%92-65K-%E2%9E%95--Perks)-para-Coverwallet-(Madrid,-Sevilla-o-Valencia-%7C-%F0%9F%8F%A1--Con-posibilidad-de-REMOTO))
 *  [Senior Backend Engineer (€50 − 60K ➕ Stock ➕ Perks) para Streamloots en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95--Stock-%E2%9E%95--Perks)-para-Streamloots-en-REMOTO-100%25)
 
 # Frontend
@@ -66,7 +65,7 @@
 
 # Product
 
-* [Senior Product Manager (€45 − 60K ➕ Perks ➕ Bonus) en CoverWallet (Madrid, Sevilla o Valencia | 🏡 Remote 40% after COVID)](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(%E2%82%AC45-%E2%88%92-60K-%E2%9E%95-Perks-%E2%9E%95-Bonus)-en-CoverWallet-(Madrid,-Sevilla-o-Valencia-%7C-%F0%9F%8F%A1-Remote-40%25-after-COVID))
+
 * [Product Manager (hasta 90K − Contractor) para Vocdoni (FULL REMOTE 🏠)](https://github.com/getmanfred/offers/wiki/Product-Manager-(hasta-90K-%E2%88%92-Contractor)-para-Vocdoni-(FULL-REMOTE-%F0%9F%8F%A0))
 * [Product Manager 2nd position (entre €43 y 50K ➕ Stock Options ➕ Perks ➕ Bonus) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Product-Manager-2nd-position-(entre-%E2%82%AC43-y-50K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * [Product Manager 2nd position (between €43 and 50K ➕ Stock Options ➕ Perks ➕ Bonus) for Nextail 🏡 Full Remote | English Edition](https://github.com/getmanfred/offers/wiki/Product-Manager-2nd-position-(between-%E2%82%AC43-and-50K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-for-Nextail-%F0%9F%8F%A1-Full-Remote-%7C-English-Edition)
