@@ -1,3 +1,6 @@
+> Candidaturas completas
+***
+
 Desde Manfred estamos ayudando a [Vocdoni](https://vocdoni.io/?lang=es) y por supuesto a Aragon Labs AG, la joint venture nacida de la [fusión de los proyectos de Aragon y Vocdoni](https://aragon.org/blog/vocdoni-acq).
 
 Vocdoni Open Stack está creando una tecnología _open source_ de vanguardia. Apoyándose en los últimos avances en crypto, blockchain y sistemas distribuidos van a crear el primer protocolo de votación universal verificable y asequible que además será económicamente menos costoso que las mejores soluciones existentes en el mercado.
