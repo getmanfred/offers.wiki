@@ -111,7 +111,7 @@ lo que más me gusta es teatrear y representar a Hamlet.
 * [Rubén de Heras](https://www.linkedin.com/in/rubendeheras/) - Team Project Manager y guardián del flujo. Las gallinas que entran por las gallinas que salen.
 
 
-![alt_text](https://github.com/getmanfred/offers/blob/master/images/Liferay/liferay-team.png?raw=true)
+![alt_text](https://github.com/getmanfred/offers/blob/master/images/Liferay/liferay-team-meeting.jpg?raw=true)
 
 ## Cuándo lo harás
 
