@@ -57,7 +57,7 @@ A pesar de estar en remoto, en el equipo se respira un muy buen ambiente, y para
 
 Además saben la importancia del aprendizaje y la innovación, y esa es la razón por la que **tienen una política de 90/10; cada miembro del equipo puede dedicar el 10% de su tiempo (generalmente un viernes cada dos semanas) a innovar y crecer profesionalmente**. 
 
-Adicionalmente, los miembros del equipo de Ingeniería **se autoorganizan en gremios para trabajar (y promover) temas técnicos de su interés**, como Arquitectura de Software, Componentes Web o Kubernetes.
+Adicionalmente, los miembros del equipo de Ingeniería **se autoorganizan en _guilds_ para trabajar (y promover) temas técnicos de su interés**, como Arquitectura de Software, Componentes Web o Kubernetes.
 
 ## Con quién lo harás
 
@@ -68,8 +68,9 @@ El equipo de FounderNest está compuesto por 19 personas, que digo personas, aun
 * [Quique (Product Manager):](https://www.linkedin.com/in/enrique-gomez-limia/) apasionado de las nuevas tecnologías, el emprendimiento y las ideas de negocio innovadoras. Dos veces emprendedor, ahora está empujando la parte de visión de Producto.
 * [Samuel (Senior Software Engineer):](https://www.linkedin.com/in/samuel-villaescusa-vinader-38bab9100/) mago del veterano desarrollador con mucho bagaje en startups a sus espaldas. No hay problema en el que Samu no pueda ayudarte.
 
+>
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Collage%20FounderNest.jpg" alt="ohhhh Yeah" width="60%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Collage%20FounderNest.jpg" alt="ohhhh Yeah" width="75%"></img>
 <br>
 <br>
 
