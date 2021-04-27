@@ -40,6 +40,7 @@
 
 # Frontend
 
+* [Senior Frontend Developer (entre €50 y 60K ➕ Perks) para MegaRush 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-%E2%82%AC50-y-60K-%E2%9E%95-Perks)-para-MegaRush-%F0%9F%8F%A1-Full-Remote)
 * [Frontend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * [Senior Frontend Developer (€40 − 52K ➕ PERKS) para Liferay (MADRID | FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40-%E2%88%92-52K-%E2%9E%95-PERKS)-para-Liferay-(MADRID-%7C-FULL-REMOTE-%F0%9F%8F%A0))
 * [Senior Frontend Developer (€40 − 45K) para Coches.com 🏎️💨 (Madrid, REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid,-REMOTE))
