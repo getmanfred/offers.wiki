@@ -79,8 +79,7 @@ Como siempre, hemos decidido montar una lista con todo lo importante del puesto 
 
 Buscan proactividad, predisposición a ver y aprender cualquier cosa y, por supuesto, ¡que te guste trabajar en equipo!
 
-*   **Un buen nivel de inglés no es algo negociable**, estarás desde el minuto uno trabajando en esa lengua.
-    *   No te pedirán que seas bilingüe ni que tengas un acento del mismo Oxford, simplemente que puedas expresar y defender tus ideas en un ambiente con 10 nacionalidades distintas.
+*   **Un buen nivel de inglés no es algo negociable**, estarás desde el minuto uno trabajando en esa lengua. No te pedirán que seas bilingüe ni que tengas un acento del mismo Oxford, simplemente que puedas expresar y defender tus ideas en un ambiente con 10 nacionalidades distintas.
 *   +3 años de experiencia en desarrollo de software frontend
 *   Entusiasmo por la calidad de soluciones de ingeniería
 *   **Experiencia con frameworks modernos de Frontend**
@@ -104,7 +103,7 @@ Buscan proactividad, predisposición a ver y aprender cualquier cosa y, por supu
 *   Seguro médico privado
 *   Acceso a plataformas de formación
 *   Coste de transporte a todos los viajes de equipo
-*   Paquete de relocalización a la soleada Marbella.
+*   Paquete de relocalización a la soleada Marbella (sí te animas).
 
 ## ¿Cómo aplico?
 
