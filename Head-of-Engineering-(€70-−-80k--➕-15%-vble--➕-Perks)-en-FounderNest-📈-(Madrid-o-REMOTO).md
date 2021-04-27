@@ -70,7 +70,7 @@ El equipo de FounderNest está compuesto por 19 personas, que digo personas, aun
 
 >
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Collage%20FounderNest.jpg" alt="Foundernest Team" width="80%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Collage%20FounderNest.jpg" alt="Foundernest Team" width="100%"></img>
 <br>
 <br>
 
