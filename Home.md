@@ -52,6 +52,7 @@
 
 
 # Full-Stack
+* [Senior Full−Stack Developer (€60 − 80K) para Homespot 📱 (Madrid con remoto)](https://github.com/getmanfred/offers/wiki/Senior-Full%E2%88%92Stack-Developer-(%E2%82%AC60-%E2%88%92-80K)-para-Homespot-%F0%9F%93%B1-(Madrid-con-remoto))
 * [Fullstack Engineer (€30 − 40K) Full Remote (punctual onsite meetings) en Inteliens](https://github.com/getmanfred/offers/wiki/Fullstack-Engineer-(%E2%82%AC30--%E2%88%92--40K)-Full-Remote-(punctual-onsite-meetings)-en-Inteliens)
 
 # Data
