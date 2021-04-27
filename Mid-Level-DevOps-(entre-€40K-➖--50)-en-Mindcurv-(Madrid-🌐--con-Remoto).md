@@ -32,7 +32,7 @@ Mindcurv quiere que seas importante en todo el proceso del proyecto, por lo que 
 
 # En 1 mes...
 Entenderás cómo está estructurada la empresa y cómo funciona, los retos técnicos y de negocio. **Ya conocerás a todo el equipo y habrás hecho tus primeros pinitos**. 
-Durante el onboarding tendrás asignado un/a responsable y nuestro equipo de soporte para ayudarte con la puesta a punto. Una vez terminado el proceso de onboarding podrás evaluar cómo fue y si mejorarías alguno de los pasos o la información compartida. Tal como MindCurv nos confiesa:  “Nos gusta siempre estar en un continuo proceso de mejora, todo lo que nos ayude y nos aporte… ¡será bienvenido!”.
+Durante el onboarding tendrás asignado un/a responsable y nuestro equipo de soporte para ayudarte con la puesta a punto. Una vez terminado el proceso de onboarding podrás evaluar cómo fue y si mejorarías alguno de los pasos o la información compartida. Tal como Mindcurv nos confiesa:  “Nos gusta siempre estar en un continuo proceso de mejora, todo lo que nos ayude y nos aporte… ¡será bienvenido!”.
 # En 3 meses...
 Ya empezarás a rodar y estarás suelto dentro de la compañía. Te sentirás cómodo/a con el stack con el que Mindcurv trabaja y ya **estarás involucrado/a en alguno de sus proyectos**.
 Tendrás una reunión de seguimiento con tu responsable para revisar tu progreso, dónde estás y hacia dónde quieren que te dirijas 🚀. 
