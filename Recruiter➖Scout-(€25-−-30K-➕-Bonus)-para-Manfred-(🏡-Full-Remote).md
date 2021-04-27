@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO. ^^ Gracias a todos/as por el interés. 
+***
+
 > PROCESO PAUSADO. Hemos recibido más de 70 candidaturas para el puesto, ¡muchísimas gracias a todos/as! No podemos atender a más candidaturas si queremos hacerlo con la profesionalidad y el cariño que siempre tratamos de tener con cada manfredita, aunque corramos el riesgo de dejar fuera a alguien que pueda encajar muy bien. Lo más importante ahora es daros respuesta lo antes posible, ¡en ellos estamos! :sweat_smile:
 ***
 
