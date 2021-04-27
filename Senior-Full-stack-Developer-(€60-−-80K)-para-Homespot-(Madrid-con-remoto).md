@@ -40,7 +40,7 @@ Cada vez entenderás más partes de la arquitectura y podrás acometer desarroll
 Te sentirás cómodo/a moviéndote por toda la arquitectura y serás capaz de proponer soluciones completas a los problemas planteados. Estarás haciendo grandes proyectos mano a mano con el resto del equipo. 
 
 
-![alt_text]https://github.com/getmanfred/offers/blob/master/images/Homespot_Gif1.gif()
+![alt_text](https://github.com/getmanfred/offers/blob/master/images/Homespot_Gif1.gif)
 
 
 
@@ -65,50 +65,36 @@ Son un pequeño equipo de cracks: programadores, técnicos y especialistas en ma
 
 [Juan Carlos](https://www.linkedin.com/in/jchdezperez/) uno de sus cracks técnicos. Juan Carlos controla PHP y APIs como si los hubiera inventado él. Tampoco es manco en bases de datos, tanto relacionales como no estructuradas. Sin duda, será un gran compañero de armas.
 
-<span style="text-decoration:underline;">David Vidal</span> un técnico de redes muy crack. Se encarga de que siempre tengas acceso a lo que necesites, donde sea que lo necesites. Está ansioso de que llegues para poder arrancar los proyectos B2B que tienen en mente.
-
 [Maximilian Schock](https://www.linkedin.com/in/growth-marketing-maximilian-schock/) el que se ocupa del Marketing / Ventas / Atención al cliente. Tiene un perfil muy horizontal.Está a medio camino entre la parte de negocio y la parte técnica.
 
-<span style="text-decoration:underline;">Guillermo García</span> se ocupa de Atención al cliente / Cobros / Pedidos. Es nuestro Mr. Excel y mantiene el orden en la empresa. Además el políglota y el más trabajador de todo el equipo.
+**David Vidal** un técnico de redes muy crack. Se encarga de que siempre tengas acceso a lo que necesites, donde sea que lo necesites. Está ansioso de que llegues para poder arrancar los proyectos B2B que tienen en mente.
+
+**Guillermo García** se ocupa de Atención al cliente / Cobros / Pedidos. Es nuestro Mr. Excel y mantiene el orden en la empresa. Además el políglota y el más trabajador de todo el equipo.
 
 
 ## Cuándo lo harás
 
-El horario base de Homesport es de L-V de 8:30 a 17:00h con flexibilidad tanto en la entrada como en la salida.
+El horario base de Homespot es de L-V de 8:30 a 17:00h con flexibilidad tanto en la entrada como en la salida.
 
 Serás el líder del desarrollo en Homespot, así que durante esta fase inicial en la que está el proyecto requerirá un poco más de esfuerzo para poder definir las arquitecturas, modelos y organización del proyecto.
 
 
-## 
-Dónde lo harás
+## Dónde lo harás
 
 Tienen unas oficinas muy chulas en Madrid / Aravaca. Son una empresa muy flexible y no les importa la presencialidad ni que calientes la silla, por lo que podrás trabajar desde casa 2 días a la semana y adaptar tus horarios para que puedas conciliar tu vida profesional con la personal
 
+<table>
+<tr>
+<td><img src="https://github.com/getmanfred/offers/blob/master/images/Homespot_ofi1.png" width="75%"></td>
+<td><img src="https://github.com/getmanfred/offers/blob/master/images/Homespot_ofi2.png" width="75%"></td>
+</tr>
+<tr>
+<td colspan=2><img src="https://github.com/getmanfred/offers/blob/master/images/Homespot_ofi3.png" width="75%"></td>
+</tr>
+</table>
 
 
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.png "image_tooltip")
-
-
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image4.png "image_tooltip")
-
-
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image5.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image5.png "image_tooltip")
-
-
-
-## 
-Qué piden
-
-
+## Qué piden
 
 *   Ser un crack en desarrollo PHP sobre el sistema operativo de Linux en un entorno totalmente virtualizado con VMWare.
 *   Mucha experiencia tanto desarrollando con MySQL y conocimientos de gestión.
@@ -119,9 +105,7 @@ Qué piden
 *   Experiencia en desarrollo de APIs.
 *   Idiomas: inglés, nivel medio.
 
-Soft skills
-
-
+## Soft skills
 
 *   Tener facilidad de integrarse en un equipo multidisciplinar y multinacional.
 *   Mostrar resiliencia y proactividad para adaptarse a un mercado competitivo y rápido. 
@@ -129,18 +113,16 @@ Soft skills
 *   Saber tomar decisiones en base a datos.
 *   Estar abierto a nuevas ideas.
 
-## 
-Qué ofrecen
+## Qué ofrecen
 
 *   💸 Salario de entre 60k-80k €.
-*   🏡 Teletrabajo  2 días a la semana, con un horario flexible y compatible con la vida.
+*   🏡 Teletrabajo 2 días a la semana, con un horario flexible y compatible con la vida.
 *   🤓 Formaciones: pueden subvencionar cursos más específicos siempre y cuando lo consideren necesario para el buen desarrollo del equipo.
 *   💻 Equipo de trabajo acorde a tus necesidades.
 *   🏝️ Días de vacaciones: 30 días naturales
 *   Por último, pero no menos importante, un muy buen ambiente de trabajo en un equipo de apasionados por la tecnología 🤗.
 
-## 
-¿Cómo aplico?
 
+## ¿Cómo aplico?
 
 Si ya eres manfredita, simplemente escríbeme a raul.cotrina@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Homespot ¡Graciñas!
