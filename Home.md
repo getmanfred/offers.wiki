@@ -23,7 +23,6 @@
 
 * [Backend Node Developer (€40 − 65K) para Aircall 📞 (Madrid−Remoto 60% after COVID)](https://github.com/getmanfred/offers/wiki/Backend-Node-Developer-(%E2%82%AC40-%E2%88%92-65K)-para-Aircall-%F0%9F%93%9E-(Madrid%E2%88%92Remoto-60%25-after-COVID))
 * [Founding Backend Developer 💙 Cloud (€50➖ 60K ➕ EQUITY) para Justos.com ✔️ (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Founding-Backend-Developer-%F0%9F%92%99-Cloud-(%E2%82%AC50%E2%9E%96-60K-%E2%9E%95-EQUITY)-para-Justos.com-%E2%9C%94%EF%B8%8F-(REMOTO-100%25-%F0%9F%8F%A1))
-* [Backend Developer Orientado a Web Scraping (€45 − 55K) para StyleSage 👜 (en Madrid)](https://github.com/getmanfred/offers/wiki/Backend-Developer-orientaci%C3%B3n-a-Web-Scraping-(%E2%82%AC45-%E2%88%92-55K)-para-StyleSage-%F0%9F%91%9C-(en-Madrid))
 * [Magento Developer (€35 ➖ 45K) en Mi Tienda de Arte 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Magento-Developer-(%E2%82%AC35-%E2%9E%96-45K)-en-Mi-Tienda-de-Arte-%F0%9F%8F%A1-Full-Remote)
 * [Backend Node Developer (Hasta 50K) para Payvision 💳 (Madrid−Remoto 40% after COVID)](https://github.com/getmanfred/offers/wiki/Backend-Node-Developer-(Hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid%E2%88%92Remoto-40%25-after-COVID))
 * [.NET Developer (hasta 50K) para Payvision 💳 (Madrid − Remote 40% after COVID)](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid-%E2%88%92-Remote-40%25-after-COVID))
@@ -140,6 +139,7 @@
 
 ## Backend
 
+* FINALIZADO [Backend Developer Orientado a Web Scraping (€45 − 55K) para StyleSage 👜 (en Madrid)](https://github.com/getmanfred/offers/wiki/Backend-Developer-orientaci%C3%B3n-a-Web-Scraping-(%E2%82%AC45-%E2%88%92-55K)-para-StyleSage-%F0%9F%91%9C-(en-Madrid))
 * FINALIZADO [Backend Developer (entre €35 y 45K) para Tucuvi 🦄 (Full Remote 🏡)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(entre-%E2%82%AC35-y-45K)-para-Tucuvi-%F0%9F%A6%84-(Full-Remote-%F0%9F%8F%A1))
 * FINALIZADO [Senior Java Developer (hasta 60k) en Nextail (100% Remote 🏠)](https://github.com/getmanfred/offers/wiki/Senior-Java-Developer-(hasta-60k)-en-Nextail-(100%25-Remote-%F0%9F%8F%A0))
 * FINALIZADO [Java Developer (€35 ➖ 40K) para TEVA 🏡 en Madrid con Remoto 40%➖60% after COVID](https://github.com/getmanfred/offers/wiki/Java-Developer-(%E2%82%AC35-%E2%9E%96-40K)-para-TEVA-%F0%9F%8F%A1-en-Madrid-con-Remoto-40%25%E2%9E%9660%25-after-COVID)
