@@ -1,3 +1,5 @@
+> PROCESO PAUSADO
+***
 
 Vamos de la mano de [Sparta](https://spartacommodities.com) para hacer crecer el equipo en un momento 🔝 que les ayude a seguir construyendo y mejorando cada Sprint la plataforma que tienen entre manos y que ya ha visto la luz: un **B2B SaaS de trading de commodities**.
 
