@@ -2,7 +2,7 @@ Estamos ayudando a MegaRush, una empresa que produce tecnología para el sector 
 
 *First things first*, **MegaRush es una empresa con una licencia total sobre su actividad, eso le hace seguir unos controles muy rigurosos y una formación continua de su equipo.** Asegurar el Juego Responsable y prevenir la ludopatía forma parte de su forma de trabajo y cada release que hacen pasa unos controles relacionados con la adicción al juego y el blanqueo de capitales (si tienes cualquier duda al respecto, estaremos encantados de resolverla).
 
-En la parte técnica han dado un paso adelante importante con su backend y buscan ahora reforzar su parte Frontend dentro de una dinámica remota. Podrás trabajar desde donde quieras, ya sea una playa, una mazmorra, una oficina en casa llena de muebles de IKEA o una cafetería. Lo único que te pedirán es que, de vez en cuando, te reunas con el resto del equipo en Marbella para hacer _team building_. Estamos seguros que podrás acostumbrarte a ello :P
+En la parte técnica han dado un paso adelante importante con su backend y buscan ahora reforzar su parte Frontend dentro de una dinámica remota. Podrás trabajar desde donde quieras, ya sea una playa, una mazmorra, una oficina en casa llena de muebles de IKEA o una cafetería. Lo único que te pedirán es que, de vez en cuando, te reúnas con el resto del equipo en Marbella para hacer _team building_. Estamos seguros que podrás acostumbrarte a ello :P
 
 Te presentaremos al equipo más abajo pero, el inglés será imprescindible para el día a día de la empresa. No te preocupes si suenas como Rafa Nadal o Arnold Schwarzenegger —todos tenemos un acento— pero debes sentirte cómodo explicando tus ideas en la lengua de Shakespeare. 
 
@@ -15,11 +15,11 @@ Ayudarás a construir el mejor producto posible en el nicho de las apuestas onli
 
 Sí, sabemos que es algo ambicioso pero tienen la confianza de tener la experiencia y los recursos para conseguirlo. Quieren que su software se convierta en una referencia, con un foco muy importante en los aspectos legales de manejar una licencia de juego. 
 
-**Todo el equipo busca divertirse en el trabajo pero son muy rigurosos con todo lo relacionado con compliance, como no puede ser de otra manera en un sector con unos estándares regulatorios y de calidad muy altos.** Al igual que muchas empresas del sector de la financiación, son conscientes de que manejan el dinero de otras personas.
+**Todo el equipo busca divertirse en el trabajo pero son muy rigurosos con todo lo relacionado con compliance, como no puede ser de otra manera en un sector con unos estándares regulatorios y de calidad muy altos.** Son conscientes de que están manejando el dinero de otras personas.
 
-**Ahora mismo están construyendo un backend completamente nuevo que se conectará al frontend actual, esto les permitirá llevar el producto al siguiente nivel**. Entre otras cosas, este cambio les permitirá lanzar un nuevo wallet; integraciones con nuevos proveedores de pagos, incluyendo crypto; poder hacer suyas más partes del producto y mejorar el rendimiento; manejar el site entero así como el CMS. Tendrás por delante un reto técnico poderoso, integrado en un equipo pequeño lo que aumentará tu impacto en cada uno de sus puntos.
+Ahora mismo **están construyendo un backend completamente nuevo que se conectará al frontend actual para llevar el producto al siguiente nivel**. Entre otras cosas, este cambio les permitirá lanzar un nuevo *wallet*; integraciones con nuevos proveedores de pagos, incluyendo crypto; poder hacer suyas más partes del producto y mejorar el rendimiento; manejar el site entero así como el CMS. Tendrás por delante un reto técnico poderoso, integrado en un equipo pequeño lo que aumentará tu impacto en cada uno de sus puntos.
 
-El producto está creciendo, acaba de salir en India y tocarán varios puntos de Asia, Japón entre ellos, y Sudamérica. MegaRush estará disponible para todo el mundo.
+El producto está creciendo, acaba de salir en India y desplegarán la solución en varios puntos de Asia, Japón entre ellos, y Sudamérica. Pronto, MegaRush estará disponible en todo el mundo.
 
 Tus responsabilidades serán:
 
@@ -31,58 +31,47 @@ Tus responsabilidades serán:
 
 ### En 1 mes...
 
-
-Entenderás mejor la industria, la seriedad de la regulación y la forma de hacer las cosas y tendrás una comprensión a alto nivel de la base de código. Disfrutarás de tu nuevo Mac M1 y estarás integrado/a en la vida remota, si es que no lo conocías de antes.
-
+Entenderás mejor la industria, la regulación y la forma de trabajar del equipo y tendrás una comprensión a alto nivel de la base de código. Disfrutarás de tu nuevo Mac M1 y estarás integrado/a en la vida remota, si es que no la conocías de antes.
 
 ### En 3 meses...
 
-Serás una parte integral del equipo de desarrollo con acceso completo a los servidores de producción. Habrás recibido el primer feedback, seguramente positivo, en la reunión de “all-hands” de los viernes. 
-
+Serás una parte integral del equipo de desarrollo con acceso completo a los servidores de producción. Habrás recibido tu primer feedback en la reunión de “all-hands” de los viernes. 
 
 ### En 6 meses...
 
 Te sentirás como un/a veterano/a, hablando sobre nuevos métodos de pago en Japón como si fuera un producto nuevo en los estantes del Mercadona más cercano a tu casa.
 
-
 ![MegaRush GIF](https://github.com/getmanfred/offers/blob/master/images/Megarush_FrontendEng_GIFBackToTheFuture.gif)
-
-
 
 ## Cómo lo harás
 
-La estructura de MegaRush es plana como una tortita. Habrá Daily Standups y mucha libertad en cuanto al liderazgo, cada uno será responsable de su trabajo, siempre con apoyo del resto del equipo. Ponen mucho énfasis en mantener esta parte de su cultura y en evitar caer en micro-management.
-
+La estructura de MegaRush es plana como una tortita. Hay *daily standups* y disfrutan de un liderazgo compartido: cada uno es responsable de su trabajo, siempre con apoyo del resto del equipo. Ponen mucho énfasis en mantener esta parte de su cultura y en evitar caer en el micro-management.
 
 ## Con quién lo harás
 
 El equipo entero consiste en 16 personas distribuidas por Europa, cinco de ellas involucradas en el departamento de Producto, Pagos y Tecnología. El equipo está creciendo pero estarás en contacto con: 
 
-[Adam Rojek](https://www.linkedin.com/in/adamrojek?originalSubdomain=es), líder de tecnología basado en Marbella junto a su pareja, su gato y su Jeep Wrangler. Lidera el equipo de desarrollo y también es responsable de la mayor cantidad de commits, y estará encantado de que le retes a mejorar.
+[Adam Rojek](https://www.linkedin.com/in/adamrojek?originalSubdomain=es), líder de tecnología. Vive en Marbella junto a su pareja, su gato y su Jeep Wrangler. Lidera el equipo de desarrollo, es responsable de la mayor cantidad de commits, y está deseando que le ayudes a mejorar.
 
-Mikey Klarzuk, Frontend Developer trabajando desde Polonia, con un grupo de habilidades increíbles. Adicto al deporte y gamer, con interés por el viaje y la lectura y una pasión recuperada por el desarrollo de software. Se dice que decidió cambiar la carrera de psicología por la de desarrollo de software mientras estaba de acampada en la La Gran Muralla China. 
+Mikey Klarzuk, Frontend Developer que trabaja desde Polonia. Adicto al deporte y gamer, con interés por los viajes y la lectura y pasión por el desarrollo de software. Se dice que decidió cambiar la carrera de Psicología por la de desarrollo de software mientras estaba de acampada en la La Gran Muralla China... 
 
-[(DJ) Dan Wallem](https://www.linkedin.com/in/danielwallem/?lipi=urn%3Ali%3Apage%3Acompanies_company_people_index%3BAmnW2gGvRouQe54J7LSaYA%3D%3D), Director de Arte basado en Marbella, su ciudad natal. Se define como danés/español y es la razón por la que el producto de MegaRush luce tan bien. Dan identificará los &lt;div> desalineados a kilómetros de distancia y te los comentará, siempre con una sonrisa aunque sea un emoji. 
+[(DJ) Dan Wallem](https://www.linkedin.com/in/danielwallem/?lipi=urn%3Ali%3Apage%3Acompanies_company_people_index%3BAmnW2gGvRouQe54J7LSaYA%3D%3D), Director de Arte viviendo en Marbella, su ciudad natal. Se define como danés/español y es la razón por la que el producto de MegaRush luce tan bien. Dan identificará los &lt;div> desalineados a kilómetros de distancia y te los comentará, siempre con una sonrisa, aunque sea un emoji. 
 
-Lisa Pulk, Head of Payments y geek del mundo de los pagos con 16 años de experiencia en la industria del iGaming. Es una adicta al fitness, pasando muchas horas fuera de casa haciendo clases de grupo de Vikingos y Valkirias y levantando pesas. Se dice que puede levantar al equipo entero de tecnología. 
+Lisa Pulk, Head of Payments y geek del mundo de los pagos con 16 años de experiencia en la industria del iGaming. Es una adicta al fitness que pasa muchas horas fuera de casa haciendo clases de grupo de Vikingos y Valkirias y levantando pesas. Se dice que puede levantar al equipo entero de tecnología. 
 
-[Heini Kiiski](https://www.linkedin.com/in/heini-kiiski-84561a91/?lipi=urn%3Ali%3Apage%3Acompanies_company_people_index%3BAmnW2gGvRouQe54J7LSaYA%3D%3D), Product Manager de Pagos, escapada de Finlandia hace casi 15 años. A la vez que soluciona y mejora todas las integraciones relacionadas con pagos, disfruta de la campiña española montando la mayor granja de chili que verás. Heini es una entusiasta de la comida y del vino por lo que está construyendo una colección de Madeira. 
+[Heini Kiiski](https://www.linkedin.com/in/heini-kiiski-84561a91/?lipi=urn%3Ali%3Apage%3Acompanies_company_people_index%3BAmnW2gGvRouQe54J7LSaYA%3D%3D), Product Manager de Pagos, "escapó" de Finlandia hace casi 15 años. A la vez que soluciona y mejora todas las integraciones relacionadas con pagos, disfruta de la campiña española montando la mayor granja de chili que conocerás. Heini es una entusiasta de la comida y del vino que está haciéndose con una impresionante colección de Madeira. 
 
-[Roberto Rubio](https://www.linkedin.com/in/roberto-rubio-pinia/), CIO y Co-founder y a caballo entre Noruega y España, en concreto entre Oslo y Marbella. Tiene experiencia con fondos de inversión, los descuentos en vuelos por volumen de millas, los productos de limpieza de tu coche y en construir equipos increíbles como éste.
+[Roberto Rubio](https://www.linkedin.com/in/roberto-rubio-pinia/), CIO y Co-founder a caballo entre Noruega y España, en concreto entre Oslo y Marbella. Tiene experiencia con fondos de inversión, descuentos en vuelos por volumen de millas, los productos de limpieza para el coche y en construir equipos increíbles como éste.
 
 ![Equipo MegaRush](https://github.com/getmanfred/offers/blob/master/images/MegaRush_Equipo.png)
 
-
-
 ## Cuándo lo harás
 
-Como buena startup **en MegaRush tienen mucha libertad con los horarios**, algunos miembros del equipo empiezan a trabajar a las 08:00, otros más tarde. Lo único que te pedirán es que te unas a su Daily a las 09:30.
-
+Como buena startup **en MegaRush tienen mucha libertad con los horarios**, algunos miembros del equipo empiezan a trabajar a las 08:00, otros más tarde. Lo único que te pedirán es que te unas a la Daily a las 09:30.
 
 ## Dónde lo harás
 
 Desde donde quieras, simplemente te pedirán que cada varias semanas te acerques junto al resto del equipo a la soleada Marbella. 
-
 
 ## Qué piden
 
@@ -90,8 +79,7 @@ Como siempre, hemos decidido montar una lista con todo lo importante del puesto 
 
 Buscan proactividad, predisposición a ver y aprender cualquier cosa y, por supuesto, ¡que te guste trabajar en equipo!
 
-
-*   **Un buen nivel de inglés es algo no negociable**, estarás desde el minuto uno trabajando en esa lengua.
+*   **Un buen nivel de inglés no es algo negociable**, estarás desde el minuto uno trabajando en esa lengua.
     *   No te pedirán que seas bilingüe ni que tengas un acento del mismo Oxford, simplemente que puedas expresar y defender tus ideas en un ambiente con 10 nacionalidades distintas.
 *   +3 años de experiencia en desarrollo de software frontend
 *   Entusiasmo por la calidad de soluciones de ingeniería
