@@ -1,7 +1,6 @@
 >
-**ACTUALIZACIÓN 8 Abr**
-
-Debido al gran interés en la posición hemos parado el proceso para avanzar con las candidaturas ya presentadas, no queremos hacer invertir tiempo innecesariamente a nadie, gracias por entenderlo :)
+EL PROCESO HA FINALIZADO CON ÉXITO.
+Satoshi's Games ya tiene a su frontender
 
 ***
 
