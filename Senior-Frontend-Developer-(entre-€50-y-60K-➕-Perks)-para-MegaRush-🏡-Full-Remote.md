@@ -1,21 +1,21 @@
 Estamos ayudando a MegaRush, una empresa que produce tecnología para el sector del gambling (casinos online y apuestas deportivas), a reforzar un equipo diverso y potente para llevar su tecnología al siguiente nivel. Ubicados en Marbella, están evolucionando su producto, con un objetivo claro en la performance, para mejorar la experiencia de los jugadores.
 
-*First things first*, **MegaRush es una empresa con una licencia total sobre su actividad, eso le hace seguir unos controles muy rigurosos y una formación continua de su equipo.** Asegurar el Juego Responsable y prevenir la ludopatía forma parte de su forma de trabajo y cada release que hacen pasa unos controles relacionados con la adicción al juego y el blanqueo de capitales (si tienes cualquier duda al respecto, estaremos encantados de resolverla). Además, su empresa matriz, Optimizer Invest tiene una fundación cuya actividad MegaRush apoya. [Aquí](https://optimizerfoundation.se/) tenéis más información. 
+*First things first*, **MegaRush es una empresa con una licencia total sobre su actividad, eso le hace seguir unos controles muy rigurosos y una formación continua de su equipo.** Asegurar el Juego Responsable y prevenir la ludopatía forma parte de su forma de trabajo y cada release que hacen pasa unos controles relacionados con la adicción al juego y el blanqueo de capitales (si tienes cualquier duda al respecto, estaremos encantados de resolverla).
 
-En cuanto a lo técnico, han dado un paso adelante importante con su Backend y buscan ahora reforzar su parte Frontend dentro de una dinámica remota. Podrás trabajar desde donde quieras, ya sea una playa, una mazmorra, una oficina en casa llena de muebles de IKEA o una cafetería, lo único que te pedirán es que con cierta frecuencia todo el equipo se reúna en Marbella para hacer equipo. Estamos seguros que podrás acostumbrarte a ello :P
+En la parte técnica han dado un paso adelante importante con su backend y buscan ahora reforzar su parte Frontend dentro de una dinámica remota. Podrás trabajar desde donde quieras, ya sea una playa, una mazmorra, una oficina en casa llena de muebles de IKEA o una cafetería. Lo único que te pedirán es que, de vez en cuando, te reunas con el resto del equipo en Marbella para hacer _team building_. Estamos seguros que podrás acostumbrarte a ello :P
 
-Te presentaremos al equipo más abajo pero, el inglés será imprescindible para el día a día de la empresa. No te preocupes si suenas como Rafa Nadal o Arnold Schwarzenegger, todos tenemos un acento, pero debería estar cómodo explicando tus ideas en la lengua de Shakespeare. 
+Te presentaremos al equipo más abajo pero, el inglés será imprescindible para el día a día de la empresa. No te preocupes si suenas como Rafa Nadal o Arnold Schwarzenegger —todos tenemos un acento— pero debes sentirte cómodo explicando tus ideas en la lengua de Shakespeare. 
 
-En Manfred buscaremos que tengas un proceso ágil, justo y transparente, con el/la candidato/a en el centro de todo y la promesa de que habrá feedback tanto si avanzas en el proceso como si no. 
+En Manfred intentaremos que tengas un proceso ágil, justo y transparente, con el/la candidato/a en el centro de todo y la promesa de que habrá feedback tanto si avanzas en el proceso como si no. 
 
  
 ## Qué harás
 
-Ayudarás a construir el mejor producto posible alrededor de las apuestas online. 
+Ayudarás a construir el mejor producto posible en el nicho de las apuestas online. 
 
-Sí, sabemos que es algo ambicioso pero tienen la confianza de tener los recursos para ello. Sus anteriores buenos resultados asientan una base que les lleva a pensar que tienen lo necesario para construir una gran experiencia de gaming. Quieren que su producto sea la punta de lanza de lo que es posible a nivel buscador, con un peso muy importante por los aspectos legales de manejar una licencia de juego. 
+Sí, sabemos que es algo ambicioso pero tienen la confianza de tener la experiencia y los recursos para conseguirlo. Quieren que su software se convierta en una referencia, con un foco muy importante en los aspectos legales de manejar una licencia de juego. 
 
-**Todo el equipo busca divertirse en el trabajo pero son muy serios, como no puede ser de otra manera, con todo lo relacionado con compliance y tener cada acción que hacen dentro de unos estándares regulatorios y de calidad muy altos.** Al igual que muchas empresas del sector de la financiación, son conscientes de que manejan el dinero de otras personas.
+**Todo el equipo busca divertirse en el trabajo pero son muy rigurosos con todo lo relacionado con compliance, como no puede ser de otra manera en un sector con unos estándares regulatorios y de calidad muy altos.** Al igual que muchas empresas del sector de la financiación, son conscientes de que manejan el dinero de otras personas.
 
 **Ahora mismo están construyendo un backend completamente nuevo que se conectará al frontend actual, esto les permitirá llevar el producto al siguiente nivel**. Entre otras cosas, este cambio les permitirá lanzar un nuevo wallet; integraciones con nuevos proveedores de pagos, incluyendo crypto; poder hacer suyas más partes del producto y mejorar el rendimiento; manejar el site entero así como el CMS. Tendrás por delante un reto técnico poderoso, integrado en un equipo pequeño lo que aumentará tu impacto en cada uno de sus puntos.
 
