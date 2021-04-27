@@ -1,3 +1,7 @@
+>> PROCESO FINALIZADO ^^ STYLESAGE ya tiene a su nuevo Back Developer
+
+***
+
 Estamos colaborando en exclusiva con nuestros amigos de [StyleSage](https://stylesage.co/) para ayudarles a encontrar un/a Backend Developer, con sólidos conocimientos de Python y que conozca el apasionante mundillo del web scraping.
 
 **StyleSage** es una startup (bueno, ya no 😅), fundada en 2014 y cuyo despegue empezó en 2015, con los primeros clientes y se ha convertido en la referencia para clientes como H&M, Zalando, ASOS, Gap... A nivel de producto, se trata de una **plataforma web de análisis de datos a gran escala que ayuda a minoristas y marcas de moda a tomar decisiones críticas acerca de las nuevas temporadas a nivel local y global**. Esta plataforma, a menudo aclamada como "El Bloomberg de la moda", analiza más de 1.000 minoristas, 23.000 marcas y 35 millones de productos diariamente en los mercados globales tanto maduros como emergentes. Son una empresa de ámbito global, con nuestros ojos y oídos en Nueva York y cerebros en Madrid. 
