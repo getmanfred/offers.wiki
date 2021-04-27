@@ -68,11 +68,13 @@ El equipo de FounderNest está compuesto por 19 personas, que digo personas, aun
 * [Quique (Product Manager):](https://www.linkedin.com/in/enrique-gomez-limia/) apasionado de las nuevas tecnologías, el emprendimiento y las ideas de negocio innovadoras. Dos veces emprendedor, ahora está empujando la parte de visión de Producto.
 * [Samuel (Senior Software Engineer):](https://www.linkedin.com/in/samuel-villaescusa-vinader-38bab9100/) mago del veterano desarrollador con mucho bagaje en startups a sus espaldas. No hay problema en el que Samu no pueda ayudarte.
 
+
 >
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Collage%20FounderNest.jpg" alt="ohhhh Yeah" width="75%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Collage%20FounderNest.jpg" alt="Foundernest Team" width="80%"></img>
 <br>
 <br>
+
 
 
 ## Cuándo lo harás
