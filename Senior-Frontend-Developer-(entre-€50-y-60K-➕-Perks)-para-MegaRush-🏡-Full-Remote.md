@@ -104,7 +104,7 @@ Buscan proactividad, predisposición a ver y aprender cualquier cosa y, por supu
 *   Seguro médico privado
 *   Acceso a plataformas de formación
 *   Coste de transporte a todos los viajes de equipo
-*   Paquete de relocalización a la soleada Marbella (sí te animas).
+*   Paquete de relocalización a la soleada Marbella (si te animas).
 
 ## ¿Cómo aplico?
 
