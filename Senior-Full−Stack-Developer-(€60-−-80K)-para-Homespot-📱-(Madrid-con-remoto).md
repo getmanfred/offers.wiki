@@ -7,7 +7,7 @@ Para Homespot el centro es el cliente, por lo que se acabaron los contratos infi
 
 Homespot forma parte de un ecosistema de empresas relacionadas con la telefonía e internet, y todas siguen activas. Su objetivo no es engordar empresas para más tarde vendarlas, sino que dan el mejor servicio a sus clientes y las mejores condiciones laborales a sus empleados
 
-En su estrategia de crecimiento, están buscando a un/a developer Full-Stack, con la dupla PHP/Angular a ser posible. ¿Te suena bien?
+En su estrategia de crecimiento, están buscando a **un/a developer Full-Stack, con la dupla PHP/Angular a ser posible**. ¿Te suena bien?
 
 
 ![alt_text](https://github.com/getmanfred/offers/blob/master/images/homespot2.gif)
