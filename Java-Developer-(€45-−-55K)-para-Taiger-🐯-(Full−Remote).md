@@ -1,17 +1,16 @@
 ## Introducción
 
-Nuestros amigos de Taiger 🐅 vuelven a la carga. Si la semana pasada buscaban a un/a SRE, en este caso estáis de suerte, Javeros/as, porque buscan a alguien “de los vuestros” para ampliar el equipo core de desarrollo.
+Nuestros amigos de Taiger 🐅 vuelven a la carga. Si la semana pasada buscaban a un/a [SRE](https://github.com/getmanfred/offers/wiki/SRE-(%E2%82%AC50-%E2%88%92-60K)-para-Taiger-%F0%9F%90%AF-(100%25-Remoto)), en este caso estáis de suerte, Javeros/as, porque buscan a alguien “de los vuestros” para ampliar el equipo core de desarrollo.
 
 Os ponemos en situación, [Taiger](https://taiger.com/about-us/) fue fundada por un segoviano, ni más ni menos que en Austria, hace más de 12 años. Son una **consultora de Inteligencia Artificial, pionera en soluciones en este campo.** Lo que no sabías probablemente, es que a día de hoy **están trabajando para crear su propio producto SaaS.** 
 
 Automatizan procesos cognitivos y de misión crítica mediante el uso de tecnologías de procesamiento de lenguaje semántico y natural (NLP) que explotan el significado de información altamente desestructurada con facilidad, precisión y versatilidad 🧠.
 
-Para explicarlo con otras palabras y conocer un poco más sobre su historia, aquí tenéis un vídeo donde podréis ver de la mano del mismo Sinuhe Arroyo, cómo nace su idea:
-
-https://www.youtube.com/watch?v=10pUWtkF2ps&t=6s
-
 **Tienen tecnología patentada y numerosos premios** por sus soluciones para la transformación digital de operaciones en banca mediante tecnología semántica. Su misión es _“liberar el intelecto humano para lograr más, dándoles la capacidad de trabajar mejor"_ 🦾 y por ello **necesitan fichar en el equipo a un/a nuevo/a Java Developer que los ayude a seguir desarrollando el producto en el que están trabajando**. 
 
+Para explicarlo con otras palabras y conocer un poco más sobre su historia, aquí tenéis un vídeo donde podréis ver de la mano del mismo Sinuhe Arroyo, cómo nace su idea:
+
+[![Video Presentación](https://github.com/getmanfred/offers/blob/master/images/Taiger/Video%20Taiger.PNG)](https://www.youtube.com/watch?v=10pUWtkF2ps&t=6s)
 
 
 ## Qué harás
@@ -20,7 +19,7 @@ Taiger se centra en el desarrollo de 5 productos: Motor de búsqueda, motor conv
 
 En el equipo de desarrollo de Taiger usan Java y Python para sus desarrollos, ya que una **gran parte de los productos de la compañía se desarrollan usando Java con Spring Boot**, y los más orientados a NLP usan Python.
 
-**Esta posición es para incorporarte al equipo de Javeros/as 🤙**, más en particular para el squad core. **Te encargarás del desarrollo y evolución del producto (Omnitive Studio) y (Omnitive Search)**, siendo responsable de la autenticación, auditoría, gestión de licencias, marketplace... es decir, todo aquello que es nexo común con el resto de productos que componen Omnitive. 
+**Esta posición es para incorporarte al equipo de Javeros/as 🤙**, más en particular para el squad core. **Te encargarás del desarrollo y evolución del producto [(Omnitive Studio)](https://taiger.com/es/articles/taigers-omnitive-studio-is-making-waves-in-process-digitalization/) y [(Omnitive Search)](https://taiger.com/products/omnitive-search/)**, siendo responsable de la autenticación, auditoría, gestión de licencias, marketplace... es decir, todo aquello que es nexo común con el resto de productos que componen Omnitive. 
 
 Tu foco en este puesto es:
 
@@ -28,7 +27,7 @@ Tu foco en este puesto es:
 * Mentorizar a los desarrolladores menos experimentados y ayudarles a tener buenas prácticas de desarrollo.
 * Ayudar a definir y diseñar un producto escalable y flexible para que se ajuste a los futuros retos y nuevos clientes.
 * Ayudar a la actualización a las últimas versiones de Spring Boot.
-* Fomentar en los equipos desarrollo buenas prácticas de TDD, pair-programming y cultura DevOps.
+* Fomentar en los equipos desarrollo **buenas prácticas de TDD, pair-programming y cultura DevOps**.
 * Cuidar el diseño de la Arquitectura de Microservicios para que no se convierta en algo ingestionable... ¿Te suena 😉?
 * Y por qué no, traer propuestas de nuevas metodologías y formas de trabajo, así como paradigmas de programación que consideres que aportan valor. 
 
@@ -49,6 +48,8 @@ Los servicios desarrollados en este equipo ya no deberían tener ningún secreto
 
 En este punto, **lo ideal sería que fueras un/a usuario/a de Omnitive que entiende el producto plenamente y que entendieras toda la complejidad que tiene**, de esta forma, podrás aportar más valor al producto desde el equipo de Core.
 
+Y lo más probable es que más de una funcionalidad, diseñada y desarrollada por ti, esté en producción o apunto de ser probada por clientes reales. **Tu trabajo va a tener impacto.**
+
 Lo más seguro es que ya hayas asistido a un TownHall donde toda la compañía se reúne y posiblemente también hayas tenido alguna reunión con el CEO, Sinuhe Arroyo. Le gusta pulsar el ambiente del equipo de forma periódica.
 
 ## En 6 meses…
@@ -59,6 +60,7 @@ Ya deberías tener confianza con todo el mundo para ir entablando sesiones de tr
 
 Les encanta que la gente comparta conocimiento, por lo que idealmente **estaría genial que en alguna de las Tech Gathering compartas tu magia con todos ellos y les permitas aprender nuevas herramientas o prácticas que incorporar a su tool set.** 
 
+![Taiger Iroman](https://github.com/getmanfred/offers/blob/master/images/Taiger%201.gif)
 
 ## Cómo lo harás
 
@@ -91,6 +93,7 @@ Para que les pongas cara estas son algunas de las personas con las que vas a tra
 
 * **Khun Ling Tan**, **Frontend developer** ubicado en Singapur. Tu contacto con él, además de para aprender cosas sobre Angular, te ayudará a perfeccionar tu inglés.  
 
+![Taiger equipo](https://github.com/getmanfred/offers/blob/master/images/Taiger%202.png)
 
 ## Cuándo lo harás
 
@@ -123,7 +126,7 @@ Les gustan los desarrolladores/as que se adaptan rápidamente a los nuevos desaf
 
 * Experiencia en desarrollo de servicios que expongan su funcionalidad via API rest. 
 * Experiencia en arquitecturas orientadas a eventos.
-* Sería interesante que contaras con experiencia en*  productos SaaS.
+* Sería interesante que contaras con experiencia en productos SaaS.
 * ¿Estás abierto/a a probar nuevas tecnologías y lenguajes de programación 📚? Este es tu sitio.
 
 
@@ -140,6 +143,6 @@ Les gustan los desarrolladores/as que se adaptan rápidamente a los nuevos desaf
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar este sencillo formulario. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Java Developer de Taiger ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Taiger_Abr21_Java%20Developer&offer=Java%20Developer%20at%20Taiger&scoutname=Silvia&scoutmail=silvia%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Java Developer de Taiger ¡Graciñas!
 
-Este proceso está gestionado por Silvia, así que, si tienes cualquier pregunta, no dudes en contactarle en silvia@getmanfred.com :)
+Este proceso está gestionado por [Silvia](https://www.getmanfred.com/llego-silvia-a-manfred/), así que, si tienes cualquier pregunta, no dudes en contactarle en silvia@getmanfred.com :)
