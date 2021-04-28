@@ -2,7 +2,7 @@
 
 Nuestros amigos de Taiger 🐅 vuelven a la carga. Si la semana pasada buscaban a un/a [SRE](https://github.com/getmanfred/offers/wiki/SRE-(%E2%82%AC50-%E2%88%92-60K)-para-Taiger-%F0%9F%90%AF-(100%25-Remoto)), en este caso estáis de suerte, Javeros/as, porque buscan a alguien “de los vuestros” para ampliar el equipo core de desarrollo.
 
-Os ponemos en situación, [Taiger](https://taiger.com/about-us/) fue fundada por un segoviano, ni más ni menos que en Austria, hace más de 12 años. Son una **consultora de Inteligencia Artificial, pionera en soluciones en este campo.** Lo que no sabías probablemente, es que a día de hoy **están trabajando para crear su propio producto SaaS.** 
+Os ponemos en situación, [Taiger](https://taiger.com/about-us/) fue fundada por un segoviano, ni más ni menos que en Austria, hace más de 12 años. Son una **empresa de Inteligencia Artificial, pionera en soluciones en este campo.** Lo que no sabías probablemente, es que a día de hoy **están trabajando para crear su propio producto SaaS.** 
 
 Automatizan procesos cognitivos y de misión crítica mediante el uso de tecnologías de procesamiento de lenguaje semántico y natural (NLP) que explotan el significado de información altamente desestructurada con facilidad, precisión y versatilidad 🧠.
 
@@ -19,7 +19,7 @@ Taiger se centra en el desarrollo de 5 productos: Motor de búsqueda, motor conv
 
 En el equipo de desarrollo de Taiger usan Java y Python para sus desarrollos, ya que una **gran parte de los productos de la compañía se desarrollan usando Java con Spring Boot**, y los más orientados a NLP usan Python.
 
-**Esta posición es para incorporarte al equipo de Javeros/as 🤙**, más en particular para el squad core. **Te encargarás del desarrollo y evolución del producto [(Omnitive Studio)](https://taiger.com/es/articles/taigers-omnitive-studio-is-making-waves-in-process-digitalization/) y [(Omnitive Search)](https://taiger.com/products/omnitive-search/)**, siendo responsable de la autenticación, auditoría, gestión de licencias, marketplace... es decir, todo aquello que es nexo común con el resto de productos que componen Omnitive. 
+**Esta posición es para incorporarte al equipo de Javeros/as 🤙**, más en particular para el squad core. **Te encargarás del desarrollo y evolución del core de la plataforma Omnitive**, sobre la que [(Omnitive Studio)](https://taiger.com/es/articles/taigers-omnitive-studio-is-making-waves-in-process-digitalization/) y [(Omnitive Search)](https://taiger.com/products/omnitive-search/) se desarrollan, siendo responsable de la autenticación, auditoría, gestión de licencias, marketplace... es decir, todo aquello que es nexo común con el resto de productos que componen Omnitive. 
 
 Tu foco en este puesto es:
 
