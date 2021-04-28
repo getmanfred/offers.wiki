@@ -21,6 +21,7 @@
 
 # Backend
 
+* [Java Developer (€45 − 55K) para Taiger 🐯 (Full−Remote)](https://github.com/getmanfred/offers/wiki/Java-Developer-(%E2%82%AC45-%E2%88%92-55K)-para-Taiger-%F0%9F%90%AF-(Full%E2%88%92Remote))
 * [Backend Node Developer (€40 − 65K) para Aircall 📞 (Madrid−Remoto 60% after COVID)](https://github.com/getmanfred/offers/wiki/Backend-Node-Developer-(%E2%82%AC40-%E2%88%92-65K)-para-Aircall-%F0%9F%93%9E-(Madrid%E2%88%92Remoto-60%25-after-COVID))
 * [Founding Backend Developer 💙 Cloud (€50➖ 60K ➕ EQUITY) para Justos.com ✔️ (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Founding-Backend-Developer-%F0%9F%92%99-Cloud-(%E2%82%AC50%E2%9E%96-60K-%E2%9E%95-EQUITY)-para-Justos.com-%E2%9C%94%EF%B8%8F-(REMOTO-100%25-%F0%9F%8F%A1))
 * [Magento Developer (€35 ➖ 45K) en Mi Tienda de Arte 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Magento-Developer-(%E2%82%AC35-%E2%9E%96-45K)-en-Mi-Tienda-de-Arte-%F0%9F%8F%A1-Full-Remote)
