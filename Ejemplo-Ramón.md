@@ -1,21 +1,4 @@
-[G Games](https://g.games/) es una de las empresas más innovadoras del **mercado i-gaming**  🎮, capturando la imaginación con juegos de habilidad, estrategia y juegos instantáneos. 
 
-La empresa se constituyó en Londres en 2013, y **está en fase de crecimiento**. Y son más de 50 personas que están repartidas entre Reino Unido, Alemania y España. A día de hoy, tienen una oficina física en Bilbao y otra en Londres, aunque la mayoría trabajan en remoto y sólo van a las oficinas para socializar de vez en cuando.  
-
-Fue **fundada por tres ex-consultores Agile**, que tras años trabajando ayudando a implantar mejores prácticas en empresas por toda Europa llegaron a la conclusión de que la versión del Agile que se quiere usar hoy en día dista mucho del objetivo original de las prácticas y no es la herramienta correcta para cumplir los objetivos de muchas de esas empresas. Así pues, declararon a Agile como “muerto” y decidieron montar una empresa “post-agile”.
-
-**Practican lo que se denomina “transparencia radical”**, especialmente en la toma de decisiones y maneras de trabajar. Además tienen una **estructura plana “no bosses”** ⛔ , en la que se valora la libertad y el disentimiento. Algunas de las ramificaciones de la filosofía son las siguientes: 
-
-* Soporte para el trabajo totalmente remoto
-* Toda la información, incluyendo datos financieros y de decisión, están compartidos con todos los equipos.
-* Usan aplicaciones de mensajería abiertas a todo el grupo, no email.
-* No cuentan los días de vacaciones ni horas de trabajo
-* Se valora el disentimiento - la gente decide en qué trabajar y cómo completar las tareas.
-* Dependen de la presión de grupo y persuasión, no de la autoridad.
-
-Sus juegos están disponibles en varias de las plataformas más grandes del mercado, tales como GVC, Microgaming, iSoftBet, EveryMatrix, iForium, Novomatic Lottery Solutions o Sky. 
-
-Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
 ## Qué harás
 
