@@ -43,9 +43,6 @@ Conocerás el día a día de la empresa, **estarás trabajando en algún proyect
 
 **Serás capaz de diseñar soluciones más complejas, y compartir tus conocimientos con el resto del equipo** tanto en tu día a día como en las sesiones de “_Navel Gazing_”, donde intentan discutir diferentes temas relacionados con el desarrollo de software para intentar aprender unos de otros.
 
-
-Navelgazing: Ansible 1.0.1
-
 ## Cómo lo harás
 
 ¡En equipo! ¡Siempre en equipo! 
@@ -77,7 +74,7 @@ En cuanto al stack, con el que suelen trabajar, aquí tienes un adelanto:
 * [Emilio Rodriguez](https://www.linkedin.com/in/emiliorodriguezmarray/) y [Xabier Martínez](https://www.linkedin.com/in/xabiermartinez/) dos de los manfreditas que ya os hemos comentado antes.
 
 ![](https://github.com/getmanfred/offers/blob/master/G%20Games%20-%20team%202.jpg)
-Cena en Berlin ( Retreat 2018 )
+
 
 ## Cuándo lo harás
 
@@ -87,7 +84,7 @@ Lo único que se exige es responsabilidad y sentido común, si necesitas algo de
 
 ## Dónde lo harás
 
-La posición es 100% remota, ya que desde antes que existiera el _covidgedón_ ellos ya eran unos de esos equipos locos que lo practicaban.
+**La posición es 100% remota,** ya que desde antes que existiera el _covidgedón_ ellos ya eran unos de esos equipos locos que lo practicaban.
 
 Igualmente, tienen una oficina en Londres, otro en Berlin y [otra en el centro de Bilbao](https://www.google.com/maps/place/Calle+Barroeta+Aldamar,+6,+48001+Bilbao,+Vizcaya/@43.2633584,-2.9286408,17z/data=!3m1!4b1!4m5!3m4!1s0xd4e4fc55e356173:0x4b1d3f1d98daeffe!8m2!3d43.2633584!4d-2.9264521) (centro del universo conocido), a la que sólo van unos pocos que quieren poder salir todos los días fuera de casa, ¡(insensatos)! 
 
@@ -95,7 +92,7 @@ Parte del equipo también la visita para poder socializar, de vez en cuando :P. 
 
 
 ![](https://github.com/getmanfred/offers/blob/master/G%20Games%20-%20team.jpg)
-Summer BBQ (Gorliz 2019)
+
 
 ## Qué piden
 
@@ -103,9 +100,9 @@ Como era de esperar, en G Games lo tienen claro, y los requisitos que nos han ma
 
 * **Experiencia con testing a diferentes niveles y buena comprensión de la utilidad de cada uno de ellos. En un mundo ideal, serías practicante de TDD.**
 
-* **Conocer principios como SOLID,** KISS, DRY, YAGNI… Te gusta el **Clean Code**, tengas el libro en tu mesilla o no. & **consideras que el Refactoring es parte fundamental de tu trabajo.** 
+* **Conocer principios como SOLID, KISS, DRY, YAGNI… Te gusta el Clean Code**, tengas el libro en tu mesilla o no. & **consideras que el Refactoring es parte fundamental de tu trabajo.** 
 
-* Tanto si eres de back como si eres de front, van a valorar las ganas por adquirir el superpoder de la versatilidad y **convertirte en Súper Fullstack.**
+* Tanto si eres de back como si eres de front, van a valorar las ganas por adquirir el superpoder de la versatilidad y **convertirte en Súper Full-stack.**
 
 
 Ideally (😻) valorarán conocimientos de tecnologías con las que trabajan, aunque no sean necesarias, ya que consideran que cualquier buen desarrollador sería capaz de aprenderlas en cuestión de semanas.
@@ -129,6 +126,4 @@ A nivel personal:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque o escríbeme directamente a marta@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de G Games ¡Graciñas!
-
-***
+Si ya eres manfredita, simplemente péganos un toque o escríbeme directamente a marta@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=GGames_Abr21_FullstackTDD&offer=Medior%20Developer%20at%20G%20Games&scoutname=Marta&scoutmail=marta%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de G Games ¡Graciñas!
