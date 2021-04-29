@@ -90,6 +90,7 @@
 
 # QA
 
+* [QA Engineering Manager (€55 − 65K) en Packlink (Madrid  🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/QA-Engineering-Manager-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(Madrid--%F0%9F%8F%A1-Full-Remote))
 * [QA Frontend (€40 − 52K ➕ PERKS) para Liferay (MADRID | FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/QA-Frontend-(%E2%82%AC40-%E2%88%92-52K-%E2%9E%95-PERKS)-para-Liferay-(MADRID-%7C-FULL-REMOTE-%F0%9F%8F%A0))
 * [Senior QA Automation Engineer (€50− 60K ➕ stock) en Zscaler (100% Remoto 🏡)
 ](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(%E2%82%AC50%E2%88%92-60K-%E2%9E%95-stock)-en-Zscaler-(100%25-Remoto-%F0%9F%8F%A1))
@@ -392,7 +393,6 @@
 
 * FINALIZADO [Lead QA Engineer(€55 − 65K) para Hdiv Security 🐱‍👤 ( REMOTO 100%)](https://github.com/getmanfred/offers/wiki/Lead-QA-Engineer-(%E2%82%AC55-%E2%88%92-65K)-para-Hdiv-Security-%F0%9F%90%B1%E2%80%8D%F0%9F%91%A4-(-REMOTO-100%25))
 * FINALIZADO [QA (€30 y 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/QA-(%E2%82%AC30-y-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
-* FINALIZADO [QA Team Lead Engineering (€55 − 65K) en Packlink (Madrid  🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/QA-Team-Lead-Engineering-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(Madrid--%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Quality Assurance Engineer (€32 − 36k) en Biocryptology 🖐️ (FULL REMOTE 🌍)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-Engineer-(%E2%82%AC32-%E2%88%92-36k)-en-Biocryptology-%F0%9F%96%90%EF%B8%8F-(FULL-REMOTE-%F0%9F%8C%8D))
 * FINALIZADO [QA Automation Manager (entre €40K y 50K ➕ PERKS) para Abiquo (Barcelona) 🏡 Remote Friendly](https://github.com/getmanfred/offers/wiki/QA-Automation-Manager-(entre-%E2%82%AC40K-y-50K-%E2%9E%95-PERKS)-para-Abiquo-(Barcelona)-%F0%9F%8F%A1-Remote-Friendly))
 * FINALIZADO [Senior QA Automation Engineer (€50 − 60 K ➕ stock) en Zscaler (Valencia 🌊)](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(€50%E2%88%92-60K-➕-stock)-en-Zscaler-(Valencia-🌊))
