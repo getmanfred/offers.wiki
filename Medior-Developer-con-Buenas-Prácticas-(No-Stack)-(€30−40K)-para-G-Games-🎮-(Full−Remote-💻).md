@@ -44,6 +44,8 @@ Conocerás el día a día de la empresa, **estarás trabajando en algún proyect
 **Serás capaz de diseñar soluciones más complejas, y compartir tus conocimientos con el resto del equipo** tanto en tu día a día como en las sesiones de “_Navel Gazing_”, donde intentan discutir diferentes temas relacionados con el desarrollo de software para intentar aprender unos de otros.
 
 
+Navelgazing: Ansible 1.0.1
+
 ## Cómo lo harás
 
 ¡En equipo! ¡Siempre en equipo! 
@@ -75,6 +77,7 @@ En cuanto al stack, con el que suelen trabajar, aquí tienes un adelanto:
 * [Emilio Rodriguez](https://www.linkedin.com/in/emiliorodriguezmarray/) y [Xabier Martínez](https://www.linkedin.com/in/xabiermartinez/) dos de los manfreditas que ya os hemos comentado antes.
 
 ![](https://github.com/getmanfred/offers/blob/master/G%20Games%20-%20team%202.jpg)
+Cena en Berlin ( Retreat 2018 )
 
 ## Cuándo lo harás
 
@@ -92,6 +95,7 @@ Parte del equipo también la visita para poder socializar, de vez en cuando :P. 
 
 
 ![](https://github.com/getmanfred/offers/blob/master/G%20Games%20-%20team.jpg)
+Summer BBQ (Gorliz 2019)
 
 ## Qué piden
 
@@ -114,14 +118,14 @@ A nivel personal:
 
 ## Qué ofrecen
 
-* Salario de entre **€30 y 40k**.
-* **Flexibilidad horaria** con un máximo de **37.5 horas semanales.**
+* 💸 Salario de entre **€30 y 40k**.
+* 🕑 **Flexibilidad horaria** con un máximo de **37.5 horas semanales.**
 * 👨‍💻 **Trabajo 100% remoto** 👨‍💻 pero con posibilidad de ir a la ofi de Bilbao. 
 * Otros perks: Acceso a formación, Seguro de vida, Cobertura dental...
 * 🌴 **Vacaciones ilimitadas** No cuentan los días de vacaciones ni horas de trabajo
 (dentro de un uso no abusivo) 
-* Viaje con todos los gastos pagados (incluídas ingentes cantidades de alcohol) al evento anual de la empresa, que cada año se hace en una ciudad diferente, con diversas actividades para seguir manteniendo el buen rollo.
-* 39 semanas de baja por maternidad pagadas.
+* ✈️ Viaje con todos los gastos pagados (incluídas ingentes cantidades de alcohol) al evento anual de la empresa, que cada año se hace en una ciudad diferente, con diversas actividades para seguir manteniendo el buen rollo.
+* 🤰 39 semanas de baja por maternidad pagadas.
 
 ## ¿Cómo aplico?
 
