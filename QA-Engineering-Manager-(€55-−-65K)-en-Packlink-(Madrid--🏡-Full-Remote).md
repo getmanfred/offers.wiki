@@ -1,6 +1,3 @@
-
-> PROCESO FINALIZADO. PACKLINK YA TIENE A SUS DOS NUEVOS QA !!!!!!
-
 ## Introducción
 
 Hoy os traemos una oportunidad como pocas de trabajar en una **empresa de producto internacional**, que está reclutando al **talento más selecto del panorama nacional**: [Packlink](https://www.packlink.com). Seguro que los habéis visto si sois habituales de conferencias como Bilbostack, Lambda World, Smashing Conf, JSConf, Codemotion, Test Bash, Devops Barcelona… porque no se pierden una, o si, como nosotros, habéis utilizado su herramienta cuando os ha tocado enviar algo que hayáis vendido por internet 📦.
@@ -12,9 +9,9 @@ Buscan **simplificar el proceso de envío de paquetes**, para que no tengas que 
 
 Están construyendo la MEJOR PLATAFORMA de envío tanto para usuarios como para profesionales, y están transformando un proceso de por sí complejo en una solución sencilla, ¿estás IN?
 
-El equipo de [Packlink Engineering](https://twitter.com/packlinkeng) está buscando **a un/a QA Team Lead Engineer para ayudar a sus desarrolladores a desplegar todo su potencial**. Esta persona va a encontrar un equipo de casi 40 ingenieros/as (y creciendo) multicultural y diverso, alrededor de 40 microservicios en producción, MÁS DE 4.4K PETICIONES por minuto, una arquitectura orientada a eventos...
+El equipo de [Packlink Engineering](https://twitter.com/packlinkeng) está buscando **a un/a QA Engineering Manager para ayudar a sus desarrolladores a desplegar todo su potencial**. Esta persona va a encontrar un equipo de casi 40 ingenieros/as (y creciendo) multicultural y diverso, alrededor de 40 microservicios en producción, MÁS DE 4.4K PETICIONES por minuto, una arquitectura orientada a eventos...
 
-Si aceptas el reto, te vamos a ayudar a que destaques en el proceso, para que vean que eres TÚ su _QA Team Lead Engineer_ y te mantendremos actualizado/a en todo momento.
+Si aceptas el reto, te vamos a ayudar a que destaques en el proceso, para que vean que eres TÚ su _QA Engineering Manager_ y te mantendremos actualizado/a en todo momento.
 
 
 ## Qué harás
@@ -161,4 +158,4 @@ Y lo que te dará puntos extras y te hará destacar al resto:
 ## ¿Cómo aplico?
 
 
-Para aplicar, sólo tienes que rellenar[ este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Packlink_SEP20_QA&offer=QA%20Team%20Lead%20at%20Packlink&scoutname=Ra%C3%BAl%20Cotrina&scoutmail=raul.cotrina%40getmanfred.com). Este proceso lo lleva Raúl, así que si tienes cualquier duda escríbele a [raul.cotrina@getmanfred.com](mailto:raul.cotrina@getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Packlink QA Team Lead ¡Graciñas!
+Para aplicar, sólo tienes que rellenar[ este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Packlink_May21_QA&offer=QA%20Engineering%20Manager%20at%20Packlink&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com). Este proceso lo lleva Raúl, así que si tienes cualquier duda escríbele a [raul.cotrina@getmanfred.com](mailto:raul.cotrina@getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Packlink QA Engineering Manager ¡Graciñas!
