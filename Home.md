@@ -53,6 +53,8 @@
 
 
 # Full-Stack
+
+* [Medior Developer con Buenas Prácticas (No Stack) (€30−40K) para G Games 🎮 (Full−Remote 💻)](https://github.com/getmanfred/offers/wiki/Medior-Developer-con-Buenas-Pr%C3%A1cticas-(No-Stack)-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%8E%AE-(Full%E2%88%92Remote-%F0%9F%92%BB))
 * [Senior Full−Stack Developer (€60 − 80K) para Homespot 📱 (Madrid con remoto)](https://github.com/getmanfred/offers/wiki/Senior-Full%E2%88%92Stack-Developer-(%E2%82%AC60-%E2%88%92-80K)-para-Homespot-%F0%9F%93%B1-(Madrid-con-remoto))
 * [Fullstack Engineer (€30 − 40K) Full Remote (punctual onsite meetings) en Inteliens](https://github.com/getmanfred/offers/wiki/Fullstack-Engineer-(%E2%82%AC30--%E2%88%92--40K)-Full-Remote-(punctual-onsite-meetings)-en-Inteliens)
 
