@@ -61,7 +61,6 @@
 # Data
 
 
-* [Mid − level Data Engineer (€30 − 45k) para  CoverWallet (Madrid, Sevilla o Valencia |  🏡 Remote friendly)](https://github.com/getmanfred/offers/wiki/Mid-%E2%88%92-level-Data-Engineer-(%E2%82%AC30-%E2%88%92-45k)-para--CoverWallet-(Madrid,-Sevilla-o-Valencia-%7C--%F0%9F%8F%A1-Remote-friendly))
 * [Senior Data Engineer (hasta €65K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * [Data Engineer (€50 − 60K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 *  [Data Engineer (Hasta €60K ➕ Phantom Stocks) para Clarity.ai en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Data-Engineer-(Hasta-%E2%82%AC60K-%E2%9E%95--Phantom-Stocks)-para-Clarity.ai-en-REMOTO-100%25)
