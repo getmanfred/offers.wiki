@@ -112,7 +112,7 @@
 
 # Team Lead / Engineer Manager
 
-* [Engineering Manager (hasta €65K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1--Full-Remote-%7C-Segunda-posici%C3%B3n)
+* [Engineering Manager (hasta €65K ➕ Stock Options ➕ Perks) para Nextail 🏡  Full Remote](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1--Full-Remote-%7C-Segunda-posici%C3%B3n)
 * [Head of Engineering (€70 − 80k  ➕ 15% vble  ➕ Perks) en FounderNest 📈 (Madrid o REMOTO)](https://github.com/getmanfred/offers/wiki/Head-of-Engineering-(%E2%82%AC70-%E2%88%92-80k--%E2%9E%95-15%25-vble--%E2%9E%95-Perks)-en-FounderNest-%F0%9F%93%88-(Madrid-o-REMOTO))
 * [Tech Lead (€45 - 52K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(45-%E2%88%92-52K%E2%82%AC-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * [Development Manager (€65 − 70k ➕ Stock) en JFrog (Madrid con remoto💻)](https://github.com/getmanfred/offers/wiki/Development-Manager-(%E2%82%AC65-%E2%88%92-70k-%E2%9E%95-Stock)-en-JFrog-(Madrid-con-remoto%F0%9F%92%BB))
