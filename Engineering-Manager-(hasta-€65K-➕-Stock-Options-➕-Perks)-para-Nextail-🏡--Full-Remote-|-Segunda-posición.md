@@ -18,15 +18,15 @@ Esta posición será por tanto de manager, centrada en decisiones de organizaci�
 
 Además, como Engineering Manager trabajarás con distintos departamentos relacionados, como producto, para conseguir que la colaboración sea siempre lo más fluida posible. También tendrás la oportunidad de influenciar la dirección técnica al mismo nivel que el resto de miembros del equipo, apoyando a los Tech Leads, quienes son los principales responsables de estas decisiones.
 
-Eventualmente y como primer Engineering Manager, tendrás la oportunidad de participar en el onboarding y formación de los siguientes managers que se unan a Nextail, así como de ayudar a definir mejor el rol y su impacto en la empresa.
+Eventualmente, tendrás la oportunidad de participar en el onboarding y formación de los siguientes managers que se unan a Nextail, así como de ayudar a definir mejor el rol y su impacto en la empresa.
 
-**El objetivo del equipo en su conjunto seguirá siendo la** construcción de una infraestructura escalable, robusta, y _self-service_. Uno de los grandes pasos de la empresa en el corto plazo es trabajar este aspecto para acceder a clientes de cada vez más tamaño e implementar ideas innovadoras manteniendo un gran rendimiento.
+El objetivo del equipo en su conjunto seguirá siendo la **construcción de una infraestructura escalable, robusta, y _self-service_**. Uno de los grandes pasos de la empresa en el corto plazo es trabajar este aspecto para acceder a clientes de cada vez más tamaño e implementar ideas innovadoras manteniendo un gran rendimiento.
 
 ### En 1 mes...
 
 Conocerás a la mayoría de compañeros de la organización de producto, lo que hace cada departamento de la empresa, los retos técnicos y de negocio y empezarás a incorporar tu visión a la estrategia a largo plazo
 
-**En Nextail un Engineering Manager debe conocer bien al equipo, la empresa, su misión, y haberse ganado el respeto de sus compañeros, por lo que inicialmente aportarás técnicamente al Squad al que te unas.**
+**En Nextail un/a Engineering Manager debe conocer bien al equipo, la empresa, su misión, y haberse ganado el respeto de sus compañeros, por lo que inicialmente aportarás técnicamente al Squad al que te unas.**
 
 ### En 3 meses...
 
@@ -58,9 +58,9 @@ El equipo de Nextail está repartido por todo el mundo, y el idioma oficial de l
 
 ## Con quién lo harás
 
-El equipo está formado por decenas de personas preparadas para llevar Nextail al próximo nivel, tendrás cerca de 80 compañeros (17 en el equipo técnico) con los que escalar un producto robusto, útil y donde los datos serán cada vez más importantes.
+El equipo está formado por decenas de personas preparadas para llevar Nextail al próximo nivel. Tendrás cerca de 80 compañeros (17 en el equipo técnico) con los que escalar un producto robusto, útil y donde los datos serán cada vez más importantes.
 
-**Eventualmente, una vez vayas transicionando a la posición de Engineering Manager estarás a cargo de hasta 8-10 personas** (el máximo que ven razonable para que tengas tiempo de calidad para cada persona :) ) repartidas en 2-3 equipos. Esto lo harás trabajando directamente con Fran, el VP de ingeniería.
+**Una vez vayas transicionando a la posición de Engineering Manager estarás a cargo de hasta 8-10 personas** (el máximo que ven razonable para que tengas tiempo de calidad para cada persona :) ), repartidas en 2-3 equipos. Esto lo harás trabajando directamente con Fran, el VP de ingeniería.
 
 Para que te hagas una idea de con quién trabajarías, aquí te dejamos una pequeña intro:
 
