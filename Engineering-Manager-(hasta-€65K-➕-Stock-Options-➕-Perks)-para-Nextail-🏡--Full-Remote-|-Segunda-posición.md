@@ -65,7 +65,7 @@ El equipo está formado por decenas de personas preparadas para llevar Nextail a
 Para que te hagas una idea de con quién trabajarías, aquí te dejamos una pequeña intro:
 
 - [Juan Avedillo](https://www.linkedin.com/in/avedillo/) (COO): más de 18 años de experiencia en entornos de transformación e innovación tecnológica a sus espaldas. Ha ejercido como consultor en McKinsey & Company durante 9 años en múltiples roles, industrias y países y en The Cocktail, donde lideraba todas las prácticas de tecnología.
-- [Blanca Lanaspa]() (VP of Product): Blanca cree firmemente en que la alineación y la cohesión son fundamentales para el éxito. Como VP es la persona responsable de los objetivos, la estrategia y entrega de producto. Evangeliza una cultura de producto, en la que la calidad está en el centro de todo. Joven, proactiva y con habilidades para hacer crecer a las personas que la rodean. Esa persona con la que te resultará fácil trabajar, sacar proyectos adelante y siempre lo haréis con una sonrisa.
+- [Blanca Lanaspa](https://www.linkedin.com/in/blancalanaspa/) (VP of Product): Blanca cree firmemente en que la alineación y la cohesión son fundamentales para el éxito. Como VP es la persona responsable de los objetivos, la estrategia y entrega de producto. Evangeliza una cultura de producto, en la que la calidad está en el centro de todo. Joven, proactiva y con habilidades para hacer crecer a las personas que la rodean. Esa persona con la que te resultará fácil trabajar, sacar proyectos adelante y siempre lo haréis con una sonrisa.
 
 Y en el propio equipo de tech:
 
