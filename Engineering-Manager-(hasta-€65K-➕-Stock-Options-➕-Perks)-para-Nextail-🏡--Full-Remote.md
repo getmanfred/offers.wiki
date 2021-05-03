@@ -1,7 +1,3 @@
-> PROCESO FINALIZADO CON ÉXITO. Nextail ya tiene a su Engineering Manager :)
-
----
-
 Solucionar mediante la tecnología problemas de grandes dimensiones y complejos es siempre un reto técnico interesante. [Nextail](https://nextail.co/) lleva un lustro construyendo un producto que sume datos y predicción al retail y toda su logística. Un sector que mueve miles de millones al año.
 
 Constituida a finales de 2014 y habiendo crecido de cuatro a 100 empleados en este tiempo, la naturaleza de los problemas relacionados con datos que afrontan en Nextail han evolucionado (y lo seguirán haciendo) a la misma velocidad.
