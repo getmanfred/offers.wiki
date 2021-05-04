@@ -1,9 +1,10 @@
+> También hemos abierto un [rol más centrado en la ejecución](https://github.com/getmanfred/offers/wiki/Data-Engineer-2nd-Position-(hasta-%E2%82%AC55K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote) dentro de la plataforma de datos de Nextail. 
 
 Meter tecnología a problemas complejos y de grandes dimensiones es siempre un enorme reto técnico. Nextail lleva un lustro construyendo un producto que sume datos y predicción al retail y toda su logística. Un sector que mueve miles de millones al año. 
 
 Constituida a finales de 2014 y habiendo crecido de cuatro a cien empleados en este tiempo, la naturaleza de los problemas relacionados con datos que afrontan en Nextail han evolucionado (y lo seguirán haciendo) a la misma velocidad. 
 
-**Toca ahora sentar las bases de una plataforma de datos capaz de servir a clientes cada vez más grandes, a un número creciente de squads, y al resto de departamentos** en el camino hacia que todas las decisiones en la empresa sean lo más _data driven_ posible en todo momento.   
+**Toca ahora sentar las bases de una plataforma de datos capaz de servir a clientes cada vez más grandes, a un número creciente de squads, y al resto de departamentos** en el camino hacia que todas las decisiones en la empresa sean lo más _data driven_ posible en todo momento. Para ello tú serás clave en la arquitectura y eligiendo las diferentes tecnologías que se usarán desde ya pensando en el futuro.
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
@@ -14,7 +15,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 Una vez que hayas hecho el onboarding, tu primer gran reto será unirte a un squad especial que se encargará de partir el monolito de JAVA. Será un gran proyecto para conocer mejor a varios miembros clave del equipo técnico y tener las primeras muescas en la empuñadura de la mano de Julien, el VP de Plataforma de Datos. Luego te reincorporarás al squad de Data Platform. 
 
-Podrás implicarte (y se te animará a ello) en la definición de la visión técnica a largo plazo, y en la de los pasos necesarios para llegar ahí. **También ayudarás al resto de squads en su aprendizaje sobre las necesidades que tiene el trabajo a escala con datos y una arquitectura más compleja.**
+Podrás implicarte (y se te animará a ello) en la definición de la visión técnica a largo plazo, y en la de los pasos necesarios para llegar ahí. Podrás aprender de un equipo fuerte pero también esperan que lideres en la obtención de soluciones a los futuros problemas de escalabilidad, es decir, estarás pensando en posibles cuellos de botella continuamente. **También ayudarás al resto de squads en su aprendizaje sobre las necesidades que tiene el trabajo a escala con datos y una arquitectura más compleja.**
 
 Por si este reto fuese poco, uno de los grandes clientes de esta plataforma de datos será su equipo de Data Science, quienes tienen unas necesidades muy específicas de acceso masivo a los datos, entrenamiento de modelos, benchmark y puesta en producción. Toda su infraestructura de Data Science está evolucionando actualmente y desde el equipo de Data Platform habrá mucho que decir al respecto.  
 
@@ -35,7 +36,7 @@ Ya controlarás el proceso de desarrollo, puesta en producción y mantenimiento,
 
 ### En 6 meses...
 
-El proyecto estará encaminado y pasarás a formar parte del equipo de plataforma de datos. Entrarás de lleno en la definición y construcción de una plataforma escalable para los demás squads a la altura de las necesidades del negocio.. 
+El proyecto estará encaminado y pasarás a formar parte del equipo de plataforma de datos. Entrarás de lleno en la definición y construcción de una plataforma escalable para los demás squads a la altura de las necesidades del negocio. Poco a poco irás cogiendo más peso en la compañía y tendrás total libertad dentro de tu radio de acción. 
 
 Esperan que te sientas tan emocionado/a por lo que se viene como los Tar Heels. 
 
