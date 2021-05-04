@@ -252,7 +252,7 @@
 * FINALIZADO [Software Architect (€45 − 50K) para EI Energía Independiente en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Software-Architect-(€45-%E2%88%92-50K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
 * FINALIZADO [Node De₿eloper (€51 − 60K) para Turinlabs (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Node-De₿eloper-(€51-%E2%88%92-60K)-para-Turinlabs-(FULL-REMOTE-🏡))
 * FINALIZADO [Mid Backend Developer (€43 − 46K) para 🎾 Playtomic 🏀 en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-(€43-%E2%88%92-46K)-para-🎾-Playtomic-🏀-en-REMOTO-100%25)
-* FINALIZADO [Senior Frontend Engineer (€50 − 60K ➕ Stock ➕ Perks) para Streamloots en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95--Stock-%E2%9E%95--Perks)-para-Streamloots-en-REMOTO-100%25)
+
 
 ## Frontend
 
@@ -307,7 +307,7 @@
 * FINALIZADO [Senior Frontend Engineer (€51 − 60K) para Turinlabs en Remoto 100% 🏝](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Engineer-(%E2%82%AC51-%E2%88%92-60K)-para-Turinlabs-en-Remoto-100%25-%F0%9F%8F%9D)
 * FINALIZADO [Senior Frontend Engineer (€50 − 55K ➕ Stock ➕ Perks) para Eventbrite en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Engineer-(%E2%82%AC50-%E2%88%92-55K-%E2%9E%95--Stock-%E2%9E%95--Perks)-para-Eventbrite-en-REMOTO-100%25)
 * FINALIZADO [Frontend Developer (€43 − 46K) para Playtomic 🎾 (Madrid, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE-(Madrid,-FULL-REMOTE))
-
+* FINALIZADO [Senior Frontend Engineer (€50 − 60K ➕ Stock ➕ Perks) para Streamloots en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95--Stock-%E2%9E%95--Perks)-para-Streamloots-en-REMOTO-100%25)
 
 ## Full-Stack
 
