@@ -100,6 +100,8 @@ Sobre todo buscan un/a buen/a **compañero/a**, que sepa trabajar en **equipo**,
 
 Por otro lado, mentorizar a tus compañeros entrará dentro de tus tareas habituales. En Nextail creen que una de las bases para formar un gran equipo técnico es compartir el conocimiento entre ellos. 
 
+**Te pedirán también un nivel conversacional de inglés. El equipo está creciendo y en cualquier momento puedes encontrarte a un/a compañero/a que no hable castellano en tu squad.**
+
 Ante la duda, te animarán siempre a preguntar :)
 
 
