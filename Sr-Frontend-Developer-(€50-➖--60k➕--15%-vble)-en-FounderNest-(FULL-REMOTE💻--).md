@@ -23,7 +23,7 @@ Tendrás todo el apoyo para que llegues a comprender profundamente al usuario y 
 Serás un contribuyente clave a su cultura de ingeniería y **empujarás para aumentar el nivel de calidad en el que operan, especialmente en el nivel de front-end**.
 
 # En 1 mes...
-Habrás completado el onboarding y **ya conocerás a todo el equipo** 🏡, a qué se dedica cada uno, donde está la **documentación y los procesos principales**. Además, ya habrás hecho tus primeras aportaciones, en forma de tareas pequeñas, y te habrás unido a algunas de las discusiones principales que tienen en las _Guilds_ _- Los miembros del equipo de Ingeniería se autoorganizan en Guilds para trabajar (y promover) temas técnicos de su interés, como Arquitectura de Software, Web components o Kubernetes.-_
+Habrás completado el onboarding y **ya conocerás a todo el equipo** 🏡, a qué se dedica cada uno, donde está la **documentación y los procesos principales**. Además, ya habrás hecho tus primeras aportaciones, en forma de tareas pequeñas, y te habrás unido a algunas de las discusiones principales que tienen en las _Guilds_. ¿En las qué...? Los miembros del equipo de Ingeniería se autoorganizan en Guilds para trabajar (y promover) temas técnicos de su interés, como Arquitectura de Software, Web components o Kubernetes.
 # En 3 meses...
 En este punto **ya conocerás todos los procesos y las herramientas en profundidad**. Habrás completado un proyecto de implementación exitoso, logrando el resultado esperado y con total independencia técnica 🚀.
 # En 6 meses…
@@ -34,7 +34,7 @@ Te habrás convertido en **una referencia dentro del equipo** en todo lo relacio
 
 # Cómo lo harás
 
-FounderNest tiene una estructura horizontal y **el trabajo se organiza en dos squads multidisciplinares**, cada uno centrado en un tipo de usuario. La comunicación y el **feedback son muy importantes**, y por eso tendrás 1on1s periódicos con Jose, el CTO, para ver cómo te encuentras y cómo puedes seguir creciendo dentro de FounderNest.
+FounderNest tiene una estructura horizontal y **el trabajo se organiza en dos _squads_ multidisciplinares**, cada uno centrado en un tipo de usuario. La comunicación y el **feedback son muy importantes**, y por eso tendrás 1on1s periódicos con Jose, el CTO, para ver cómo te encuentras y cómo puedes seguir creciendo dentro de FounderNest.
 
 Además, la transparencia es clave para ellos, por lo que además de las reuniones mensuales, donde toda la empresa se reúne para discutir estrategia, tienen reuniones semanales donde comparten avances y desafíos, como equipo.
 
@@ -49,12 +49,12 @@ A modo de _**spoiler**_ te contamos que tienen una política 90/10. ¿Qué es es
 El equipo de FounderNest está compuesto por **18 diamantes en bruto**, de los cuales 6 trabajan en Ingeniería y 3 en Producto. Estarán presentes en tu día a día:
 
 - [**José**](https://www.linkedin.com/in/josruice/)  (CTO y cofundador): startupero, amante de la tecnología y en concreto de la IA, y es el principal arquitecto detrás de los productos de FounderNest. ¡Siempre está a la vanguardia!
-- [**Ricardo**](https://www.linkedin.com/in/ricardodom/) (Front-End Lead): autor de la mayor parte del front-end de FounderNest y experto en todo lo relacionado con React. Tiene un ojo de precisión milimétrica para los diseños. . Tu principal aliado para lograr un front-end que se convierta en referente 🤝.
+- [**Ricardo**](https://www.linkedin.com/in/ricardodom/) (Front-End Lead): autor de la mayor parte del front-end de FounderNest y experto en todo lo relacionado con React. Tiene un ojo de precisión milimétrica para los diseños. Tu principal aliado para lograr un front-end que se convierta en referente 🤝.
 -  [**Miguel**](https://www.linkedin.com/in/miguelgonzalezherranz/) (COO / CPO & co-fundador): principal referencia de Producto y la mente brillante detrás de su gran UX. ¡A nadie le importan más sus usuarios!
  - [**Quique**](https://www.linkedin.com/in/enrique-gomez-limia/) (Product Manager): apasionado por las nuevas tecnologías, el emprendimiento y las nuevas ideas de negocios tecnológicas. Dos veces emprendedor, ahora está impulsando la visión del Producto.
 - [**Samuel**](https://www.linkedin.com/in/samuel-villaescusa-vinader-38bab9100/) (Ingeniero de software senior): mago de back-end y desarrollador experimentado con toda su experiencia laboral en startups. No hay ningún problema en el que Samu no pueda echarte un cable.
  
-![FOTO TEAM FOUNDERNEST](https://github.com/getmanfred/offers/blob/master/images/FounderNest/TeamFounderNest.png)
+![FOTO TEAM FOUNDERNEST](https://github.com/getmanfred/offers/blob/master/images/FounderNest/Team%20Foundernest1.png)
 
 # Cuándo lo harás
 
