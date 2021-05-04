@@ -2,7 +2,7 @@ Solucionar mediante la tecnología problemas de grandes dimensiones y complejos 
 
 Constituida a finales de 2014 y habiendo crecido de cuatro a 100 empleados en este tiempo, la naturaleza de los problemas relacionados con datos que afrontan en Nextail han evolucionado (y lo seguirán haciendo) a la misma velocidad.
 
-Después de reforzar su equipo con [Bea](https://www.linkedin.com/in/beadominguez/), su primera Engineering Manager, seguimos buscando ampliar con otro/a Engineering Manager que ayude a que todo funcione como la seda. Una persona con fuerte base técnica que se encargue de las personas detrás de su plataforma, capaz de servir a clientes cada vez más grandes, a un número creciente de squads, y al resto de departamentos en la etapa de escalado en la que nos encontramos..
+Después de reforzar su equipo con [Bea](https://www.linkedin.com/in/beadominguez/), su primera Engineering Manager, seguimos buscando ampliar con otro/a Engineering Manager que ayude a que todo funcione como la seda. Una persona con fuerte base técnica que se encargue de las personas detrás de su plataforma, capaz de servir a clientes cada vez más grandes, a un número creciente de squads, y al resto de departamentos en la etapa de escalado en la que se encuentran.
 
 En Manfred pondremos todo de nuestra parte para que el proceso sea lo más ágil y justo posible. Estaremos ahí para contarte los pasos del mismo, ayudarte con tus dudas y aportar consejos para que saques todo tu potencial.
 
