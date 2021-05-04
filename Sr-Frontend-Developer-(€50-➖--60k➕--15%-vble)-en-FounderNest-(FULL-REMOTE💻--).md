@@ -3,11 +3,12 @@ Imagina todas las startups que hay en el mundo. Cientos de miles. Imagina tambi�
 
 **Pues eso es lo que FounderNest está consiguiendo**, utilizando Inteligencia Artificial.
 
+![Aplausos GIF](https://github.com/getmanfred/offers/blob/master/images/FounderNest/aplauso.gif)
 
 FounderNest es una startup de Silicon Valley (SV), con una pata en España (todo el Producto y la Ingeniería está centralizado en Madrid), invertida por grandes inversores de SV y con un producto que utilizan los principales fondos de inversión a nivel mundial (Sequoia, Andreesen Horowitz, Accel, Nea…).
 Hace poco han levantado su segunda ronda de inversión, y nos han pedido ayuda para que les ayudemos en exclusividad a buscar un **Desarrollador/a senior de front-end** ambicioso/a, experimentado/a y apasionado/a para llevar el frontend y la UX del producto de FounderNest al siguiente nivel. Tienen claro dónde están y te necesitan para llegar a donde quieren. _Sky's the limit 🚀_.
 
-![Aplausos GIF](https://github.com/getmanfred/offers/blob/master/images/FounderNest/aplauso.gif)
+
 
 Si te interesa esta oportunidad, **¡haznos un PING!** Desde Manfred estaremos encantados de ayudarte con todo, resolviendo todas las preguntas que tengas y dándote un apoyo cercano durante todo el proceso. 
 **Buscamos procesos de selección ágiles, justos y transparentes**.
