@@ -112,6 +112,8 @@ Por otro lado, mentorizar a tus compañeros entrará dentro de tus tareas habitu
 
 Nextail es una empresa de producto y que todavía no tiene procedimentado al detalle todos sus procesos, aunque están en ello. En muchos aspectos se manejan como una startup así que toda experiencia en entornos parecidos te servirá para caer de pie y sumar desde el minuto 1.
 
+**Te pedirán también un nivel conversacional de inglés. El equipo está creciendo y en cualquier momento puedes encontrarte a un/a compañero/a que no hable castellano en tu squad.**
+
 Ante la duda, te animarán siempre a preguntar :)
 
 
