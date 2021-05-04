@@ -1,3 +1,7 @@
+>> OFERTA FINALIZADA CON ÉXITO ^^ Taiger ya tiene su nuevo SRE
+
+***
+
 ¿Te interesa el mundo de la Inteligencia Artificial? Si es así, tiene que sonarte Taiger.
 
 [Taiger](https://taiger.com/about-us/) fue fundada por un segoviano, ni más ni menos que en Austria, hace más de 12 años. Son una **consultora de Inteligencia Artificial, pionera en soluciones en este campo.** Lo que no sabías probablemente, es que a día de hoy **están trabajando para crear su propio producto SaaS.** 
