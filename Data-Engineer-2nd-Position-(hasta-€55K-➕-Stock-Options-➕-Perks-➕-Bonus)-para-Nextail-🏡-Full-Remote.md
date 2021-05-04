@@ -4,16 +4,16 @@ Meter tecnología a problemas complejos y de grandes dimensiones es siempre un e
 
 Constituida a finales de 2014 y habiendo crecido de cuatro a 100 empleados en este tiempo, la naturaleza de los problemas relacionados con datos que afrontan en Nextail han evolucionado (y lo seguirán haciendo) a la misma velocidad. 2021 será un año de crecimiento, tienen objetivos de crecimiento y para eso necesitarán un producto robusto soportado por una plataforma de datos centrada en escalabilidad.
 
-Nextail y Manfred ya han sido compañeros de viaje, no es el primer proceso que trabajamos codo con codo. En este caso volvemos a reforzar el equipo de Producto, enfocados en producto interno. **Un puesto de puro producto con proyección y un reto para crecer desde el minuto 1.**
+Nextail y Manfred ya han sido compañeros de viaje, no es el primer proceso que trabajamos codo con codo. En este caso volvemos a reforzar el equipo de la plataforma de datos con más manos que ayuden a ejecutar e implementar una estrategia clara pero abierta siempre a cambios.
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
 
 
 ## Qué harás
 
-**Serás uno de los expertos en infraestructura de datos del equipo técnico.** Trabajarás desde el squad de Data Platform en la construcción de una infraestructura de datos escalable, robusta, y _self-service_. Uno de los grandes pasos de la empresa en el corto plazo es trabajar este aspecto para acceder a clientes de cada vez más tamaño e implementar ideas innovadoras manteniendo un gran rendimiento. 
+Trabajarás desde el squad de Data Platform en la construcción de una infraestructura de datos escalable, robusta, y _self-service_. Uno de los grandes pasos de la empresa en el corto plazo es trabajar este aspecto para acceder a clientes de cada vez más tamaño e implementar ideas innovadoras manteniendo un gran rendimiento. 
 
-Podrás implicarte (y se te animará a ello) en la definición de la visión técnica a largo plazo, y en la de los pasos necesarios para llegar ahí. **También ayudarás al resto de squads en su aprendizaje sobre las necesidades que tiene el trabajo a escala con datos y una arquitectura más compleja.**
+**Esperan de ti que puedas implementar y ejecutar desde el minuto 1, a partir de ahí podrás implicarte en la definición de la visión técnica a largo plazo, y en la de los pasos necesarios para llegar ahí.**  Siempre habrá un reto más grande y una tarea un poco más difícil, y en Nextail te darán todo el espacio y herramientas para que puedas atacarlos a demanda, aunque dentro del orden de su estrategia. 
 
 Por si este reto fuese poco, uno de los grandes clientes de esta plataforma de datos será su equipo de Data Science, quienes tienen unas necesidades muy específicas de acceso masivo a los datos, entrenamiento de modelos, benchmark y puesta en producción. Toda su infraestructura de Data Science está evolucionando actualmente y desde el equipo de Data Platform habrá mucho que decir al respecto.  
 
@@ -67,6 +67,8 @@ Y en el propio equipo de tech:
 
 *   [Julien Vantyghem](https://www.linkedin.com/in/julien-vantyghem-08584a16/): será tu compañero de equipo. Fue una de las primeras personas en unirse a la empresa hace ya 4-5 años. Desde entonces ha estado ayudando a construir y mantener todos los componentes relacionados con datos. Actualmente está liderando los esfuerzos para migrar una de las partes que peor ha envejecido de sus sistemas, lo cual no solo nos va a ahorrar una buena suma mensual en AWS si no que además reducirá la complejidad del sistema. 
 *   [Abel González](https://www.linkedin.com/in/abelgv/): cuenta ya con varios años en Nextail y ha ayudado a construir desde componentes de integración a la infraestructura de datos y hardware. Actualmente lidera el equipo de plataforma, quienes serán vuestro apoyo a la hora de crear todo lo que hemos mencionado. Hace tiempo alguien priorizó “hacer Kubernetes” y aún no han podido terminarlo. Por algún motivo Abel insiste en que también hay que mantenerlo. Le oirás mencionarlo.  
+*   [Rosa Ferrando](https://www.linkedin.com/in/rosa-ferrando-29391566/): Con una tonelada de experiencia en el sector, y habiéndose movido recientemente a la rama del desarrollo, Rosa será una de tus compañeras en el equipo técnico. En poco tiempo ha hecho suya la capa de integración de Nextail y a día de hoy desarrolla dicha capa y ayuda al equipo de producto sin despeinarse. \
+Con ella podrás aprender de arquitectura hexagonal y de tenis, al mismo tiempo.
 
 ![Nextail Data Engineer Foto Equipo](https://github.com/getmanfred/offers/blob/master/images/Nextail%20Team%20Photos%20Data%20Engineer.jpg)
 
