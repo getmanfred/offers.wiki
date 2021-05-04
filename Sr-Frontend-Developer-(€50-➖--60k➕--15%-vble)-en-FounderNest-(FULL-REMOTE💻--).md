@@ -99,6 +99,6 @@ Si no te conformas y quieres **optar al 10** 📈:
 
 # ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escríbeme a **juanan@getmanfred.com**. Si aún no lo eres, sólo tienes que rellenar [**este sencillo formulario**](url). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Sr Frontend Developer de FounderNest** 
+Si ya eres manfredita, simplemente escríbeme a **laura@getmanfred.com**. Si aún no lo eres, sólo tienes que rellenar [**este sencillo formulario**](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=FounderNest_May21_SeniorFrontend&offer=Senior%20Frontend%20FounderNest&scoutname=Laura&scoutmail=laura%40getmanfred.com). Por favor, indica en tu _"Dream Job"_ que aplicas para el puesto de **Sr Frontend Developer de FounderNest**. 
 
-_**¡Graciñas!**_
+_**¡Graciñas!**_ 😜
