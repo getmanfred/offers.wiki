@@ -101,7 +101,6 @@
 
 * [Cloud Platform Engineer (hasta €50k) para Nextail (Full−Remote 🏡)](https://github.com/getmanfred/offers/wiki/Cloud-Platform-Engineer-(hasta-%E2%82%AC50k)-para-Nextail-(Full%E2%88%92Remote-%F0%9F%8F%A1))
 * [Mid Level DevOps (entre €40K ➖ 50) en Mindcurv (Madrid 🌐 con Remoto)](https://github.com/getmanfred/offers/wiki/Mid-Level-DevOps-(entre-%E2%82%AC40K-%E2%9E%96--50)-en-Mindcurv-(Madrid-%F0%9F%8C%90--con-Remoto))
-* [SRE (€50 − 60K) para Taiger 🐯 (100% Remoto)](https://github.com/getmanfred/offers/wiki/SRE-(%E2%82%AC50-%E2%88%92-60K)-para-Taiger-%F0%9F%90%AF-(100%25-Remoto))
 * [Devops (€50 − 60k) para Parclick (Full Remote 🏡)](https://github.com/getmanfred/offers/wiki/Devops-(%E2%82%AC50-%E2%88%92-60k)-para-Parclick-(Full-Remote--%F0%9F%8F%A1))
 * [Senior Linux SysAdmin (entre €40 y 50K) para Tulotero (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Linux-SysAdmin-(entre-%E2%82%AC40-y-50K)-para-Tulotero-(FULL-REMOTE-%F0%9F%8F%A1))
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
@@ -405,6 +404,7 @@
 * FINALIZADO [Quality Assurance Engineer (entre 25 y 32.000€) en Oneclick (REMOTE FULL TIME 🗺️)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-Engineer-(entre-25-y-32.000%E2%82%AC)-en-Oneclick-(REMOTE-FULL-TIME-%F0%9F%97%BA%EF%B8%8F))
 
 ## DevOps, SRE, SysAd
+* FINALIZADO [SRE (€50 − 60K) para Taiger 🐯 (100% Remoto)](https://github.com/getmanfred/offers/wiki/SRE-(%E2%82%AC50-%E2%88%92-60K)-para-Taiger-%F0%9F%90%AF-(100%25-Remoto))
 * FINALIZADO [SysAdmin ☁️ (hasta €30K) para Nevian Sistemas (Vigo | Remote 60%)](https://github.com/getmanfred/offers/wiki/SysAdmin-%E2%98%81%EF%B8%8F-(hasta-%E2%82%AC30K)-para-Nevian-Sistemas-(Vigo-%7C-Remote-60%25))
 * FINALIZADO [SRE|DevOps (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/SRE%7CDevOps-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
 * FINALIZADO [Junior Sysadmin Linux (entre €25 y 30K) en STR Sistemas (Madrid con Remoto)](https://github.com/getmanfred/offers/wiki/Junior-Sysadmin-Linux-(entre-%E2%82%AC25-y-30K)-en-STR-Sistemas-(Madrid-con-Remoto))
