@@ -37,7 +37,6 @@
 * [🌱 Java Backend Developer (€40 − 45K ➕ Perks) para Energía Independiente 🔋 Madrid con remoto parcial](https://github.com/getmanfred/offers/wiki/🌱-Java-Backend-Developer-(€40-%E2%88%92-45K-➕-Perks)-para-Energ%C3%ADa-Independiente-🔋-Madrid-con-remoto-parcial)
 *  [Lead Backend Engineer (€55 − 65K ➕ STOCK ➕ PERKS) para Cobee con posibilidad de REMOTO 100%](https://github.com/getmanfred/offers/wiki/Lead-Backend-Engineer-(%E2%82%AC55-%E2%88%92-65K-%E2%9E%95-STOCK-%E2%9E%95-PERKS)-para-Cobee-con-posibilidad-de-REMOTO-100%25)
 *  [Senior Backend Engineer (€50 − 60K ➕ Stock ➕ Perks) para Streamloots en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95--Stock-%E2%9E%95--Perks)-para-Streamloots-en-REMOTO-100%25)
-[Senior Frontend Developer (€50 − 55K) para Vidiv FULL REMOTE 🌎](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC50-%E2%88%92-55K)-para-Vidiv-FULL-REMOTE-%F0%9F%8C%8E)
 *  [Tech Lead − NO STACK − (€65 − 75K) para eKuore ❤️ FULL REMOTE o híbrido](https://github.com/getmanfred/offers/wiki/Tech-Lead-%E2%88%92-NO-STACK-%E2%88%92-(%E2%82%AC65-%E2%88%92-75K)-para-eKuore-%E2%9D%A4%EF%B8%8F---FULL-REMOTE-o-h%C3%ADbrido)
 
 # Frontend
@@ -50,6 +49,7 @@
 * [Medior Frontend Developer con CSS (€30➖ 35K) para ShareCRF 🩺 (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-con-CSS-(%E2%82%AC30%E2%9E%96-35K)-para-ShareCRF-%F0%9F%A9%BA-(REMOTO-100%25-%F0%9F%8F%A1))
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 * [Principal Frontend Engineer (€80 − 88K ➕ RSUs ➕ Stock Options ➕ Beneficios) para Eventbrite en Madrid o 100% Remoto 🚀](https://github.com/getmanfred/offers/wiki/Principal-Frontend-Engineer-(%E2%82%AC80-%E2%88%92-88K-%E2%9E%95--RSUs-%E2%9E%95--Stock-Options-%E2%9E%95--Beneficios)-para-Eventbrite-en-Madrid-o-100%25-Remoto-%F0%9F%9A%80)
+*  [Senior Frontend Developer (€50 − 55K) para Vidiv FULL REMOTE 🌎](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC50-%E2%88%92-55K)-para-Vidiv-FULL-REMOTE-%F0%9F%8C%8E)
 
 
 
