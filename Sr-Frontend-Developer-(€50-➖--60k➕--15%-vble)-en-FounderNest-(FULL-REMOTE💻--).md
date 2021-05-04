@@ -5,7 +5,7 @@ Imagina todas las startups que hay en el mundo. Cientos de miles. Imagina tambi�
 
 
 FounderNest es una startup de Silicon Valley (SV), con una pata en España (todo el Producto y la Ingeniería está centralizado en Madrid), invertida por grandes inversores de SV y con un producto que utilizan los principales fondos de inversión a nivel mundial (Sequoia, Andreesen Horowitz, Accel, Nea…).
-Hace poco han levantado su segunda ronda de inversión, y nos han pedido ayuda para que les ayudemos en exclusividad a buscar un **Desarrollador/a senior de front-end** ambicioso/a, experimentado/a y apasionado/a para llevar el front-end y la UX del producto de FounderNest al siguiente nivel. Tienen claro dónde están y te necesitan para llegar a donde quieren. _The sky is the limit 🚀_.
+Hace poco han levantado su segunda ronda de inversión, y nos han pedido ayuda para que les ayudemos en exclusividad a buscar un **Desarrollador/a senior de front-end** ambicioso/a, experimentado/a y apasionado/a para llevar el frontend y la UX del producto de FounderNest al siguiente nivel. Tienen claro dónde están y te necesitan para llegar a donde quieren. _Sky's the limit 🚀_.
 
 ![Aplausos GIF](https://github.com/getmanfred/offers/blob/master/images/FounderNest/aplauso.gif)
 
@@ -48,8 +48,8 @@ A modo de _**spoiler**_ te contamos que tienen una política 90/10. ¿Qué es es
 # Con quién lo harás
 El equipo de FounderNest está compuesto por **18 diamantes en bruto**, de los cuales 6 trabajan en Ingeniería y 3 en Producto. Estarán presentes en tu día a día:
 
-- [**José**](https://www.linkedin.com/in/josruice/)  (CTO y cofundador): startupero, amante de la tecnología y en concreto de la IA, y es el principal arquitecto detrás de los productos de FounderNest. ¡Siempre está a la vanguardia!
-- [**Ricardo**](https://www.linkedin.com/in/ricardodom/) (Front-End Lead): autor de la mayor parte del front-end de FounderNest y experto en todo lo relacionado con React. Tiene un ojo de precisión milimétrica para los diseños. Tu principal aliado para lograr un front-end que se convierta en referente 🤝.
+- [**José**](https://www.linkedin.com/in/josruice/)  (CTO y cofundador): _startupero_, amante de la tecnología y en concreto de la IA, y es el principal arquitecto detrás de los productos de FounderNest. ¡Siempre está a la vanguardia!
+- [**Ricardo**](https://www.linkedin.com/in/ricardodom/) (FrontEnd Lead): autor de la mayor parte del frontend de FounderNest y experto en todo lo relacionado con React. Tiene un ojo de precisión milimétrica para los diseños. Tu principal aliado para lograr un front-end que se convierta en referente 🤝.
 -  [**Miguel**](https://www.linkedin.com/in/miguelgonzalezherranz/) (COO / CPO & co-fundador): principal referencia de Producto y la mente brillante detrás de su gran UX. ¡A nadie le importan más sus usuarios!
  - [**Quique**](https://www.linkedin.com/in/enrique-gomez-limia/) (Product Manager): apasionado por las nuevas tecnologías, el emprendimiento y las nuevas ideas de negocios tecnológicas. Dos veces emprendedor, ahora está impulsando la visión del Producto.
 - [**Samuel**](https://www.linkedin.com/in/samuel-villaescusa-vinader-38bab9100/) (Ingeniero de software senior): mago de back-end y desarrollador experimentado con toda su experiencia laboral en startups. No hay ningún problema en el que Samu no pueda echarte un cable.
@@ -67,7 +67,7 @@ Dicho esto, no podemos pasar por alto su **política de vacaciones flexibles**. 
 
 Ahora, y hasta que la situación sea segura con la COVID, **esta posición es completamente remota**. ¿Y después? **también 🥳**.
 
-FounderNest está muy cohesionado por lo que les gustaría que vayas a hacerles visitas puntuales a su sede (con una frecuencia de varias semanas en la que tanto tú como ellos estéis cómodos) y así compartir, debatir, trabajar y crear equipo, que es como nacen las cosas grandes, en equipo.
+El equipo de FounderNest está muy unido por lo que les gustaría que vayas a hacerles visitas puntuales a su sede (con una frecuencia de varias semanas en la que tanto tú como ellos estéis cómodos) y así compartir, debatir, trabajar y crear equipo, que es como nacen las cosas grandes, en equipo.
 
 Pero si tienes obras en casa o no te gusta estar sol@ y prefieres trabajar desde la oficina, ellos te estarán esperando como un niño con un juguete nuevo. Tan pronto la pandemia lo permita, tienen plan de volver a encontrar un sitio que sea super chulo y fácilmente accesible en Madrid.
 
@@ -76,21 +76,21 @@ Pero si tienes obras en casa o no te gusta estar sol@ y prefieres trabajar desde
 Idealmente, buscan a **una persona con +5 años de experiencia en el front-end** capaz de cumplir con los siguientes puntos:
 - Alguien que haya dado el callo como **colaborador** clave en varios **proyectos front-end** a gran escala, llevándolos desde la conceptualización hasta la medición del impacto, pasando por la implementación, el mantenimiento y la iteración. 
 - Una persona que pilote sobre alguno de los **frameworks front-end de JS** (Angular, React, Vue). **Ellos usan React**.
-- **Experiencia** en el mundo **startup**, idealmente en la fase de crecimiento, trabajando en equipos de ingeniería ágiles y en pleno crecimiento.
-- Jugador de equipo que **proponga soluciones técnicas** a los desafíos comerciales y hubiese trabajado mano a mano con el equipo de producto con anterioridad.
+- Que tenga **Experiencia** en el mundo **startup**, idealmente en la fase de crecimiento, trabajando en equipos de ingeniería ágiles y en pleno crecimiento.
+- Alguien que juegue en equipo, que **proponga soluciones técnicas** a los desafíos de negocio y hubiese trabajado mano a mano con el equipo de producto con anterioridad.
 - Estar al día con las tendencias más relevantes de la industria para así poder analizar si pueden mejorar sus herramientas, arquitectura o procesos. Quieren a alguien que no sólo le encante aportar sino también recibir comentarios constructivos y honestos.
 Si no te conformas y quieres **optar al 10** 📈:
 - Aunque el front-end sea tu pasión, buscan a alguien que no le tenga miedo al back-end en momentos puntuales.
 - **Grandes dotes de comunicación**, sobre todo de escritura.
 - Estar familiarizado con el funcionamiento de Venture Capital.
-- Puedes dirigir reuniones y realizar presentaciones cómodamente en  **inglés**. 
+- Puedes dirigir reuniones y realizar presentaciones cómodamente en **inglés**. 
 
 # Qué ofrecen
 
 - 💵  Salario entre **€50k - 60k, + 15% variable en función de los objetivos del equipo**.
 - ⌛️  **Horario flexible y vacaciones** (arriba en el CUANDO LO HARÁS se explica su INCREÍBLE política de vacaciones…)
 - ✈️   La oportunidad de ser parte del **apasionante viaje de una startup** y  un proyecto muy ambicioso.
-- 🗣  **Apoyo a tu propio crecimiento**, a través de presentaciones / talleres internos y participación en eventos externos (conferencias, meetups, webinars ...).
+- 🗣  **Apoyo a tu propio crecimiento**, a través de presentaciones / talleres internos y participación en eventos externos (conferencias, meetups, webinars...).
 - 💹  **Stock Options**, porque en FounderNest quieren que seas parte de su éxito.
 
 
