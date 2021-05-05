@@ -124,4 +124,4 @@ Según nos cuentan, los que lo hacen desde la oficina ya se van echando de menos
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente escríbeme a jose@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Vidiv_May21_Front&offer=Senior%20Frontender%20at%20Vidiv&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Vidiv ¡Graciñas!
+Si ya eres manfredita, simplemente escríbeme a jose@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Vidiv_May21_FrontReact&offer=React%20Frontender%20at%20Vidiv&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Vidiv ¡Graciñas!
