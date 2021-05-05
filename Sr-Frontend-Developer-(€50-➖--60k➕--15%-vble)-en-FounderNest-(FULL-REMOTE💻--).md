@@ -6,7 +6,7 @@ Imagina todas las startups que hay en el mundo. Cientos de miles. Imagina tambi�
 ![Aplausos GIF](https://github.com/getmanfred/offers/blob/master/images/FounderNest/aplauso.gif)
 
 FounderNest es una startup de Silicon Valley, con una pata en España (todo el Producto y la Ingeniería está centralizado en Madrid), invertida por grandes inversores de SV y con un producto que utilizan los principales fondos de inversión a nivel mundial (Sequoia, Andreesen Horowitz, Accel, Nea…).
-Hace poco han levantado su segunda ronda de inversión, y nos han pedido ayuda para que les ayudemos en exclusividad a buscar un **Desarrollador/a Senior de Frontend** con ambición, tiros pegados, pasión y ganas por llevar el frontend y la UX del producto de FounderNest al siguiente nivel. Tienen claro dónde están y te necesitan para llegar a donde quieren. _Sky's the limit 🚀_.
+Hace poco han levantado su segunda ronda de inversión, y nos han pedido ayuda para que les ayudemos en exclusividad a buscar un **Desarrollador/a Senior de Frontend** con ambición, tiros pegados, **pasión y ganas por llevar el frontend y la UX del producto de FounderNest al siguiente nivel**. Tienen claro dónde están y te necesitan para llegar a donde quieren. _Sky's the limit 🚀_.
 
 
 
