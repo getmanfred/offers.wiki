@@ -38,14 +38,14 @@ Te habrás convertido en **una referencia dentro del equipo** en todo lo relacio
 
 FounderNest tiene una estructura horizontal y **el trabajo se organiza en dos _squads_ multidisciplinares**, cada uno centrado en un tipo de usuario. La comunicación y el **feedback son muy importantes**, y por eso tendrás 1on1s periódicos con Jose, el CTO, para ver cómo te encuentras y cómo puedes seguir creciendo dentro de FounderNest.
 
-Además, la transparencia es clave para ellos, por lo que además de las reuniones mensuales, donde toda la empresa se reúne para discutir estrategia, tienen reuniones semanales donde comparten avances y desafíos, como equipo.
+Además, la transparencia es clave para ellos, por lo que además de las reuniones mensuales, donde toda la empresa se reúne para discutir estrategia, tienen reuniones semanales donde comparten avances y desafíos, como _team_.
 
 
 **En el equipo se respira un muy buen ambiente**, y para ellos es importante que esto siga siendo así. De ahí que todos los miembros del equipo estén involucrados, en mayor o menor medida, en el proceso de entrevistas.
 
 ![BEBE FORMANDOSE GIF](https://github.com/getmanfred/offers/blob/master/images/FounderNest/formacio%CC%81n.gif)
 
-A modo de _**spoiler**_ te contamos que tienen una política 90/10. ¿Qué es esto? **Cada miembro del equipo puede dedicar el 10% de su tiempo** (generalmente un viernes cada dos semanas) **a innovar y crecer profesionalmente**. 
+A modo de _**spoiler**_ te contamos que tienen una política 90/10. ¿Qué es esto? **Cada miembro de FounderNest puede dedicar el 10% de su tiempo** (generalmente un viernes cada dos semanas) **a innovar y crecer profesionalmente**. 
 
 # Con quién lo harás
 El equipo de FounderNest está compuesto por **18 diamantes en bruto**, de los cuales 6 trabajan en Ingeniería y 3 en Producto. Estarán presentes en tu día a día:
