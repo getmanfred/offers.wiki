@@ -88,7 +88,7 @@ Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede sa
 
 
 # Qué ofrecen
-- 💸 **Salario 40€ - 50k**, dependiendo de la valía.
+- 💸 **Salario €40-50K**, dependiendo de la valía.
 - 💰 Tickets restaurant.
 - 🏖 30 días laborables de vacaciones. Sí, has leído bien **LABORABLES**.
 - 📝 Acceso a formación.
