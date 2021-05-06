@@ -68,7 +68,7 @@ Por cierto, no trabajarás en tu cumpleaños 🤗
 
 ## Dónde lo harás
 
-Packlink tiene sus oficinas en Madrid, muy céntricas, [cerca de la estación de Atocha](https://goo.gl/maps/ZK7bqmtmFfrk9P9m8).
+Es una posición 100% remota, por lo que trabajarás desde casa o desde tú quieras. Si vives en Madrid siempre podrás ir a las oficinas que Packlink tiene en Madrid, muy céntricas, [cerca de la estación de Atocha](https://goo.gl/maps/ZK7bqmtmFfrk9P9m8).
 
 ![alt_text](https://github.com/getmanfred/offers/blob/master/images/packlink_office2.jpg)
 
