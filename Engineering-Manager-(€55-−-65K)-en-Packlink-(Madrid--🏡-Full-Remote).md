@@ -31,12 +31,12 @@ Como manager...
 Como ingeniero/a de software...
 
 *   Serás el ejemplo a seguir en cuanto a **buenas prácticas** se refiere 🧹.
-*   Estará en tu mano la **optimización **de las aplicaciones.
+*   Estará en tu mano la **optimización** de las aplicaciones.
 *   Mimarás la documentación y la manera de compartir el conocimiento.
 *   **Mentorizarás** a otros miembros del equipo para que todos puedan seguir creciendo.
 *   Son un equipo, así que cuando encuentres un problema, tendrás que compartirlo con los demás y buscar una solución de manera conjunta.
 *   **Aportarás** ideas, conceptos y tecnologías al equipo.
-*   **Crecerás **y hacer crecer a tu equipo en Packlink.
+*   **Crecerás** y hacer crecer a tu equipo en Packlink.
 *   Tendrás autonomía y libertad para aportar valor a los equipos desde cualquiera de los diferentes ámbitos relacionados con el software.
 *   Trabajarás con el resto de ingenieros/as en el equipo para llevar la tecnología de Packlink al siguiente nivel: **aplicar buenas prácticas, promover la excelencia** ⚔️
 
