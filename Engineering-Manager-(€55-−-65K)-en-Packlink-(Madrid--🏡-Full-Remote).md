@@ -124,7 +124,7 @@ Para ser un puesto tan exigente, no se han vuelto locos en sus requisitos:
 *   Que te interesen las nuevas tecnologías y resolver problemas, siempre dispuesto a proponer ideas innovadoras.
 *   Que seas entusiasta, motivado, proactivo y orientado al trabajo en equipo.
 *   Vas a trabajar con diferentes tipos de stakeholders, así que tus habilidades de comunicación tendrán que ser buenas.
-*   Packlink es una empresa internacional, así que es requisito que al menos, tengas una capacidad lectora fluida en INGLÉS.
+*   Packlink es una empresa internacional, así que es requisito que tengas un nivel fluido de inglés.
 
 ## Qué ofrecen
 
@@ -132,7 +132,7 @@ Para ser un puesto tan exigente, no se han vuelto locos en sus requisitos:
 *   Un presupuesto de hasta €2.000 al año para que sigas mejorando como profesional.
 *   Oportunidad para ir y hablar en eventos, tanto locales como internacionales.
 *   Horario flexible.
-*   Remoto cuando lo necesites.
+*   Remoto 100%
 *   Vacaciones en tu cumpleaños 🎂.
 *   Unas oficinas en el centro de Madrid (cerca de la estación de Atocha)
 *   Clases de inglés/español/francés.
