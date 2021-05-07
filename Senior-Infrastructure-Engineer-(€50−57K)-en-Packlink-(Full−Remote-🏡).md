@@ -89,7 +89,7 @@ Para ser un puesto tan exigente, no se han vuelto locos en sus requisitos:
 *   Conocimientos de herramientas de configuración (Ansible, Chef, Puppet)
 *   Experiencia en gestión de redes (firewalls rules, load balancing, VPC & peering, etc.)
 *   Observabilidad (Sensu, Nagios, Icinga)
-*   Packlink es una empresa internacional, así que es requisito que al menos, tengas una capacidad lectora fluida en INGLÉS.
+*   Packlink es una empresa internacional, así deberás tener un nivel fluido de inglés.
 
 Y lo que te dará puntos extras y te hará destacar al resto:
 
