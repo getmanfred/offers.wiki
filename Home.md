@@ -16,7 +16,6 @@
 
 # Mobile
 
-* [Mobile Developer (€43 − 46K) para Playtomic 🎾  (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Mobile-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE--(Madrid-o-FULL-REMOTE))
 * [Junior iOS Developer 🤳 (€25 − 30K) para Inqbarna en Barcelona o Remoto 100% 🌏](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-🤳-(€25-%E2%88%92-30K)-para-Inqbarna-en-Barcelona-o-Remoto-100%25-🌏)
 
 # Backend
@@ -129,6 +128,7 @@
 
 ## Mobile
 
+* FINALIZADO [Mobile Developer (€43 − 46K) para Playtomic 🎾  (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Mobile-Developer-(%E2%82%AC43-%E2%88%92-46K)-para-Playtomic-%F0%9F%8E%BE--(Madrid-o-FULL-REMOTE))
 * FINALIZADO [Mobile Developer (€38 − 45k ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Mobile-Developer-(%E2%82%AC38-%E2%88%92-45k-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Tech Lead iOS (entre €30 y 35K) para Develapps (Valencia ➕ Remote 60%)](https://github.com/getmanfred/offers/wiki/Tech-Lead-iOS-(entre-%E2%82%AC30-y-35K)-para-Develapps-(Valencia-%E2%9E%95--Remote-60%25))
 * FINALIZADO [Senior iOS Developer (hasta 45K) para Devengo 👛 (100%Remoto)](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-(hasta-45K)-para-Devengo-%F0%9F%91%9B-(100%25Remoto))
