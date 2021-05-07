@@ -1,3 +1,6 @@
+> CANDIDATURAS COMPLETAS
+***
+
 **En [G Games](https://g.games/) ven la tecnología como un medio, no como un fin,** y por ello, quieren incorporar un **Medior Developer con Buenas Prácticas**
 
 _Wait, wait… Say what?_ Si, has oído bien, les da igual, que hayas trabajado con Java o con Javascript, **lo que van a valorar en G Games es que trates bien el código y que independientemente del stack que tengas, quieras seguir creciendo y evolucionando con ellos hacia un rol Fullstack.**  
