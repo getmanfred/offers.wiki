@@ -2,7 +2,7 @@ Imagina todas las startups que hay en el mundo. Cientos de miles. Imagina tambi�
 
 [FounderNest](https://www.foundernest.com/) es una startup de Silicon Valley con una pata en España (todo el Producto y la Ingeniería está centralizado en Madrid), invertida por grandes inversores de SV y con un producto que utilizan los principales fondos de inversión a nivel mundial (Sequoia, Andreesen Horowitz, Accel, Nea…).
 
-Hace poco han levantado su segunda ronda de inversión, y nos han pedido ayuda para que les ayudemos en exclusividad a buscar [Frontender](https://github.com/getmanfred/offers/wiki/Sr-Frontend-Developer-(%E2%82%AC50-%E2%9E%96--60k%E2%9E%95--15%25-vble)-en-FounderNest-(FULL-REMOTE%F0%9F%92%BB--)) y a [Head of Engeering](https://github.com/getmanfred/offers/wiki/Head-of-Engineering-(%E2%82%AC70-%E2%88%92-80k--%E2%9E%95-15%25-vble--%E2%9E%95-Perks)-en-FounderNest-%F0%9F%93%88-(Madrid-o-REMOTO)). Pero en esta ocasión, nos vamos a centrar en contaros que buscan **Senior Backend Developer**, una persona que busque revolucionar el sector, que quiera crecer con ellos acompañándoles en el reto tecnológico que tienen por delante y lleve el backend de su producto a un paso más allá.
+Hace poco han levantado su segunda ronda de inversión, y nos han pedido ayuda buscar en exclusividad un [Frontender](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC50-%E2%9E%96--60k%E2%9E%95--15%25-vble)-en-FounderNest-(FULL-REMOTE%F0%9F%92%BB--)) y a [Head of Engeering](https://github.com/getmanfred/offers/wiki/Head-of-Engineering-(%E2%82%AC70-%E2%88%92-80k--%E2%9E%95-15%25-vble--%E2%9E%95-Perks)-en-FounderNest-%F0%9F%93%88-(Madrid-o-REMOTO)). Pero en esta ocasión, nos vamos a centrar en contaros que buscan un **Senior Backend Developer**, una persona que les ayude a seguir revolucionando el sector, que quiera crecer con ellos acompañándoles en el reto tecnológico que tienen por delante y lleve el backend de su producto un paso más allá.
 
 ![Rocket](https://github.com/getmanfred/offers/blob/master/images/FounderNest/Rocket.gif)
 
@@ -48,7 +48,7 @@ Tendrás claras las áreas que te gustaría mejorar y liderarás esos cambios. T
 
 FounderNest tiene una estructura horizontal. **Para ellos es clave la transparencia y una comunicación fluida con todas las personas del equipo, incluidas las que pertenecen a otras áreas como Producto, Negocio, Operaciones, etc.** Por lo que además de las reuniones mensuales, donde toda la empresa se reúne para discutir estrategia, tienen reuniones semanales donde comparten avances y desafíos.
 
-A pesar de estar en remoto, en el equipo se respira muy buen ambiente, que va más allá del trabajo. Les encanta hacer eventos y after-works cada poco para poder conocerse mejor.
+A pesar de estar en remoto, en el equipo **se respira muy buen ambiente, que va más allá del trabajo**. Les encanta hacer eventos y after-works cada poco para poder conocerse mejor.
 
 **En FounderNest el stack es un plus, no un must.** Consideran que la clave está en entender los fundamentos y no cerrarse a tecnologías concretas, pero te decimos con las que se manejan en su día a día. Revisa, que arrancamos: 
 
@@ -57,11 +57,11 @@ A pesar de estar en remoto, en el equipo se respira muy buen ambiente, que va m�
 * Para gestionar sus datos, tienen un [monolito MAJESTUOSO](https://m.signalvnoise.com/the-majestic-monolith/) que, junto con unos cuantos microservicios, consigue extraer datos de diferentes fuentes, normalizarlos, analizarlos e inferir criterios de interés para el negocio.
 * Se basan principalmente en JavaScript, utilizando Node para el backend, y TypeScript tanto en back como en front.
 * Su frontend, su monolito y sus microservicios interactúan a través de APIs REST (HTTP) y colas (RabbitMQ). Tienen todo desplegado en CloudFront (front) y Kubernetes (back) en Amazon AWS.
-* Son muy fans de las buenas prácticas y para hacer testing y poner a prueba su código siguen BDD y TDD. Además tienen un pipeline de CI/CD en Bitbucket.
+* **Son muy fans de las buenas prácticas y para hacer testing y poner a prueba su código siguen BDD y TDD**. Además tienen un pipeline de CI/CD en Bitbucket.
 * Utilizan SOLID (con algunos toques de programación funcional), Clean Architecture y DDD.
 Git y el control de versiones es su pan de cada día, y se coordinan usando un flujo muy similar a Github Flow, Bitbucket y Jira, para una mejor trazabilidad.
 * Creen que una gran developer experience (DX) es clave, y además fomentan y valoran la comunicación asincrónica y productiva.
-* En su día a día, aplican Kanban, pero sobre todo, entienden que lo más importante en Agile es la adaptabilidad, y por eso siempre prueban alternativas y siguen iterando para mejorar cada día 🙂
+* **En su día a día, aplican Kanban, pero sobre todo, entienden que lo más importante en Agile es la adaptabilidad**, y por eso siempre prueban alternativas y siguen iterando para mejorar cada día 🙂
 
 **Dan la importancia que se merece al aprendizaje y la innovación, y esa es la razón por la que tienen una política de 90/10**. Cada persona del equipo puede dedicar el 10% de su tiempo (generalmente un viernes cada dos semanas) a innovar y crecer profesionalmente. 
 
@@ -99,11 +99,11 @@ Vas a trabajar en un entorno internacional por lo que **necesitan que puedas def
 
 En cuanto a lo técnico, más allá de un stack concreto, en FounderNest es fundamental que tengas la **capacidad de buscar y aportar soluciones en todo el ciclo de vida del proyecto,** teniendo experiencia en el desarrollo de un producto de principio a fin y la “suerte” de haberlo visto escalar.
 
-Dicho esto, **buscan a alguien que tenga:**
+Dicho esto, buscan a alguien que tenga:
 
-* Unos 4-5 años de experiencia como backend en startups que hayan desarrollado un producto, participando desde el inicio (conceptualización) hasta la implementación del mismo y la medición posterior de su impacto.
-* Experiencia aplicando buenas prácticas, patrones de diseño de software y testing automático, para conseguir un código escalable y fiable.
-* Autonomía y que haya trabajado dentro de un [equipo empoderado](https://svpg.com/empowered-product-teams/) y en estrecha colaboración con Producto, proponiendo soluciones técnicas a los diferentes retos que te vas a encontrar en el camino.
+* **Unos 4-5 años de experiencia como backend en startups que hayan desarrollado un producto**, participando desde el inicio (conceptualización) hasta la implementación del mismo y la medición posterior de su impacto.
+* **Experiencia aplicando buenas prácticas, patrones de diseño de software y testing automático**, para conseguir un código escalable y fiable.
+* **Autonomía y que haya trabajado dentro de un [equipo empoderado](https://svpg.com/empowered-product-teams/) y en estrecha colaboración con Producto**, proponiendo soluciones técnicas a los diferentes retos que te vas a encontrar en el camino.
 
 **MINIPUNTO Y PUNTO PARA TI SI**
 
@@ -116,12 +116,13 @@ Dicho esto, **buscan a alguien que tenga:**
 
 * 💸 Salario entre **€50-60K + 15% variable en base a objetivos del equipo.**
 * ✈️ La oportunidad de formar parte del **apasionante viaje de una startup.**
+* 💻 **Trabajar en la ofi con tus compañeros o _full-remote_ con viajes ocasionales a Madrid.**
 * 🌴 **Horario flexible y vacaciones** (tú eliges cuándo y cómo quieras 😎)
 * 📖  **Apoyo a tu crecimiento**, por medio de presentaciones, talleres y participación en eventos (conferencias, meetups, webinars…)
 * 💰 **Stock Options, porque en FounderNest saben que todo el equipo es parte de su éxito.**
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar este sencillo formulario. Por favor, indica en tu **"Dream Job"** que aplicas para el puesto de **Senior Backend Developer** para FounderNest ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que [rellenar este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=FounderNest_May21_SeniorBackend&offer=Senior%20Backend%20Developer%20at%20FounderNest&scoutname=Ramon&scoutmail=ramon%40getmanfred.com). Por favor, indica en tu **"Dream Job"** que aplicas para el puesto de **Senior Backend Developer** para FounderNest ¡Graciñas!
 Este proceso está gestionado por [**Ramón**](https://www.getmanfred.com/llega-ramon-a-manfred/), así que, si tienes cualquier pregunta, no dudes en contactarle en **ramon@getmanfred.com** :)
 
