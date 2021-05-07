@@ -90,7 +90,7 @@ Si no te conformas y quieres **optar al 10** 📈:
 
 # Qué ofrecen
 
-- 💵  Salario entre **€50k - 60k, + 15% variable en función de los objetivos del equipo**.
+- 💵  Salario entre **€50-60K + 15% variable en función de los objetivos del equipo**.
 - ⌛️  **Horario flexible y vacaciones** (arriba en el CUANDO LO HARÁS se explica su INCREÍBLE política de vacaciones…)
 - ✈️   La oportunidad de ser parte del **apasionante viaje de una _startup_** y  un proyecto muy ambicioso.
 - 🗣  **Apoyo a tu propio crecimiento**, a través de presentaciones / talleres internos y participación en eventos externos (conferencias, meetups, webinars...).
