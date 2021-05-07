@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Playtomic tiene a sus dos nuevos Developers :)
+
+***
+
 Estamos trabajando mano a mano con [Playtomic](https://playtomic.io/) para incorporar a la empresa un nuevo fichaje que complete un equipo de Champions; Un/a **Mid Mobile Developer** que sepa pegarle con las dos piernas (iOS y Android) 😉.
 
 Pero, ¿de verdad no has escuchado hablar de ellos? Entonces es que no sueles reservar pistas de pádel, fútbol, tenis, squash… **Es la aplicación y plataforma SaaS de reservas de sedes deportivas más grande de Europa**: más de 100.000 usuarios activos, más de 3.000 pistas para reservar en 850 clubs. En España tienen el 80% del mercado del pádel, y llegan al 100% en Madrid… ¡OSOM!
