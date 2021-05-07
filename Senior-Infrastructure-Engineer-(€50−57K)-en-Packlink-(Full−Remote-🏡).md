@@ -105,7 +105,6 @@ Y lo que te dará puntos extras y te hará destacar al resto:
 *   Un presupuesto de hasta €2.000 al año para que sigas mejorando como profesional.
 *   Oportunidad para ir y hablar en eventos, tanto locales como internacionales.
 *   Horario flexible.
-*   Remoto cuando lo necesites.
 *   Vacaciones en tu cumpleaños 🎂.
 *   Unas oficinas en el centro de Madrid (cerca de la estación de Atocha)
 *   Clases de inglés/español/francés.
