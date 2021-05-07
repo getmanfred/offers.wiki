@@ -79,7 +79,7 @@ Idealmente, buscan a **una persona con +5 años de experiencia en el frontend** 
 - Alguien que haya dado el callo como **colaborador/a** clave en varios **proyectos frontend** a gran escala, llevándolos desde la conceptualización hasta la medición del impacto, pasando por la implementación, el mantenimiento y la iteración. 
 - Una persona que pilote sobre alguno de los **frameworks frontend de JS** (Angular, React, Vue). **Ellos usan React**.
 - Que tenga **experiencia** en el mundo **startup**, idealmente en la fase de crecimiento, trabajando en equipos de ingeniería ágiles y en pleno crecimiento.
-- Alguien que juegue en equipo, que **proponga soluciones técnicas** a los desafíos de negocio y hubiese trabajado mano a mano con el equipo de producto con anterioridad.
+- Alguien que juegue en equipo, que **proponga soluciones técnicas** a los desafíos de negocio y que haya trabajado mano a mano con el equipo de producto con anterioridad.
 - Que esté al día con las tendencias más relevantes de la industria para así poder analizar si pueden mejorar sus herramientas, arquitectura o procesos. Quieren a alguien que no sólo le encante aportar sino también recibir comentarios constructivos y honestos.
 
 Si no te conformas y quieres **optar al 10** 📈:
