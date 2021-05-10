@@ -1,3 +1,6 @@
+> Proceso finalizado
+***
+
 Nuestros amigos de [Sparta](https://spartacommodities.com) nos han pedido que les ayudemos a completar el Dream Team que necesitan para construir la plataforma que tienen entre manos: un **B2B SaaS de trading de commodities**.
 
 Reabrimos proceso para encontrar un/a nuevo/a Backend developer para que el equipo siga creciendo 🚀
