@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO.
+***
+
 De los creadores de _[El .NETero indomable](https://github.com/getmanfred/offers/wiki/.NET-Developer-(hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid-%E2%88%92-Remote-40%25-after-COVID))_, llega a nuestras manos **_¿Dónde está Node-Wally?_**.
 
 Estamos buscando para el equipo de [Payvision](https://www.payvision.com/) a un/a **Backend developer enamorado de Node y la POO** que les ayude a seguir creciendo el producto y evolucionando hacia nuevos mercados.
