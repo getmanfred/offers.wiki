@@ -1,3 +1,5 @@
+>> OFERTA FINALIZADA
+
 ## Introducción
 
 Parclick es una startup basada en Madrid, y la plataforma digital de referencia para el parking online en Europa. Su objetivo es garantizar tu plaza de parking en el centro de la ciudad, en los aeropuertos, y en las estaciones de tren, aparte, dándote descuentos que llegan hasta el 70% sobre la tarifa oficial. También permiten pagar los parquímetros en Barcelona y Madrid, y próximamente en muchas otras ciudades europeas. Tienen más de 1 millón de usuarios (😯), y operan en 7 países y más de 250 ciudades. Casi nada.
