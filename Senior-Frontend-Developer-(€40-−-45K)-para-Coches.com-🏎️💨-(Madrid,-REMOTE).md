@@ -1,5 +1,5 @@
 
-Nuestros amigos de [Coches.com](https://www.coches.com/) quieren expandir nuevos horizontes, plantear nuevos retos y por ello nos han pedido que les echemos una mano buscando a su Kit: un **Senior Frontend Developer** 🏎️💨 que quiera sumarse a este gran equipo que han formado y crecer con ellos.
+Nuestros amigos de [Coches.com](https://www.coches.com/) quieren expandir nuevos horizontes, plantear nuevos retos y por ello nos han pedido que les echemos una mano buscando a su Kit: un/a **Senior Frontend Developer** 🏎️💨 que quiera sumarse a este gran equipo que han formado y crecer con ellos.
 
 **Llevan más de 10 años trabajando en este "pequeño" proyecto** de coches.com. Realmente su ecosistema tecnológico está formado por más de 20 webapps donde hay de todo. Diversidad a tope :) Hay zonas que están para mirarlas de reojo (aunque están trabajando en ello, su misión es reducirlo al máximo para enviarlo a otra dimensión), pero hay otras preciosas de mirar ;)
 
