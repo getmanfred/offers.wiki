@@ -157,11 +157,11 @@ Valorarán mucho si sumamos:
 * Si conoces Twig, el motor de plantillas para PHP que separa el código HTML, ¡te hacemos la ola!
 
 
-🚫🤣 Y ahora viene el lado malo de esta oferta. ¿Qué es lo que NO están buscando? 🚫🤣
-* Que seas una persona siesa, ceniza, desaboría… Son un equipo de compañeros y compañeras con alto nivel técnico, cómico, humano, divino y como no se cansan de repetir; muy humildes.
+🚫 Y ahora viene el lado malo de esta oferta. ¿Qué es lo que NO están buscando? 🚫
+* Que seas una persona desaboría… Son un equipo de compañeros y compañeras con alto nivel técnico, cómico, humano, divino y como no se cansan de repetir: muy humildes.
 * Que sufras con los chistes malos. Hay muchos durante todo el día, mejor que estés acostumbrad@.
 * Que no cierres las puertas a tu paso. Tienen un jefe que tiene TOC con las puertas abiertas (sobre todo la de la cocina), así que mejor que vengas con eso aprendido de casa.
-* Consideramos que “You’re a Superhero” si programas en Windows 😑, pero tienen incompatibilidades con ciertas partes de los procesos, así que deberías adaptarte al mundo linuxero o mac’ero, tú eliges.
+* Consideramos que eres grande si programas en Windows 😑, pero tienen incompatibilidades con ciertas partes de los procesos, así que deberías adaptarte al mundo linuxero o mac’ero, tú eliges.
 * Hacer horas extra de manera sistemática.
 * Decir que la tortilla de patatas está mejor sin cebolla, o ellos te dirían también la asquerosidad de meter piña en la pizza... pero se les pasó realizar este filtro en anteriores selecciones y ya tienen compis que padecen esa enfermedad.
 * No apuntarse a las cañas (o refrescos) alguna vez. Su centro de culto es/era (pre COVID) el bar, si pudieran, harían las retros dentro de uno. Si te gusta socializar, seguro que encajas.
