@@ -64,8 +64,8 @@ La empresa cuenta con sedes por medio mundo, y empleados trabajando de manera re
 
 # Qué piden
 Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede saber de todo en esta vida 😀. En este caso es corta:
-- **Experiencia en AWS** (EC2, VPC, EBS, ELB, S3, RDS, Route53, DynamoDB) o en **Azure**
-- Contenedores, principalmente **Docker sobre AWS** o sobre **Azure**
+- **Experiencia en Azure**
+- Contenedores, principalmente **Docker sobre Azure**
 - Administración de sistemas **Linux/Unix en infraestructuras Cloud públicas e infraestructuras OnPremise**.
 - Conocimientos de automatización y gestión de infraestructuras.
 - *Conocimientos de CI - CD*.
