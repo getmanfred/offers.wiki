@@ -6,7 +6,7 @@ Representarán a España en la final de la **Startup World Cup** que tendrá lug
 
 El equipo está centrado en mantener a **Kronte** como uno de los referentes en el mundo del emprendimiento de nuestro país, siempre con el foco puesto en seguir rompiendo barreras y retos. Tienen clara su visión, **liderar un cambio en la Industria del Gaming 🎮 y los eSports 🏆  hacia un futuro mejor**.
 
-![WTF Kronte](https://github.com/getmanfred/offers/blob/master/images/WTF%20Kronte%20.gif)
+![WTF Kronte](https://github.com/getmanfred/offers/blob/master/images/Kronte/Videogames.gif)
 
 ## Qué harás
 
@@ -37,7 +37,7 @@ Estarás totalmente integrado/a en la compañía, no solo a nivel técnico y de 
 Tendrás un conocimiento avanzado de la plataforma, y **tu día a día transcurrirá entre la mejora del backend y la creación de nuevos componentes en el frontend**.
 Conocerás toda la infraestructura que tienen en AWS y serás completamente autónomo para hacer cualquier cambio en ella.
 
-![Give me five](https://github.com/getmanfred/offers/blob/master/images/IT%20Crowd%20Kronte%20II.gif)
+![Give me five](https://github.com/getmanfred/offers/blob/master/images/Kronte/Programming.gif)
 
 ## Cómo lo harás
 
@@ -72,23 +72,23 @@ Si vives en Málaga, cuando todo vuelva a “la normalidad”, les gustaría ver
 
 La empresa cuenta con su sede fiscal en **Málaga**, pero claro, con la que está cayendo, **tod@s en Kronte están en modo full remote**. Aun así, quieren tener un cuartel general por si te apetece ver a tus compañeros, así que están en búsqueda activa de una oficina que esté a la altura, por lo que si tienes alguna sugerencia es bienvenida :).
 
-Tienen un buen ambiente de equipo y les gusta trabajar juntos (aunque han podido disfrutarlo poco), pero eso no quita que puedas trabajar en REMOTO si lo prefieres, o incluso si eres de fuera de Málaga, quedar con ellos de vez en cuando.
+Tienen un buen ambiente de equipo y les gusta trabajar juntos (aunque han podido disfrutarlo poco), pero eso no quita que puedas trabajar en **REMOTO** si lo prefieres, o incluso si eres de fuera de Málaga, quedar con ellos de vez en cuando.
 
 ## Qué piden
 
 Más allá de tu actitud y calidad humana, que para Kronte es su primer criterio de selección, es necesario que cumplas con estos requisitos técnicos:
+* **+4 de Experiencia con PHP (Kudos si conoces Framework Laravel) y/o Node JS.**
+* Experiencia con **Javascript + Typescript** (ellos trabajan con Vue.js).
+* Conocimientos de **arquitectura hexagonal.**
+* **Has hecho tus pinitos con React Native** (en su defecto con IONIC).
+* **Experiencia en sistemas de almacenamiento de datos SQL** (MySQL es el que usan actualmente).
+* **Sólidos conocimientos** en definición y desarrollo de **pruebas unitarias.**
 
-* **+4 de Experiencia con PHP (Kudos si conoces Framework Laravel) y/o Node JS**.
-* Experiencia con Javascript + Typescript (ellos trabajan con Vue.js).
-* Conocimientos de arquitectura hexagonal
-* Has hecho tus pinitos con React Native (en su defecto con IONIC)
-* Experiencia en sistemas de almacenamiento de datos SQL (MySQL es el que usan actualmente).
-* Sólidos conocimientos en definición y desarrollo de pruebas unitarias.
+Minipunto para ti si además tienes...
 
-Pluses
-* Conocimientos en sistemas de almacenamiento de datos NO-SQL (ellos trabajan con MongoDB).
-* Experiencia con GIT
-* Te desenvuelves bien trabajando bajo metodologías ágiles (SCRUM)
+* **Conocimientos en sistemas de almacenamiento de datos NO-SQL** (ellos trabajan con MongoDB).
+* **Experiencia con GIT**.
+* Te desenvuelves bien trabajando bajo **metodologías ágiles (SCRUM)**
 
 ### Respecto a las soft skills les gustaría una persona...
 * Con ganas de aprender y aportar cada día.
@@ -102,14 +102,15 @@ Pluses
 
 En Kronte quieren igualar el esfuerzo que hagas por ellos y buscan que todas las personas que lo forman puedan crecer a medida que lo haga la empresa. Así que, esta es su oferta:
 
-* Salario **€35-45K** bruto anual.
-* Revisiones salariales periódicas.
-* 30 días LABORABLES de vacaciones
-* Jornada intensiva (08:00 - 15:00) viernes y durante todo el mes de Agosto.
-* Acceso a formación.
-* Acceso ilimitado a todas las partidas que quieras jugar con nosotros.
-* En noviembre van a Silicon Valley a representar a España en la Silicon Valley Startup World Cup
+* 💸 Salario €35-45K bruto anual.
+* 🏠 Trabaja desde donde quieras, tu eliges, _full-remote_
+* ⛱️ 30 días LABORABLES de vacaciones.
+* 🕒 Jornada intensiva (08:00 - 15:00) viernes y durante todo el mes de Agosto.
+* 🎓 Acceso a formación.
+* ✔️ Revisiones salariales periódicas.
+* 🎮 Acceso ilimitado a todas las partidas que quieras jugar con ellos :P.
+* ✈️ En noviembre van a Silicon Valley a representar a España en la Silicon Valley Startup World Cup.
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque o escribe directamente a juanan@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **API Developer de Kronte** ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque o escribe directamente a ramon@getmanfred.com. Si aún no lo eres, sólo tienes que [rellenar este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Kronte_May21_BackendDeveloperPHP%2FJS&offer=Backend%20Developer%20PHP%20JS%20at%20Kronte&scoutname=Ramon&scoutmail=ramon%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Backend Developer PHP JS ¡Graciñas!
