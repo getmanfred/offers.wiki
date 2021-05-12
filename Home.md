@@ -20,6 +20,7 @@
 
 # Backend
 
+* [Software Developer PHP➕ JS (€35 − 45k) para Kronte 🎮 ( Málaga ☀️ o Full−Remote)](https://github.com/getmanfred/offers/wiki/Software-Developer-PHP%E2%9E%95-JS-(%E2%82%AC35-%E2%88%92-45k)-para-Kronte-%F0%9F%8E%AE--(-M%C3%A1laga-%E2%98%80%EF%B8%8F-o-Full%E2%88%92Remote))
 * [Senior Backend Developer (€50 − 60K ➕ 15% variable ➕ Stock Options) para FounderNest (🏡 Madrid o Full−Remote)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-15%25-variable-%E2%9E%95-Stock-Options)-para-FounderNest-(%F0%9F%8F%A1-Madrid-o-Full%E2%88%92Remote))
 * [Java Developer (€45 − 55K) para Taiger 🐯 (Full−Remote)](https://github.com/getmanfred/offers/wiki/Java-Developer-(%E2%82%AC45-%E2%88%92-55K)-para-Taiger-%F0%9F%90%AF-(Full%E2%88%92Remote))
 * [Backend Node Developer (€40 − 65K) para Aircall 📞 (Madrid−Remoto 60% after COVID)](https://github.com/getmanfred/offers/wiki/Backend-Node-Developer-(%E2%82%AC40-%E2%88%92-65K)-para-Aircall-%F0%9F%93%9E-(Madrid%E2%88%92Remoto-60%25-after-COVID))
