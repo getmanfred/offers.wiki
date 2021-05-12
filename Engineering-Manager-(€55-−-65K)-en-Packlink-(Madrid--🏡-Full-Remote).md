@@ -89,7 +89,7 @@ Trabajarás mano a mano con los Senior Engineering Managers y con el CTO. Las de
 
 En Packlink disfrutan de un horario flexible, marcado por el ritmo de trabajo de los equipos y, además, podrás trabajar de forma remota si lo necesitas. 
 
-Podrás elegir entre dos modalidades: **remote-friendly**, en la que podrás ir dos veces a la semana a la oficina o** Full-Remote**, donde simplemente tendrás que ir a las oficinas una semana cada 3 meses y Packlink se encargará de todo para que estés lo más a gusto posible.
+Podrás elegir entre dos modalidades: **remote-friendly**, en la que podrás ir dos veces a la semana a la oficina o **Full-Remote**, donde simplemente tendrás que ir a las oficinas una semana cada 3 meses y Packlink se encargará de todo para que estés lo más a gusto posible.
 
 Por cierto, no trabajarás en tu cumpleaños 🤗
 
