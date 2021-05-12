@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. Mi Tienda de Arte ya tiene su Desarrollador de Magento :)
+
+***
+
 En Manfred nos encantan las historias de grandes empresas montadas en España, **Mi Tienda de Arte tiene como origen un pequeño proyecto familiar que se ha digitalizado hasta montar un auténtico cohete del ecommerce español.**
 
 Comenzó en el año 1983 en un local de 90m2 situado en el casco antiguo de la ciudad de León. Esta tienda, llamada Bellas Artes, buscó crecer en 2010 introduciendo nuevos productos e instalaciones, culminando con la creación de la página web y dos marcas. Éstas serían Mi Tienda de Arte para España y Craftelier para el resto de Europa, y desde entonces no han dejado de crecer. 
