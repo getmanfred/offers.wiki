@@ -1,6 +1,7 @@
-## Introducción
 
 Nuestros amigos de [Acilia](https://acilia.es/) nos han pedido una mano para reforzar las filas de uno de sus equipos de PHP, y nosotros más que encantados de prestársela 🤗.
+
+![Gif1](https://github.com/getmanfred/offers/blob/master/images/Acilia/Gif%201.gif)
  
 Antes de nada vamos a intentar situaros: Acilia comienza su andadura en el año 2009 con el objetivo de **aprovechar nuevos paradigmas y herramientas de desarrollo** para empezar a ofrecer soluciones web y mobile innovadoras y con _sentidiño_, que nos gusta decir aquí.
 
@@ -19,7 +20,7 @@ Además de trabajar con clientacos de sectores muy diferentes, también montan p
 
 ## Qué harás
 
-Como Symfony Backend Developer, desarrollarás en el Backen con PHP/Symfony. Nada muy loco, ¿no? 😁
+Como Symfony Backend Developer, desarrollarás en el Backend con PHP/Symfony. Nada muy loco, ¿no? 😁
 
 Vas a trabajar bajo una metodología orientada siempre a las buenas prácticas de código y la gestión _agile_ de los proyectos, y lo harás dentro de uno de los squads de la compañía.
 
@@ -55,6 +56,8 @@ Desarrollarás como pez en el agua, **dominarás completamente la lógica de neg
 
 Se te presentarán oportunidades de colaborar en otros proyectos gracias a tu experiencia y te darás cuenta de que eres una pieza indispensable en el equipo. 
 
+![Gif2](https://github.com/getmanfred/offers/blob/master/images/Acilia/Gif%202.gif)
+
 ## Cómo lo harás
 
 **El equipo está altamente especializado y el ambiente es muy técnico**. La empresa se compone de personal en las áreas de DevOps, desarrollo Frontend, Backend y Project Management. Aplican metodologías ágiles que adaptan a la naturaleza de cada proyecto.
@@ -76,7 +79,7 @@ Algunas de las personas que te encontrarás en la familia _aciliana_:
 * [Alejandro Glejberman](https://www.linkedin.com/in/alejandroglejberman/). CTO, miembro del equipo de Acilia desde el día 1. Uruguayo, de Peñarol, entusiasta, con una energía que contagia e inspira. Fija el rumbo estratégico en cuanto a tecnología se refiere. 
 * [Marcos Labad](https://www.linkedin.com/in/marcoslabad/). Fundador y director de todo esto. Sigue programando, pero no lo hace en proyectos por el bien de todos. Le permite seguir al día y dirigir la nave por el buen camino. 
 
-![Acilia Team]
+![Acilia Team](https://github.com/getmanfred/offers/blob/master/images/Acilia/Acilia%20Team.png)
 
 
 Y, por supuesto, con toda la comunidad Symfony en la que están plenamente integrados 🙌. 
@@ -100,7 +103,7 @@ Antes de la pandemia contaban con oficinas en el centro de Madrid y en Montevide
 Les encantaría que tengas bajo control todo lo que se detalla a continuación, pero como siempre, nada está escrito en piedra ;)
 
 * Llevas al menos 2 años trabajando con PHP en la parte del back. 
-* Parte de ese tiempo lo has hecho con Symfony u otro framework tipo Laravel.
+* Parte de ese tiempo lo has hecho con Symfony en alguna de sus versiones (otro framework tipo Laravel podría valer).
 * El control de versiones con Git no tiene ningún secreto para ti.
 * Conocimientos de bases de datos MySQL o similares.
 * Te manejas bien en entornos Linux.
@@ -125,5 +128,5 @@ Además, sería ideal si...
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar este sencillo formulario. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Backend Developer en Acilia ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Acilia_May21_PHP%20Developer&offer=PHP%20Developer%20at%20Acilia&scoutname=Silvia&scoutmail=silvia%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Backend Developer en Acilia ¡Graciñas!
 Este proceso está gestionado por Silvia, así que, si tienes cualquier pregunta, no dudes en contactarle en silvia@getmanfred.com :)
