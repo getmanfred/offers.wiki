@@ -1,5 +1,3 @@
-> CANDIDATURAS COMPLETAS
-***
 
 **En [G Games](https://g.games/) ven la tecnología como un medio, no como un fin,** y por ello, quieren incorporar un **Medior Developer con Buenas Prácticas**
 
