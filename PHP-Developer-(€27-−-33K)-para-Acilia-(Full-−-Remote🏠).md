@@ -56,7 +56,7 @@ Desarrollarás como pez en el agua, **dominarás completamente la lógica de neg
 
 Se te presentarán oportunidades de colaborar en otros proyectos gracias a tu experiencia y te darás cuenta de que eres una pieza indispensable en el equipo. 
 
-![Gif2](https://github.com/getmanfred/offers/blob/master/images/Acilia/Gif%202.gif)
+![Gif2](https://github.com/getmanfred/offers/blob/master/images/Acilia/Gif3.gif)
 
 ## Cómo lo harás
 
