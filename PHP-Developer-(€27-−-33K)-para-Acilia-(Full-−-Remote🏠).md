@@ -1,7 +1,7 @@
 
 Nuestros amigos de [Acilia](https://acilia.es/) nos han pedido una mano para reforzar las filas de uno de sus equipos de PHP, y nosotros más que encantados de prestársela 🤗.
 
-![Gif1](https://github.com/getmanfred/offers/blob/master/images/Acilia/Gif%201.gif)
+![Gif1](https://github.com/getmanfred/offers/blob/master/images/Acilia/Foto%20cig%C3%BCe%C3%B1a.gif)
  
 Antes de nada vamos a intentar situaros: Acilia comienza su andadura en el año 2009 con el objetivo de **aprovechar nuevos paradigmas y herramientas de desarrollo** para empezar a ofrecer soluciones web y mobile innovadoras y con _sentidiño_, que nos gusta decir aquí.
 
