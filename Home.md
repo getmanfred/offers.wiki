@@ -52,10 +52,8 @@
 
 * [Senior Developer con Buenas Prácticas (No Stack) (€30−40K) para G Games 🎮 (Full−Remote 💻)](https://github.com/getmanfred/offers/wiki/Senior-Developer-con-Buenas-Pr%C3%A1cticas-(No-Stack)-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%8E%AE-(Full%E2%88%92Remote-%F0%9F%92%BB))
 * [Senior Full−Stack Developer (€60 − 80K) para Homespot 📱 (Madrid con remoto)](https://github.com/getmanfred/offers/wiki/Senior-Full%E2%88%92Stack-Developer-(%E2%82%AC60-%E2%88%92-80K)-para-Homespot-%F0%9F%93%B1-(Madrid-con-remoto))
-* [Fullstack Engineer (€30 − 40K) Full Remote (punctual onsite meetings) en Inteliens](https://github.com/getmanfred/offers/wiki/Fullstack-Engineer-(%E2%82%AC30--%E2%88%92--40K)-Full-Remote-(punctual-onsite-meetings)-en-Inteliens)
 
 # Data
-
 
 * [Senior Data Engineer (hasta €65K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * [Data Engineer (€50 − 60K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
@@ -317,6 +315,7 @@
 
 ## Full-Stack
 
+* FINALIZADO [Fullstack Engineer (€30 − 40K) Full Remote (punctual onsite meetings) en Inteliens](https://github.com/getmanfred/offers/wiki/Fullstack-Engineer-(%E2%82%AC30--%E2%88%92--40K)-Full-Remote-(punctual-onsite-meetings)-en-Inteliens)
 * FINALIZADO [FullStack Developer (Hasta 50K) para Payvision 💳 (Madrid−Remoto 40%)](https://github.com/getmanfred/offers/wiki/FullStack-Developer-(Hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid%E2%88%92Remoto-40%25))
 * FINALIZADO [Fullstack TDD Developer (€30−40K) para G Games 🎮 (Bilbao | Remoto💻)](https://github.com/getmanfred/offers/wiki/Fullstack-TDD-Developer-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%8E%AE-(Bilbao-%7C-Remoto%F0%9F%92%BB))
 * FINALIZADO [Cloud Apps Developer ☁️ (range €30K and 40.000€) in Comalatech (Bilbao)](https://github.com/getmanfred/offers/wiki/Cloud-Apps-Developer-%E2%98%81%EF%B8%8F-(range-%E2%82%AC30K-and-40.000%E2%82%AC)-in-Comalatech-(Bilbao))
