@@ -78,7 +78,7 @@ Liderarás el desarrollo en Homespot, así que, durante esta fase inicial en la 
 
 ## Dónde lo harás
 
-Tienen unas oficinas muy chulas en Aravaca (Madrid), pero son una empresa muy flexible y no les importa la presencialidad ni que calientes la silla, por lo que podrás trabajar desde casa 2 días a la semana y adaptar tus horarios para que puedas conciliar tu vida profesional con la personal
+Tienen unas oficinas muy chulas en Aravaca (Madrid), pero son una empresa muy flexible y no les importa la presencialidad ni que calientes la silla, por lo que podrás trabajar desde casa 2 días a la semana y adaptar tus horarios para que puedas conciliar tu vida profesional con la personal. Una vez hayas tomado las riendas del proyecto, podrás aumentar sin problemas los días de teletrabajo, incluso trabajar full-remote.
 
 <table>
 <tr>
