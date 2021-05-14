@@ -1,3 +1,5 @@
+>> FINALIZADO
+
 [Inteliens](https://www.inteliens.com/) es la compañía líder en la prestación de servicios de inteligencia competitiva (¿mandé? Analítica de industrias, negocio, estrategia… 😉) e investigación de mercados que ofrece sus servicios a las principales marcas financieras, aseguradoras, energéticas y telcos entre otros sectores.
 
 Se encuentran en pleno proceso de expansión internacional y en la actualidad cuentan con sedes en Madrid y México, desde donde dan servicio a clientes de España, Portugal, Italia, Francia y México.  
