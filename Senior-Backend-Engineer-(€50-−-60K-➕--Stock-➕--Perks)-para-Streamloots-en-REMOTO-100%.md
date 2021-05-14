@@ -1,13 +1,12 @@
 Estamos gestionando en exclusiva para nuestros amigos de [Streamloots](https://www.streamloots.com/) el fichaje de un **Senior de Backend**, una persona que añada peso técnico específico a un equipo que ha entrado en la industria del streaming para cambiar las reglas.  
 
-Buscan a alguien que personifique la **combinación de la apreciación por el diseño de interfaz y visual con la capacidad de traducir esos diseños a código HTML/CSS/JS moderno, eficiente, escalable y accesible**. Trabajando en squads que integran producto y desarrollo haciendo que ambas partes trabajen de forma muy estrecha donde prima la calidad y las buenas prácticas como, sobre todo, el testing.
+Buscan a alguien fuerte en el back, con tiros pegados en Javascript y que lleve un tiempecito trabajando con Node.js, con predilección por el código **eficiente, escalable y mantenible**. Trabajando en squads que integran producto y desarrollo haciendo que ambas partes trabajen de forma muy estrecha donde prima la calidad y las buenas prácticas como, sobre todo, el testing.
 
- \
 **¿Qué es Streamloots?**
 
-Streamloots permite a los creadores de contenido monetizar su audiencia. ¿Cómo? utilizan cofres y tarjetas como su método de monetización. Las comunidades compran interacciones con su streamer favorito a través de los cofres lo que permite, por un lado dinamizar la relación streamer - viewer y por otro, ayuda al creador de contenido a vivir de su trabajo  \
- \
-**¿En qué momento están?** \
+Streamloots permite a los creadores de contenido monetizar su audiencia. ¿Cómo? utilizan cofres y tarjetas como su método de monetización. Las comunidades compran interacciones con su streamer favorito a través de los cofres lo que permite, por un lado dinamizar la relación streamer - viewer y por otro, ayuda al creador de contenido a vivir de su trabajo.
+ 
+**¿En qué momento están?** 
 Streamloots ha recibido una ronda de 5,6 millones para escalar la empresa. Con esta nueva situación, ya no es una startup, sino un scale-up. Cuenta con inversores como Bessemer(mayor inversor), el CEO de Shopify, el CEO de Yelp y el CEO de viagogo también les han acompañado en esta ronda y aventura. 
 
 El foco ahora mismo es crecer en la parte de producto y SOBRE TODO hacerlo con sentidiño, poniendo la calidad de código y las buenas prácticas en el punto de mira para levantar una plataforma robusta y escalable.
@@ -29,7 +28,7 @@ Asumirás el ownership de tu trabajo, es decir, tendrás la capacidad y la respo
 Vas a trabajar en una plataforma que usan miles de personas todos los días en todo el mundo quitando el foco del stack concreto que se está utilizando y poniéndolo en el cuidado del producto y en el problema concreto que se trata de resolver en cada momento.
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Streamloots_Team.png) 
- \
+ 
 **Primer mes:**
 
 Te van a recibir con los brazos abiertos 🤜  🤛  (virtualmente hablando).  \
@@ -41,16 +40,15 @@ No tengas miedo de la incorporación en remoto, Streamloots siempre ha sido una 
 
 **Primer Trimestre:**
 
- \
+ 
 Estás totalmente integrado en el día a día de la compañía. Ya has pillado la dinámica de trabajo en squads y todo va sobre raíles.
 
 Tendrás el primer 1to1 con tu manager, que se encargará de tu desarrollo profesional y personal. Ya tienes el ownership de algunos KR.
 
 **A la luna:**
 
- \
+ 
 El impacto de tu trabajo cada día es mayor y ya es algo que puedes apreciar con respecto a cuando entraste. En este punto esperan que aprendas y compartas tus conocimientos con otros casi a partes iguales. También ya puedes ver la repercusión de tu trabajo en el hecho de que los creadores de contenido puedan vivir de hacer lo que les gusta y el impacto sobre los miles de usuarios diarios de Streamloots. \
-
 
 
 ## Cómo lo harás
@@ -66,8 +64,8 @@ Priman la **autonomía y la responsabilidad en lo individual, y la cooperación 
 
 Algunas personas del equipo de Streamloots con las que vas a interactuar en el día a día.
 
-**[Javier Pastor](https://www.linkedin.com/in/javierpassan/):** Javier es CTO, gestiona la ingeniería hacia los objetivos técnicos a largo plazo de la organización. Su función es desarrollar, articular y continuamente evolucionar la dirección de la estrategia técnica de la empresa.  \
- \
+**[Javier Pastor](https://www.linkedin.com/in/javierpassan/):** Javier es CTO, gestiona la ingeniería hacia los objetivos técnicos a largo plazo de la organización. Su función es desarrollar, articular y continuamente evolucionar la dirección de la estrategia técnica de la empresa. 
+ 
 **[Eslem Alzate](https://www.linkedin.com/in/eslemalzate/)**: Eslem es Tech lead, posee gran experiencia en ingeniería de producto y gestionando equipos. A nivel de management su función es enseñar, promover, proporcionar y mejorar las mejores prácticas dentro de su equipo. A nivel de software tiene el ownership de construir, testear o escalar prototipos de soluciones. \
  \
 **Marcelo Glezer**: Marcelo es Senior Backend Engineer, más de 25 años de experiencia como desarrollador de software enfocado en backend e infraestructura. \
