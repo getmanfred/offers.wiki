@@ -145,7 +145,7 @@ Zscaler busca una persona que preste bastante atención a los detalles. Además,
 
 ## Qué ofrecen		
 
-*   Un salario bruto de **€50 - 60K más $50,000 en stock** (RSU, Restricted Stock Units, en concreto) según tu experiencia
+*   Un salario bruto de **€45 - 55K más $50,000 en stock** (RSU, Restricted Stock Units, en concreto) según tu experiencia
 
 Además, todas las ventajas de pertenecer a la familia Zscaler, un Unicornio de Silicon Valley, trabajarás en la plataforma SaaS de seguridad líder en el mundo. Sus ventajas se engloban en varios puntos, **Salud y Bienestar**:
 
