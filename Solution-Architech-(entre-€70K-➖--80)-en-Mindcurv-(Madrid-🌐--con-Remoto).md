@@ -1,38 +1,34 @@
 
-Estamos gestionando **en exclusiva para nuestros amigos de Mindcurv** un proceso de selección para encontrar una pieza clave dentro de su equipo: un/a **Mid-Level DevOps para seguir haciendo crecer la compañía y ayudar a hacer magia en sus proyectos**.
+Estamos gestionando en exclusiva para nuestros amigos de **Mindcurv** un proceso de selección para encontrar una pieza clave dentro de su equipo: un/a **Solution Architect** para seguir haciendo crecer la compañía y ayudar a hacer magia en sus proyectos.
 
-¿No conoces Mindcurv? Pues su historia es muy interesante. [*Mindcurv*](https://mindcurv.com/) nace en España y Alemania, dos empresas independientes, que se encuentran y que tras trabajar en muchos proyectos similares y colaborar en muchos otros surge un flechazo y deciden unirse y poder llegar a más y mejores clientes.
-A día de hoy Mindcurv **no para de crecer y ya son aproximadamente 300 personas repartidas por todo el mundo**. Sí, **es una empresa internacional 🗺**️ y es algo de lo que están orgullosos. Ayudan a sus clientes en sus procesos de transformación digital, tanto en el desarrollo de aplicaciones como en el soporte y explotación de sus sistemas.
+¿No conoces Mindcurv? Pues su historia es muy chula: [Mindcurv](https://mindcurv.com/) nace en España y Alemania, dos empresas independientes que se encuentran y entre las que, tras trabajar en muchos proyectos similares y colaborar en muchos otros, surge un flechazo y deciden unirse y poder llegar a más y mejores clientes.
 
-Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que **os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR** en ellas.
+A día de hoy Mindcurv no para de crecer y ya son aproximadamente 250 personas repartidas por todo el mundo. Sí, es una empresa internacional 🗺️ y es algo de lo que están orgullosos. Ayudan a sus clientes en sus procesos de transformación digital, tanto en el desarrollo de aplicaciones como en el soporte y explotación de sus sistemas.
+
+Si te interesa el puesto, nosotros te acompañaremos durante todo el proceso. No sólo te informaremos sobre las diferentes entrevistas y pruebas técnicas, sino que te ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
+
 
 # Qué harás
-Mindcurv ha entendido que **la automatización es el camino a seguir**, por eso esta posición tiene la coletilla de _“Infrastructure Developer”._ **Tu labor será la creación de la infraestructura necesaria para que tus compañeros puedan dar lo mejor de sí. Claro, todo de manera automatizada y usando técnicas de _“Infrastructure-as-Code”_**
+Formarás parte del equipo de dirección técnica ayudando en los procesos de definición y ejecución de soluciones. Además, podrás estar involucrado/a en procesos de venta diseñando y estimando soluciones a alto nivel para la generación de propuestas técnicas para los clientes.
 
-Están creando un equipazo de élite en la parte de infraestructura, quieren crear un ecosistema donde cada uno aporte lo mejor de sí y los conocimientos fluyan entre los miembros. Mindcurv NO es una empresa al uso, NO hace outsourcing, con lo que formarás y trabajarás de manera estable siempre con tu equipo.
+Como arquitecto/a de soluciones, tomarás decisiones arquitectónicas (valga la redundancia), valorando la simplicidad y desafiando las limitaciones técnicas y los procedimientos. Impulsarás las buenas prácticas de ingeniería del equipo, haciendo del testing, la integración continua y el despliegue automatizado un mantra.
 
-**Dependerás directamente del Technical Lead del proyecto en el que estés involucrado.** En Mindcurv tus opiniones y aportaciones serán tenidas muy en cuenta; cada mes se realizan reuniones técnicas donde todos pueden aportar mejoras e ideas.
 En Mindcurv se trabaja bajo metodologías ágiles, Scrum o Kanban dependiendo del proyecto. 
 
 Si vamos un poco más en detalle de las que serán tus tareas, estas serán las principales:
-- **Automatización de despliegues**.
-- Te encargarás del **aprovisionamiento, configuración, mantenimiento de la arquitectura**, siempre **desde el punto de vista de la automatización**.
-- Ayudarás en los procesos de diseño de arquitectura. Eres un perfil “medior”, por lo que siempre tendrás apoyo en este tipo de tareas.
-- **Documentación de todos** estos procesos de los que hemos hablado 😀 .
-- Ser capaz de transmitir todo este conocimiento a los equipos de operaciones.
-- Ser un loco del tuning y de la mejora continua.
-- Implementación de sistemas de monitorización.
-- Crearás sistemas de backup y procesos de recovery.
-- Y sobre todo, buscan una persona capaz de resolver problemas (te suena, ¿verdad?)
+- Guiarás a los demás para diseñar y mantener la arquitectura de los proyectos, de acuerdo con las pautas arquitectónicas generales del cliente 
+- Orientarás a los equipos sobre la estrategia tecnológica, impulsando la excelencia técnica de la mano de buenas prácticas, la integración continua y despliegue automatizado.
+- Alinearás y crearás procesos dentro de los equipos de desarrollo.
   
-![GIF_Magic](https://github.com/getmanfred/offers/blob/master/images/MindCurv/Magic.gif)
-
+![GIF_Magic](https://github.com/getmanfred/offers/blob/master/images/MindCurv/solution-architech.gif)
 
 Mindcurv quiere que seas importante en todo el proceso del proyecto, por lo que estarás involucrado en todas las fases, desde la propuesta inicial hasta la implementación. 
 
 # En 1 mes...
-Entenderás cómo está estructurada la empresa y cómo funciona, los retos técnicos y de negocio. **Ya conocerás a todo el equipo y habrás hecho tus primeros pinitos**. 
-Durante el onboarding tendrás asignado un/a responsable y nuestro equipo de soporte para ayudarte con la puesta a punto. Una vez terminado el proceso de onboarding podrás evaluar cómo fue y si mejorarías alguno de los pasos o la información compartida. Tal como Mindcurv nos confiesa:  “Nos gusta siempre estar en un continuo proceso de mejora, todo lo que nos ayude y nos aporte… ¡será bienvenido!”.
+Durante el onboarding, tendrás un/a responsable y el equipo de soporte para ayudarte con la puesta a punto. En este tiempo entenderás cómo está estructurada la empresa y cómo funciona, los retos técnicos y de negocio. Ya conocerás a todo el equipo y habrás hecho tus primeros pinitos. 
+
+Una vez terminado el aterrizaje inicial, podrás evaluar cómo fue y si mejorarías alguno de los pasos o la información compartida. Tal como Mindcurv nos confiesa:  “Nos gusta siempre estar en un continuo proceso de mejora, todo lo que nos ayude y nos aporte… ¡será bienvenido!”.
+
 # En 3 meses...
 Ya empezarás a rodar y estarás suelto dentro de la compañía. Te sentirás cómodo/a con el stack con el que Mindcurv trabaja y ya **estarás involucrado/a en alguno de sus proyectos**.
 Tendrás una reunión de seguimiento con tu responsable para revisar tu progreso, dónde estás y hacia dónde quieren que te dirijas 🚀. 
@@ -58,24 +54,18 @@ Mindcurv es una empresa con sedes en muchos países: España, Alemania, Holanda 
 # Dónde lo harás
 La empresa cuenta con sedes por medio mundo, y empleados trabajando de manera remota desde diferentes partes de España 🌏 . La sede principal en España está en Madrid, y tienen unas [*oficinas muy chulas en Alcobendas*](https://www.google.com/maps/place/Mindcurv+SL/@40.52973,-3.64928,15z/data=!4m5!3m4!1s0x0:0x5dda6952dddb2671!8m2!3d40.52973!4d-3.64928). 
 
-**Podrás trabajar desde casa** o acudir a las oficinas siempre que lo desees. 
-
-![GIF_MindCurv](https://github.com/getmanfred/offers/blob/master/images/MindCurv/From%20home.gif)
+Podrás trabajar desde casa o acudir a las oficinas siempre que lo desees. Ahora, debido al COVID teletrabajarás al 100% desde casa, pero cuando la situación se normalice, de manera puntual es normal tener que ir a visitar a clientes, tanto dentro de España como a los diferentes países donde Mindcurv opera.
 
 # Qué piden
 Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede saber de todo en esta vida 😀. En este caso es corta:
-- **Experiencia en Azure**
-- Contenedores, principalmente **Docker sobre Azure**
-- Administración de sistemas **Linux/Unix en infraestructuras Cloud públicas e infraestructuras OnPremise**.
-- Conocimientos de automatización y gestión de infraestructuras.
-- *Conocimientos de CI - CD*.
-- Buen dominio de **inglés**.
 
-**Para ir a por el 10:**
-- Jenkins, ArgoCD.
-- Haberte pegado con aplicaciones PHP (Magento, Typo3, LAMP Stack).
-- Herramientas de monitorización (Sensu, Nagios, ELK-Stack).
-- Kubernetes.
+- Tener pasión por las buenas prácticas.
+- Liderar al equipo, creando una buena cultura de ingeniería y desarrollar las habilidades del equipo 
+- Familiaridad con Java / JVM y la programación funcional como por ejemplo Scala.
+- Tener experiencia diseñando la arquitectura de plataformas web.
+- Poner en valor el mindset DevOps y comodidad integrándolo en el flujo de trabajo de su equipo 
+- Dominar conceptos y tecnologías como API, autenticación, microservicios, Docker y Kubernetes.
+
 
 **A nivel personal**
 
@@ -88,7 +78,7 @@ Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede sa
 
 
 # Qué ofrecen
-- 💸 **Salario €40-50K**, dependiendo de la valía.
+- 💸 **Salario €70-80K**, dependiendo de la valía.
 - 💰 Tickets restaurant.
 - 🏖 30 días laborables de vacaciones. Sí, has leído bien **LABORABLES**.
 - 📝 Acceso a formación.
@@ -101,7 +91,4 @@ Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede sa
 
 
 # ¿Cómo aplico?
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, **sólo tienes que [*rellenar este sencillo formulario.*](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Mindcurv_Abril21_MidDevOps&offer=Mid%20DevOps%20at%20Mindcurv&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com)**. Por favor, **indica** en tu "Dream Job" **que aplicas para el puesto de Mid-level DevOps en Mindcurv**. 
-Si lo prefieres, escríbeme a raul.cotrina@getmanfred.com y comentamos la posición, el proceso y cómo podemos ayudarte desde Manfred. _¡Graciñas!_
-
-Por supuesto, si no estás interesa@, te **estaré eternamente agradecido si compartes este documento con cualquiera que pueda estarlo** :D.
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, **sólo tienes que [*rellenar este sencillo formulario.*](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Mindcurv_Mayo21_SolutionArchitech&offer=Solution%20Architech%20-%20Mindcurv&scoutname=Leo&scoutmail=leo%40getmanfred.com)**. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Solution Architech en Mindcurv. Si lo prefieres, escríbeme a leo@getmanfred.com y comentamos la posición, el proceso y cómo podemos ayudarte desde Manfred. _¡Graciñas!_
