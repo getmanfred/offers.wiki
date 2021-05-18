@@ -45,7 +45,7 @@ Ellos mismos **han compartido con nosotros un día cualquiera**. En inglés, com
 
 > _We also take time to write blog posts about how to do things with our product. It's hard to keep up with the pace, especially if we have a problem or an unexpected client request, but writing those helps us a lot. <br>_
 
-
+ <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Tinybird/Tinybird-Data.gif" /></p>
 
 ### En 1 mes...
 
@@ -62,8 +62,6 @@ Seguramente hayas podido incluir algo en el producto que te haya quitado un dolo
 
 
 
- <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Tinybird/Tinybird-Data.gif" /></p>
-
 
 
 ## Cómo lo harás
@@ -79,7 +77,7 @@ El equipo seguirá creciendo e integrando personas de diferentes nacionalidades 
 
 Entre otras joyitas, porque en el equipo [ya son 14 personas](https://www.tinybird.co/about-us) incluyendo algún Manfredita ;), os presentamos a algunos de ellos:
 
- <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Tinybird/Tinybird.jpg" /></p>
+ <p align="center"><img src="https://github.com/getmanfred/offers/blob/master/images/Tinybird/TinyBird_Equipo_2.png" /></p>
 
 *   [Raul Ochoa](https://www.linkedin.com/in/rochoa/?originalSubdomain=es) - Ex director de tecnología de CARTO, ex yahoo y  parte del equipo que creó y gestionó el chat de Tuenti. Además es piloto probador en Aston Martin ;)
 *   [Jorge Gomez](https://www.linkedin.com/in/jorgesancha/?lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_people%3B%2B5vMHi64RqOPGJ7kzYrqfA%3D%3D&licu=urn%3Ali%3Acontrol%3Ad_flagship3_search_srp_people-search_srp_result&lici=KICbrfK2TZGlfgjlOFiHEw%3D%3D) - El integrante más de negocio pero que sabe programar (o eso dice). Ex CDO de CARTO y  fundó (y vendió) Bebanjo, uno de los referentes en cultura de empresa.
