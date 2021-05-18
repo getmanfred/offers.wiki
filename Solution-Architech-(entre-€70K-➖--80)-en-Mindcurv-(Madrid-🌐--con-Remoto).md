@@ -54,7 +54,7 @@ Mindcurv es una empresa con sedes en muchos países: España, Alemania, Holanda 
 # Dónde lo harás
 La empresa cuenta con sedes por medio mundo, y empleados trabajando de manera remota desde diferentes partes de España 🌏 . La sede principal en España está en Madrid, y tienen unas [*oficinas muy chulas en Alcobendas*](https://www.google.com/maps/place/Mindcurv+SL/@40.52973,-3.64928,15z/data=!4m5!3m4!1s0x0:0x5dda6952dddb2671!8m2!3d40.52973!4d-3.64928). 
 
-Podrás trabajar desde casa o acudir a las oficinas siempre que lo desees. Ahora, debido al COVID teletrabajarás al 100% desde casa, pero cuando la situación se normalice, de manera puntual es normal tener que ir a visitar a clientes, tanto dentro de España como a los diferentes países donde Mindcurv opera.
+Podrás trabajar desde casa o acudir a las oficinas siempre que lo desees. 
 
 # Qué piden
 Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede saber de todo en esta vida 😀. En este caso es corta:
