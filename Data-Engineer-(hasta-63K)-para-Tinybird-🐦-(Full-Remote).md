@@ -2,7 +2,7 @@
 
 ¿Aún no te suena [Tinybird](https://www.tinybird.co/)? Pues es una de esas startups que presentan un proyectazo como de los pocos que se te van a cruzar durante tu carrera profesional. Y aquí estamos nosotros para contaros que buscan un/a **Data Engineer** que se una a su equipo.
 
-Tinybird ha creado un SaaS que permite trabajar con datos -[MUCHOS datos](https://blog.tinybird.co/2020/12/21/how-we-setup-real-time-analytics-service-to-process-12-trillion-rows-during-black-friday/)- en tiempo real. Sus consultas están tan optimizadas que, la primera vez que lo usas, el software te hace creer que algo ha fallado por la rapidez con la que devuelve datos. El párrafo anterior parece más marketing que una descripción de lo que hacen realmente, pero como diría Barney, “True Story” :)
+Tinybird ha creado un SaaS que permite trabajar con datos -[MUCHOS datos](https://blog.tinybird.co/2020/12/21/how-we-setup-real-time-analytics-service-to-process-12-trillion-rows-during-black-friday/)- en tiempo real. Sus consultas están tan optimizadas que, la primera vez que lo usas, el software te hace creer que algo ha fallado por la rapidez con la que devuelve datos. El párrafo anterior parece más marketing que una descripción de lo que hacen realmente, pero como diría Barney, _“True Story”_ :)
 
 Con su producto, los **clientes pueden crear APIs de análisis sobre grandes cantidades de información sin que la dificultad de gestión crezca a la misma velocidad que el volumen de datos**. Algo tan sencillo como eso y, a la vez, tan complicado.
 

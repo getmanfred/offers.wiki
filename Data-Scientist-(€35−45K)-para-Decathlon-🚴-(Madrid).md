@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de **Decathlon** un proceso de selección para encontrar **Data Scientist | ML (Machine Learning) Engineer** a quien le apasione el deporte y que les ayude a seguir superando retos tecnológicos en este megaproyecto que está revolucionando el sector retail y del deporte.
+Estamos gestionando en exclusiva para nuestros amigos de **Decathlon** un proceso de selección para encontrar **Data Scientist | Mid ML (Machine Learning) Engineer** a quien le apasione el deporte y que les ayude a seguir superando retos tecnológicos en este megaproyecto que está revolucionando el sector retail y del deporte.
 
 Supongo que no hace falta que te cuente mucho sobre [Decathlon](https://www.decathlon-united.com/en/chapter/we-are-decathlon-united). Vamos, que quien no hace deporte es porque no quiere, porque tienen equipamiento para practicar el deporte que quieras, ¡¡vivas donde vivas!! 
 
