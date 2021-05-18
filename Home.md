@@ -144,7 +144,6 @@
 
 ## Backend
 
-* FINALIZADO [Lead Backend Engineer (a partir de 70k ➕ Perks) en Personio  🧑‍🤝‍🧑 ( 🏠 Remote)](https://github.com/getmanfred/offers/wiki/Lead-Backend-Engineer-(a-partir-de-70k-%E2%9E%95-Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(-%F0%9F%8F%A0-Remote))
 * FINALIZADO [Senior Backend Engineer (€55 − 70k   Perks) en Personio  🧑‍🤝‍🧑 ( 🏠 Remote)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(%E2%82%AC55-%E2%88%92-70k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(-%F0%9F%8F%A0-Remote))
 * FINALIZADO [Magento Developer (€35 ➖ 45K) en Mi Tienda de Arte 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Magento-Developer-(%E2%82%AC35-%E2%9E%96-45K)-en-Mi-Tienda-de-Arte-%F0%9F%8F%A1-Full-Remote)
 * FINALIZADO [Backend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Backend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
