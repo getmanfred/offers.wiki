@@ -1,3 +1,5 @@
+> FINALIZADO
+
 ## Introducción
 
 Hoy os traemos una oportunidad como pocas de trabajar en una **empresa de producto internacional**, que está reclutando al **talento más selecto del panorama nacional**: [Packlink](https://www.packlink.com). Seguro que los habéis visto si sois habituales de conferencias como Bilbostack, Lambda World, Smashing Conf, JSConf, Codemotion, Test Bash, Devops Barcelona… porque no se pierden una, o si, como nosotros, habéis utilizado su herramienta cuando os ha tocado enviar algo que hayáis vendido por internet 📦.
