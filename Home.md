@@ -110,7 +110,6 @@
 * [Engineering Manager (hasta €65K ➕ Stock Options ➕ Perks) para Nextail 🏡  Full Remote](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1--Full-Remote-%7C-Segunda-posici%C3%B3n)
 * [Head of Engineering (€70 − 80k  ➕ 15% vble  ➕ Perks) en FounderNest 📈 (Madrid o REMOTO)](https://github.com/getmanfred/offers/wiki/Head-of-Engineering-(%E2%82%AC70-%E2%88%92-80k--%E2%9E%95-15%25-vble--%E2%9E%95-Perks)-en-FounderNest-%F0%9F%93%88-(Madrid-o-REMOTO))
 * [Tech Lead (€45 - 52K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(45-%E2%88%92-52K%E2%82%AC-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
-* [Development Manager (€65 − 70k ➕ Stock) en JFrog (Madrid con remoto💻)](https://github.com/getmanfred/offers/wiki/Development-Manager-(%E2%82%AC65-%E2%88%92-70k-%E2%9E%95-Stock)-en-JFrog-(Madrid-con-remoto%F0%9F%92%BB))
 * [Engineering Manager (€70 − 80k + Perks) en Personio 🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(%E2%82%AC70-%E2%88%92-80k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
 *  [Tech Lead − NO STACK − (€65 − 75K) para eKuore ❤️ FULL REMOTE o híbrido](https://github.com/getmanfred/offers/wiki/Tech-Lead-%E2%88%92-NO-STACK-%E2%88%92-(%E2%82%AC65-%E2%88%92-75K)-para-eKuore-%E2%9D%A4%EF%B8%8F---FULL-REMOTE-o-h%C3%ADbrido)
 
@@ -452,6 +451,7 @@
 * FINALIZADO [Tech Lead (€50 − 60k) en Hanzo Studio (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC50-%E2%88%92-60k)-en-Hanzo-Studio-(%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Tech Lead (hasta €55k) para Rolnik Capital Owners 📈 (Madrid Centro)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC55k)-para-Rolnik-Capital-Owners-%F0%9F%93%88-(Madrid-Centro))
 * FINALIZADO [Tech Lead (€42 − 48k) para C95 📐 (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC42-%E2%88%92-48k)-para-C95-%F0%9F%93%90-(Madrid))
+* FINALIZADO [Development Manager (€65 − 70k ➕ Stock) en JFrog (Madrid con remoto💻)](https://github.com/getmanfred/offers/wiki/Development-Manager-(%E2%82%AC65-%E2%88%92-70k-%E2%9E%95-Stock)-en-JFrog-(Madrid-con-remoto%F0%9F%92%BB))
 * FINALIZADO [Engineering Manager (hasta €60K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(hasta-%E2%82%AC60K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * FINALIZADO [Senior Engineering Manager (entre €70 y 80K) para Smart Protection 🌎 (Madrid o FULL REMOTE)
 ](https://github.com/getmanfred/offers/wiki/Senior-Engineering-Manager-(entre-%E2%82%AC70-y-80K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
