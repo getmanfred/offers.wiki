@@ -1,3 +1,6 @@
+> EL PROCESO DE DOZEN SE HA PAUSADO. 🛑
+
+
 ¿Tienes experiencia como Product Manager? ¿Quieres formar parte de la plataforma de inversión online en startups con más éxito de España?
 
 Nacida en el seno de Inveready, una de las principales gestoras de Venture Capital españolas, **[*Dozen investments*](https://dozeninvestments.com/) trabaja día a día por y para canalizar parte del patrimonio de sus inversores hacia startups de alto potencial de crecimiento.**
