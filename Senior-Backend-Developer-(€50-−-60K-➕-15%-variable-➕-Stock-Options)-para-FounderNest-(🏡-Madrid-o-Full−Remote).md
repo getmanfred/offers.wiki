@@ -73,7 +73,6 @@ Además, se autoorganizan en guilds para trabajar (y promover) temas técnicos d
 Les gusta que el equipo se involucre cuando una persona se incorpora en el equipo y estas son algunas de las personas que podrás conocer durante el proceso: 
 
 * [José (CTO & co-founder)](https://www.linkedin.com/in/josruice/): amante de las startups, la tecnología y la IA. Es el arquitecto principal y alma mater de los productos de FounderNest. ¡Está siempre a la vanguardia!
-* [Ricardo (Front-End Lead)](https://www.linkedin.com/in/ricardodom/): autor de la mayor parte de front de FounderNest y experto en todo lo que tenga que ver con React. ¡Es muy perfeccionista y exigente en cuanto a calidad se refiere!
 * [Miguel (COO/CPO & co-founder)](https://www.linkedin.com/in/miguelgonzalezherranz/): principal referente en Producto, y la mente brillante detrás de la gran UX de FounderNest. ¡Nadie se preocupa más por los usuarios que Miguel!
 * [Quique (Product Manager)](https://www.linkedin.com/in/enrique-gomez-limia/): apasionado de las nuevas tecnologías, el emprendimiento y las ideas de negocio innovadoras. Dos veces emprendedor, ahora empuja como nadie la visión de Producto.
 * [Samuel (Senior Software Engineer)](https://www.linkedin.com/in/samuel-villaescusa-vinader-38bab9100/): mago del código y veterano desarrollador con mucho bagaje en startups a sus espaldas. Ten claro, que no hay problema en el que Samu no pueda ayudarte.
