@@ -1,3 +1,6 @@
+> PROCESO FINALIZADO
+
+
 Después de que los chicos de JFrog hayan hecho su aparición estelar en [la Tarugo](https://www.tarugoconf.com/#calendar) de este año, poco más o podremos contar sobre ellos, porque nos dejaron a todos boquiabiertos contándonos la historia de cómo estos dos amigos  integrantes de  “Los Pecos del código”, renacen de las cenizas de Biicode, plataforma opensource de gestión de dependencias para C/C++, para construir **[conan.io](https://conan.io/), uno de los mayores casos de éxito del open source nacional**, que es finalmente adquirida por JFrog. 
 
 **[Jfrog](https://jfrog.com/)**, esponsor de la CNFC (Cloud Native Computing Foundation) nace en el 2008 con la misión de permitir actualizaciones continuas de software a través de Liquid Software, que permita a los desarrolladores codificar aplicaciones de alta calidad que fluyan de forma segura a los usuarios finales sin interrupciones.
