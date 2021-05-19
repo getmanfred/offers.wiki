@@ -19,7 +19,7 @@
 
 # Backend
 
-* [Backend Java Developer (entre €35 ➖  45k) en Mindcurv (Full Remote 🏠)](https://github.com/getmanfred/offers/wiki/Backend-Java-Developer-(entre-%E2%82%AC35K-%E2%9E%96--45)-en-Mindcurv-(Full-Remote-%F0%9F%8F%A0))
+* [Backend Java Developer (entre €35 ➖  45k) en Mindcurv (Full Remote 🏠)](https://github.com/getmanfred/offers/wiki/Backend-Java-Developer-(entre-%E2%82%AC35-%E2%9E%96--45K)-en-Mindcurv-(Full-Remote-%F0%9F%8F%A0))
 * [Ruby Developer ( €35 ➖ 42k) para Inspiring Benefits (🪐FULL REMOTE🪐)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(-%E2%82%AC35-%E2%9E%96-42k)-para-Inspiring-Benefits-(%F0%9F%AA%90FULL-REMOTE%F0%9F%AA%90))
 * [PHP Developer (€27 − 33K) para Acilia (Full − Remote🏠)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27-%E2%88%92-33K)-para-Acilia-(Full-%E2%88%92-Remote%F0%9F%8F%A0))
 * [Software Developer PHP➕ JS (€35 − 45k) para Kronte 🎮 ( Málaga ☀️ o Full−Remote)](https://github.com/getmanfred/offers/wiki/Software-Developer-PHP%E2%9E%95-JS-(%E2%82%AC35-%E2%88%92-45k)-para-Kronte-%F0%9F%8E%AE--(-M%C3%A1laga-%E2%98%80%EF%B8%8F-o-Full%E2%88%92Remote))
