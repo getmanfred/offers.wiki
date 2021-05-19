@@ -93,7 +93,6 @@
 
 * [SRE DevOps (€45−55K ➕ stock) en Zscaler (Valencia 🌊)
 ](https://github.com/getmanfred/offers/wiki/SRE-DevOps-(%E2%82%AC45%E2%88%9255K-%E2%9E%95-stock)-en-Zscaler-(Valencia-%F0%9F%8C%8A))
-* [Senior Infrastructure Engineer (€50−57K) en Packlink (Full−Remote 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Infrastructure-Engineer-(%E2%82%AC50%E2%88%9257K)-en-Packlink-(Full%E2%88%92Remote-%F0%9F%8F%A1))
 * [Cloud Platform Engineer (hasta €50k) para Nextail (Full−Remote 🏡)](https://github.com/getmanfred/offers/wiki/Cloud-Platform-Engineer-(hasta-%E2%82%AC50k)-para-Nextail-(Full%E2%88%92Remote-%F0%9F%8F%A1))
 * [Mid Level DevOps Azure (entre €40K ➖ 50) en Mindcurv (Madrid 🌐 con Remoto)](https://github.com/getmanfred/offers/wiki/Mid-Level-DevOps-Azure-(entre-%E2%82%AC40K-%E2%9E%96--50)-en-Mindcurv-(Madrid-%F0%9F%8C%90--con-Remoto))
 * [Devops (€50 − 60k) para Parclick (Full Remote 🏡)](https://github.com/getmanfred/offers/wiki/Devops-(%E2%82%AC50-%E2%88%92-60k)-para-Parclick-(Full-Remote--%F0%9F%8F%A1))
@@ -413,6 +412,8 @@
 * FINALIZADO [Quality Assurance Engineer (entre 25 y 32.000€) en Oneclick (REMOTE FULL TIME 🗺️)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-Engineer-(entre-25-y-32.000%E2%82%AC)-en-Oneclick-(REMOTE-FULL-TIME-%F0%9F%97%BA%EF%B8%8F))
 
 ## DevOps, SRE, SysAd
+
+* FINALIZADO [Senior Infrastructure Engineer (€50−57K) en Packlink (Full−Remote 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Infrastructure-Engineer-(%E2%82%AC50%E2%88%9257K)-en-Packlink-(Full%E2%88%92Remote-%F0%9F%8F%A1))
 * FINALIZADO [SRE (€50 − 60K) para Taiger 🐯 (100% Remoto)](https://github.com/getmanfred/offers/wiki/SRE-(%E2%82%AC50-%E2%88%92-60K)-para-Taiger-%F0%9F%90%AF-(100%25-Remoto))
 * FINALIZADO [SysAdmin ☁️ (hasta €30K) para Nevian Sistemas (Vigo | Remote 60%)](https://github.com/getmanfred/offers/wiki/SysAdmin-%E2%98%81%EF%B8%8F-(hasta-%E2%82%AC30K)-para-Nevian-Sistemas-(Vigo-%7C-Remote-60%25))
 * FINALIZADO [SRE|DevOps (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/SRE%7CDevOps-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
