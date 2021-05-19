@@ -133,7 +133,7 @@ Los requisitos del puesto son:
 *   Tener experiencia previa trabajando con _Issue Management Systems_ (JIRA)
 *   Tener experiencia previa trabajando con Github
 *   Ser capaz de escribir código limpio y conciso en JavaScript
-*   Tener experiencia previa trabajando con frameworks (Angular, React, Ember, Vue…) para definir las integraciones adecuadas y sugerir mejoras
+*   Sería interesante que tengas experiencia previa trabajando con frameworks javascript para definir las integraciones adecuadas y sugerir mejoras
 *   ¡Saber español es un plus muy valorable!
 
 
