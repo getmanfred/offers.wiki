@@ -51,7 +51,6 @@ A modo de _**spoiler**_ te contamos que tienen una política 90/10. ¿Qué es es
 El equipo de FounderNest está compuesto por **18 diamantes en bruto**, de los cuales 6 trabajan en Ingeniería y 3 en Producto. Estarán presentes en tu día a día:
 
 - [**José**](https://www.linkedin.com/in/josruice/)  (CTO y cofundador): _startupero_, amante de la tecnología y en concreto de la IA, y es el principal arquitecto detrás de los productos de FounderNest. **¡Siempre está a la vanguardia!**
-- [**Ricardo**](https://www.linkedin.com/in/ricardodom/) (FrontEnd Lead): autor de la mayor parte del frontend de FounderNest y experto en todo lo relacionado con React. Tiene un ojo de precisión milimétrica para los diseños. **Tu principal aliado para lograr un front-end que se convierta en referente 🤝**.
 -  [**Miguel**](https://www.linkedin.com/in/miguelgonzalezherranz/) (COO / CPO & co-fundador): principal referencia de Producto y la mente brillante detrás de su gran UX. **¡A nadie le importan más sus usuarios!**
  - [**Quique**](https://www.linkedin.com/in/enrique-gomez-limia/) (Product Manager): apasionado por las nuevas tecnologías, el emprendimiento y las nuevas ideas de negocios tecnológicas. Dos veces emprendedor, ahora está impulsando la visión del Producto.
 - [**Samuel**](https://www.linkedin.com/in/samuel-villaescusa-vinader-38bab9100/) (Ingeniero de software senior): mago de back-end y desarrollador experimentado con toda su experiencia laboral en startups. No hay ningún problema en el que Samu no pueda echarte un cable.
