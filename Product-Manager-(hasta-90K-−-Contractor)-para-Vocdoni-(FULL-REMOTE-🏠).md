@@ -1,4 +1,4 @@
-> Candidaturas completas
+> PROCESO FINALIZADO CON ÉXITO. Vocdoni ya tiene Product Managers :)
 ***
 
 Desde Manfred estamos ayudando a [Vocdoni](https://vocdoni.io/?lang=es) y por supuesto a Aragon Labs AG, la joint venture nacida de la [fusión de los proyectos de Aragon y Vocdoni](https://aragon.org/blog/vocdoni-acq).
