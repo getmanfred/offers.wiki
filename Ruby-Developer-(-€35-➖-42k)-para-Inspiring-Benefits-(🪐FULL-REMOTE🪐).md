@@ -1,4 +1,4 @@
-Estamos ayudando a los titanes de [**Inspiring Benefits**](https://www.inspiringbenefits.com/)  a hacer crecer su equipo para seguir escalando su producto y conseguir así ser un estándar a nivel internacional. Buscan a un *Ruby Developer* para seguir mejorando una pequeña gran idea cada vez más pulida.
+Estamos ayudando a los titanes de [**Inspiring Benefits**](https://www.inspiringbenefits.com/)  a hacer crecer su equipo para seguir escalando su producto y conseguir así ser un estándar a nivel internacional. Buscan a un **Ruby Developer** para seguir mejorando una pequeña gran idea cada vez más pulida.
 
 Fundada hace 11 años, Inspiring Benefits comenzó siendo una pequeña plataforma española de ofertas y beneficios para colectivos. Siendo Inditex uno de sus primeros clientes, a día de hoy **son ya más de 500 colectivos** que forman parte del bienestar 360 que ofrecen. 
 **Son líderes en la gestión integral de clubs de fidelización y descuentos premium para grupos cerrados**: empleados, clientes, asociados, antiguos alumnos… multiplicando así su sentimiento de pertenencia. Presentes en varios países -Grecia, México, Países Bajos, Reino Unido... son solo algunos de ellos-, tienen una audiencia de 10.6 millones de usuarios potenciales, lo que convierte su servicio en el punto de encuentro idóneo entre anunciantes y compradores cualificados y segmentados. 
@@ -53,7 +53,7 @@ El entorno de trabajo es dinámico y muy divertido, **la ejecución ágil de tus
 
 Formarás parte de **un equipo increíble de 12 personas con distintos perfiles**, la mayoría ellos con un cerro de años de experiencia a sus espaldas, que te apoyarán en todo lo que necesites.
 
-Trabajarás muy cerca de su CTO y fundador, [**Javier Diez Flaquer**](https://www.linkedin.com/in/jdiezf/), que atesora todo el conocimiento de negocio que ha hecho a la empresa crecer. Tendrás muy a mano también a su VP of Engineering, [**Daniel Herrero**](https://www.linkedin.com/in/danielherrero1/), que lleva trabajando desde 2009 con Ruby on Rails.
+Trabajarás muy cerca de tu CTO y fundador, [**Javier Diez Flaquer**](https://www.linkedin.com/in/jdiezf/), que atesora todo el conocimiento de negocio que ha hecho a la empresa crecer. Tendrás muy a mano también a su VP of Engineering, [**Daniel Herrero**](https://www.linkedin.com/in/danielherrero1/), que lleva trabajando desde 2009 con Ruby on Rails.
 
 ![Foto team](https://github.com/getmanfred/offers/blob/master/images/Inspiring%20Benefits/TeamITInspiring.jpeg)
  
