@@ -1,3 +1,5 @@
+>> FINALIZADO
+
 ## Qué harás
 
 Personio está migrando su aplicación desarrollada en PHP (principalmente) y Ruby a una arquitectura distribuida basada en eventos y microservicios (Kotlin y Golang): PEDAZO DE RETO.
