@@ -84,7 +84,7 @@
 
 # QA
 
-* [Senior QA (€40 − 52K ➕ PERKS) para Liferay (MADRID | FULL REMOTE 🏡)]https://github.com/getmanfred/offers/wiki/Senior-QA-(%E2%82%AC40-%E2%88%92-52K-%E2%9E%95-PERKS)-para-Liferay-(MADRID-%7C-FULL-REMOTE-%F0%9F%8F%A0))
+* [Senior QA (€40 − 52K ➕ PERKS) para Liferay (MADRID | FULL REMOTE 🏡)] (https://github.com/getmanfred/offers/wiki/Senior-QA-(%E2%82%AC40-%E2%88%92-52K-%E2%9E%95-PERKS)-para-Liferay-(MADRID-%7C-FULL-REMOTE-%F0%9F%8F%A0))
 * [Senior QA Automation Engineer (€45 − 55K ➕ stock) en Zscaler (100% Remoto 🏡)
 ](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(%E2%82%AC45-%E2%88%92-55K-%E2%9E%95-stock)-en-Zscaler-(100%25-Remoto-%F0%9F%8F%A1))
 
