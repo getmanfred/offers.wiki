@@ -457,7 +457,7 @@
 * FINALIZADO [Tech Lead (hasta €50K) para Portfolio Stock Exchange (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC50K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Engineer Manager (€65 − 75K) en Packlink 📦 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineer-Manager-(%E2%82%AC65-%E2%88%92-75K)-en-Packlink-%F0%9F%93%A6-(Madrid))
 * FINALIZADO [Engineer Manager (hasta €60K + hasta €15K) en Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Engineer-manager-(hasta-60K-y-hasta-15K-de-variable)-para-Addentra-(Guadalajara))
-* FINALIZADO * [Engineering Manager (€70 − 80k + Perks) en Personio 🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(%E2%82%AC70-%E2%88%92-80k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
+* FINALIZADO [Engineering Manager (€70 − 80k + Perks) en Personio 🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(%E2%82%AC70-%E2%88%92-80k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
 
 ## Operations
 
