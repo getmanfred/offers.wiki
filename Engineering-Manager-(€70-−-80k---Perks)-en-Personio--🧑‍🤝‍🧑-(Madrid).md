@@ -1,3 +1,5 @@
+>> FINALIZADO
+
 ## Introducción
 
 Personio es una start-up fundada en Alemania (🤤🥨) en 2015 por Hanno Renner, Roman Schumacher y Arseniy Vershinin. El primer paso en el mercado español ha sido [la adquisición de Rollbox ](https://elreferente.es/tecnologicos/personio-adquiere-la-staartup-espanola-rollbox/)en Abril 2018, una plataforma web para la automatización y cálculo de nóminas. Desde entonces han ido creciendo como un cohete 🚀 y hoy en día ya son 42 Personios en el equipo en Madrid ;). 
