@@ -1,3 +1,5 @@
+> PROCESO PAUSADO. Debido al interés generado, eKuore está evaluando varias candidaturas antes de seguir viendo nuevas. ¡Gracias!
+***
 En muchas ocasiones cuando preguntamos a alguien su motivación al cambio la respuesta es la misma: **PROYECTO**. Buscamos algo que nos ilusione, que nos mueva un poco por dentro y sobre todo, que mejore la vida de las personas.
 
 [Ekuore](https://www.ekuore.com/es/) nos ha pedido que les ayudemos a arrancar su pata de software y no se nos ocurre ningún proyecto que pueda mejorar la vida de las personas como lo hace el suyo; están decididos a que sus productos sean un referente a nivel internacional en el diagnóstico precoz de enfermedades. Suena bien, ¿no?.
