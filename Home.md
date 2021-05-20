@@ -25,7 +25,6 @@
 * [Senior Backend Developer (€50 − 60K ➕ 15% variable ➕ Stock Options) para FounderNest (🏡 Madrid o Full−Remote)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-15%25-variable-%E2%9E%95-Stock-Options)-para-FounderNest-(%F0%9F%8F%A1-Madrid-o-Full%E2%88%92Remote))
 * [Java Developer (€45 − 55K) para Taiger 🐯 (Full−Remote)](https://github.com/getmanfred/offers/wiki/Java-Developer-(%E2%82%AC45-%E2%88%92-55K)-para-Taiger-%F0%9F%90%AF-(Full%E2%88%92Remote))
 * [Backend Node Developer (€40 − 65K) para Aircall 📞 (Madrid−Remoto 60% after COVID)](https://github.com/getmanfred/offers/wiki/Backend-Node-Developer-(%E2%82%AC40-%E2%88%92-65K)-para-Aircall-%F0%9F%93%9E-(Madrid%E2%88%92Remoto-60%25-after-COVID))
-* [Staff Engineer (a partir de 80k ➕ Perks) en Personio  🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Staff-Engineer-(a-partir-de-80k-%E2%9E%95-Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
 * [Senior Java Backend Developer (€30−37K) para Corunet (A Coruña 🌊 con Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9237K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A-con-Remoto))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
@@ -258,7 +257,7 @@
 * FINALIZADO [Software Architect (€45 − 50K) para EI Energía Independiente en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Software-Architect-(€45-%E2%88%92-50K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
 * FINALIZADO [Node De₿eloper (€51 − 60K) para Turinlabs (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Node-De₿eloper-(€51-%E2%88%92-60K)-para-Turinlabs-(FULL-REMOTE-🏡))
 * FINALIZADO [Mid Backend Developer (€43 − 46K) para 🎾 Playtomic 🏀 en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-(€43-%E2%88%92-46K)-para-🎾-Playtomic-🏀-en-REMOTO-100%25)
-
+* FINALIZADO [Staff Engineer (a partir de 80k ➕ Perks) en Personio  🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Staff-Engineer-(a-partir-de-80k-%E2%9E%95-Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
 
 ## Frontend
 
