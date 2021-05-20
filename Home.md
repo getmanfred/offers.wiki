@@ -72,6 +72,8 @@
 
 # UX/UI
 
+* [Technical Artist − Video games (No Stack) (€30−40K) para G Games 🕹️ 🎮 (Full−Remote 💻)](https://github.com/getmanfred/offers/wiki/Technical-Artist-%E2%88%92-Video-games-(No-Stack)-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%95%B9%EF%B8%8F-%F0%9F%8E%AE-(Full%E2%88%92Remote-%F0%9F%92%BB))
+
 # Marketing
 
 
