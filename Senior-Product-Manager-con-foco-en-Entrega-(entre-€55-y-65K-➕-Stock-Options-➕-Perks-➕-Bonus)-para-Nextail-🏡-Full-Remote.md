@@ -61,7 +61,7 @@ Además, liderarás con el ejemplo esa cultura de producto que aporte visibilida
 
 El equipo está formado por decenas de personas preparadas para llevar Nextail al próximo nivel, tendrás cerca de 85 compañeros con los que escalar un producto robusto y útil. En concreto el equipo de producto está formado por diseñadores, varios Product Manager y la VP de producto, Blanca Lanaspa. 
 
-¿Pero con quién harás magia? ¿Con quién harás el producto brillar y tenga la calidad que Nextail entrega a sus clientes? Los equipos de desarrollo de producto de Nextail suelen estar formados por un product manager (tú), unos 3 desarrolladores y, en ocasiones, una persona de UX/UI.
+¿Pero con quién harás magia? ¿Con quién harás el producto brillar y tenga la calidad que Nextail entrega a sus clientes? Los equipos de desarrollo de producto de Nextail suelen estar formados por un Product Manager (tú), unos 3 desarrolladores y, en ocasiones, una persona de UX/UI.
 
 Para que te hagas una idea de con quién trabajarías, aquí te dejamos una pequeña intro:
 
@@ -127,7 +127,7 @@ Esta es su lista de deseos, pero sobre todo, algo que valoran es tener una menta
 
 Un puesto de esta magnitud tendrá una remuneración acorde: 
 
-*   **Banda salarial de €43-50K bruto anual + bonus por objetivos de empresa**
+*   **Banda salarial de €55-65K bruto anual + bonus por objetivos de empresa**
     *   El bonus es de hasta el 8,33% del salario base anual
 *   **Stock Options** 
 *   Posibilidad de trabajar desde donde quieras
@@ -140,4 +140,4 @@ Un puesto de esta magnitud tendrá una remuneración acorde:
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque o escribe directamente a yago@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Nextail_FEB21_Product_Manager_2nd_Position&offer=Product%20Manager%20at%20Nextail%20-%202nd%20Position&scoutname=Yago&scoutmail=yago%40getmanfred.com). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Product Manager  - 2nd Position de Nextail** ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque o escribe directamente a yago@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Nextail_MAY21_Senior_Product_Manager_Focus_Delivery&offer=Senior%20Product%20Manager%20con%20foco%20en%20entrega%20at%20Nextail%20-%202nd%20Position&scoutname=Yago&scoutmail=yago%40getmanfred.com). **Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Product Manager con foco en entrega de Nextail** ¡Graciñas!
