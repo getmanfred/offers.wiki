@@ -137,7 +137,7 @@ Buscan **proactividad a tope, actitud, predisposición a ver, aprender y por sup
 
 Requisitos:
 
-* **3 ó 4 años desarrollando Front**.
+* **al menos 4 años desarrollando Front**.
 * Bases sólidas de **vanilla JavaScript y ES6**. Actualmente no tienen implementado ningún framework, trabajan con JS orientado a componentes _made in coches.com_
 * Experiencia en responsive web design y estar acostumbrado a trabajar con _Layouts y Media Queries_ es vital.
 * Dominio de **preprocesadores de CSS**: ellos usan SCSS.
