@@ -87,10 +87,6 @@ Son un equipazo de unas **17 personas, y ellos mismos se van a presentar** :)
 *   [Irene](https://www.linkedin.com/in/ireneparrilladiaz/) (Head of Frontend) - Soy una madrileña aficionada a la cocina, y en especial a la repostería, hago la carrot cake con más estilo, si cabe, que el CSS de coches.com 
 Estoy muy comprometida con la perfección y el detalle, por algo estoy en el lado Front del equipo de los Tekis, no se me escapa un pixel. Soy muy positiva y celebro cualquier logro por pequeño que sea. Adoro viajar, siempre estoy pensando en el próximo destino. Me encanta trabajar en equipo y aprender de mis compis cada día, a los que adoro, que más que compis somos una familia <3
 
-*   [Patri](https://www.linkedin.com/in/patriciagarciaf/) (Frontend developer) - Madrileña, desarrollada frontend en los últimos tiempos  y madre enloquecida, aunque no suelo dar voces por casa… cambio las cosas de sitio en tu habitación para que no las encuentres, y luego poder ir yo y encontrarlas. 
-Me gustan las novelas negras de crímenes, los cachorritos, la cerveza súper fría y el vino en su punto. Y por nada del mundo dejo pasar un día sin votar el niko-niko. 
-Siempre dispuesta a echar una mano, aunque no en mudanzas.;)
-
 *   [Celaá](https://www.linkedin.com/in/davidcelaa/) (Back-end Developer) – Software gardener a tiempo completo, cuido de mis tomateras tanto como de mis clases y últimamente, hasta de los tests.
 Curioso tecnológicamente cual oso polar y fan de las expresiones regulares desde que vi q era la única manera de representar las mil variantes de mi apellido: Cela+á?
 Con el corazón dividido a la hora de definir la palabra “juego": meeples y steam batallan en mi cabeza para ver quién gana. Así que mientras dura la pelea, me tomaré un palé de cocacolas intentando pasarme el disco duro de las pelis (que es más difícil que Netflix)
