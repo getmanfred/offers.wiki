@@ -21,7 +21,7 @@ Te integrarás en un equipo de datos e inteligencia artificial junto a otros dat
 
 Te comentamos algunas de las funciones que harás en tu día a día ;)
 
-* **Participarás en el diseño y la construcción de soluciones de Machine Learning e IA para ser explotadas en sistemas de acceso masivo y alta escalabilidad : Soluciones de optimización de omni-comercio , predicciones climáticas, sistemas de personalización y recomendación , asistentes de toma de decisión comerciales. 
+* Participarás en el diseño y la construcción de soluciones de Machine Learning e IA para ser explotadas en sistemas de acceso masivo y alta escalabilidad : Soluciones de optimización de omni-comercio , predicciones climáticas, sistemas de personalización y recomendación , asistentes de toma de decisión comerciales. 
 * Estarás en contacto con equipos internacionales en otros países para la sincronización de trabajos en proyectos conjuntos que elaboramos en común.
 * Contribuirás con tu experiencia a asesorar sobre la viabilidad o la complejidad técnica de posibles soluciones en casos de uso a equipos de negocio.
 * Estarás en contacto con los analistas de negocio y otros equipos de tecnologia para poder dar soporte sobre las posibilidades de la ciencia de datos o el ML en su dominio de actividad.
@@ -133,7 +133,7 @@ Y a nivel técnico, ¿qué?
 * **Eres Data Story Maker**; te desenvuelves bien explicando los conceptos de Machine Learning y Data Science para hacerlos comprensible para stakeholders y usuarios
 * **Conoces bien SQL**.
 * Tienes experiencia en técnicas de Machine Learning o Deep Learning,  de algunas de las librerías y algoritmos más representativos en ese área.
-* Tienes **buen nivel de Inglés, hablado y escrito.^**
+* Tienes **buen nivel de Inglés, hablado y escrito.**
 * **Disfrutas trabajando con marcos Agile.**
 
 
@@ -146,7 +146,7 @@ Kudos si a todo lo anterior sumas algunas de estas:
 
 ## Qué ofrecen
 
-* 💸 Salario entre **€35-44K**
+* 💸 Salario entre **€35-45K**
 * 💰 Primas en función del resultado de Decathlon.
 * 🤑 Posibilidad de participación del accionariado de la empresa después del 1er año.
 * 🎽 Importantes descuentos en la compra de nuestros productos para que hacer más deporte sea más sencillo para ti al ritmo que tu quieras.
