@@ -16,16 +16,16 @@
 
 # Mobile
 
+* [Junior iOS Developer 🤳 (€25 − 30K) para Inqbarna en Barcelona o Remoto 100% 🌏](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-🤳-(€25-%E2%88%92-30K)-para-Inqbarna-en-Barcelona-o-Remoto-100%25-🌏)
 
 # Backend
 
-* [Backend Java Developer (entre €35 ➖  45k) en Mindcurv (Full Remote 🏠)](https://github.com/getmanfred/offers/wiki/Backend-Java-Developer-(entre-%E2%82%AC35-%E2%9E%96--45K)-en-Mindcurv-(Full-Remote-%F0%9F%8F%A0))
-* [Ruby Developer ( €35 ➖ 42k) para Inspiring Benefits (🪐FULL REMOTE🪐)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(-%E2%82%AC35-%E2%9E%96-42k)-para-Inspiring-Benefits-(%F0%9F%AA%90FULL-REMOTE%F0%9F%AA%90))
 * [PHP Developer (€27 − 33K) para Acilia (Full − Remote🏠)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27-%E2%88%92-33K)-para-Acilia-(Full-%E2%88%92-Remote%F0%9F%8F%A0))
 * [Software Developer PHP➕ JS (€35 − 45k) para Kronte 🎮 ( Málaga ☀️ o Full−Remote)](https://github.com/getmanfred/offers/wiki/Software-Developer-PHP%E2%9E%95-JS-(%E2%82%AC35-%E2%88%92-45k)-para-Kronte-%F0%9F%8E%AE--(-M%C3%A1laga-%E2%98%80%EF%B8%8F-o-Full%E2%88%92Remote))
 * [Senior Backend Developer (€50 − 60K ➕ 15% variable ➕ Stock Options) para FounderNest (🏡 Madrid o Full−Remote)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-15%25-variable-%E2%9E%95-Stock-Options)-para-FounderNest-(%F0%9F%8F%A1-Madrid-o-Full%E2%88%92Remote))
 * [Java Developer (€45 − 55K) para Taiger 🐯 (Full−Remote)](https://github.com/getmanfred/offers/wiki/Java-Developer-(%E2%82%AC45-%E2%88%92-55K)-para-Taiger-%F0%9F%90%AF-(Full%E2%88%92Remote))
 * [Backend Node Developer (€40 − 65K) para Aircall 📞 (Madrid−Remoto 60% after COVID)](https://github.com/getmanfred/offers/wiki/Backend-Node-Developer-(%E2%82%AC40-%E2%88%92-65K)-para-Aircall-%F0%9F%93%9E-(Madrid%E2%88%92Remoto-60%25-after-COVID))
+* [Staff Engineer (a partir de 80k ➕ Perks) en Personio  🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Staff-Engineer-(a-partir-de-80k-%E2%9E%95-Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
 * [Senior Java Backend Developer (€30−37K) para Corunet (A Coruña 🌊 con Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9237K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A-con-Remoto))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
@@ -58,6 +58,8 @@
 * [Senior Data Engineer (hasta €65K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * [Data Engineer (€50 − 60K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 *  [Data Engineer (Hasta €60K ➕ Phantom Stocks) para Clarity.ai en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Data-Engineer-(Hasta-%E2%82%AC60K-%E2%9E%95--Phantom-Stocks)-para-Clarity.ai-en-REMOTO-100%25)
+* [Data Engineer 2nd Position (hasta €55K ➕ Stock Options ➕ Perks ➕ Bonus) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Data-Engineer-2nd-Position-(hasta-%E2%82%AC55K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
+* [Senior Data Engineer (hasta €65K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 
 # Product
 
@@ -65,7 +67,7 @@
 
 * [Product Manager 2nd position (entre €43 y 50K ➕ Stock Options ➕ Perks ➕ Bonus) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Product-Manager-2nd-position-(entre-%E2%82%AC43-y-50K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * [Product Manager 2nd position (between €43 and 50K ➕ Stock Options ➕ Perks ➕ Bonus) for Nextail 🏡 Full Remote | English Edition](https://github.com/getmanfred/offers/wiki/Product-Manager-2nd-position-(between-%E2%82%AC43-and-50K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-for-Nextail-%F0%9F%8F%A1-Full-Remote-%7C-English-Edition)
-
+* [Product Manager (€45 − 50k ➕ 10% variable) para Dozen (Remote friendly 🏠 )](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC45-%E2%88%92-50k-%E2%9E%95--10%25-variable)-para-Dozen-(Remote-friendly-%F0%9F%8F%A0-))
 
 
 # UX/UI
@@ -85,8 +87,9 @@
 
 # QA
 
-* [Senior QA (€40 − 52K ➕ PERKS) para Liferay (MADRID | FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-QA-(%E2%82%AC40-%E2%88%92-52K-%E2%9E%95-PERKS)-para-Liferay-(MADRID-%7C-FULL-REMOTE-%F0%9F%8F%A0))
-* [Senior QA Automation Engineer (€45 − 55K ➕ stock) en Zscaler (100% Remoto 🏡)](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(%E2%82%AC45-%E2%88%92-55K-%E2%9E%95-stock)-en-Zscaler-(100%25-Remoto-%F0%9F%8F%A1))
+* [QA Frontend (€40 − 52K ➕ PERKS) para Liferay (MADRID | FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/QA-Frontend-(%E2%82%AC40-%E2%88%92-52K-%E2%9E%95-PERKS)-para-Liferay-(MADRID-%7C-FULL-REMOTE-%F0%9F%8F%A0))
+* [Senior QA Automation Engineer (€45 − 55K ➕ stock) en Zscaler (100% Remoto 🏡)
+](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(%E2%82%AC45-%E2%88%92-55K-%E2%9E%95-stock)-en-Zscaler-(100%25-Remoto-%F0%9F%8F%A1))
 
 # DevOps, SRE, SysAd
 
@@ -109,6 +112,7 @@
 * [Engineering Manager (hasta €65K ➕ Stock Options ➕ Perks) para Nextail 🏡  Full Remote](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1--Full-Remote-%7C-Segunda-posici%C3%B3n)
 * [Head of Engineering (€70 − 80k  ➕ 15% vble  ➕ Perks) en FounderNest 📈 (Madrid o REMOTO)](https://github.com/getmanfred/offers/wiki/Head-of-Engineering-(%E2%82%AC70-%E2%88%92-80k--%E2%9E%95-15%25-vble--%E2%9E%95-Perks)-en-FounderNest-%F0%9F%93%88-(Madrid-o-REMOTO))
 * [Tech Lead (€45 - 52K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(45-%E2%88%92-52K%E2%82%AC-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
+* [Engineering Manager (€70 − 80k + Perks) en Personio 🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(%E2%82%AC70-%E2%88%92-80k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
 *  [Tech Lead − NO STACK − (€65 − 75K) para eKuore ❤️ FULL REMOTE o híbrido](https://github.com/getmanfred/offers/wiki/Tech-Lead-%E2%88%92-NO-STACK-%E2%88%92-(%E2%82%AC65-%E2%88%92-75K)-para-eKuore-%E2%9D%A4%EF%B8%8F---FULL-REMOTE-o-h%C3%ADbrido)
 
 # Operations
@@ -252,7 +256,6 @@
 * FINALIZADO [Software Architect (€45 − 50K) para EI Energía Independiente en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Software-Architect-(€45-%E2%88%92-50K)-para-EI-Energ%C3%ADa-Independiente-en-Madrid-con-Remoto)
 * FINALIZADO [Node De₿eloper (€51 − 60K) para Turinlabs (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Node-De₿eloper-(€51-%E2%88%92-60K)-para-Turinlabs-(FULL-REMOTE-🏡))
 * FINALIZADO [Mid Backend Developer (€43 − 46K) para 🎾 Playtomic 🏀 en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid-Backend-Developer-(€43-%E2%88%92-46K)-para-🎾-Playtomic-🏀-en-REMOTO-100%25)
-* FINALIZADO [Staff Engineer (a partir de 80k ➕ Perks) en Personio  🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Staff-Engineer-(a-partir-de-80k-%E2%9E%95-Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
 
 
 ## Frontend
@@ -347,7 +350,6 @@
 
 ## Product
 
-* FINALIZADO [Product Manager (€45 − 50k ➕ 10% variable) para Dozen (Remote friendly 🏠 )](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC45-%E2%88%92-50k-%E2%9E%95--10%25-variable)-para-Dozen-(Remote-friendly-%F0%9F%8F%A0-))
 * FINALIZADO [Product Manager (hasta 90K − Contractor) para Vocdoni (FULL REMOTE 🏠)](https://github.com/getmanfred/offers/wiki/Product-Manager-(hasta-90K-%E2%88%92-Contractor)-para-Vocdoni-(FULL-REMOTE-%F0%9F%8F%A0))
 * FINALIZADO [Mid Product Manager (€30-35K) en Playtomic (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Mid-Product-Manager-(%E2%82%AC30-%E2%88%92-35K)-en-Playtomic-(%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Product Manager (€36−45K) para Coches.com 🏎️💨 (Madrid)](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC36%E2%88%9245K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid))
@@ -458,7 +460,6 @@
 * FINALIZADO [Tech Lead (hasta €50K) para Portfolio Stock Exchange (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC50K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Engineer Manager (€65 − 75K) en Packlink 📦 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineer-Manager-(%E2%82%AC65-%E2%88%92-75K)-en-Packlink-%F0%9F%93%A6-(Madrid))
 * FINALIZADO [Engineer Manager (hasta €60K + hasta €15K) en Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Engineer-manager-(hasta-60K-y-hasta-15K-de-variable)-para-Addentra-(Guadalajara))
-* FINALIZADO [Engineering Manager (€70 − 80k + Perks) en Personio 🧑‍🤝‍🧑 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(%E2%82%AC70-%E2%88%92-80k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(Madrid))
 
 ## Operations
 
