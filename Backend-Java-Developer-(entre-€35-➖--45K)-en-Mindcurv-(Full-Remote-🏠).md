@@ -92,7 +92,7 @@ Para ir a por el 10:
 *   📝 Acceso a formación.
 *   Mindcurv se monta un **EVENTACO** todos los años. Ibiza, Lisboa y Atenas han sido los últimos.
 *   Les gusta pasarlo bien, así que periódicamente montan actividades: carreras, remo, etc.
-*   💪 **Horario flexible **
+*   💪 **Horario flexible**
 
  
 [![Video Aniversario MindCurv](https://github.com/getmanfred/offers/blob/master/images/MindCurv/mindcurv_atenas.JPG)](https://www.youtube.com/watch?v=UOt22OtqlNg)
