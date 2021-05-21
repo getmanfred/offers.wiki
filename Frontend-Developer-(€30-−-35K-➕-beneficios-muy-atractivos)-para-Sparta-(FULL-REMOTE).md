@@ -1,7 +1,6 @@
-> PROCESO FINALIZADO
-***
 
-Después de incorporar una persona al equipo de Front, **¡retomamos la busqueda para seguir creciendo!**
+
+Después de incorporar dos personas al equipo de Front, **¡retomamos la busqueda para seguir creciendo!**
 
 Nuestros amigos de [Sparta](https://spartacommodities.com) nos han pedido que les ayudemos a completar el Dream Team que necesitan para construir la plataforma que tienen entre manos: un **B2B SaaS de trading de commodities**.
 
@@ -86,7 +85,6 @@ Siguen sumando, pero, ya forman parte del equipo:
 *   [Kevin Zarzycki](https://www.linkedin.com/in/kevin-zarzycki-szymanski-577731140/) (Software engineer) - Kevin es uno de los componentes del equipo de backend. Con 4 años de experiencia como programador, ha sido clave en el desarrollo de la parte más algorítmica del producto de Sparta. 
 *   [Lidia Cambón](https://www.linkedin.com/in/msshanh/) (Designer) - Con más de 10 años de experiencia como ilustradora y diseñadora, Lidia es la responsable de que sus aplicaciones luzcan perfectas mientras sigue las guidelines de cada plataforma para mantener a los programadores contentos :).
 * [Laura Fernández](https://www.linkedin.com/in/laura-fernandez-pomar/) (QA) - Con más de tres años de experiencia en QA, y producto. Laura es la responsable, durante todo el flujo del diseño y desarrollo, de mantener la calidad en el producto.
-* [Luis Mas](https://www.linkedin.com/in/luismasserral/) (Senior Frontend) - Más de 10 años de experiencia como ingeniero de Frontend, Luis es nuestro crack en react. Implementador y maquetador del producto de Sparta. Es el que da la cara del producto y dirige el equipo de Front.
 
 [Kevin Zarzycki](https://www.linkedin.com/in/kevin-zarzycki-szymanski-577731140/), [Matias Molleja](https://www.linkedin.com/in/matias-molleja-41b04533/), [ Javier Bauset](https://www.linkedin.com/in/javier-bauset/) y [Asier Serrano](https://www.linkedin.com/in/asier-serrano-aramburu-262b921a1/) completan su alineación de lujo para llevar a cabo los productos de Sparta.
 
