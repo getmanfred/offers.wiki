@@ -1,7 +1,7 @@
 
 Nuestros amigos de [Coches.com](https://www.coches.com/) quieren expandir nuevos horizontes, plantear nuevos retos y por ello nos han pedido que les echemos una mano buscando una persona que quiera subirse al _Delonean_ con ellos  : un/a **Medior Frontend Developer** 🏎️💨 que  crezca con ellos.
 
-Están en un momento genial evolucionando el equipo, asi que si lo que de verdad te gusta es el Backend, [¡También quieren conocerte!](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC40%E2%88%9245K)-en-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid%E2%88%92REMOTO-%F0%9F%8F%A0)
+Están en un momento genial evolucionando el equipo, asi que si lo que de verdad te gusta es el Backend, [¡También quieren conocerte!](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC40%E2%88%9245K)-en-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid%E2%88%92REMOTO-%F0%9F%8F%A0))
 
 **Llevan más de 10 años trabajando en este "pequeño" proyecto** de coches.com. Realmente su ecosistema tecnológico está formado por más de 20 webapps donde hay de todo. Diversidad a tope :) Hay zonas que están para mirarlas de reojo (aunque están trabajando en ello, su misión es reducirlo al máximo para enviarlo a otra dimensión), pero hay otras preciosas de mirar ;)
 
@@ -177,4 +177,4 @@ Valorarán mucho si sumamos:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=CochesCom_Abr21_SeniorFront&offer=Senior%20Frontend%20Coches.com&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Medior Frontend en Coches.com ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=CochesCom_Abr21_MediorFront&offer=Medior%20Frontend%20Coches.com&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Medior Frontend en Coches.com ¡Graciñas!
