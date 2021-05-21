@@ -80,39 +80,15 @@ Soy muy positiva y celebro cualquier logro por pequeño que sea.
 Adoro viajar, siempre estoy pensando en el próximo destino. 
 Me encanta trabajar en equipo y aprender de mis compis cada día, a los que adoro, que más que compis somos una familia <3
 
-* [Celaá](https://www.linkedin.com/in/davidcelaa/?originalSubdomain=es) [Backend developer] Software gardener a tiempo completo, cuido de mis tomateras tanto como de mis clases y últimamente, hasta de los tests.
-Curioso tecnológicamente cual oso polar y fan de las expresiones regulares desde que vi q era la única manera de representar las mil variantes de mi apellido: Cela+á?
-Con el corazón dividido a la hora de definir la palabra “juego": meeples y steam batallan en mi cabeza para ver quién gana. Así que mientras dura la pelea, me tomaré un palé de cocacolas intentando pasarme el disco duro de las pelis (que es más difícil que Netflix)
-Por cierto, en octubre no me verás mucho por la oficina, mi cita anual con el festival de Sitges es sagrada.
-
-* [Iván](https://www.linkedin.com/in/iv%C3%A1n-secaduras-cano/?originalSubdomain=es) [Backend developer] Gato de pura cepa, vivo en La Elipa custodiado por un dragón.
-En el trabajo creo en las soluciones sencillas, sólo hay que saber encontrarlas.
-Soy amante de los deportes de bar y de la música de siglos pasados.
-Como dice el refrán: “A quien madruga… que me lo cuente por la tarde!!”
- El día de mi cumpleaños siempre ocurre algo, así que intento que pase desapercibido por el bien de la humanidad.
+* [Laura](https://www.linkedin.com/in/seoanelaura/?originalSubdomain=es) [Backend developer] 1/4 gallega y 3/4 madrileña (o al revés, yo que sé).
+Mis referentes son Xena, la Princesa Leia y mi Madre. Encuentro el mismo placer en el refactoring que en las croquetas. Muy fan de la pizza con piña y de PHP (sorry, not sorry). He tenido la suerte de encontrar mi vocación y, casi al mismo tiempo, a este equipazo del que aprendo muchísimo cada día (profesional y personalmente). Me gusta discutir, pero en el fondo soy todo dulzura (a lo mejor hay que escarbar).
 
 * [Carlos](https://www.linkedin.com/in/carlos-jimenez-040083ba/?originalSubdomain=es) [Backend developer] 100% producto de Madrid.
 Cocinero reconvertido a informático. Lo mismo te hago un test, que una paella.
 Nunca olvido las fechas importantes, como cumpleaños y aniversarios. Adicto a los manolitos (croissants con mazo de mantequilla). Siempre dispuesto a una cerveza después de currar.
 
-* [Claudio](https://www.linkedin.com/in/claudiojesussanchezcasanueva/?originalSubdomain=es) [Backend developer] Más de campo que las amapolas, tiro para el monte o para debajo del agua, cerca o lejos, siempre que puedo.
-Software crafter. Busco hacer un código sencillo, limpio y bonito, aunque no siempre lo consiga.
-Meticuloso y detallista; despistado y un poco cabezota (trabajando en ello).
-
-* [Pablo](https://www.linkedin.com/in/pablogutierrezabril/?originalSubdomain=es) [Backend developer] Software farmer.
-Cántabro como el cocido montañés, los sobaos y las quesadas, y por si fuera poco me encantan los deportes rurales y el folclore.
-Soy un programador enamorado del código y de aprender, el código que más quiero es el que tiene tests.
-
-* [Salva](https://www.linkedin.com/in/salvadoralfocea/?originalSubdomain=es) [Backend developer] Flâneur y Alicantino a partes iguales: campo, playa y sierra. Hablo de producto, se de tecnología y me gustan los coches.
-
-* [Laura](https://www.linkedin.com/in/seoanelaura/?originalSubdomain=es) [Backend developer] 1/4 gallega y 3/4 madrileña (o al revés, yo que sé).
-Mis referentes son Xena, la Princesa Leia y mi Madre. Encuentro el mismo placer en el refactoring que en las croquetas. Muy fan de la pizza con piña y de PHP (sorry, not sorry). He tenido la suerte de encontrar mi vocación y, casi al mismo tiempo, a este equipazo del que aprendo muchísimo cada día (profesional y personalmente). Me gusta discutir, pero en el fondo soy todo dulzura (a lo mejor hay que escarbar).
-
 * [Joaquín](https://www.linkedin.com/in/joaquin-armengol-47a47511/?originalSubdomain=es) [Backend developer] Iruindarra de nacimiento, La camiseta blanca y el pañuelo rojo son mi sello de identidad. Voy arrancando las hojas del calendario hasta el 7 de julio y cantando una canción popular por las esquinas 1 de enero, 2 de febrero… por su puesto. Soy como el hijo pródigo del equipo, me fui y volví porque los echaba de menos xD 
 Me pierdo en una buena arquitectura si mi asiento de trabajo es cómodo (reclinable hasta estar casi tumbado y la pantalla mirando hacia abajo, claro). Me escucharás hablar de arquitectura hexagonal o DDD y debatir hasta que caigas dormido sobre extreme programming.
-
-* Seca [Backend developer] Jienense de nacimiento, muy fan de la paella, el aceite (obvio) y la siesta. No sé decir que no a una cerveza, a pesar de que aquí digan que la Cruzcampo no es una cerveza. 
-Soy del equipo back porque lo bonito está en el interior, y no he dejado de aprender cosas desde que empecé, por otro lado, he de reconocer que como una buena interfaz… no hay nada, asi que, intento meterle al front siempre que puedo.
 
 * [Jesús](https://www.linkedin.com/in/jesuslopezvillarrubia/?originalSubdomain=es) [Backend developer y manfredita]
 10 CLS
@@ -127,20 +103,10 @@ Soy del equipo back porque lo bonito está en el interior, y no he dejado de apr
 100 PRINT “Me refugio en la música cuando mi cabeza no da más. Dame unos audífonos, Logic y un micrófono y en breve sacamos un EP. “
 110 END
 
-* Isi [Backend developer y manfredita] Madrileño de Villaverde, aunque prefiero el campo al hormigón. 
-Aficionado a la bici, la tecnología y el cacharreo en general, siempre tengo algo entre manos.
-Lo mío es el backend, pero puedo tocar cualquier palo, a poder ser con software libre.
-Para la pizza con piña, la cruzcampo y los préstamos al 0% de interés pregunte en otra ventanilla.
-
 * [Cristo](https://www.linkedin.com/in/cristo-alonso-santana-b0447917b/?originalSubdomain=es) [Backend developer y manfredita] Soy el único Canario del equipo Teki, mi nombre infunde respeto y coñas a partes iguales. Ser el hijo de Dios tiene sus ventajas pero también una gran responsabilidad.
 Soy Backend por vocación y devoción. El código no sólo tiene que funcionar, también debe aportar belleza a la arquitectura. Me gusta el trabajo en equipo porque la fuerza del mismo es la del eslabón más débil.
 Me gusta el cine de Nolan, Coppola, Kubrick, Hitchcock y Tarantino (Para tener el perdón de Laura).
 Mi libro favorito es “El príncipe” de Nicolás Maquiavelo, seguido muy de cerca por “El perfume” y “1984”
-
-* Alber [Backend developer] Madrileño por Salamanca (por el hornazo claramente),
-Me gusta mucho la cerveza, pero por las mañanas para que no me siente mal, me sirvo un cola-cao en una jarra de estas.
-Soy backend por suerte o por desgracia, pero me gusta mucho lo que hago y sobre todo aprender y formar parte de este gran equipo.
-Soy un poco raro en cuanto a gustos musicales ya que solo me gusta el hip-hop de los 90’s, pero cuando se sale de fiesta se baila lo que pongan.
 
 ![Equipo](https://github.com/getmanfred/offers/blob/master/images/Coches/Equipo.jpg)
 
