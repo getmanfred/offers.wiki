@@ -20,6 +20,8 @@
 
 # Backend
 
+* [Senior Backend Developer (€45 − 55K) para Meep 🛴 (Full−Remote 🏠)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC45-%E2%88%92-55K)-para-Meep-%F0%9F%9B%B4-(Full%E2%88%92Remote-%F0%9F%8F%A0))
+* [Backend Java Developer (entre €35 ➖ 45K) en Mindcurv (Full Remote 🏠)](https://github.com/getmanfred/offers/wiki/Backend-Java-Developer-(entre-%E2%82%AC35-%E2%9E%96--45K)-en-Mindcurv-(Full-Remote-%F0%9F%8F%A0))
 * [PHP Developer (€27 − 33K) para Acilia (Full − Remote🏠)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27-%E2%88%92-33K)-para-Acilia-(Full-%E2%88%92-Remote%F0%9F%8F%A0))
 * [Software Developer PHP➕ JS (€35 − 45k) para Kronte 🎮 ( Málaga ☀️ o Full−Remote)](https://github.com/getmanfred/offers/wiki/Software-Developer-PHP%E2%9E%95-JS-(%E2%82%AC35-%E2%88%92-45k)-para-Kronte-%F0%9F%8E%AE--(-M%C3%A1laga-%E2%98%80%EF%B8%8F-o-Full%E2%88%92Remote))
 * [Senior Backend Developer (€50 − 60K ➕ 15% variable ➕ Stock Options) para FounderNest (🏡 Madrid o Full−Remote)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-15%25-variable-%E2%9E%95-Stock-Options)-para-FounderNest-(%F0%9F%8F%A1-Madrid-o-Full%E2%88%92Remote))
