@@ -19,7 +19,7 @@ En tu día a día abordarás tareas de desarrollo  correspondientes a la línea 
 * **Te toparás con el framework Yii, aunque los nuevos dearrollos son en Symfony y Slim.**
 * **Currarás con MySQL pero también ElasticSearch, Redis…** y, como no podía ser de otra manera, **cada desarrollo irá acompañado de sus correspondientes test.**
 * **Realizarás revisiones de código a tus compañeros/as al igual que te las harán a ti**, siempre con comentarios constructivos para que sigas creciendo dentro de la empresa.
-* **Finalmente realizarás una fase de QA funcional** para, si todo va bien, acabar desplegando a producción!!! 🚀
+* **Finalmente realizarás una fase de QA funcional** para, si todo va bien, ¡¡acabar desplegando a producción!! 🚀
 
 
 Colaborarás con el resto de equipos y rotarás cada cierto tiempo. De esta forma conocerás, poco a poco, toda la lógica de negocio de coches.com
@@ -47,7 +47,7 @@ Muy probablemente ya hayas hecho unas cuantas PR, te habrán hecho y habrás hec
 
 No tendrás miedo a nada pasados 12 sprints. Te habrás integrado completamente en el equipo, conocerás a toda la familia de coches.com y estarás abordando tareas como una pieza más de tu squad.
 
-### After 6 months...
+### En 6 meses...
 
 Pasado medio año, conocerás al dedillo todos los protocolos, estándares y forma de trabajar del equipo. Seguirás aportando tanto valor como desde el primer día en la toma de decisiones de las nuevas features que salgan.
 
@@ -70,9 +70,9 @@ Y como una imagen vale más que mil palabras…
 
 Actualmente el equipo técnico está formado por unas 12 personas, y ellos mismos se van a presentar :)
 
-* [Cumbreras Boris](https://www.linkedin.com/in/boriscumbrera/?originalSubdomain=es) [CTO y manfredita] Gaditano con acento madrileño y nombre Ruso. Responsable de tech, eso significa que solo puedo programar por hobbie y el día lo paso en reuniones y entrevistas. Startupero, amante de la tecnología, de viajar y de los coches. En coches.com he podido unir muchas de mis aficiones y disfrutarlo junto a un equipo extraordinario.
+* [Cumbreras Boris](https://www.linkedin.com/in/boriscumbrera/?originalSubdomain=es) [CTO y manfredita] Gaditano con acento madrileño y nombre ruso. Responsable de tech, eso significa que solo puedo programar por hobbie y el día lo paso en reuniones y entrevistas. Startupero, amante de la tecnología, de viajar y de los coches. En coches.com he podido unir muchas de mis aficiones y disfrutarlo junto a un equipo extraordinario.
 
-* [Raúl](https://www.linkedin.com/in/raul-alonso-moreno-59194146/?originalSubdomain=es) [VP Engineering] Madrileño de nacimiento, charro de adopción. A nivel profesional me gusta el 80% de las cosas que aparecen en la bio de mis compañeros, pero lo que más me gusta es disfrutar del trabajo...ya que hay que trabajar por lo menos pasarlo bien. A nivel personal, también disfruto de las cosas típicas; viajar, deporte, cerveza… igual soy una persona muy normal  ;)
+* [Raúl](https://www.linkedin.com/in/raul-alonso-moreno-59194146/?originalSubdomain=es) [VP Engineering] Madrileño de nacimiento, charro de adopción. A nivel profesional me gusta el 80% de las cosas que aparecen en la bio de mis compañeros, pero lo que más me gusta es disfrutar del trabajo... Ya que hay que trabajar, por lo menos pasarlo bien. A nivel personal, también disfruto de las cosas típicas; viajar, deporte, cerveza… Igual soy una persona muy normal  ;)
 
 * [Irene](https://www.linkedin.com/in/ireneparrilladiaz/?originalSubdomain=es) [Head of Frontend] Soy una madrileña aficionada a la cocina, y en especial a la repostería, hago la carrot cake con más estilo, si cabe, que el CSS de coches.com 
 Estoy muy comprometida con la perfección y el detalle, por algo estoy en el lado Front del equipo de los Tekis, no se me escapa un pixel.
@@ -111,7 +111,7 @@ Mis referentes son Xena, la Princesa Leia y mi Madre. Encuentro el mismo placer 
 * [Joaquín](https://www.linkedin.com/in/joaquin-armengol-47a47511/?originalSubdomain=es) [Backend developer] Iruindarra de nacimiento, La camiseta blanca y el pañuelo rojo son mi sello de identidad. Voy arrancando las hojas del calendario hasta el 7 de julio y cantando una canción popular por las esquinas 1 de enero, 2 de febrero… por su puesto. Soy como el hijo pródigo del equipo, me fui y volví porque los echaba de menos xD 
 Me pierdo en una buena arquitectura si mi asiento de trabajo es cómodo (reclinable hasta estar casi tumbado y la pantalla mirando hacia abajo, claro). Me escucharás hablar de arquitectura hexagonal o DDD y debatir hasta que caigas dormido sobre extreme programming.
 
-* Seca [Backend developer] Jienense de nacimiento, muy fan de la paella, el aceite (obvio) y la siesta. No se decir que no a una cerveza, a pesar de que aquí digan que la Cruzcampo no es una cerveza. 
+* Seca [Backend developer] Jienense de nacimiento, muy fan de la paella, el aceite (obvio) y la siesta. No sé decir que no a una cerveza, a pesar de que aquí digan que la Cruzcampo no es una cerveza. 
 Soy del equipo back porque lo bonito está en el interior, y no he dejado de aprender cosas desde que empecé, por otro lado, he de reconocer que como una buena interfaz… no hay nada, asi que, intento meterle al front siempre que puedo.
 
 * [Jesús](https://www.linkedin.com/in/jesuslopezvillarrubia/?originalSubdomain=es) [Backend developer y manfredita]
@@ -150,7 +150,7 @@ La teoría es que tienen un horario y jornada laboral de 9:00 a 18:00 y viernes 
 
 ## Dónde lo harás
 
-**Desde casa, desde la oficina… desde donde quieras!!!** Antes de que existiera el COVIDgedón, ya era uno de esos equipos locos que practicaban el teletrabajo.
+**Desde casa, desde la oficina… ¡¡¡desde donde quieras!!!** Antes de que existiera el COVIDgedón, ya era uno de esos equipos locos que practicaban el teletrabajo.
 
 Aún así siguen manteniendo sus oficinas, que están en todo el centro de Madrid. Literal. Al lado del Apple Store de Sol ([Calle Alcalá 4](https://www.google.es/maps/place/Calle+de+Alcal%C3%A1,+4,+28014+Madrid/@40.4170383,-3.7039591,17z/data=!3m1!4b1!4m5!3m4!1s0xd422880bf2962bd:0xb181cd09820def93!8m2!3d40.4170383!4d-3.7017704?hl=es)). 
 
@@ -159,17 +159,17 @@ Además, para tu onboarding (y para otros eventos) te invitarán a que te pases 
 
 ## Qué piden
 
-**Buscan proactividad a tope, predisposición a ver y aprender cualquier cosa 🤓. Super importante.. ¡que te guste trabajar en equipo!**
+**Buscan proactividad a tope, predisposición a ver y aprender cualquier cosa 🤓. Súper importante.. ¡que te guste trabajar en equipo!**
 
 Requisitos:
 
 * Mínimo **3 años de experiencia con PHP.** Pero, ¿por qué 3? Pues porque creen que es tiempo suficiente como para que te hayas pegado con el lenguaje, y no te explote la cabeza nada más entrar  :)
-* **Haber trabajado con algún framework de PHP**. Abrieron el melón de Symfony, pero en algunos proyectos también utilizan Yii 1.0/2.0 y Slim. (cms no cuentan sorry)
+* **Haber trabajado con algún framework de PHP**. Abrieron el melón de Symfony, pero en algunos proyectos también utilizan Yii 1.0/2.0 y Slim. (cms no cuentan, sorry)
 * Saber **desenvolverte sin problemas con el testing y sobre todo, que te guste!**
 * **Tener soltura haciendo queries complejas a MySQL.**
 * **Que te desenvuelvas bien entre ramas porque GIT es un básico en el día a día.**
-* Que tengas **SOLID como base de tus buenas prácticas.** ¡¡¡Cuantos más patrones de diseño conozcas, mejor!!!
-* **Conocimientos de arquitecturas hexagonales** (Lo están llenando todo de microservicios comunicados por eventos.)
+* Que tengas **SOLID como base de tus buenas prácticas.** ¡Cuantos más patrones de diseño conozcas, mejor!
+* **Conocimientos de arquitecturas hexagonales**: lo están llenando todo de microservicios comunicados por eventos.
 
 Valorarán mucho si sumamos:
 
@@ -192,8 +192,8 @@ Valorarán mucho si sumamos:
 
 * 💵 **Salario entre €40 - 45K**.
 * 🕐 **Tienen remoto y horario flexible. Nunca te van a pedir que vayas a la oficina habitualmente, pero si quieren poder hacer reuniones, eventos u onboardings en 3D 😉 ¡El equipo es muy importante y quieren cuidarlo!**
-* 🏠 **Oficinas en todo el centro de Madrid.** Literal. En plena puerta del Sol 😍  A donde acudirás para tu onboarding y para reunirte de forma puntual con el resto del equipo para algún evento, formación...
-* 📖 Formación: Siempre! 🤓 Quieren seguir mejorando en lo que hacen, por lo que intentan apuntarse a cursos y saraos tecnológicos (love Commit Conf). También organizan katas y meetups que alimentan sus ganas de superarse.
+* 🏠 **Oficinas en todo el centro de Madrid.** Literal. En plena puerta del Sol 😍, a donde acudirás para tu onboarding y para reunirte de forma puntual con el resto del equipo para algún evento, formación...
+* 📖 Formación: ¡Siempre! 🤓 Quieren seguir mejorando en lo que hacen, por lo que intentan apuntarse a cursos y saraos tecnológicos (Commit Conf lovers). También organizan katas y meetups que alimentan sus ganas de superarse.
 * Clases de inglés gratuitas, se dan por las tardes y el día depende de tu level :D
 * 🌴 22 días de vacaciones + 1 día de vacaciones por cada fin de semana de soporte (tranqui, son 2 horas de trabajo y es completamente opcional) 🤗
 * 💻 Herramientas de trabajo a tu gusto. Tú eliges si prefieres Linux o MAC.
