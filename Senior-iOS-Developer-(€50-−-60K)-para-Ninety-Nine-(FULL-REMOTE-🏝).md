@@ -1,5 +1,5 @@
 
-Nuestros amigos de [Ninety Nine](https://ninetynine.com/) quieren seguir creciendo y para ello les estamos ayudando a encontrar a la persona que **liderará el desarrollo de la aplicación de iOS**, reportando al Head of Mobile Jose Pereira (puedes ver a Jose en acción [aquí](https://www.youtube.com/watch?v=JbUnxCeVxg8) y leer sobre el equipo de tecnología de Ninety Nine [en su blog de Medium](https://medium.com/ninetyniners).
+Nuestros amigos de [Ninety Nine](https://ninetynine.com/) quieren seguir creciendo y para ello les estamos ayudando a encontrar a la persona que **liderará el desarrollo de la aplicación de iOS**, reportando al Head of Mobile Jose Pereira (puedes ver a Jose en acción [aquí](https://www.youtube.com/watch?v=JbUnxCeVxg8) y leer sobre el equipo de tecnología de Ninety Nine [en su blog de Medium](https://medium.com/ninetyniners)).
 
 Ninety Nine es una Fintech de las que hacen que la inquietud de invertir pueda convertirse en realidad sin grandes esfuerzos. **Hace 1 año lanzaron una app para acercar el funcionamiento de la bolsa a ese 99% de las personas que nunca ha invertido**, permitiendo operar a cualquier persona con las comisiones más bajas del mercado, con cualquier importe y de manera sencilla e intuitiva.
 
@@ -17,7 +17,7 @@ Serás el **máximo responsable del desarrollo y la entrega de los nuevos featur
 
 Trabajarás **codo con codo con personas de los equipos de Producto, Diseño y Android para refinar las propuestas, adaptarlas a la realidad de la tecnología de iOS e implementarlas mejorando en cada iteración hasta subirlas a producción.**
 
-Tendrás un gran impacto dentro de la compañía, teniendo en cuenta que trabajan en el sector de las inversiones, la confianza que sus clientes depositan en ellos para la gestión de su dinero es fundamental y pasa por que todo funcione correctamente.
+Tendrás un gran impacto dentro de la compañía, teniendo en cuenta que trabajan en el sector de las inversiones, la confianza que sus clientes depositan en ellos para la gestión de su dinero es fundamental y pasa porque todo funcione correctamente.
 
 Reportarás directamente a Jose que es el manager de todos los integrantes del equipo de Mobile, alineando el área iOS con la parte Android, y siendo el contribuidor individual con más experiencia del chapter iOS compuesto por un total de 4 personas.
 
@@ -73,9 +73,9 @@ Dicho esto, una vez nos libremos del dichoso virus, les gusta ir a comer de vez 
 
 ## Dónde lo harás
 
-Tienen oficina en Madrid,junto a Plaza Castilla, pero podrás hacerlo **en remoto desde donde más te apetezca**, asi que podrás buscar el fresquito en verano y el calor en invierno XD
+Tienen oficina en Madrid, junto a Plaza Castilla, pero podrás hacerlo **en remoto desde donde más te apetezca**, así que podrás buscar el fresquito en verano y el calor en invierno 😃
 
-Todo es flexible en Ninety Nine pero ahora mas que nunca quieren que llegue el día de poder verse cada cierto tiempo todos :D
+Todo es flexible en Ninety Nine, pero ahora más que nunca quieren que llegue el día de poder verse cada cierto tiempo todos :D
 
 <p align="center">
 <img src="https://github.com/getmanfred/offers/blob/master/images/99/99_2.gif" />
@@ -100,7 +100,7 @@ Buscan mejorar como equipo y sumar talento por encima de todo y para encontrar a
 * 100% Remoto
 * Presupuesto para que sigas formándote asistiendo a conferencias, charlas técnicas, comprando libros… lo que consideres más oportuno :)
 * Los típicos snacks y fruta que no pueden faltar si trabajas desde la oficina.
-* Todo el mundo debería regalarse no madrugar en su cumpleaños, asi que te darán el día libre :).
+* Todo el mundo debería regalarse no madrugar en su cumpleaños, así que te darán el día libre :).
 
 
 ## ¿Cómo aplico?
@@ -109,3 +109,4 @@ Buscan mejorar como equipo y sumar talento por encima de todo y para encontrar a
 Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=99_May21_iOS&offer=iOS%20developer%20Ninety%20Nine&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de 99 Senior iOS ¡Graciñas!
 
 Este proceso está gestionado por [Marina](https://twitter.com/MinaMRP), así que, si tienes cualquier pregunta, no dudes en contactarle en marina@getmanfred.com :)
+😃
