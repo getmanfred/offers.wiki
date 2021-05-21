@@ -3,7 +3,7 @@ Nuestros amigos de [Coches.com](https://www.coches.com/) quieren expandir nuevos
 
 Están en un momento genial evolucionando el equipo, asi que si lo que de verdad te gusta es el Backend, [¡También quieren conocerte!](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC40%E2%88%9245K)-en-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid%E2%88%92REMOTO-%F0%9F%8F%A0))
 
-**Llevan más de 10 años trabajando en este "pequeño" proyecto** de coches.com. Realmente su ecosistema tecnológico está formado por más de 20 webapps donde hay de todo. Diversidad a tope :) Hay zonas que están para mirarlas de reojo (aunque están trabajando en ello, su misión es reducirlo al máximo para enviarlo a otra dimensión), pero hay otras preciosas de mirar ;)
+**Llevan más de 10 años trabajando en este "pequeño" proyecto** de coches.com. Realmente su ecosistema tecnológico está formado por más de 20 webapps donde hay de todo. Diversidad a tope 😊 Hay zonas que están para mirarlas de reojo (aunque están trabajando en ello, su misión es reducirlo al máximo para enviarlo a otra dimensión), pero hay otras preciosas de mirar ;)
 
 Lo bueno que tienen y que les diferencia de otras empresas es que en coches.com **trabajan en un producto propio y lo hacen evolucionar a medida que quieren y necesitan.** Trabajan siempre como equipo, a dia de hoy más que compañeros de trabajo se consideran amigos. Les mola un montón el ambiente que han formado entre todos, y sinceramente, les mola ir a currar porque están rodeados de tíos y tías que son la leche, con un grado de cohesión y afinidad brutal.
 
@@ -180,3 +180,4 @@ Valorarán mucho si sumamos:
 Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=CochesCom_Abr21_MediorFront&offer=Medior%20Frontend%20Coches.com&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Medior Frontend en Coches.com ¡Graciñas!
 
 Este proceso está gestionado por [Marina](https://twitter.com/MinaMRP), así que, si tienes cualquier pregunta, no dudes en contactarle en marina@getmanfred.com :)
+😊
