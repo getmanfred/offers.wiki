@@ -24,7 +24,7 @@ Formarás parte del equipo técnico para participar desde el primer momento en l
 
 Te integrarás como **Frontend en uno de sus squads formado por Product Manager, UX y Backends**. Juntos os repartiréis las tareas de backlog para que el trabajo salga como equipo, aportando todos y aprendiendo unos de otros.
 
-Su ecosistema tecnológico esta formado por mas de 20webapps y como te imaginarás ¡Hay de todo! 
+Su ecosistema tecnológico esta formado por mas de 20 webapps y como te imaginarás... ¡Hay de todo! 
 
 Con esto en mente, si que **todo lo nuevo que se desarrolla** es bien diferente ¿Cómo?
 
@@ -136,14 +136,14 @@ Requisitos:
 * Bases sólidas de **vanilla JavaScript y ES6**. Actualmente no tienen implementado ningún framework, trabajan con JS orientado a componentes _made in coches.com_
 * Experiencia en responsive web design y estar acostumbrado a trabajar con _Layouts y Media Queries_ es vital.
 * Dominio de **preprocesadores de CSS**: ellos usan SCSS.
-* Estar familiarizado con herramientas de automatizacion o empaquetado como Gulp y Webpack
-* Que estés acostumbrado a moverte entre _branches_ porque GIT es un básico en el día a día.
+* Estar familiarizado/a con herramientas de automatizacion o empaquetado como Gulp y Webpack
+* Que estés acostumbrado/a a moverte entre _branches_ porque GIT es un básico en el día a día.
 * Que te enamore el código ordenado y seas una persona detallista, perfeccionista y con buena actitud 🥰
 
 
 Valorarán mucho si sumamos:
 
-* React es el futuro de coches.com asi que todos los conocimientos son ➕.
+* React es el futuro de coches.com asi que todos los conocimientos son un ➕.
 * Que conozcas Node y su gestor de paquetes npm
 * Conocimientos de testing: están algo peces en el tema del testing en Frontend, así que si los puedes aportar tu sabiduría, ideal.
 * Conocimientos de **metodologias de CSS** porque con ellos vas a desarrollarlos 😉 Aplican BEM para el naming  de las clases y SMACSS en la organización de las carpetas.
