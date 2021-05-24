@@ -63,7 +63,7 @@ Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede sa
 - Experiencia escribiendo baterías de pruebas para testear, tanto el backend como el frontend
 - Experiencia automatizando pruebas
 - Tener conocimientos tanto de test de integración, rendimiento y carga.
-- Tiene experiencia en la implementación de pruebas automatizadas de extremo a extremo utilizando metodologías ágiles.
+- Tener experiencia en la implementación de pruebas automatizadas de extremo a extremo utilizando metodologías ágiles.
 - Y sería la repera que estuvieras familiarizado con Javascript, Python y SQL.
 
 
