@@ -60,7 +60,7 @@ Podrás trabajar desde casa o acudir a las oficinas siempre que lo desees.
 Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede saber de todo en esta vida 😀. En este caso es corta:
 
 - Tener un talento innato para encontrar vulnerabilidades y casos extremos que puedan comprometer la calidad del producto desarrollado.
-- Experiencia escribiendo baterías de pruebas para testear, sobretodo, tanto el backend como el frontend
+- Experiencia escribiendo baterías de pruebas para testear, tanto el backend como el frontend
 - Experiencia automatizando pruebas
 - Tener conocimientos tanto de test de integración, rendimiento y carga.
 - Tiene experiencia en la implementación de pruebas automatizadas de extremo a extremo utilizando metodologías ágiles.
