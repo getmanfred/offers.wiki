@@ -4,9 +4,7 @@ Nos han pedido nuestra ayuda para integrar al equipo un **Junior Backender** con
 
 Para ponerte en contexto, [Satoshis Games](https://satoshis.games/) es una startup fundada en 2018 con el objetivo de liderar la aplicación de tecnologías descentralizadas (fundamentalmente ₿lockchain) a la industria del gaming. 
 
-**Spoiler: no buscan a gente con experiencia sino que buscan a un verdadero jugador de equipo con ganas y motivación por proyectos jugosos**.
-
-Buscan incorporar una persona junior al equipo, con al menos un año de experiencia, que estará involucrada al 100% en la parte del Backend. 
+**Spoiler: no buscan a gente con muchísima experiencia sino que buscan a un verdadero jugador de equipo con ganas y motivación por proyectos jugosos** que haya tenido la oportunidad de trabajar más o menos 1 año con Node.js y quiera seguir haciéndolo. 
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Satoshis_intro.png)
 
@@ -62,9 +60,7 @@ Tendrás perfecto conocimiento del Back del desarrollo Web de sus proyectos, com
 
 ## Con quién lo harás
 
-Te unirás a un equipo innovador y con mucha fuerza donde reman todos hacia el mismo objetivo. Entendemos que tengas curiosidad por ponerles cara así que aquí te los presentamos:
-
-
+Te unirás a un equipo con mucha fuerza donde todos reman hacia el mismo objetivo. Entendemos que tengas curiosidad por ponerles cara así que aquí les tienes:
 
 *   [Carlos Roldán](https://www.linkedin.com/in/whiteyhat/), CEO. Emprendedor y referente internacional en desarrollo sobre Lightning y Bitcoin. 6 años en la industria cripto, evangelizador de Lightning Network. Ingeniero informático + IA.
 *   [Alfredo Bárcena](https://www.linkedin.com/in/alfredo-barcena-23a9b415/), CMO. 20 años en la industria IT y 15 en gaming. Fundador y CEO de IDC Games, publisher lider en Europa. Licenciado en Marketing y Desarrollador
@@ -90,7 +86,7 @@ De todas formas, sus oficinas están en *SPACES Rio (Madrid)*, donde podréis ha
 
 Si quieres conseguir el 10/10:
 
-*   Sumará puntos si en tu tiempo libre o de forma profesional has tocado Typescript,  Styled-components, Electron, Cypress.
+*   Sumará puntos si en tu tiempo libre o de forma profesional has tocado Typescript, GaphQL, Electron, Cypress.
 
 
 ## Qué ofrecen
@@ -104,4 +100,4 @@ Si quieres conseguir el 10/10:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente escribe a [jose@getmanfred.com](mailto:jose@getmanfred.com) que es quien está llevando este proceso. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Satoshis_Abr21_JuniorBack&offer=Junior%20Backender%20at%20Satoshis%20Games&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Satoshi’s Games ¡Graciñas!
+Si ya eres manfredita, simplemente escribe a [jose@getmanfred.com](mailto:jose@getmanfred.com) que es quien está llevando este proceso. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Satoshis_Abr21_JuniorBack&offer=Junior%20Backender%20at%20Satoshis%20Games&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Backender en Satoshi’s Games ¡Graciñas!
