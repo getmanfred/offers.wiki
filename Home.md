@@ -68,8 +68,7 @@
 
 # Product
 
-
-
+* [Senior Product Manager con foco en Entrega (entre €55 y 65K ➕ Stock Options ➕ Perks ➕ Bonus) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-con-foco-en-Entrega-(entre-%E2%82%AC55-y-65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * [Product Manager 2nd position (entre €43 y 50K ➕ Stock Options ➕ Perks ➕ Bonus) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Product-Manager-2nd-position-(entre-%E2%82%AC43-y-50K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * [Product Manager 2nd position (between €43 and 50K ➕ Stock Options ➕ Perks ➕ Bonus) for Nextail 🏡 Full Remote | English Edition](https://github.com/getmanfred/offers/wiki/Product-Manager-2nd-position-(between-%E2%82%AC43-and-50K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-for-Nextail-%F0%9F%8F%A1-Full-Remote-%7C-English-Edition)
 * [Product Manager (€45 − 50k ➕ 10% variable) para Dozen (Remote friendly 🏠 )](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC45-%E2%88%92-50k-%E2%9E%95--10%25-variable)-para-Dozen-(Remote-friendly-%F0%9F%8F%A0-))
