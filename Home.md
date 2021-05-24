@@ -75,7 +75,7 @@
 * [Product Manager (€45 − 50k ➕ 10% variable) para Dozen (Remote friendly 🏠 )](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC45-%E2%88%92-50k-%E2%9E%95--10%25-variable)-para-Dozen-(Remote-friendly-%F0%9F%8F%A0-))
 
 
-# Diseño
+# Design
 
 * [Technical Artist − Video games (No Stack) (€30−40K) para G Games 🕹️ 🎮 (Full−Remote 💻)](https://github.com/getmanfred/offers/wiki/Technical-Artist-%E2%88%92-Video-games-(No-Stack)-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%95%B9%EF%B8%8F-%F0%9F%8E%AE-(Full%E2%88%92Remote-%F0%9F%92%BB))
 
