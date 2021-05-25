@@ -11,10 +11,9 @@ La tecnología es la clave del éxito de Upfront, ya que todo el proceso será t
 
 Adicionalmente, este modelo de negocio derivará en nuevos modelos que habrá que proveer a través de dicha plataforma tecnológica, incluyendo nuevas funcionalidades e incluso nuevos verticales completos.
 
-
 >
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/orchestra%20director%20FounderNest.gif" alt="Orchestra Director" width="70%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Upfront%20new%20car.gif" alt="New Car Upfront" width="70%"></img>
 <br>
 <br>
 
@@ -43,6 +42,12 @@ El primer día conocerás a tooooodo el equipo (Marc y Andrés) 😅 y durante l
 
 Habrás conseguido contratar los primeros 2-3 ingenieros y llevarás un seguimiento de la puesta en producción de la fase Beta del producto -de la cual conocerás todas sus tripas-. Valorarás los resultados obtenidos en la primera fase de testeo con los primeros usuarios y definirás correcciones, nuevas funcionalidades y siguientes fases.
 
+>
+<br>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Upfront%20Coach%20NFL%20.gif" alt="Coach Upfront" width="70%"></img>
+<br>
+<br>
+
 ### En 6 meses...
 
 En este momento, el equipo de ingeniería ya estará 100% incorporado, participando en el soporte y evolución del producto principal. Upfront se encontrará en un momento de crecimiento exponencial de clientes, y ya estarás participando en las primeras reuniones de definición de los siguientes productos fintech de la compañía, como podrían ser, darle vida a la cuenta de ahorro y/o plataforma de pagos.
@@ -57,7 +62,7 @@ Así que entre todos, tendréis el objetivo de conseguir formar un equipo compro
 
 >
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Friends%20FounderNest.gif" alt="Friends FounderNest" width="70%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Upfront%20Celebration.gif" alt="Celebration Upfront" width="70%"></img>
 <br>
 <br>
 
@@ -72,7 +77,7 @@ Actualmente el barco está comandado por los dos capitanes, uno a babor y otro a
 
 >
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/Collage%20FounderNest.jpg" alt="Foundernest Team" width="100%"></img>
+<img src="https://github.com/getmanfred/offers/blob/master/images/Upfront%20Founders.png" alt="Upfront Team" width="100%"></img>
 <br>
 <br>
 
