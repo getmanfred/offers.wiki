@@ -15,8 +15,8 @@ En Mindcurv se trabaja bajo metodologías ágiles, Scrum o Kanban dependiendo de
 
 Si vamos un poco más en detalle de las que serán tus tareas, estas serán las principales:
 - Determinarás las estrategias de testing para que los equipos de desarrollo puedan garantizar la calidad del producto entregado.
-- Junto con los equipos, diseñaras pautas para mejorar el proceso de desarrollo.
-- Participas activamente en la resolución de problemas con el equipo
+- Junto con los equipos, diseñarás pautas para mejorar el proceso de desarrollo.
+- Participarás activamente en la resolución de problemas con el equipo
 - Darás feedback al equipo de desarrollo para garantizar la calidad final del producto.
 
   
