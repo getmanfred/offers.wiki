@@ -120,7 +120,7 @@ Si no cumples con todo al 100%, pero tienes claro que podrías cuadrar con el pu
 
 * 💸 Salario hasta **€150k**.
 * 💼 Equity, porque en Upfront quieren que seas parte de su éxito
-* 🕔 **flexibilidad horaria total**
+* 🕔 **flexibilidad horaria**
 * 🩺 Retribución flexible: seguro médico privado, cheques restaurante, transporte, guardería y formación.
 * 🌍 or último, y lo más importante, un reto profesional en un sector -Fintech- en auge, junto a unos fundadores muy TOP.
 
