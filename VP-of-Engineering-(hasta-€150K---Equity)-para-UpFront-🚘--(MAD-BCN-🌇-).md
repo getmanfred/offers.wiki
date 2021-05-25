@@ -1,4 +1,4 @@
-Hoy os traemos uno de esos procesos que nos encantan, una startup de producto, en fases iniciales, con muchos retos profesionales por delante y un interesante camino por recorrer. Te contamos un poco más:
+Hoy os traemos uno de esos procesos que nos encantan, una startup de producto, en fases iniciales, con muchos retos profesionales por delante y un interesante camino por recorrer. ¿Quieres que te contamos un poco más?
 
 A nivel empresa, Upfront es una startup fintech basada en Nueva York con financiación de $3 millones de los mejores VCs americanos (incluyendo el fondo Seed más grande de NY). Está cofundada por Marc Escapa (quien montó otra startup que levantó $7 millones) y por Andres Klaric (10 años en finanzas en Wall Street y experiencia en el sector de coches), que se conocieron haciendo el MBA de Harvard hace 6 años.
 Están buscando montar el equipo de ingeniería en España, tras el éxito de otras startups americanas/españolas como Coverwallet, ClarityAI o Capchase. Además, ambos cofundadores hablan español, pues Marc es de Barcelona y Andrés es Boliviano/Americano.
