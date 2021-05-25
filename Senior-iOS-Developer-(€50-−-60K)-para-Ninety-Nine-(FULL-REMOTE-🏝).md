@@ -73,7 +73,7 @@ Dicho esto, una vez nos libremos del dichoso virus, les gusta ir a comer de vez 
 
 ## Dónde lo harás
 
-Tienen oficina en Madrid, junto a Avenida de America, pero podrás hacerlo **en remoto desde donde más te apetezca**, así que podrás buscar el fresquito en verano y el calor en invierno 😃
+Tienen oficina en Madrid, junto a Avenida de América, pero podrás hacerlo **en remoto desde donde más te apetezca**, así que podrás buscar el fresquito en verano y el calor en invierno 😃
 
 Todo es flexible en Ninety Nine, pero ahora más que nunca quieren que llegue el día de poder verse cada cierto tiempo todos :D
 
