@@ -13,7 +13,7 @@ Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No
 
 ## Qué harás
 
-Serás el **máximo responsable del desarrollo y la entrega de los nuevos features de la app de iOS de Ninety Nine** junto con el resto de tus compañeros del equipo iOS, así como el mantenimiento del producto existente. Para ello, irás entendiendo las necesidades de equipos no técnicos para diseñar soluciones y revisarlas de manera iterativa.
+Serás el/la **máximo/a responsable del desarrollo y la entrega de los nuevos features de la app de iOS de Ninety Nine** junto con el resto de tus compañeros del equipo iOS, así como el mantenimiento del producto existente. Para ello, irás entendiendo las necesidades de equipos no técnicos para diseñar soluciones y revisarlas de manera iterativa.
 
 Trabajarás **codo con codo con personas de los equipos de Producto, Diseño y Android para refinar las propuestas, adaptarlas a la realidad de la tecnología de iOS e implementarlas mejorando en cada iteración hasta subirlas a producción.**
 
