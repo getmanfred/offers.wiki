@@ -90,7 +90,7 @@ Algunos de ellos son:
 
 * **[Carlos Lara](https://www.linkedin.com/in/carlos-lara-gostanzo-bbb404ba/) (Senior Front End)**. Es su más reciente incorporación. Activo desde el minuto uno y aportando muchísimas ideas geniales en el equipo. Si hay dudas de React… él es el indicado.
 
-* **[Macarena García](https://www.linkedin.com/in/cabrerizo/) (UI/UX)**. Una fuente de conocimiento de UX increíble. Con mucha comunicación con el equipo técnico y de producto ejemplar. Está dispuesta a echar una mano en lo que haga falta.
+* **[Macarena Cabrerizo](https://www.linkedin.com/in/cabrerizo/) (UI/UX)**. Una fuente de conocimiento de UX increíble. Con mucha comunicación con el equipo técnico y de producto ejemplar. Está dispuesta a echar una mano en lo que haga falta.
 
 ![Team](https://github.com/getmanfred/offers/blob/master/images/TAPTAP/TAP%20TAP%20Team.png)
 
@@ -98,7 +98,7 @@ Algunos de ellos son:
 
 TAPTAP lleva años transformándose y evolucionando a favor de una mejora en la conciliación de sus trabajadores. **Tienen un horario flexible de entrada y salida**, siempre manteniendo unas horas troncales al día en las que los miembros del equipo de plataforma puedan coincidir. 
 
-De Lunes a Jueves el horario es de 8-9h a 17:30-19:00h y los viernes con un horario reducido de 8-9h a 15:00h.
+De Lunes a Jueves el horario es de 8:30-9:30h a 18:00-19:00h y los viernes con un horario reducido de 9:00 a 15:00h.
 
 **En verano disfrutan de jornada intensiva los meses de Julio y Agosto** 🤩.
 
