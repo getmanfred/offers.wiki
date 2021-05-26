@@ -1,9 +1,10 @@
 Hoy os traemos uno de esos procesos que nos encantan, una startup de producto, en fases iniciales, con muchos retos profesionales por delante y un interesante camino por recorrer. ¿Quieres que te contamos un poco más?
 
 **A nivel empresa**, Upfront es **una startup fintech basada en Nueva York con financiación de  millones de los mejores VCs americanos** (incluyendo el fondo Seed más grande de NY). Está cofundada por Marc Escapa (fundador de Noken) y por Andres Klaric (10 años en finanzas en Wall Street y experiencia en el sector de coches), que se conocieron haciendo el MBA de Harvard hace 6 años.
-Están buscando montar el equipo de ingeniería en España, tras el éxito de otras startups americanas/españolas como Coverwallet, ClarityAI o Capchase. Además, ambos cofundadores hablan español, pues Marc es de Barcelona y Andrés es Boliviano/Americano.
 
-Así que, en estos momentos, Upfront busca a su primer/a líder tecnológico/a (VP Engineering) **con experiencia de +2 años en high-growth tech startups** -bien como dev o como manager (IMPORTANTE)- basado/a en Madrid o Barcelona, como punta de lanza para construir, **desde cero**, tanto el equipo técnico (4-6 programadores en el primer año), como la plataforma tecnológica (arquitectura, lenguajes de programación…). Y, para ello, han confiado en nosotros.
+Tras el éxito de otras startups americanas/españolas como Coverwallet, ClarityAI o Capchase, están buscando montar el equipo de ingeniería en España. Entre otras cosas porque ambos cofundadores hablan castellano, pues Marc es de Barcelona y Andrés es Boliviano/Americano.
+
+Por eso, Upfront busca a su primer/a líder tecnológico/a (VP Engineering) **con experiencia de +2 años en high-growth tech startups** -bien como dev o como manager (IMPORTANTE)- basado/a en Madrid o Barcelona, como punta de lanza para construir, **desde cero**, tanto el equipo técnico (4-6 programadores en el primer año), como la plataforma tecnológica (arquitectura, lenguajes de programación…). Y, para ello, han confiado en nosotros.
 
 **Sobre el proyecto**, [Upfront](http://www.saveupfront.co) es una nueva plataforma para refinanciar deuda de coches. En EEUU (al igual que en España), el 80% de los coches se compran con un préstamo, y la mayoría de esos préstamos se consiguen en el concesionario, donde los tipos de interés son mucho más elevados que en un banco. Las plataformas de refinanciación ponen en contacto a clientes con un nuevo banco para ahorrarles miles de dólares reduciendo sus pagos mensuales.
 
