@@ -417,7 +417,7 @@
 
 ## DevOps, SRE, SysAd
 
-* FINALIZAD [Devops (€50 − 60k) para Parclick (Full Remote 🏡)](https://github.com/getmanfred/offers/wiki/Devops-(%E2%82%AC50-%E2%88%92-60k)-para-Parclick-(Full-Remote--%F0%9F%8F%A1))
+* FINALIZADO [Devops (€50 − 60k) para Parclick (Full Remote 🏡)](https://github.com/getmanfred/offers/wiki/Devops-(%E2%82%AC50-%E2%88%92-60k)-para-Parclick-(Full-Remote--%F0%9F%8F%A1))
 * FINALIZADO [Senior Infrastructure Engineer (€50−57K) en Packlink (Full−Remote 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Infrastructure-Engineer-(%E2%82%AC50%E2%88%9257K)-en-Packlink-(Full%E2%88%92Remote-%F0%9F%8F%A1))
 * FINALIZADO [SRE (€50 − 60K) para Taiger 🐯 (100% Remoto)](https://github.com/getmanfred/offers/wiki/SRE-(%E2%82%AC50-%E2%88%92-60K)-para-Taiger-%F0%9F%90%AF-(100%25-Remoto))
 * FINALIZADO [SysAdmin ☁️ (hasta €30K) para Nevian Sistemas (Vigo | Remote 60%)](https://github.com/getmanfred/offers/wiki/SysAdmin-%E2%98%81%EF%B8%8F-(hasta-%E2%82%AC30K)-para-Nevian-Sistemas-(Vigo-%7C-Remote-60%25))
