@@ -97,9 +97,9 @@ No tienen un horario fijo de trabajo. **Su filosofía es que los miembros del eq
 
 ## Dónde lo harás
 
-La mayoría del equipo está **en Valencia.** Tienen unas ofis muy molonas en el coworking [Wayco Ruzafa](https://coworkingruzafa.wayco.es/), un espacio que primero estuvo destinado a los Cines Goya, después de 50 años pasó a ser la Librería Crisol, y hoy, totalmente reformado, es uno de los mejores coworkings de todo Valencia.
+La posición es 100% remota. Te invitarán a sus ofis de forma puntual, para sentarte con el resto del equipo y tomar alguna paella. 🥘
 
-**Podrás teletrabajar de forma puntual,** pero valoran mucho poder juntarse, así que esperan que vayas a las ofis a sentarte con el resto del equipo y tomar alguna paella. 🥘
+La mayoría del equipo está en Valencia. Tienen unas ofis muy molonas en el coworking [Wayco Ruzafa](https://coworkingruzafa.wayco.es/), un espacio que primero estuvo destinado a los Cines Goya, después de 50 años pasó a ser la Librería Crisol, y hoy, totalmente reformado, es uno de los mejores coworkings de todo Valencia.
 
 ![Coworking](https://github.com/getmanfred/offers/blob/master/images/zscaler_coworkingruzafa.jpg)
 ![Zscaler office](https://github.com/getmanfred/offers/blob/master/images/zscaler_office2.jpg)
@@ -137,6 +137,7 @@ Además:
 
 * **25 días de vacaciones** 🏖️
 * **Equipo de trabajo top** 💻
+* Horario flexible y posición 100% remota 🏚️ 
 * Una vez al año se junta TODO el equipo, no sólo la gente de Valencia, en alguna parte del mundo, las últimas han sido en **Munich, Grecia y Valencia.**
 * Un entorno donde trabajarás DE VERDAD con tecnologías y arquitecturas de vanguardia, de forma ágil, colaborativa y con pasión.
 * Trabajar en un entorno de servicios de seguridad en una **escala que en pocos sitios a nivel mundial se puede ver** (para más de 15 millones de usuarios).
