@@ -38,6 +38,7 @@
 
 # Frontend
 
+* [Senior Frontend Developer (€40 − 45K) para TAPTAP Digital (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-TAPTAP-Digital-(Madrid))
 * [Frontend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * [Medior Frontend Developer (€34 − 39K) para Coches.com 🏎️💨 (Madrid, REMOTE)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-(%E2%82%AC34-%E2%88%92-39K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid,-REMOTE))
 * [Senior Frontend Developer (€50 ➖ 60k➕ 15% vble) en FounderNest (FULL REMOTE💻 )](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC50-%E2%9E%96--60k%E2%9E%95--15%25-vble)-en-FounderNest-(FULL-REMOTE%F0%9F%92%BB--))
