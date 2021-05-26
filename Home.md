@@ -168,7 +168,7 @@
 * FINALIZADO [Kotlin−JAVA Developer (entre 40 y 45.000€ ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Kotlin%E2%88%92JAVA-Developer-(entre-40-y-45.000%E2%82%AC-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * FINALIZADO [Prestashop Developer (entre €35 y 40K ➕ Perks) para Tot-em (Madrid 🏡 Remote)](https://github.com/getmanfred/offers/wiki/Prestashop-Developer-(entre-%E2%82%AC35-y-40K-%E2%9E%95-Perks)-para-Tot%E2%9E%96em-(Madrid-%F0%9F%8F%A1-Remote))
 * FINALIZADO [Senior PHP Developer (entre €40 − 45K ➕ Objetivos ➕ Beneficios) en beJAOFIT (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Senior-PHP-Developer-(entre-%E2%82%AC40-%E2%88%92-45K-%E2%9E%95-Objetivos-%E2%9E%95-Beneficios)-en-beJAOFIT-(Barcelona-%F0%9F%8F%A1-Full-Remote))
-* FINALIZADO [Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
+* FINALIZADO [Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid, REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid,-REMOTE))
 * FINALIZADO [Senior JAVA Developer (hasta €50K) para Mango 👕 (Barcelona 🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Senior-Java-Developer-(hasta-%E2%82%AC50K)-para-Mango-%F0%9F%91%95-(Barcelona-%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Senior Developer (entre €50 y 65K con Stock Options) para Capchase en Madrid 🏡 Remote 100%](https://github.com/getmanfred/offers/wiki/Senior-Developer-(entre-%E2%82%AC50-y-65K-con-Stock-Options)-para-Capchase-en-Madrid-%F0%9F%8F%A1-Remote-100%25)
 * FINALIZADO [Senior Backend Developer (hasta 60K) para Devengo 👛 (100%Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(hasta-60K)-para-Devengo-%F0%9F%91%9B-(100%25Remoto))
@@ -342,8 +342,8 @@
 
 * FINALIZADA [Data Engineer (€50 − 60K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * FINALIZADA [Senior Data Scientist (entre €55 y 70K ➕ 20% de variable) para Aplazame 🏦 (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Data-Scientist-(entre-%E2%82%AC55-y-70K-%E2%9E%95-20%25-de-variable)-para-Aplazame-%F0%9F%8F%A6--(FULL-REMOTE-%F0%9F%8F%A1-))
-* FINALIZADO [Data Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Tech-Lead-(entre-€60-y-70K)-para-Smart-Protection-🌎-(Madrid-o-FULL-REMOTE))
-* FINALIZADO [Data Scientist (entre €50 y 60K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Scientist-(entre-%E2%82%AC50-y-60K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
+* FINALIZADO [Data Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid, REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Tech-Lead-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid,-REMOTE))
+* FINALIZADO [Data Scientist (entre €50 y 60K) para Smart Protection 🌎 (Madrid, REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Scientist-(entre-%E2%82%AC50-y-60K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid,-REMOTE))
 * FINALIZADO [Data Analyst (hasta €65K ➕ 25% Bonus ➕ Perks) para TheVentureCity 🏡 (Madrid ➖ Full Remote)](https://github.com/getmanfred/offers/wiki/Data-Analyst-(hasta-%E2%82%AC65K-%E2%9E%95-25%25-Bonus-%E2%9E%95-Perks)-para-TheVentureCity-%F0%9F%8F%A1-(Madrid--%E2%9E%96-Full-Remote))
 * FINALIZADO [Senior Deep Learning Researcher (€50 − 60k ➕ Stock options) para OriGenAi (Madrid 🧪 con Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Deep-Learning-Researcher-(%E2%82%AC50-%E2%88%92-60k-%E2%9E%95-Stock-options)-para-OriGenAi-(Madrid-%F0%9F%A7%AA-con-Remoto))
 * FINALIZADO[Senior Data Engineer (hasta €55K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC55K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
@@ -423,7 +423,7 @@
 * FINALIZADO [Senior Infrastructure Engineer (€50−57K) en Packlink (Full−Remote 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Infrastructure-Engineer-(%E2%82%AC50%E2%88%9257K)-en-Packlink-(Full%E2%88%92Remote-%F0%9F%8F%A1))
 * FINALIZADO [SRE (€50 − 60K) para Taiger 🐯 (100% Remoto)](https://github.com/getmanfred/offers/wiki/SRE-(%E2%82%AC50-%E2%88%92-60K)-para-Taiger-%F0%9F%90%AF-(100%25-Remoto))
 * FINALIZADO [SysAdmin ☁️ (hasta €30K) para Nevian Sistemas (Vigo | Remote 60%)](https://github.com/getmanfred/offers/wiki/SysAdmin-%E2%98%81%EF%B8%8F-(hasta-%E2%82%AC30K)-para-Nevian-Sistemas-(Vigo-%7C-Remote-60%25))
-* FINALIZADO [SRE|DevOps (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/SRE%7CDevOps-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
+* FINALIZADO [SRE|DevOps (entre €60 y 70K) para Smart Protection 🌎 (Madrid, REMOTE)](https://github.com/getmanfred/offers/wiki/SRE%7CDevOps-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid,-REMOTE))
 * FINALIZADO [Junior Sysadmin Linux (entre €25 y 30K) en STR Sistemas (Madrid con Remoto)](https://github.com/getmanfred/offers/wiki/Junior-Sysadmin-Linux-(entre-%E2%82%AC25-y-30K)-en-STR-Sistemas-(Madrid-con-Remoto))
 * FINALIZADO [DevOps ♾️ (hasta 50K) para Aplazame en Madrid o FULL REMOTE 🏡](https://github.com/getmanfred/offers/wiki/DevOps-%E2%99%BE%EF%B8%8F-(hasta-50K)-para-Aplazame-en-Madrid-o-FULL-REMOTE-%F0%9F%8F%A1))
 * FINALIZADO [DevOps (€40 − 50K) para ClickDimensions (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/DevOps-(%E2%82%AC40-%E2%88%92-50K)-para-ClickDimensions-(FULL-REMOTE))
@@ -447,7 +447,7 @@
 
 ## Security 
 
-* FINALIZADO [DevSecOps (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/DevSecOps-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
+* FINALIZADO [DevSecOps (entre €60 y 70K) para Smart Protection 🌎 (Madrid, REMOTE)](https://github.com/getmanfred/offers/wiki/DevSecOps-(entre-%E2%82%AC60-y-70K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid,-REMOTE))
 
 ## Scrum Master
 
@@ -463,8 +463,7 @@
 * FINALIZADO [Tech Lead (€42 − 48k) para C95 📐 (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC42-%E2%88%92-48k)-para-C95-%F0%9F%93%90-(Madrid))
 * FINALIZADO [Development Manager (€65 − 70k ➕ Stock) en JFrog (Madrid con remoto💻)](https://github.com/getmanfred/offers/wiki/Development-Manager-(%E2%82%AC65-%E2%88%92-70k-%E2%9E%95-Stock)-en-JFrog-(Madrid-con-remoto%F0%9F%92%BB))
 * FINALIZADO [Engineering Manager (hasta €60K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(hasta-%E2%82%AC60K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
-* FINALIZADO [Senior Engineering Manager (entre €70 y 80K) para Smart Protection 🌎 (Madrid o FULL REMOTE)
-](https://github.com/getmanfred/offers/wiki/Senior-Engineering-Manager-(entre-%E2%82%AC70-y-80K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid-o-FULL-REMOTE))
+* FINALIZADO [Senior Engineering Manager (entre €70 y 80K) para Smart Protection 🌎 (Madrid, REMOTE)](https://github.com/getmanfred/offers/wiki/Senior-Engineering-Manager-(entre-%E2%82%AC70-y-80K)-para-Smart-Protection-%F0%9F%8C%8E-(Madrid,-REMOTE))
 * FINALIZADO [Tech Lead (hasta €50K) para Portfolio Stock Exchange (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC50K)-para-Portfolio-Stock-Exchange-(%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Engineer Manager (€65 − 75K) en Packlink 📦 (Madrid)](https://github.com/getmanfred/offers/wiki/Engineer-Manager-(%E2%82%AC65-%E2%88%92-75K)-en-Packlink-%F0%9F%93%A6-(Madrid))
 * FINALIZADO [Engineer Manager (hasta €60K + hasta €15K) en Addentra (Guadalajara)](https://github.com/getmanfred/offers/wiki/Engineer-manager-(hasta-60K-y-hasta-15K-de-variable)-para-Addentra-(Guadalajara))
