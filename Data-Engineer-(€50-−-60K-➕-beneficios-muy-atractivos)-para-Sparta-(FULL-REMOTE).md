@@ -1,4 +1,4 @@
-> CANDIDATURAS COMPLETAS
+> PROCESO FINALIZADO CON ÉXITO. Sparta tiene, no uno, si no DOS Data engineer :)
 ***
 
 ¿Conocéis ya a [Sparta](https://spartacommodities.com)? Probablemente sí, porque estamos ayudándoles a hacer crecer el equipo para seguir mejorando cada Sprint la plataforma que tienen entre manos y que ya ha visto la luz: un **B2B SaaS de trading de commodities**. En este momento incorporando a su equipo **un/a Data Engineer**
