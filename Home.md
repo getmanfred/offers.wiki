@@ -100,8 +100,8 @@
 
 # DevOps, SRE, SysAd
 
-* [SRE DevOps (€45−55K ➕ stock) en Zscaler (Valencia 🌊)
-](https://github.com/getmanfred/offers/wiki/SRE-DevOps-(%E2%82%AC45%E2%88%9255K-%E2%9E%95-stock)-en-Zscaler-(Valencia-%F0%9F%8C%8A))
+* [SRE | DevOps (€45−55K ➕ $30K en stock) en Zscaler (Full Remote 🏚️ )
+](https://github.com/getmanfred/offers/wiki/SRE-%7C-DevOps-(%E2%82%AC45%E2%88%9255K-%E2%9E%95-$30K-en-stock)-en-Zscaler-(Full-Remote-%F0%9F%8F%9A%EF%B8%8F-))
 * [Cloud Platform Engineer (hasta €50k) para Nextail (Full−Remote 🏡)](https://github.com/getmanfred/offers/wiki/Cloud-Platform-Engineer-(hasta-%E2%82%AC50k)-para-Nextail-(Full%E2%88%92Remote-%F0%9F%8F%A1))
 * [Mid Level DevOps Azure (entre €40K ➖ 50) en Mindcurv (Madrid 🌐 con Remoto)](https://github.com/getmanfred/offers/wiki/Mid-Level-DevOps-Azure-(entre-%E2%82%AC40K-%E2%9E%96--50)-en-Mindcurv-(Madrid-%F0%9F%8C%90--con-Remoto))
 * [Senior Linux SysAdmin (entre €40 y 50K) para Tulotero (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Linux-SysAdmin-(entre-%E2%82%AC40-y-50K)-para-Tulotero-(FULL-REMOTE-%F0%9F%8F%A1))
