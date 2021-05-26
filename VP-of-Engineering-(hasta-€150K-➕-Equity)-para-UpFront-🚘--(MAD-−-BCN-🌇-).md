@@ -4,7 +4,7 @@ Hoy os traemos uno de esos procesos que nos encantan, una startup de producto, e
 
 Tras el éxito de otras startups americanas/españolas como Coverwallet, ClarityAI o Capchase, están buscando montar el equipo de ingeniería en España. Entre otras cosas porque ambos cofundadores hablan castellano, pues Marc es de Barcelona y Andrés es Boliviano/Americano.
 
-Por eso, Upfront busca a su primer/a líder tecnológico/a (VP Engineering) **con experiencia de +2 años en high-growth tech startups** -bien como dev o como manager (IMPORTANTE)- basado/a en Madrid o Barcelona, como punta de lanza para construir, **desde cero**, tanto el equipo técnico (4-6 programadores en el primer año), como la plataforma tecnológica (arquitectura, lenguajes de programación…). Y, para ello, han confiado en nosotros.
+Por eso, Upfront busca a su primer/a líder tecnológico/a (VP Engineering) **con experiencia de +2 años en high-growth tech startups** (IMPORTANTE) -bien como dev o como manager- basado/a en Madrid o Barcelona, como punta de lanza para construir, **desde cero**, tanto el equipo técnico (4-6 programadores en el primer año), como la plataforma tecnológica (arquitectura, lenguajes de programación…). Y, para ello, han confiado en nosotros.
 
 **Sobre el proyecto**, [Upfront](http://www.saveupfront.co) es una nueva plataforma para refinanciar deuda de coches. En EEUU (al igual que en España), el 80% de los coches se compran con un préstamo, y la mayoría de esos préstamos se consiguen en el concesionario, donde los tipos de interés son mucho más elevados que en un banco. Las plataformas de refinanciación ponen en contacto a clientes con un nuevo banco para ahorrarles miles de dólares reduciendo sus pagos mensuales.
 
@@ -122,8 +122,8 @@ Si no cumples con todo al 100%, pero tienes claro que podrías cuadrar con el pu
 * 💸 Salario hasta **€150k**.
 * 💼 Equity, porque en Upfront quieren que seas parte de su éxito
 * 🕔 **flexibilidad horaria**
-* 🩺 Retribución flexible: seguro médico privado, cheques restaurante, transporte, guardería y formación.
-* 🌍 or último, y lo más importante, un reto profesional en un sector -Fintech- en auge, junto a unos fundadores muy TOP.
+* 🩺 Retribución flexible (aun por definir): seguro médico privado, cheques restaurante, transporte, guardería y formación.
+* 🌍 Por último, y lo más importante, un reto profesional en un sector -Fintech- en auge, junto a unos fundadores muy TOP.
 
 
 ## ¿Cómo aplico?
