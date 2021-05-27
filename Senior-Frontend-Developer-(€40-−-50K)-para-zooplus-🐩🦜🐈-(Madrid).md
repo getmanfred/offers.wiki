@@ -10,7 +10,7 @@ De sus más de 800 empleados, 120 trabajan desde la oficina de Madrid. Son una p
 
 Si te interesa esta oportunidad, ¡haznos un ping! Te guiaremos a través de todo el proceso para asegurarnos de que puedas BRILLAR y tener éxito :)
 
-https://github.com/getmanfred/offers/blob/master/images/Zooplus/Zooplus_video.png
+
 
 ## Qué harás
 
