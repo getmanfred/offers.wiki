@@ -39,6 +39,7 @@
 
 # Frontend
 
+* [Frontend Developer (hasta 26K) para Product Hackers 🚀 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(hasta-26K)-para-Product-Hackers-%F0%9F%9A%80-(FULL-REMOTE))
 * [Senior Frontend Developer (€40 − 50K) para zooplus 🐩🦜🐈 (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40-%E2%88%92-50K)-para-zooplus-%F0%9F%90%A9%F0%9F%A6%9C%F0%9F%90%88-(Madrid))
 * [Senior Frontend Developer (€40 − 45K) para TAPTAP Digital (Madrid con posibilidad de REMOTO 100%🏝️)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-TAPTAP-Digital-(Madrid-con-posibilidad-de-REMOTO-100%25%F0%9F%8F%9D%EF%B8%8F))
 * [Frontend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
