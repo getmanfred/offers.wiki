@@ -1,3 +1,5 @@
+>> FINALIZADO
+
 ## Introducción
 
 “Construir un negocio dinámico, hacer que la tecnología sea útil e invertir en comunidades, permite que las personas alcancen su máximo potencial para servir a los demás”. Esto es [Liferay](https://www.liferay.com/es/).
