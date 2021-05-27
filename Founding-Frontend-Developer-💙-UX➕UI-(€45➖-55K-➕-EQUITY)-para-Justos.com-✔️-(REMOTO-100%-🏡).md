@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO CON ÉXITO. JUSTOS ya tiene su nuevo Frontend Developer para seguir creciendo!! :)
+
+***
+
 En esta ocasión traemos un proyecto estartapero de verdad, de los que nos molan 🙌. Los chicos de justos.com nos han pedido que les echemos una mano para que les ayudemos en exclusividad a encontrar a **un/a Founding Frontend Developer** con habilidades UX/UI, y a nosotros nos encantaría poder hacerlo a través de nuestra comunidad.
 
 También están buscando [un/a Founding Backender](https://github.com/getmanfred/offers/wiki/Founding-Backend-Developer-%F0%9F%92%99-Cloud-(%E2%82%AC50%E2%9E%96-60K-%E2%9E%95-EQUITY)-para-Justos.com-%E2%9C%94%EF%B8%8F-(REMOTO-100%25-%F0%9F%8F%A1)), por si conoces a alguien que pudiese interesarle. 
