@@ -10,7 +10,7 @@ Han desarrollado un enfoque único durante estos seis años, que combina estrat�
 
 # Qué harás
 
-En Morgan Media andan buscando **Junior Laravel Dev que sume manos al equipo y aporte aire fresco**, ya que no dan a basto con todas las ideas, tareas  y mejoras que quieren atacar a corto plazo.
+En Morgan Media andan buscando a un/a **Junior Laravel Dev que sume manos al equipo y aporte aire fresco**, ya que no dan a basto con todas las ideas, tareas  y mejoras que quieren atacar a corto plazo.
 Junto con el resto del equipo, **te encargarás de seguir desarrollando y mejorando el propio sistema SaaS de gestión de clientes y servicios**. 
 Estarás en primera línea de trinchera técnica, aprendiendo y mejorando a un gran ritmo. Tu opinión se tendrá en cuenta desde el primer momento. Es muy importante para Morgan Media tener actitud y responsabilidad, incluso para un junior.
 
@@ -21,10 +21,10 @@ Acaba de empezar una gran aventura y tendrás unos compañeros de lujo 💯.
 # En 3 meses...
 Habrás ganado autonomía, aunque seguirás apoyándote en el equipo para encontrar la mejor solución a cualquiera de las tareas que se te propongan. **En estos primeros meses, tus compañeros serán un gran apoyo**.
 
-![GIF HAPPY](https://github.com/getmanfred/offers/blob/master/images/Morgan%20Media/OnboardingGIF1.gif)]
+![GIF HAPPY](https://github.com/getmanfred/offers/blob/master/images/Morgan%20Media/OnboardingGIF1.gif)
 
 # En 6 meses...
-Ya estás en tu zona de confort -no habrá quien te pare☄️-. Sabrás a quién preguntar, en quién apoyarte y cómo responder a tus responsabilidades. **Verás aumentar el nivel de tareas y habrás cambiado alguno de los procesos con tus aportaciones y tu visión crítica**. En este punto empezarás a pedir más responsabilidad y te la darán encantados para que puedas dejar tu sello de identidad en alguno de los nuevos proyectos o los que están por venir.
+Ya estás en tu zona de _confort_ -no habrá quien te pare☄️-. Sabrás a quién preguntar, en quién apoyarte y cómo responder a tus responsabilidades. **Verás aumentar el nivel de tareas y habrás cambiado alguno de los procesos con tus aportaciones y tu visión crítica**. En este punto empezarás a pedir más responsabilidad y te la darán encantados para que puedas dejar tu sello de identidad en alguno de los nuevos proyectos o los que están por venir.
 
 # Cómo lo harás
 El éxito de Morgan Media se basa en el equipo que tienen montado, nunca te sentirás solo/a y tendrás a todo el equipo volcado para ayudarte cuando así lo necesites.
@@ -43,7 +43,7 @@ Para que te hagas una idea, su herramienta esencial en el día a día es Trello 
 - [**Manuela Pastor (CEO)**](https://www.linkedin.com/in/manuela-pastor-05a86120/): ella tuvo la primera visión de lo que sería Morgan Media, y da el callo como la que más. No tiene ni un minuto de descanso al día pero aún así siempre la verás con una sonrisa.
 - [**Cristian Vallina (Director Técnico)**](https://www.linkedin.com/in/cristian-vallina-gonz%C3%A1lez-44b93346/): es quien planifica la estrategia de SEO, conoce el mercado a la perfección y trabaja mano a mano con Manuela para impulsar Morgan Media a lo más alto.
 - [**David Vega (Programador PHP/Laravel)**](https://www.linkedin.com/in/david-vega-l%C3%B3pez-4042b88b/): con más de diez años en el sector, David, será tu compañero de referencia. Desarrolla aplicaciones para entornos web pero cuidado con él porque se adapta a cualquier lenguaje de programación.
-- [**Juan Ríos Trigo (Desarrollo web)**](https://www.linkedin.com/in/juanriostrigos/): el culpable de que la página del team sea así de espectacular. Con más de ocho años de experiencia, no se le escapa nada. 
+- [**Juan Ríos Trigo (Desarrollo web)**](https://www.linkedin.com/in/juanriostrigos/): el culpable de que la página del _team_ sea así de espectacular. Con más de ocho años de experiencia, no se le escapa nada. 
 
 ![FOTO TEAM MORGAN MEDIA](https://github.com/getmanfred/offers/blob/master/images/Morgan%20Media/Eai3zKwWoAURYlN.jpeg)
 
@@ -53,11 +53,11 @@ Todo el equipo está al pie del cañón de **lunes a jueves de 8:00 a 17:00 de l
 
 # Dónde lo harás
 
-La sede central la tienen en [Oviedo 📍](https://www.google.com/maps/place/Asturias+-+Espa%C3%B1a+Pol.+Ind.+Olloniego,+13A+-+33660+Oviedo+-+Asturias+-+Espa%C3%B1a/@43.309817,-5.8202536,3a,75y,80.07h,90t/data=!3m4!1e1!3m2!1sGk9Rt4tjyylyHWsqync4UA!2e0!4m2!3m1!1s0xd36f364713fe8f9:0x281345b60520792f?sa=X&ved=2ahUKEwiW2uHsnuXwAhWThP0HHc0YBAsQxB0wAHoECAUQAg), una de las mejores ciudades para disfrutar de una buena sidra o un buen cachopo (BIENESTAR del bueno 🤌🏻). Estarás día a día rodeado/a de grandes zonas verdes y **a menos de 15 minutos de la ciudad** de Oviedo. Además Morgan Media te ofrece las siguientes facilidades para la movilidad:
+**La sede central la tienen en [Oviedo 📍](https://www.google.com/maps/place/Asturias+-+Espa%C3%B1a+Pol.+Ind.+Olloniego,+13A+-+33660+Oviedo+-+Asturias+-+Espa%C3%B1a/@43.309817,-5.8202536,3a,75y,80.07h,90t/data=!3m4!1e1!3m2!1sGk9Rt4tjyylyHWsqync4UA!2e0!4m2!3m1!1s0xd36f364713fe8f9:0x281345b60520792f?sa=X&ved=2ahUKEwiW2uHsnuXwAhWThP0HHc0YBAsQxB0wAHoECAUQAg)**, una de las mejores ciudades para disfrutar de una buena sidra o un buen cachopo (BIENESTAR del bueno 🤌🏻). Estarás día a día rodeado/a de grandes zonas verdes y **a menos de 15 minutos de la ciudad** de Oviedo. Además Morgan Media te ofrece las siguientes facilidades para la movilidad:
 - **Transporte público**: se te incluirán en la nómina los gastos que esto implique.
-- **Parking accesible**: lugar amplio donde poder estacionar la moto o el coche.
+- **_Parking_ accesible**: lugar amplio donde poder estacionar la moto o el coche.
 
-Esta posición requiere ir presencialmente a sus oficinas, donde tienen un sitio -con todas las medidas de seguridad necesarias- para ti. Así podrás disfrutar del buen ambiente del team y ver cómo crece desde dentro. Y si te gusta el deporte… **¡NOTICIÓN!** Tienes al lado una buena pista de padel 🏓 donde dar rienda suelta a tu pasión después de la jornada laboral.
+Esta posición requiere ir presencialmente a sus oficinas, donde tienen un sitio -con todas las medidas de seguridad necesarias- para ti. Así podrás disfrutar del buen ambiente del _team_ y ver cómo crece desde dentro. Y si te gusta el deporte… **¡NOTICIÓN!** Tienes al lado una buena pista de padel 🏓 donde dar rienda suelta a tu pasión después de la jornada laboral.
 
 # Qué piden
 
