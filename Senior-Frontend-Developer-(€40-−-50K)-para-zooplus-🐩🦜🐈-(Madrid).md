@@ -137,8 +137,8 @@ Eso si, les harán chirivitas los ojos si además:
 
 * 💸 **Salario entre 40-50k €**
 * 💰 Bonus anual 
-* ⛱ 28 días de vacaciones (más 24 y 31 de diciembre si son laborables)
-* 🏥 Seguro médico privado y dental
+* ⛱ 28 días de vacaciones laborables (más 24 y 31 de diciembre si son laborables)
+* 🏥 Seguro médico privado
 * 🏡 **Horario flexible** (se puede empezar a las 7:00) con **algunos días de homeoffice a la semana** (de momento están todos en remoto con la oficina abierta)
 * 🚨 Guardias pagadas y con recuperación de las horas realmente dedicadas
 * 🤓 Formación y cursos, asistencia a conferencias y la posibilidad de crecer en un proyecto propio lleno de retos
