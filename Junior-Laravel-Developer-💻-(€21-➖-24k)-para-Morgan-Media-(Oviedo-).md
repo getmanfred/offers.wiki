@@ -14,16 +14,16 @@ En Morgan Media andan buscando a un/a **Junior Laravel Dev que sume manos al equ
 Junto con el resto del equipo, **te encargarás de seguir desarrollando y mejorando el propio sistema SaaS de gestión de clientes y servicios**. 
 Estarás en primera línea de trinchera técnica, aprendiendo y mejorando a un gran ritmo. Tu opinión se tendrá en cuenta desde el primer momento. Es muy importante para Morgan Media tener actitud y responsabilidad, incluso para un junior.
 
-# En 1 mes...
+### En 1 mes...
 Habrás intentado asimilar todas las horas de formación del proceso de onboarding y **te harán sentir como en casa. Conocerás a todo el equipo, cómo trabajan, a qué se dedica cada uno y te familiarizarás con tus tareas del día a día**. Es normal que este mes sientas que las horas del día no llegan, y que quieras absorber cuanta más información mejor, pero no te agobies. 
 Acaba de empezar una gran aventura y tendrás unos compañeros de lujo 💯.
 
-# En 3 meses...
+### En 3 meses...
 Habrás ganado autonomía, aunque seguirás apoyándote en el equipo para encontrar la mejor solución a cualquiera de las tareas que se te propongan. **En estos primeros meses, tus compañeros serán un gran apoyo**.
 
 ![GIF HAPPY](https://github.com/getmanfred/offers/blob/master/images/Morgan%20Media/OnboardingGIF1.gif)
 
-# En 6 meses...
+### En 6 meses...
 Ya estás en tu zona de _confort_ -no habrá quien te pare☄️-. Sabrás a quién preguntar, en quién apoyarte y cómo responder a tus responsabilidades. **Verás aumentar el nivel de tareas y habrás cambiado alguno de los procesos con tus aportaciones y tu visión crítica**. En este punto empezarás a pedir más responsabilidad y te la darán encantados para que puedas dejar tu sello de identidad en alguno de los nuevos proyectos o los que están por venir.
 
 # Cómo lo harás
