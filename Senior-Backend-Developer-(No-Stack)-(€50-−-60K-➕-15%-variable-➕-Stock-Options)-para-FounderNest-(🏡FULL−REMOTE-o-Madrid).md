@@ -101,6 +101,7 @@ En cuanto a lo técnico, más allá de un stack concreto, en FounderNest es fund
 Dicho esto, buscan a alguien que tenga:
 
 * **Unos 4-5 años de experiencia como backend en startups que hayan desarrollado un producto**, participando desde el inicio (conceptualización) hasta la implementación del mismo y la medición posterior de su impacto.
+* **Más allá del stack, lo que valoran es que la persona tenga sólidos conocimientos en la parte de software, que entienda los fundamentos y que no le asuste cambiar de stack.**
 * **Experiencia aplicando buenas prácticas, patrones de diseño de software y testing automático**, para conseguir un código escalable y fiable.
 * **Autonomía y que haya trabajado dentro de un [equipo empoderado](https://svpg.com/empowered-product-teams/) y en estrecha colaboración con Producto**, proponiendo soluciones técnicas a los diferentes retos que te vas a encontrar en el camino.
 
