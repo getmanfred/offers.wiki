@@ -2,7 +2,7 @@
 
 La empresa nació en Londres en 2013 y desde entonces no dejan de crecer 🚀. En esta ocasión les estamos echando una mano para ampliar el equipo con un/a **Technical Artist**.
 
-Para nosotros siempre es un placer ayudarles porque **es una de esas empresas que pone a sus equipos por encima de todo, que dan mucha importancia a las buenas prácticas y cuya máxima es facilitar un entorno de aprendizaje continuo donde el error es bienvenido y la innovación y la actitud estén por encima de todo. No lo decimos por decir, ¡ya tenemos a varios manfreditas entre sus filas que nos informan de todo 👀!
+Para nosotros siempre es un placer ayudarles porque **es una de esas empresas que pone a sus equipos por encima de todo**, que dan mucha importancia a las buenas prácticas y cuya máxima es facilitar un entorno de aprendizaje continuo donde el error es bienvenido y la innovación y la actitud estén por encima de todo. No lo decimos por decir, ¡ya tenemos a varios manfreditas entre sus filas que nos informan de todo 👀!
 
 ![Technical Artist3](https://github.com/getmanfred/offers/blob/master/images/G%20Games/Technical%20artist%203.gif)
 
