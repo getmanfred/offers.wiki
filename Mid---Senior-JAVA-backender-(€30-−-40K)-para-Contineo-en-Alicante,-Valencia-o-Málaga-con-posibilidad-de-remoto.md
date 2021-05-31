@@ -106,7 +106,7 @@ Ya que el equipo es aun pequeño y tú serás quien se encargue de hacerlo crece
 
 ## Qué ofrecen
 
-*   💸 Salario de entre €40 - 45K
+*   💸 Salario de entre €30 - 40K
 *   🏡 Trabajo 100% remoto.
 *   🛫 Gastos de viajes y dietas en cada visita a las oficinas de Londres
 *   Posibilidad de crear y gestionar un equipo y liderar el desarrollo de la oferta de productos.
