@@ -94,6 +94,7 @@ Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede sa
 *   Que no te asusten las herramientas de visualización de datos como Tableau, PowerBi, Looker o Shiny. 
 *   Creación de ETL's
 *   Gestión de datos estructurados y no estructurados
+*   Buen nivel de inglés, ya que será un idioma que se usará habitualmente en el proyecto. 
 
 <span style="text-decoration:underline;">A nivel personal</span> buscan a alguien que sea...
 
