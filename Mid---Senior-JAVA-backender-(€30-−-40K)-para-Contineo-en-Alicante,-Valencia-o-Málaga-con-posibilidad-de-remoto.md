@@ -62,7 +62,7 @@ El equipo de Contineo está compuesto actualmente por 22 personas divididas entr
 
 [Munir Merchant (CEO)](https://www.linkedin.com/in/munir-merchant-5a15542/): Fundador de la empresa y con el foco en que el producto cubra las necesidades de los clientes existentes y futuros. Se asegura de que Contineo llega alto mientras se disfruta del camino.
 
-[Dinesh Shetty (Director de Tecnología)](https://www.linkedin.com/in/dinesh-shetty-5584835/). Cuenta con muchísima experiencia desarrollando e implementando herramientas en empresas financieras de primer nivel. Trabajarás con él en el día a día y te pasará todo su conocimiento sobre el producto y su visión de hacia dónde van las siguientes etapas.
+[Dinesh Shetty (Director de Tecnología)](https://www.linkedin.com/in/dinesh-shetty-993933a/). Cuenta con muchísima experiencia desarrollando e implementando herramientas en empresas financieras de primer nivel. Trabajarás con él en el día a día y te pasará todo su conocimiento sobre el producto y su visión de hacia dónde van las siguientes etapas.
 
 [Alejandro Escolar (Director de Consultoría)](https://www.linkedin.com/in/aescolar/). El equipo de consultoría identifica problemas actuales de los clientes que se transforman en requerimientos que tienen que ser incluidos en la oferta de Contineo. Alejandro es el responsable de esa tarea. Además si echas de menos hablar en español, será la persona adecuada.
 
