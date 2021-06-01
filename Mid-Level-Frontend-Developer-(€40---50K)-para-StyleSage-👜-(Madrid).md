@@ -97,40 +97,13 @@ Respecto a la metodología, no son muy puristas, pero sí tienen unos principios
 Seguramente te suenen muchos de los nombres que vas a ver a continuación. Cuando se podían hacer eventos físicos, estaban presentes, tanto individual como colectivamente, en muchos de ellos: La PyCon, Codemotion, CommitConf, T3chfest, Django Girls, R-Ladies, Python Madrid, VueJS Madrid…
 
 
-<table>
-  <tr>
-   <td>
-
-<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image6.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image6.jpg" width="" alt="alt_text" title="image_tooltip">
-
-   </td>
-   <td>
-
-<p id="gdcalert7" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image7.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert8">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image7.jpg" width="" alt="alt_text" title="image_tooltip">
-
-   </td>
-  </tr>
-</table>
-
+<img src="https://github.com/getmanfred/offers/blob/master/images/Events%20StyleSage.png">
 
 Dentro del equipo de Product Engineering, currarás mano a mano con las siguientes personas:
 
 **Héctor Pablos:** Product Engineering Team Lead. Estudió ingeniería de software en Valladolid y estuvo trabajando allí durante varios años para consultoras, en proyectos gubernamentales y bancarios y con todo tipo de tecnologías. Hace cinco años dio un giro a su vida y se unió a StyleSage en Madrid, donde lidera el equipo de Product Engineering. En su tiempo libre suele estar en un concierto o festival de música.
 
 **Carlos Vázquez:** Full-Stack developer. Terminó Ingeniería de Software en Madrid hace 6 años y desde entonces ha estado tocando frontend y backend con varias tecnologías. En StyleSage desde hace más de un año, es fácil verle en una terraza criticando la paella que se hace en Madrid. 
-
-
-
-<p id="gdcalert8" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image8.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert9">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image8.png "image_tooltip")
 
 
 Te presentamos también algunos compañeros/as de otros equipos:
@@ -154,17 +127,9 @@ Te presentamos también algunos compañeros/as de otros equipos:
 Orgulloso de ser un ciudadano del mundo, le encanta viajar (ha visitado +50 países). Habla 5 idiomas y ha vivido y trabajado en 9 países antes de enamorarse definitivamente de Madrid por su gente, su sol y su jamón.
 
 
-
-<p id="gdcalert9" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image9.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert10">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image9.png "image_tooltip")
-
-
 También trabajarás codo con codo con otros equipos remotos, como el equipo de business ubicado fuera de España, por lo que es importante una competencia básica en inglés.
 
-Les gusta organizar actividades conjuntas de vez en cuando (aunque desde que empezó el COVID no han podido hacer tantas):
-
+Les gusta organizar actividades conjuntas de vez en cuando (aunque desde que empezó el COVID no han podido hacer tantas)
 
 
 *   Viajes a conferencias
@@ -178,98 +143,28 @@ Les gusta organizar actividades conjuntas de vez en cuando (aunque desde que emp
 *   Karts
 *   …¡Toda sugerencia es bienvenida!
 
-<table>
-  <tr>
-   <td>
 
+<img src="https://github.com/getmanfred/offers/blob/master/images/Team%20Building%20StyleSage.png">
 
-<p id="gdcalert10" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image10.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert11">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image10.jpg" width="" alt="alt_text" title="image_tooltip">
-
-   </td>
-   <td>
-
-<p id="gdcalert11" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image11.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert12">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image11.jpg" width="" alt="alt_text" title="image_tooltip">
-
-   </td>
-  </tr>
-  <tr>
-   <td>
-
-<p id="gdcalert12" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image12.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert13">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image12.jpg" width="" alt="alt_text" title="image_tooltip">
-
-   </td>
-   <td>
-
-<p id="gdcalert13" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image13.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert14">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image13.jpg" width="" alt="alt_text" title="image_tooltip">
-
-   </td>
-  </tr>
-  <tr>
-   <td>
-
-<p id="gdcalert14" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image14.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert15">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image14.jpg" width="" alt="alt_text" title="image_tooltip">
-
-   </td>
-   <td>
-
-<p id="gdcalert15" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image15.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert16">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image15.jpg" width="" alt="alt_text" title="image_tooltip">
-
-   </td>
-  </tr>
-</table>
-
-
-
-## 
-Cuándo lo harás
+## Cuándo lo harás
 
 Horario flexible: no hay una normativa, se espera que asistas a las reuniones del equipo y que los demás sepan cuándo pueden encontrarte trabajando.
 
 Se adaptan para que las obligaciones personales de cada uno sean compatibles con hacer un gran trabajo.
 
 
-## 
-Dónde lo harás
+## Dónde lo harás
 
 Mientras sigamos inmersos en el COVIDgedón, el trabajo es 100% remoto, pero cuando termine, su intención es volver a verse las caras (al menos semanalmente) por la oficina. Tienen pensado volver a un modelo híbrido, donde podrás compaginar el trabajo remoto (1 o 2 días por semana) con el presencial. 
 
 La oficina está en GlueWork, junto al intercambiador de Avenida de América.
 
-
-
-<p id="gdcalert16" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image16.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert17">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image16.jpg "image_tooltip")
-
-
 Actualmente cada uno/a trabaja desde casa y StyleSage colabora con un presupuesto para adaptar tu puesto de trabajo y un complemento económico para los costes adicionales (luz, calefacción, etc., mientras dure esta situación).
 
 
-## 
-Qué piden
+## Qué piden
 
 Los requisitos para este puesto son:
-
-
 
 *   Sólida base de Javascript.
     *   Especialmente asincronía.
@@ -281,12 +176,9 @@ Los requisitos para este puesto son:
 
 Valorable:
 
-
-
 *   Python, Django, y no tener miedo al back.
 
-## 
-Qué ofrecen
+## Qué ofrecen
 
 *   Salario de €40-50K.
 *   23 días laborables de vacaciones al año.
@@ -297,9 +189,8 @@ Qué ofrecen
 **¡No te vas a aburrir! 🤸‍♀️**
 
 
-## 
-¿Cómo aplico?
+## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, solo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=StyleSage_Mar21_BackDev&offer=Back%20Developer%20at%20StyleSage&scoutname=Juanan&scoutmail=juanan%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Backend Developer para StyleSage ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, solo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Frontend_Jun21_StyleSage&offer=Frontend%20Developer%20at%20StyleSage&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Backend Developer para StyleSage ¡Graciñas!
 
-Este proceso está gestionado por [Juanan](https://twitter.com/jadrior), así que, si tienes cualquier pregunta, no dudes en contactarle en juanan@getmanfred.com :)
+Este proceso está gestionado por [Raul Cotrina](https://twitter.com/raulcotrina), así que, si tienes cualquier pregunta, no dudes en contactarle en raul.cotrina@getmanfred.com :)
