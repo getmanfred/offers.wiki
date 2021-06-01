@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO 
+Vidiv ya tiene a su nuevo frontender :D
+***
+
 Nuestros amigos de [Vidiv](https://vidiv.com/) nos han pedido que les echemos una mano y no nos podría hacer más ilusión arrancar esta colaboración.
 
 Su momento es el de muchas de las compañías con las que solemos trabajar y, para nosotros, **uno de los mejores en los que se puede entrar en cualquier organización:**
