@@ -191,6 +191,6 @@ Valorable:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, solo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Frontend_Jun21_StyleSage&offer=Frontend%20Developer%20at%20StyleSage&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Backend Developer para StyleSage ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, solo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Frontend_Jun21_StyleSage&offer=Frontend%20Developer%20at%20StyleSage&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend Developer para StyleSage ¡Graciñas!
 
 Este proceso está gestionado por [Raul Cotrina](https://twitter.com/raulcotrina), así que, si tienes cualquier pregunta, no dudes en contactarle en raul.cotrina@getmanfred.com :)
