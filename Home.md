@@ -82,7 +82,8 @@
 
 # Marketing
 
-
+* [VP de Marketing (€55−65k) en Coches.com 🏎️💨 (Madrid con REMOTO 🏠)
+](https://github.com/getmanfred/offers/wiki/VP-de-Marketing-(%E2%82%AC55%E2%88%9265k)-en-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid-con-REMOTO-%F0%9F%8F%A0))
 
 # Sales
 
