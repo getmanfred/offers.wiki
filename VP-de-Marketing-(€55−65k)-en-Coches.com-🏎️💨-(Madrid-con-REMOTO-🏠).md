@@ -1,12 +1,12 @@
-Volvemos al ataque con [Coches.com](https://www.coches.com/) Tenemos a varios Manfreditas felices entre sus filas, y por lo que nos cuentan: ¡el equipo sigue creciendo!
+Volvemos al ataque con [Coches.com](https://www.coches.com/) Tenemos a varios Manfreditas felices entre sus filas, y por lo que nos cuentan: ¡el equipo sigue creciendo! 🚀
 
-Por si no los conoces, son uno de los principales portales de compraventa y comparativa de coches online. Tienen producto tecnológico propio que van iterando y están presentes en varios países desde hace más de 10 años, con la idea de seguir expandiéndose. Además, desde el año pasado forman parte del paraguas del Banco Santander, aunque son 100% independientes manteniendo el equipo gestor anterior. Si antes ya eran estables, ¡imagínate ahora con el músculo que tienen detrás!
+Por si no los conoces, son uno de los principales portales de compraventa y comparativa de coches online. Tienen producto tecnológico propio que van iterando y están presentes en varios países desde hace más de 10 años, con la idea de seguir expandiéndose. Además, desde el año pasado forman parte del paraguas del Banco Santander, aunque son 100% independientes manteniendo el equipo gestor anterior. Si antes ya eran estables, ¡imagínate ahora con el músculo que tienen detrás!🔥
 
-Hoy por hoy están buscando un VP de Marketing que se sume a su equipo de guerrilla de Marketing para darle gas a nuestra adquisición y retención, desarrollando su carrera con ellos hasta el infinito y más allá. 
+Hoy por hoy están buscando un **VP de Marketing que se sume a su equipo de guerrilla de Marketing para darle gas a nuestra adquisición y retención, desarrollando su carrera con ellos hasta el infinito y más allá.** 
 
 ## Qué harás
 
-Trabajarás en un equipo pequeño de Marketing y Growth. Compuesto por dos personas, un CMO y un CRO ¡Pero no te preocupes! No te aburrirás. También colaborarás con otros equipos de gente estupenda que tienen un grado de cohesión y afinidad brutal.
+Trabajarás en un equipo pequeño de Marketing y Growth. Compuesto por tres personas, un CMO, un CRO y un Trafficker ¡Pero no te preocupes! No te aburrirás. También colaborarás con otros equipos de gente estupenda que tienen un grado de cohesión y afinidad brutal.
 
 **Su necesidad de seguir creciendo hace que tu posición sea indispensable para ampliar el equipo de Marketing.** Te dejamos aquí algunas de las tareas que realizarás:
 
@@ -24,19 +24,19 @@ El equipo de producto te transmitirá su feedback sobre la evolución y las mejo
 
 ### En 1 mes...
 
-Habrás completado tu proceso de onboarding, de la mano del equipo y el CMO. Te habrás familiarizado con todos los procesos de marketing y comunicación internos. **Te habrás empapado de su forma de trabajar y de la propia organización, ¡vamos que te sentirás en tu salsa!**
+✅ Habrás completado tu proceso de onboarding, de la mano del equipo y el CMO. Te habrás familiarizado con todos los procesos de marketing y comunicación internos. **Te habrás empapado de su forma de trabajar y de la propia organización, ¡vamos que te sentirás en tu salsa!** 
 Muy probablemente ya hayas empezado a detectar posibles mejoras y hayas aprendido el nombre de casi todos tus compañeros de trabajo. Y sobre todo, sabrás dónde se esconden las cápsulas del café. 
 
 
 ### En 3 meses...
 
-No tendrás pelos en la lengua. **Tendrás claro el roadmap de la estrategia y todas las acciones recurrentes a llevar a cabo, y te sentirás cómodo/a  opinando sobre ellas.**
+✅ No tendrás pelos en la lengua. **Tendrás claro el roadmap de la estrategia y todas las acciones recurrentes a llevar a cabo, y te sentirás cómodo/a  opinando sobre ellas.**
 Ya tendrás claro el ecosistema de partners y roles, te moverás como pez en el agua con el contacto directo con las otras áreas de producto y negocio de la casa.
 Empezarás a ver el resultado de las primeras acciones y mejoras que hayas implementado ¡Serás uno/a  más del equipo!
 
 ### En 6 meses...
 
-Tras medio año, conocerás al dedillo todos los protocolos, la operativa y los planes de crecimiento de la empresa. Empezarás a tomar más peso en las decisiones de negocio y **te sentirás como pez en el agua con tu rol y tus futuras responsabilidades liderando la estrategia de Marketing.**
+✅ Tras medio año, conocerás al dedillo todos los protocolos, la operativa y los planes de crecimiento de la empresa. Empezarás a tomar más peso en las decisiones de negocio y **te sentirás como pez en el agua con tu rol y tus futuras responsabilidades liderando la estrategia de Marketing.**
 
 
 ## Cómo lo harás
@@ -49,7 +49,7 @@ También te tendrás que coordinar con otras áreas como la creación de conteni
 
 ## Con quién lo harás
 
-Actualmente el equipo  de Marketing está compuesto por dos personas que estarán en tu día a día y los equipos contextuales. Se quieren presentar ellos mismos, así que aquí los tienes :D
+Actualmente el equipo  de Marketing está compuesto por tres personas que estarán en tu día a día y los equipos contextuales. Se quieren presentar ellos mismos, así que aquí los tienes :D
 
 * [Nuño López](https://www.linkedin.com/in/nunolopezcoronado/)  CMO & CPO, espíritu inquieto y crítico. “Llevo más de 12 años en Coches.com donde he hecho prácticamente de todo, con mayor o menor acierto :D. Durante 10 años he trabajado en consultoría de marketing (nunca he querido ser un smoke seller 🚭, que hablen mis clientes mejor para valorar 🎩), en paralelo he emprendido y también montando el método de la escuela de negocios The Valley, donde he sido director asociado del MDBM durante 5 años. Bueno que sí, que se pone mucha literatura y bla bla bla, pero lo importante es que nos conozcas y sepas que; me encantaría ser tu sherpa en tu trayectoria con nosotros.”
 
@@ -61,13 +61,13 @@ Actualmente el equipo  de Marketing está compuesto por dos personas que estará
 Por último, también trabajarás de la mano del equipo editorial y  comunicación formado por 5 magníficos periodistas y los nuevos creadores de video contenido. 
 
 
-## Cuándo lo harás
+## Cuándo lo harás 🕑
 
 La teoría es que tienen un horario y jornada laboral de 9:00 a 18:00 y viernes de 8:00 a 15:00, aunque luego cada persona adapta esas horas a sus circunstancias y a sus necesidades familiares 👶👧
 
 Coches.com es un lugar con flexibilidad horaria y especial cuidado con la conciliación. Una buena muestra de ello es la bajísima rotación que han tenido en la última década. ¡Ah! y muy importante: horario intensivo los viernes así como en verano.
 
-## Dónde lo harás
+## Dónde lo harás 
 
 Desde casa, desde la oficina… ¡¡¡desde donde quieras!!! Antes de que existiera el COVIDgedón, ya era uno de esos equipos locos que practicaban el teletrabajo. Actualmente se están planteando tener un modelo híbrido, donde pudieras trabajar en oficina algunos días por semana y el resto desde donde quieras.
 Por ello siguen manteniendo sus oficinas, que están en todo el centro de Madrid. Literal. Al lado del Apple Store de Sol ([Calle Alcalá 4](https://www.google.es/maps/place/Calle+de+Alcal%C3%A1,+4,+28014+Madrid/@40.4170383,-3.7039591,17z/data=!3m1!4b1!4m5!3m4!1s0xd422880bf2962bd:0xb181cd09820def93!8m2!3d40.4170383!4d-3.7017704?hl=es)).  Donde te esperarán para tu onboarding, bocata de calamares en mano 😜
@@ -121,4 +121,4 @@ Cómo eres:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toqueo escribe directamente a [Marta](mailto:marta@getmanfred.com). Si aún no lo eres, sólo tienes que [rellenar este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Coches.com_Jun21_VPMarketing&offer=VP%20Marketing%20at%20Coches.com&scoutname=Marta&scoutmail=marta%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de VP de Marketing en Coches.com ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque ☎️ o escribe directamente a [Marta](mailto:marta@getmanfred.com). Si aún no lo eres, sólo tienes que [rellenar este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Coches.com_Jun21_VPMarketing&offer=VP%20Marketing%20at%20Coches.com&scoutname=Marta&scoutmail=marta%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de VP de Marketing en Coches.com ¡Graciñas!
