@@ -54,7 +54,7 @@ Actualmente el equipo  de Marketing está compuesto por dos personas que estará
 * [Nuño López](https://www.linkedin.com/in/nunolopezcoronado/)  CMO & CPO, espíritu inquieto y crítico. “Llevo más de 12 años en Coches.com donde he hecho prácticamente de todo, con mayor o menor acierto :D. Durante 10 años he trabajado en consultoría de marketing (nunca he querido ser un smoke seller 🚭, que hablen mis clientes mejor para valorar 🎩), en paralelo he emprendido y también montando el método de la escuela de negocios The Valley, donde he sido director asociado del MDBM durante 5 años. Bueno que sí, que se pone mucha literatura y bla bla bla, pero lo importante es que nos conozcas y sepas que; me encantaría ser tu sherpa en tu trayectoria con nosotros.”
 
 * [Jesús Ramos](https://www.linkedin.com/in/jesusramoslopez/) CRO y hombre orquesta en coches.com donde “he recorrido 6 años de mi carrera. Nací el día de Nochebuena para no perderme la fiesta, y así he seguido con mi curiosidad por todo en la vida. De formación soy licenciado en Marketing, Técnico en Finanzas y Administración y también fuí coach de fútbol. Ahora la mano y brazo ejecutor de marketing :D”
-*  
+
 * El mini-equipo de publicidad compuesto por una _trafficker_ y mujer polivalente [Tania Ruiz](https://www.linkedin.com/in/tania-ruiz-carbajo-074a4366/): "Llevo una trayectoria desde que termine “Publicidad y Relaciones Públicas” en la competencia y hace unos años me cambié al equipo con más proyección en el sector que es Coches.com 😜"
 
 
