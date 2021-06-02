@@ -1,5 +1,5 @@
 
-Nuestros amigos de [Contineo](https://www.contineofrs.com/) están buscando un Senior Java Developer que les ayude, no solo a hacer crecer la rama de software de la compañía sino también a abrir camino para crecer al equipo técnico en España.
+Nuestros amigos de [Contineo](https://www.contineofrs.com/) están buscando un Mid - Senior Java Developer que les ayude, no solo a hacer crecer la rama de software de la compañía sino también a abrir camino para crecer al equipo técnico en España.
 
 El equipo fundador de Contineo cuenta con varias décadas de experiencia a sus espaldas dentro de la industria de prevención de crimen financiero, habiendo trabajado para las principales instituciones financieras a nivel global.
 
