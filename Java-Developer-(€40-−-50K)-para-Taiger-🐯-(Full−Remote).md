@@ -1,4 +1,4 @@
-## Introducción
+> PROCESO CERRADO CON ÉXITO :) Taiger ya tiene a su nuevo developer
 
 Nuestros amigos de Taiger 🐅 vuelven a la carga. Si la semana pasada buscaban a un/a [SRE](https://github.com/getmanfred/offers/wiki/SRE-(%E2%82%AC50-%E2%88%92-60K)-para-Taiger-%F0%9F%90%AF-(100%25-Remoto)), en este caso estáis de suerte, Javeros/as, porque buscan a alguien “de los vuestros” para ampliar el equipo core de desarrollo.
 
