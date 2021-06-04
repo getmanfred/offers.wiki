@@ -62,6 +62,8 @@
 # Data
 
 
+* [Senior Data Scientist (entre €55 y 65K ➕ Stock Options ➕ Perks ➕ Bonus) para Nextail 🏡 Full Remote
+](https://github.com/getmanfred/offers/wiki/Senior-Data-Scientist-(entre-%E2%82%AC55-y-65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * [Data Engineer (€50➖55K) en Mindcurv (Full-Remote 🏠)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(%E2%82%AC50%E2%9E%9655K)-en-Mindcurv-(Full%E2%88%92Remoto-%F0%9F%8F%A0))
 * [Data Engineer (hasta 63K) para Tinybird 🐦 (Full Remote)](https://github.com/getmanfred/offers/wiki/Data-Engineer-(hasta-63K)-para-Tinybird-%F0%9F%90%A6-(Full-Remote))
 * [Senior Data Engineer (hasta €65K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
