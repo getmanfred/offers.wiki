@@ -2,7 +2,7 @@ Meter tecnología a problemas complejos y de grandes dimensiones es siempre un e
 
 Constituida a finales de 2014 y habiendo crecido de cuatro a cien empleados en este tiempo, la naturaleza de los problemas relacionados con datos que afrontan en Nextail han evolucionado (y lo seguirán haciendo) a la misma velocidad. 
 
-Toda la organización está centrada en escalar y mejorar de cara a 2022, año de crecimiento para la compañía. **El equipo de Data Scientist seguirá involucrado en las tareas de forecasting de demanda, machine learning y optimización de las decisión aplicado al Supply Change.** Todo muy cerca del cliente y la realidad pero saliendo de la caja siempre que sea necesario. 
+Toda la organización está centrada en escalar y mejorar de cara a 2022, año de crecimiento para la compañía. **El equipo de Data Scientist seguirá involucrado en las tareas de forecasting de demanda, machine learning y optimización de la decisión aplicado al Supply Change.** Todo muy cerca del cliente y la realidad pero saliendo de la caja siempre que sea necesario. 
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas. Además, nos aseguraremos de que tengáis feedback suficiente en caso de que seáis descartados, es lo mínimo después de que invirtais vuestro tiempo.
 
@@ -26,7 +26,7 @@ En resumen, serás un científico, alguien que toma decisiones basadas en hechos
 
 Conocerás a la mayoría de compañeros de la organización de producto, lo que hace cada departamento de la empresa, los retos técnicos y de negocio y empezarás a incorporar tu visión a la estrategia a largo plazo. 
 
-Muchas cosas empezarán a sonarte y tendrás impresiones bastante completas de los siguientes pasos que vais a dar como equipo. Ten
+Muchas cosas empezarán a sonarte y tendrás impresiones bastante completas de los siguientes pasos que vais a dar como equipo.
 
 Habrás hecho tu primer despliegue a producción y ya estarás trabajando en tu día a día validando y  evolucionando los modelos de forecasting o de optimización. 
 
@@ -37,7 +37,7 @@ Ya estarás inmerso en el proceso de agile data science con sus iteraciones de: 
 
 ### En 6 meses...
 
- Tendrás una foto completa del ecosistema de modelos de Nextail.Y estarás liderando el desarrollo de modelos para hacer posible alguna iniciativa de producto o transversal de data science. 
+Tendrás una foto completa del ecosistema de modelos de Nextail. Y estarás liderando el desarrollo de modelos para hacer posible alguna iniciativa de producto o transversal de data science. 
 
 Ésta será la reacción de tus amigos cuando cuentes las cosas que estás haciendo.
 
@@ -121,7 +121,7 @@ Como siempre, hemos decidido montar una lista con todo lo importante del puesto 
 
 Un puesto de esta magnitud tendrá una remuneración acorde: 
 
-*   **Banda salarial de €50-60K bruto anual + bonus** por objetivos de empresa.
+*   **Banda salarial de €55-65K bruto anual + bonus** por objetivos de empresa.
     *   El bonus es de hasta el 8,33% del salario base anual.
 *   **Stock Options.**
 *   Posibilidad de trabajar desde donde quieras.
