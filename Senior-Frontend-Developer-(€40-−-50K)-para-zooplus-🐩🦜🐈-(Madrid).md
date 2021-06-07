@@ -151,6 +151,6 @@ Eso si, les harán chirivitas los ojos si además:
 
 ## Cómo aplico
 
-Si ya eres manfredita, simplemente péganos un toque o escribe directamente a Marta (marta@getmanfred.com). Si aún no lo eres, sólo tienes que [rellenar este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Zooplus_May21_Frontend&offer=Frontend%20en%20zooplus&scoutname=Marina&scoutmail=silvia%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Frontend Developer en zooplus ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque o escribe directamente a Marta (marta@getmanfred.com). Si aún no lo eres, sólo tienes que [rellenar este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Zooplus_May21_Frontend&offer=Frontend%20en%20zooplus&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Frontend Developer en zooplus ¡Graciñas!
 
 Este proceso está gestionado por Marina, así que, si tienes cualquier pregunta, no dudes en contactarle en marina@getmanfred.com :)
