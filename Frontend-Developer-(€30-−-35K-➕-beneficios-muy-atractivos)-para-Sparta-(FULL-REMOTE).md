@@ -1,4 +1,5 @@
-
+> PROCESO PAUSADO
+***
 
 Después de incorporar dos personas al equipo de Front, **¡retomamos la busqueda para seguir creciendo!**
 
