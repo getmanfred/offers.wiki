@@ -117,6 +117,6 @@ Mantienen un ratio de 2 senior por cada junior, de forma que puedan crear planes
 
 ## Cómo aplico
 
-Si ya eres manfredita, simplemente péganos un toque o escribe directamente a Marta (marta@getmanfred.com). Si aún no lo eres, sólo tienes que [rellenar este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=ProductHackers_May21_JrFront&offer=Frontend%20en%20Produck%20Hackers&scoutname=Marina&scoutmail=silvia%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend Developer en Product Hackers ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque o escribe directamente a Marta (marta@getmanfred.com). Si aún no lo eres, sólo tienes que [rellenar este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=ProductHackers_May21_JrFront&offer=Frontend%20en%20Produck%20Hackers&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend Developer en Product Hackers ¡Graciñas!
 
 Este proceso está gestionado por Marina, así que, si tienes cualquier pregunta, no dudes en contactarle en marina@getmanfred.com :)
