@@ -57,7 +57,6 @@
 # Full-Stack
 
 * [Senior Developer con Buenas Prácticas (No Stack) (€30−40K) para G Games 🎮 (Full−Remote 💻)](https://github.com/getmanfred/offers/wiki/Senior-Developer-con-Buenas-Pr%C3%A1cticas-(No-Stack)-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%8E%AE-(Full%E2%88%92Remote-%F0%9F%92%BB))
-* [Senior Full−Stack Developer (€60 − 80K) para Homespot 📱 (Madrid con remoto)](https://github.com/getmanfred/offers/wiki/Senior-Full%E2%88%92Stack-Developer-(%E2%82%AC60-%E2%88%92-80K)-para-Homespot-%F0%9F%93%B1-(Madrid-con-remoto))
 
 # Data
 
@@ -346,6 +345,8 @@
 * FINALIZADO [Javascript Fullstack Engineer (CHF 60K) para Aragon One FULL REMOTE](https://github.com/getmanfred/offers/wiki/Javascript-Fullstack-Engineer-(CHF-60K)-para-Aragon-One-FULL-REMOTE)
 * FINALIZADO [JavaScript Developer (Node y React) para Badi en Barcelona ☀️ (entre €35 y 45K)](https://github.com/getmanfred/offers/wiki/JavaScript-Developer-(Node-y-React)-para-Badi-en-Barcelona-%E2%98%80%EF%B8%8F-(entre-%E2%82%AC35-y-45K))
 * FINALIZADO [Fullstack Engineer 💻 (€45 − 60K Fijo ➕ €5 − 10K Stock Options) para OriGenAI en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/Fullstack-Engineer-💻-(€45-%E2%88%92-60K-Fijo-➕-€5-%E2%88%92-10K-Stock-Options)-para-OriGenAI-en-Madrid-con-Remoto)
+* FINALIZADO [Senior Full−Stack Developer (€60 − 80K) para Homespot 📱 (Madrid con remoto)](https://github.com/getmanfred/offers/wiki/Senior-Full%E2%88%92Stack-Developer-(%E2%82%AC60-%E2%88%92-80K)-para-Homespot-%F0%9F%93%B1-(Madrid-con-remoto))
+
 
 ## Data
 
