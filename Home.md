@@ -43,7 +43,6 @@
 * [Frontend Developer (hasta 26K) para Product Hackers 🚀 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(hasta-26K)-para-Product-Hackers-%F0%9F%9A%80-(FULL-REMOTE))
 * [Senior Frontend Developer (€40 − 50K) para zooplus 🐩🦜🐈 (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40-%E2%88%92-50K)-para-zooplus-%F0%9F%90%A9%F0%9F%A6%9C%F0%9F%90%88-(Madrid))
 * [Senior Frontend Developer (€40 − 45K) para TAPTAP Digital (Madrid con posibilidad de REMOTO 100%🏝️)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-TAPTAP-Digital-(Madrid-con-posibilidad-de-REMOTO-100%25%F0%9F%8F%9D%EF%B8%8F))
-* [Frontend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * [Medior Frontend Developer (€34 − 39K) para Coches.com 🏎️💨 (Madrid, REMOTE)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-(%E2%82%AC34-%E2%88%92-39K)-para-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid,-REMOTE))
 * [Senior Frontend Developer (€50 ➖ 60k➕ 15% vble) en FounderNest (FULL REMOTE💻 )](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC50-%E2%9E%96--60k%E2%9E%95--15%25-vble)-en-FounderNest-(FULL-REMOTE%F0%9F%92%BB--))
 * [Senior Frontend Developer (entre €50 y 60K ➕ Perks) para MegaRush 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-%E2%82%AC50-y-60K-%E2%9E%95-Perks)-para-MegaRush-%F0%9F%8F%A1-Full-Remote)
@@ -270,6 +269,7 @@
 
 ## Frontend
 
+* FINALIZADO [Frontend Developer (€30 − 35K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(%E2%82%AC30-%E2%88%92-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * FINALIZADO [Founding Frontend Developer 💙 UX➕UI (€45➖ 55K ➕ EQUITY) para Justos.com ✔️ (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Founding-Frontend-Developer-%F0%9F%92%99-UX%E2%9E%95UI-(%E2%82%AC45%E2%9E%96-55K-%E2%9E%95-EQUITY)-para-Justos.com-%E2%9C%94%EF%B8%8F-(REMOTO-100%25-%F0%9F%8F%A1))
 * FINALIZADO [Senior Frontend Developer (€40 − 52K ➕ PERKS) para Liferay (MADRID | FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40-%E2%88%92-52K-%E2%9E%95-PERKS)-para-Liferay-(MADRID-%7C-FULL-REMOTE-%F0%9F%8F%A0))
 * FINALIZADO [Frontend Team Lead (€55 − 65K) en Packlink (🏠 Remote)](https://github.com/getmanfred/offers/wiki/Frontend-Team-Lead-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(%F0%9F%8F%A0-Remote))
