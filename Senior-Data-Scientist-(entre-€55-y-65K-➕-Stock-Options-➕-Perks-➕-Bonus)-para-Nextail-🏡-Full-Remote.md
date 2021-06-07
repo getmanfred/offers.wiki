@@ -72,6 +72,7 @@ Y en el propio equipo de tech:
 
 *   [Alberto Castelo: ](https://www.linkedin.com/in/alberto-castelo-becerra/)Lleva ya 3 años en Nextail, y casi 6 años como data scientist, centrado principalmente en la parte de forecasting, en los últimos años ha construido algunos de los modelos más importantes de Nextail. Ha impulsado las prácticas de MLOps en el equipo. En su tiempo libre practica la escalada.
 *   [Fermín Vicente:](https://www.linkedin.com/in/fvicente/) Más de 12 años de experiencia en desarrollo de software, liderando equipos sin dejar de desarrollar. Ahora lidera la evolución de la plataforma de data science de Nextail, pero no tiene ningún problema en arremangarse y meterse hasta el fondo de los modelos. En su tiempo libre le encanta desarrollar video juegos.
+*  [Dayana Quimbayo](https://www.linkedin.com/in/dayanaquimbayo0614/) se ha unido reciéntenme al equipo, es matemática y lleva dos años trabajando como Data Scientist. Previamente ha trabajado en banca para BBVA, pero hace dos años decidió dar un viraje a su carrera.
 
 
 ![Nextail Team Picture](https://github.com/getmanfred/offers/blob/master/images/Nextail%20Team%20Photos%20Data%20Engineer.jpg)
