@@ -106,7 +106,7 @@ Buscan mejorar como equipo y sumar talento por encima de todo y para encontrar a
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=NinetyNine_May21_iOS&offer=Senior%20iOS%20en%2099&scoutname=Marina&scoutmail=silvia%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de 99 Senior iOS ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=NinetyNine_May21_iOS&offer=Senior%20iOS%20en%2099&scoutname=Marina&scoutmail=marina%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de 99 Senior iOS ¡Graciñas!
 
 Este proceso está gestionado por [Marina](https://twitter.com/MinaMRP), así que, si tienes cualquier pregunta, no dudes en contactarle en marina@getmanfred.com :)
 😃
