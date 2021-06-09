@@ -94,6 +94,8 @@ Trabaja en que los procesos de los equipos sean altamente eficientes alineándol
 
 * [Irene Gómez (Salesforce Tech Lead) - Madrid](https://www.linkedin.com/in/irene-g%C3%B3mez-moreno-91755264/?originalSubdomain=es): Sus responsabilidades son asegurar que Salesforce sea una plataforma robusta y escalable a la par que gestionar los proyectos relacionados con el área de mejorar de la eficiencia de los agentes que acceden a la plataforma. Anteriormente trabajó como Salesforce Tech Lead en BQ.
 
+* [Abel Bendaña (Salesforce Tech Lead) - Madrid](https://www.linkedin.com/in/abel-bendana/?originalSubdomain=es): Abel tiene más de 6 años de experiencia trabajando en salesforce. Actualmente está centrado en la escalabilidad de la plataforma y en su labor de scrum master del equipo de plataforma.  Antes de CoverWallet trabajó en una consultoría especializada en implementaciones de salesforce para la industria farmacéutica.
+
 * [Andrea Carrozo (Senior Backend) - Valencia](https://www.linkedin.com/in/andreacarrozzo/?originalSubdomain=es): Andrea es Senior Ruby engineer en CoverWallet y actualmente está centrado en la escalabilidad de los sistemas que dan soporte a la plataforma en Australia. Antes de CoverWallet trabajó como software developer y project manager en Norauto.
 
 * [Esperanza Amaya-González (Frontend Developer) - Madrid](https://www.linkedin.com/in/esperanzaamaya/?originalSubdomain=es): Esperanza es Frontend Developer en CoverWallet y trabaja en la creación de una nueva plataforma para la gestión de información y usuarios mediante microservicios, automatizando la personalización para nuevas instancias. Además de developer, es epidemióloga, y antes de pasarse a la programación trabajaba en investigación oncológica.
