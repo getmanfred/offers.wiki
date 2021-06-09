@@ -21,6 +21,7 @@
 
 # Backend
 
+* [Senior Software Engineer, Core Backend (€55−65K) en Ninety Nine (Full−Remote🏠)](https://github.com/getmanfred/offers/wiki/Senior-Software-Engineer,-Core-Backend-(%E2%82%AC55%E2%88%9265K)-en-Ninety-Nine-(Full%E2%88%92Remote%F0%9F%8F%A0))
 * [PHP Developer (hasta €30K) en Ruukfy 🏍 (FULL REMOTE 🌄 )](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-%E2%82%AC30K)-en-Ruukfy-%F0%9F%8F%8D-(FULL-REMOTE-%F0%9F%8C%84-))
 * [Solution Architech (entre €70K ➖ 80K) en Mindcurv (Full Remote 🏠)](https://github.com/getmanfred/offers/wiki/Solution-Architech-(entre-%E2%82%AC70K-%E2%9E%96--80K)-en-Mindcurv-(Full-Remote-%F0%9F%8F%A0))
 * [Senior Java Backend Developer (€30−37K) para Corunet (Full-Remote (🏡)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9237K)-para-Corunet-(Full-Remote-%F0%9F%8F%A0))
