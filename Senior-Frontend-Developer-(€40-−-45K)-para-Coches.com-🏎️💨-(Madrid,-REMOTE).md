@@ -1,4 +1,7 @@
 
+> PROCESO FINALIZADO CON ÉXITO. En coches.com ya hay dos nuevos Frontend :)
+***
+
 Nuestros amigos de [Coches.com](https://www.coches.com/) quieren expandir nuevos horizontes, plantear nuevos retos y por ello nos han pedido que les echemos una mano buscando a su Kit: un/a **Senior Frontend Developer** 🏎️💨 que quiera sumarse a este gran equipo que han formado y crecer con ellos.
 
 Están en un momento genial evolucionando el equipo en todos los frentes, asi que si lo que de verdad te gusta es PHP,[¡También quieren conocerte!](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC40%E2%88%9245K)-en-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid%E2%88%92REMOTO-%F0%9F%8F%A0))
