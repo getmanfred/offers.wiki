@@ -89,6 +89,9 @@ Te presentamos a parte de la familia con la que estarás en tu día a día reman
 
 * [Javier de la Cueva (VP of Software Development (ex-facebook))](https://www.linkedin.com/in/javierdelacueva/?originalSubdomain=es): Javier es el VP de Software Development en Coverwallet, se encarga principalmente de asegurar la escalabilidad de los equipos y el éxito de los proyectos poniendo foco en metodologías y procesos. Antes de Coverwallet fue Team manager en Facebook, profesor adjunto en la Universidad Internacional de Valencia (VIU) y Co-founder & CTO de Bookitit.
 
+* [Alberto González (VP of Engineering)](https://www.linkedin.com/in/alberto-gonzalez-lizan/)
+Trabaja en que los procesos de los equipos sean altamente eficientes alineándolos con las necesidades de la compañía. Te podemos asegurar que es un enamorado de los datos y siempre le encontrarás buscando mejoras a cada una de las métricas. Anteriormente Alberto fue CTO de Addentra, y Co-founder de Sportsadvisor. 
+
 * [Irene Gómez (Salesforce Tech Lead) - Madrid](https://www.linkedin.com/in/irene-g%C3%B3mez-moreno-91755264/?originalSubdomain=es): Sus responsabilidades son asegurar que Salesforce sea una plataforma robusta y escalable a la par que gestionar los proyectos relacionados con el área de mejorar de la eficiencia de los agentes que acceden a la plataforma. Anteriormente trabajó como Salesforce Tech Lead en BQ.
 
 * [Andrea Carrozo (Senior Backend) - Valencia](https://www.linkedin.com/in/andreacarrozzo/?originalSubdomain=es): Andrea es Senior Ruby engineer en CoverWallet y actualmente está centrado en la escalabilidad de los sistemas que dan soporte a la plataforma en Australia. Antes de CoverWallet trabajó como software developer y project manager en Norauto.
