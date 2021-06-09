@@ -97,13 +97,12 @@
 
 * [Quality Assurance (€35K ➖ 45K) en Mindcurv (Full➖ Remote 🏠)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-(%E2%82%AC35K-%E2%9E%96--45K)-en-Mindcurv-(Full%E2%9E%96-Remote-%F0%9F%8F%A0))
 * [QA Frontend (€40 − 52K ➕ PERKS) para Liferay (MADRID | FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-QA-(%E2%82%AC40-%E2%88%92-52K-%E2%9E%95-PERKS)-para-Liferay-(MADRID-%7C-FULL-REMOTE-%F0%9F%8F%A0))
-* [Senior QA Automation Engineer (€45 − 55K ➕ stock) en Zscaler (100% Remoto 🏡)
-](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(%E2%82%AC45-%E2%88%92-55K-%E2%9E%95-stock)-en-Zscaler-(100%25-Remoto-%F0%9F%8F%A1))
+* [Senior QA Automation Engineer (€50 − 60K ➕ $50K stock) en Zscaler (100% Remoto 🏡)
+](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-$50K-stock)-en-Zscaler-(100%25-Remoto-%F0%9F%8F%A1))
 
 # DevOps, SRE, SysAd
 
-* [SRE | DevOps (€45−55K ➕ $30K en stock) en Zscaler (Full Remote 🏚️ )
-](https://github.com/getmanfred/offers/wiki/SRE-%7C-DevOps-(%E2%82%AC45%E2%88%9255K-%E2%9E%95-$30K-en-stock)-en-Zscaler-(Full-Remote-%F0%9F%8F%9A%EF%B8%8F-))
+* [SRE | DevOps (€55−60K ➕ $30K en stock) en Zscaler (Full Remote 🏚️ )](https://github.com/getmanfred/offers/wiki/SRE-%7C-DevOps-(%E2%82%AC55%E2%88%9260K-%E2%9E%95-$30K-en-stock)-en-Zscaler-(Full-Remote-%F0%9F%8F%9A%EF%B8%8F-))
 * [Cloud Platform Engineer (hasta €50k) para Nextail (Full−Remote 🏡)](https://github.com/getmanfred/offers/wiki/Cloud-Platform-Engineer-(hasta-%E2%82%AC50k)-para-Nextail-(Full%E2%88%92Remote-%F0%9F%8F%A1))
 * [Mid Level DevOps Azure (entre €40K ➖ 50) en Mindcurv (Madrid 🌐 con Remoto)](https://github.com/getmanfred/offers/wiki/Mid-Level-DevOps-Azure-(entre-%E2%82%AC40K-%E2%9E%96--50)-en-Mindcurv-(Madrid-%F0%9F%8C%90--con-Remoto))
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
