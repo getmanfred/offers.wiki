@@ -4,6 +4,8 @@ Hace poco publicamos una oferta para buscarles [un/a nuevo/a Senior Frontend Dev
 
 Están especializados en la creación de entornos para la gestión de grandes volúmenes de datos (tamaño comida de boda gallega), medios de pago, noSQL y ETL en tiempo real. Y están buscando a varios/as **Senior Java Backend Developers** para seguir desarrollando el back de uno de sus principales clientes, pero siempre, desde sus oficinas con vistas la Torre de Hércules, no en la de su cliente :)
 
+CoruNet no quiere ser solo una empresa de software, también quiere ser un lugar donde poder desarrollarse y llevar una buena vida. Nos encanta uno de sus lemas: "Hacer software de calidad, desde Galicia para todo el mundo, sin llevar una vida de mierda" o su ecuación de la felicidad: "Felicidad = retos profesionales + ambiente laboral + condiciones".
+
 En verano les echamos una mano con la operación [morriña](https://xn--operacionmorria-crb.com/es/), para ayudar a que el talento gallego pudiera volver a casa, ¡y fue todo un éxito! 
 
 
@@ -25,6 +27,8 @@ Y algo que valoran, y esperan de ti, es que no tengas miedo a cuestionar y mejor
 ### En 1 mes…
 
 Deberías haber empezado con ellos antes, ya lo sabemos, pero ha sido ahora, así que deja de lamentarte y disfruta de tu nuevo equipo. Y también de Piti. Piti es una perrita rescatada que será tu compañera también 🐶
+
+Se te asignará un buddy que te acompañará durante estos primeros pasos y te ayudará en tu aterrizaje.
 
 Habrás conocido a muchos de tus casi 100 nuevos compañeros, los retos técnicos a los que te enfrentarás los próximos meses y quién te puede echar una mano cuando no sepas de dónde crear una rama para ese nuevo componente en el que estás trabajando.
 
@@ -62,7 +66,7 @@ Una cosa IMPORTANTE es que **eres de Corunet y trabajas en Corunet**, no trabaja
 
 En Corunet tienen **Líderes de Equipo para ayudarte a sacar lo mejor de ti mismo y desplegar todo tu potencial**...
 
-Su equipo _Delta force_ de Principals, está formado por [Felix Horro](https://www.linkedin.com/in/felixhorro/), Alfonso Parga, [Pedro Menchén](https://www.linkedin.com/in/pedro-mench%C3%A9n-l%C3%B3pez-863b1266/) y Fran Entenza. Mezclan experiencia, buen hacer y siempre estarán para "remangarse" y apoyar donde sea necesario. Quieren que la comunicación fluya lo mejor posible y esta nueva organización gira entorno a esa idea. 
+Su equipo _Delta force_ de Principals, está formado por [Felix Horro](https://www.linkedin.com/in/felixhorro/), Alfonso Parga, [Pedro Menchén](https://www.linkedin.com/in/pedro-mench%C3%A9n-l%C3%B3pez-863b1266/), [José Enrique](https://www.linkedin.com/in/jos%C3%A9-e-garcia-85ab8812/) y Fran Entenza. Mezclan experiencia, buen hacer y siempre estarán para "remangarse" y apoyar donde sea necesario. Quieren que la comunicación fluya lo mejor posible y esta nueva organización gira entorno a esa idea. 
 
 Además, tendrás a tu lado a **David Pardo**, uno de los dos fundadores de Corunet. Es el encargado de la dirección de producción en la empresa. Cuenta con experiencia en la gestión de proyectos desde hace veinte años. Él, junto con el equipo, te asignará el destino en el proyecto más adecuado a tus capacidades.
 
@@ -79,7 +83,9 @@ Seguirán manteniendo la oficina, y si eres de Coruña o quieres pasarte por all
 
 ## Cuándo lo harás
 
-CoruNet no solo ha cambiado a full-remote, también ha cambiado su manera de trabajar. Ahora no tienen horarios fijos. Son informáticos y trabajan por resultados, para qué poner un horario fijo. Simplemente querrán que te coordines con tu equipo 🥇 
+CoruNet no solo ha cambiado a full-remote, también ha cambiado su manera de trabajar. Ahora no tienen horarios fijos, simplemente unas core-hours de 10-14h para asegurarse coincidir si hubiera que poner alguna reunión. Son informáticos y trabajan por resultados, para qué poner un horario fijo. Simplemente querrán que te coordines con tu equipo 🥇
+
+Aparte, en agosto trabajan un poquito menos, 36h, para poder disfrutar de la playa o la piscina 🏊‍♂️
 
 ## Qué piden
 
