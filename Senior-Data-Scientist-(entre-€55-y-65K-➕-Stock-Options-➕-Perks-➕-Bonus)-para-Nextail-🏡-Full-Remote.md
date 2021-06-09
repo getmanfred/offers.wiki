@@ -19,7 +19,7 @@ Por tanto, trabajarás con modelos matemáticos y soluciones que se salen de las
 
 Haber trabajado en un proyecto de software con mayúsculas te ayudará a integrarte en las dinámicas muy rápido, especialmente si te integras en un squad trabajando con solución final. Programar no será un fin en sí mismo pero sí que será relevante en tu día a día.
 
-En resumen, serás un científico, alguien que toma decisiones basadas en hechos, que mide el impacto en negocio de sus acciones y que progresará con ciclos de entrega de valor cortos, siempre validando sus hipótesis con el menor coste posible. La colaboración entre compañeros, especialmente de otros departamentos, es parte inherente de su cultura de transparencia, meritocracia y confianza mutua.
+En resumen, serás un/a científico/a, alguien que toma decisiones basadas en hechos, que mide el impacto en negocio de sus acciones y que progresará con ciclos de entrega de valor cortos, siempre validando sus hipótesis con el menor coste posible. La colaboración entre compañeros, especialmente de otros departamentos, es parte inherente de su cultura de transparencia, meritocracia y confianza mutua.
 
 
 ### En 1 mes...
