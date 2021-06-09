@@ -85,6 +85,13 @@ Es una posición 100% remota. A pesar de ello, tiene oficinas en Torre Europa, P
 
 **Todo el equipo de ingeniería está trabajando de forma remota al 100% y no por causas generadas por el COVID**, con lo cual seguirá siendo así después de la pandemia.
 
+![Equipo Oficinas de Torre Europa urbanData Analytics](https://github.com/getmanfred/offers/blob/master/images/urbanDataAnalytics%20equipo.jpeg)
+
+![Equipo Evento urbanData Analytics](https://github.com/getmanfred/offers/blob/master/images/urbanDataAnalytics%20equipo%202.jpeg)
+
+![Equipo Offsite urbanData Analytics](https://github.com/getmanfred/offers/blob/master/images/urbanDataAnalytics%20equipo%203.jpeg)
+
+
 # Qué piden
 En su wishlist:
 
