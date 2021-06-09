@@ -24,7 +24,7 @@ La historia de este producto empieza con Appsulate**, una empresa que [*Zscaler 
 
 La solución que ideó Appsulate fue crear un escudo entre la web y el usuario: *todo el contenido se renderiza en un contenedor aislado, y al usuario sólo se le envían los píxeles*. La información confidencial, o el código dañino se queda en el contenedor sin poder salir :)
 
-Como **Senior QA Automation Engineer** te  unirás al equipo de ingeniería de _Remote Browser Isolation_ y junto a ellos, evolucionarás sus productos más emblemáticos: ZIA y ZPA. **Están buscando a una persona que va a jugar un papel clave en todas las fases del ciclo de desarrollo y que se va a responsabilizar de la mejora general de la calidad en el área de QA** aplicando habilidades de _problem-solving_, mejores prácticas QA y varias herramientas.
+Como **Senior QA Automation Engineer** te  unirás al equipo de ingeniería de _Remote Browser Isolation_ y junto a ellos, evolucionarás sus productos más emblemáticos: ZIA y ZPA. **Están buscando a una persona que va a jugar un papel clave en todas las fases del ciclo de desarrollo y que se va a responsabilizar de la mejora general de la calidad en el área de QA** aplicando habilidades de _problem-solving_, mejores prácticas QA y varias herramientas. Tu foco estará puesto en Java y la automatización con Selenium. 
 
 Es un equipo pequeño y distribuido, que trabaja de forma rápida y vive a la vanguardia de la ingeniería del software. Apasionados del open source, pero sin miedo a construir y optimizar cuando sea necesario. Y su filosofía es _“done is better than perfect”_, en un entorno donde el ritmo es frenético, se necesita gente que tome la iniciativa. Además, en este rol tratarás con clientes, expertos en cada área, desarrolladores e ingenieros de QA de todo el mundo.
 
@@ -74,7 +74,7 @@ Aquí tienes un _sneak peek_ de lo que te podrás encontrar con ellos:
 * Backend: GoLang/Node.js para la mayoría de microservicios con algo de  Java, _ no J2EE, este melón lo abrirán en los próximos 9-12 meses
 * Infraestructura/Automation: Kubernetes on AWS EKS, Terraform, Ansible 
 * Monitorización: Prometheus, ElasticSearch, Grafana, Kibana 
-* Test Automation: Selenium with Java / Puppeteer + Javascript + GoLang (para Performance Tooling) + Sikuli/OpenCV (para image recognition)
+* **Test Automation: Selenium with Java** / Puppeteer + Javascript + GoLang (para Performance Tooling) + Sikuli/OpenCV (para image recognition)
 * CI/CD: Jenkins
 * Source code:GitHub
 
@@ -145,7 +145,7 @@ Zscaler busca una persona que preste bastante atención a los detalles. Además,
 
 ## Qué ofrecen		
 
-*   Un salario bruto de **€45 - 55K más $50,000 en stock** (RSU, Restricted Stock Units, en concreto) según tu experiencia
+*   Un salario bruto de **€50 - 60K más $50,000 en stock** (RSU, Restricted Stock Units, en concreto) según tu experiencia
 
 Además, todas las ventajas de pertenecer a la familia Zscaler, un Unicornio de Silicon Valley, trabajarás en la plataforma SaaS de seguridad líder en el mundo. Sus ventajas se engloban en varios puntos, **Salud y Bienestar**:
 
