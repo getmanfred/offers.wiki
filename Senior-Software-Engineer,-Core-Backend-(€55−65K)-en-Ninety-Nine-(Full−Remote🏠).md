@@ -21,7 +21,7 @@ Si os interesa el puesto ([english version here](https://ninetynine.com/unete-al
 
 Trabajarás con el resto del equipo para, entre otras cosas: 
 
-* **Implementar y mantener las integraciones con los partners a más a bajo nivel** (las conexiones con bancos y brokers de mercados, incluido el [protocolo FIX](https://en.wikipedia.org/wiki/Financial_Information_eXchange#:~:text=The%20Financial%20Information%20eXchange%20(FIX,to%20securities%20transactions%20and%20markets.) que usan). 
+* **Implementar y mantener las integraciones con los partners a más a bajo nivel** las conexiones con bancos y brokers de mercados, incluido el protocolo FIX que usan.
 * **Definir los mejores canales y procesos para monitorizar que todo funcione como debe ser,** o que se disparen las alertas adecuadas cuando algo no vaya como se espera. 
 * **Coordinar los _sprint planning_ con el resto de equipos de ingeniería y operaciones, facilitando soluciones a aquellas necesidades que se planteen y reportando directamente a Enrique (Head of Engineering).**
 
