@@ -21,6 +21,7 @@
 
 # Backend
 
+* [Senior Java Backend Developer (€30−37K) para Corunet (Full-Remote (🏡)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9237K)-para-Corunet-(Full-Remote-%F0%9F%8F%A0))
 * [Junior Laravel Developer 💻 (€21 ➖ 24k) para Morgan Media (Oviedo)](https://github.com/getmanfred/offers/wiki/Junior-Laravel-Developer-%F0%9F%92%BB-(%E2%82%AC21-%E2%9E%96-24k)-para-Morgan-Media-(Oviedo-))
 * [PHP Developer (€40−45K) en Coches.com 🏎️💨 (Madrid−REMOTO 🏠)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC40%E2%88%9245K)-en-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid%E2%88%92REMOTO-%F0%9F%8F%A0))
 * [Senior Backend Developer (€45 − 55K) para Meep 🛴 (Full−Remote 🏠)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC45-%E2%88%92-55K)-para-Meep-%F0%9F%9B%B4-(Full%E2%88%92Remote-%F0%9F%8F%A0))
@@ -29,7 +30,6 @@
 * [Software Developer PHP➕ JS (€35 − 45k) para Kronte 🎮 ( Málaga ☀️ o Full−Remote)](https://github.com/getmanfred/offers/wiki/Software-Developer-PHP%E2%9E%95-JS-(%E2%82%AC35-%E2%88%92-45k)-para-Kronte-%F0%9F%8E%AE--(-M%C3%A1laga-%E2%98%80%EF%B8%8F-o-Full%E2%88%92Remote))
 * [Senior Backend Developer (No Stack) (€50 − 60K ➕ 15% variable ➕ Stock Options) para FounderNest (🏡FULL−REMOTE o Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(No-Stack)-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-15%25-variable-%E2%9E%95-Stock-Options)-para-FounderNest-(%F0%9F%8F%A1FULL%E2%88%92REMOTE-o-Madrid))
 * [Backend Node Developer (€40 − 65K) para Aircall 📞 (Madrid−Remoto 60% after COVID)](https://github.com/getmanfred/offers/wiki/Backend-Node-Developer-(%E2%82%AC40-%E2%88%92-65K)-para-Aircall-%F0%9F%93%9E-(Madrid%E2%88%92Remoto-60%25-after-COVID))
-* [Senior Java Backend Developer (€30−37K) para Corunet (A Coruña 🌊 con Remoto)](https://github.com/getmanfred/offers/wiki/Senior-Java-Backend-Developer-(%E2%82%AC30%E2%88%9237K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A-con-Remoto))
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [🌱 Java Backend Developer (€40 − 45K ➕ Perks) para Energía Independiente 🔋 Madrid con remoto parcial](https://github.com/getmanfred/offers/wiki/🌱-Java-Backend-Developer-(€40-%E2%88%92-45K-➕-Perks)-para-Energ%C3%ADa-Independiente-🔋-Madrid-con-remoto-parcial)
