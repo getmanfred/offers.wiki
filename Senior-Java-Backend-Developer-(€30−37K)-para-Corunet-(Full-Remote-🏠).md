@@ -31,7 +31,7 @@ Habrás conocido a muchos de tus casi 100 nuevos compañeros, los retos técnico
 
 ### En 3 meses...
 
-Trabajas en una oficina con vistas a la Torre de Hércules, a la playa de Riazor y Orzán. Ya conoces tus responsabilidades, a tu equipo, y has discutido con Daniel y David (los fundadores) sobre cómo va el Dépor este año.
+Ya conoces tus responsabilidades, a tu equipo, y has discutido con Daniel y David (los fundadores) sobre cómo va el Dépor este año.
 
 Has comprobado de primera mano que este trabajo es compatible con estudios, con tu vida privada y con la vida más allá del trabajo: si sabes cantar (y/o te atreves), tienen un grupo, _The Corunettes_, que aunque hace un tiempo que no se juntan, igual eres el catalizador para hacer de nuevo _jam sessions_. Además, les gustan los juegos mesa y hay algún aficionado a las _sneakers_…
 
@@ -48,8 +48,6 @@ Conocerás proyectos en los que hay retos que no puedes dejar pasar, habrás apr
 ## Cómo lo harás
 
 Corunet es una gran familia... y como en todas las familias, hay a quien le gustan los chistes malos (aunque igual eres tú el que los cuentas 😈 ). Así que disfrutarás de buen humor, gifs, memes...
-
-Saben que no es fácil coordinar el trabajo, el colegio y la familia, así que si lo necesitas, puedes llevarte a la oficina a quién te haga falta, CUANDO QUIERAS.
 
 En cuanto a la metodología de trabajo, trabajan de forma ágil y pragmática. Internamente, organizan **sprints cortos** (de 15 días) para desarrollar funcionalidades muy definidas, y asegurarse de que el proyecto **crezca de forma muy estable**. 
 
@@ -72,21 +70,16 @@ Además, tendrás a tu lado a **David Pardo**, uno de los dos fundadores de Coru
 ![Corunet](/getmanfred/offers/blob/master/images/Corunet-team.jpg "Team Corunet")
 
 
-## Cuándo lo harás
-
-En Corunet hay flexibilidad horaria DE VERDAD, la entrada es **de 08:00 a 10:00 horas** y tendrás el tiempo que quieras para comer en la oficina o ir a casa. Los viernes acabarás tomando algo (ahora virtualmente ;) con el equipo a las 14:00, porque por las tardes no trabajan, el fin de semana empieza antes :)
-
-
 ## Dónde lo harás
 
-Hasta que pase la pandemia todos los integrantes del equipo trabajan desde casa. Esperan poder volver a la normalidad a lo largo de este año, y les gustaría que fueras a la oficina de manera regular, para no perder el contacto con el equipo y hacer team-building. Si estás lejos de Coruña, no te preocupes, simplemente con ir un par de días al mes será suficiente.
-
-Tienen la oficina en Sor Joaquina 6 Zona de San Roque de Afuera (A Coruña), con vistas a la Torre de Hércules. Con lo que es muy **fácil llegar a la oficina** en transporte público, caminando por el paseo marítimo o aparcar cerca. Y podemos confirmar™, porque hemos estado allí, que el ambiente en la oficina es GENIAL (y huele a Atlántico).
+CoruNet ha dado un [golpe encima de la mesa](https://twitter.com/Corunet/status/1398264095678382080) y ha anunciado que cambian a un modelo **full remote**.
+Seguirán manteniendo la oficina, y si eres de Coruña o quieres pasarte por allí, siempre tendrás un puesto para ti, pero ya no hay vuelta atrás, el teletrabajo ha llegado para quedarse en CoruNet.
 
 ![Corunet](/getmanfred/offers/blob/master/images/Corunet-oficina1.jpg "Corunet oficina 1")
 
-![Corunet](/getmanfred/offers/blob/master/images/corunet-oficina-2.jpg "Corunet oficina 2")
+## Cuándo lo harás
 
+CoruNet no solo ha cambiado a full-remote, también ha cambiado su manera de trabajar. Ahora no tienen horarios fijos. Son informáticos y trabajan por resultados, para qué poner un horario fijo. Simplemente querrán que te coordines con tu equipo 🥇 
 
 ## Qué piden
 
@@ -117,15 +110,14 @@ Sabemos que no es tarea fácil, pero **para el pleno al 10**:
 Son un equipo de casi **100 personas** que se dedican al desarrollo de **software a medida** y están muy orgullosos del **buen ambiente** que siempre han tenido, e intentan crear las mejores condiciones posibles para mantenerlo (rmmbr _Manfred Certified™_):
 
 
-*   Para compaginar el trabajo con el resto de tu vida, **Flexibilidad horaria.** Entrada de 08:00 a 10:00 horas y el tiempo que quieras para comer en la oficina o ir a casa.
+*    **Flexibilidad horaria** Para compaginar el trabajo con el resto de tu vida 
 *   Para este puesto un **Salario bruto de entre €30-37K** dependiendo de tu experiencia y habilidades.
-*   **Están en A Coruña**, al pie del paseo marítimo y al lado del MUNCYT: es fácil llegar en transporte público, caminando y aparcar cerca. Pero como mandan las circunstancias, **ahora mismo están trabajando en REMOTO**. En un futuro, su idea, más allá de que les gusta estar juntos, es coincidir periódicamente pero poder seguir teletrabajando, según las necesidades de cada uno.
+*   **Trabajo 100% remoto**
 *   **Puesto estable.** Tienen un índice de rotación muy bajo y les gusta incorporar a personas que piensan en el medio/largo plazo.
 *   **Plan de carrera con revisiones semestrales :)**
-*   Café, té, Coca-Cola, fruta... a tu libre disposición en la oficina, nevera, microondas, hornillo y dos salas de descanso, una habilitada para comer y otra con sofá y puffs.
-*   Viernes de cañas, refrescos o similares. No trabajan los viernes por la tarde y de 14:00 a 15:00 se toman algo todos los equipos juntos.
+*   Si quieres ir algún día a la oficina: café, té, Coca-Cola, fruta... a tu libre disposición, nevera, microondas, hornillo y dos salas de descanso, una habilitada para comer y otra con sofá y puffs. Aparte, es una oficina _dog-friendly_. 🐶
+*   Si estás por Coruña: viernes de cañas, refrescos o similares.
 *   **Conciliación familiar** y calidad de vida.
-*   Una oficina _dog-friendly_. 🐶
 *   Pack de bienvenida (_delicatessen_ locales, entradas para algún espectáculo o acontecimiento deportivo).
 *   Carrera profesional para que no te estanques.
 
