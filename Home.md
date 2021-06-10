@@ -55,7 +55,7 @@
 
 # Full-Stack
 
-* [Fullstack −traes React y te enseñan Node 😲− Developer (€40 − 45K) para TAPTAP Digital (Madrid con posibilidad de REMOTO 100% 🏝️)](https://github.com/getmanfred/offers/wiki/Fullstack-%E2%88%92traes-React-y-te-ense%C3%B1an-Node-%F0%9F%98%B2%E2%88%92-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-TAPTAP-Digital-(Madrid-con-posibilidad-de-REMOTO-100%25-%F0%9F%8F%9D%EF%B8%8F))
+* [Fullstack −traes React y te enseñan Node 😲− Developer (€40 − 45K) para TAPTAP Digital](https://github.com/getmanfred/offers/wiki/Fullstack-%E2%88%92traes-React-y-te-ense%C3%B1an-Node-%F0%9F%98%B2%E2%88%92-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-TAPTAP-Digital-(Madrid-con-posibilidad-de-REMOTO-100%25-%F0%9F%8F%9D%EF%B8%8F))
 * [Senior Developer con Buenas Prácticas (No Stack) (€30−40K) para G Games 🎮 (Full−Remote 💻)](https://github.com/getmanfred/offers/wiki/Senior-Developer-con-Buenas-Pr%C3%A1cticas-(No-Stack)-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%8E%AE-(Full%E2%88%92Remote-%F0%9F%92%BB))
 
 # Data
