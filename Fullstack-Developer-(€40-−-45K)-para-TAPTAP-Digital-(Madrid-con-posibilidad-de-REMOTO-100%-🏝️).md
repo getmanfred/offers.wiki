@@ -1,4 +1,4 @@
-**¿Te gustaría convertirte en un perfil Fullstack?** pues estás de suerte ya que nuestros amigos de [TAPTAP](https://www.taptapdigital.com/) quieren aumentar la familia con un Fullstack Developer. 
+**¿Te gustaría convertirte en un perfil Fullstack?** pues estás de suerte 😃 ya que nuestros amigos de [TAPTAP](https://www.taptapdigital.com/) quieren aumentar la familia con un Fullstack Developer. 
 
 TAPTAP es una compañía centrada en la innovación en [AdTech](https://www.iebschool.com/blog/que-es-adtech-publicidad-online/) y [Martech](https://www.iebschool.com/blog/que-es-el-martech-ventajas-y-herramientas-marketing-digital/). **Proporcionan soluciones de Publicidad y Location Intelligence Marketing** en 10 países de Europa, África, Norteamérica y Sudamérica 🌍.
 
