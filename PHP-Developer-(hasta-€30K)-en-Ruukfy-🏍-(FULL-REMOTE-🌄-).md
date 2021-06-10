@@ -1,4 +1,4 @@
-No todo el mundo tiene la oportunidad de ser el tercer integrante de una empresa que no para de crecer. Estamos acompañando en este caso a **Ruukfy** a encontrar el eslabón perfecto para su equipo, **un/a PHP Developer con ganas  de arrasar y mejorar su software**. 
+Estamos acompañando en este caso a **Ruukfy** a encontrar el eslabón perfecto para su equipo, **un/a PHP Developer con ganas  de arrasar y mejorar su software**. 
 
 Por si no los conoces, la gente de **[Ruukfy](https://ruukfy.io/)** tienen una plataforma cloud (SaaS) B2B que **proporciona todas las herramientas necesarias para digitalizar y automatizar el departamento de posventa/recambios de empresas del sector de las dos ruedas** 🏍. ¿En qué se traduce eso? Son el canal de comunicación entre los fabricantes/importadores y sus clientes: a través del equipo, los clientes realizan los pedidos de piezas, gestionan las garantías o consultan toda la información que tienen disponible -entre otras funciones-. No se conforman con poco, **aspiran a crear el mejor _Portal Dealer_ visto hasta la fecha**. 
 
