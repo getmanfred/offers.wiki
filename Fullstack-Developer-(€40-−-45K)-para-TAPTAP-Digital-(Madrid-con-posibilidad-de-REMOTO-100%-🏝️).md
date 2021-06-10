@@ -1,4 +1,4 @@
-Nuestros amigos de [TAPTAP](https://www.taptapdigital.com/) quieren aumentar la familia con un/a Senior Frontend Developer. 
+¿Te gustaría convertirte en un perfil Fullstack? pues estás de suerte ya que nuestros amigos de [TAPTAP](https://www.taptapdigital.com/) quieren aumentar la familia con un Fullstack Developer. 
 
 TAPTAP es una compañía centrada en la innovación en [AdTech](https://www.iebschool.com/blog/que-es-adtech-publicidad-online/) y [Martech](https://www.iebschool.com/blog/que-es-el-martech-ventajas-y-herramientas-marketing-digital/). **Proporcionan soluciones de Publicidad y Location Intelligence Marketing** en 10 países de Europa, África, Norteamérica y Sudamérica 🌍.
 
@@ -16,7 +16,7 @@ Son ambiciosos, exigentes y optimistas. Son emprendedores y trabajan juntos como
  
 **Formarás parte del equipo de ingeniería** trabajando con librerías y componentes Javascript para web utilizando bibliotecas como React o Vue. 
 
-Como frontender, **el grueso de tu trabajo se centrará en la parte del front**, pero vas a tener ocasión de ver muy de cerca el back y podrás ir asumiendo cada vez más tareas en esta parte 😉.
+Como nuevo/a integrante del equipo, **el grueso de tu trabajo se centrará en la parte del front**, pero vas a tener ocasión de ver muy de cerca el back y podrás ir asumiendo cada vez más tareas en esta parte 😉.
 
 Cualquiera de las siguientes tareas podrían, perfectamente, formar parte de tu día a día en TAPTAP:
 
@@ -112,8 +112,9 @@ Cuando todo vuelva a la normalidad, les gustaría juntarse al menos una vez por 
 
 Requisitos:
 
-* Tienes, al menos, **3 años de experiencia a nivel laboral desarrollando en la parte frontend.**
-* **Parte de este tiempo lo has hecho con React, Vue o Angular** y esperan que tengas muy buen conocimiento de las **bases de Javascript**.
+* Tienes, al menos, **3 años de experiencia a nivel laboral desarrollando en la parte frontend o en el backend.**
+* **Parte de este tiempo lo has hecho con React o con Node**, pero ⚠️DON'T PANICK⚠️ si solo cuentas con experiencia en React te podrán formar en Node y viceversa.
+* Eso sí, esperan que tengas muy buen conocimiento de las **bases de Javascript**.
 * La **integración de APIs REST** dentro del frontend no tiene secretos para ti.
 * Experiencia con prácticas de metodología **agile (Scrum, Jira)**.
 
