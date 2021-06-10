@@ -118,6 +118,7 @@
 
 # Team Lead / Engineer Manager
 
+* [Engineer Manager (€55 − 75K ➕ 10−20% variable) para CoverWallet 🚀 (Madrid | Valencia | Sevilla − Remoto Parcial)](https://github.com/getmanfred/offers/wiki/Engineer-Manager-(%E2%82%AC55-%E2%88%92-75K-%E2%9E%95-10%E2%88%9220%25-variable)-para-CoverWallet-%F0%9F%9A%80-(Madrid-%7C-Valencia-%7C-Sevilla-%E2%88%92-Remoto-Parcial))
 * [VP of Engineering (hasta €150K ➕ Equity) para UpFront 🚘  (MAD − BCN 🌇 )](https://github.com/getmanfred/offers/wiki/VP-of-Engineering-(hasta-%E2%82%AC150K-%E2%9E%95-Equity)-para-UpFront-%F0%9F%9A%98--(MAD-%E2%88%92-BCN-%F0%9F%8C%87-))
 * [Engineering Manager (€55 − 65K) en Packlink (Madrid  🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(Madrid--%F0%9F%8F%A1-Full-Remote))
 * [Engineering Manager (hasta €65K ➕ Stock Options ➕ Perks) para Nextail 🏡  Full Remote](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1--Full-Remote-%7C-Segunda-posici%C3%B3n)
