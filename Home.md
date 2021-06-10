@@ -45,7 +45,6 @@
 * [Mid Level Frontend Developer (€40 ➖ 50K) para StyleSage 👜 (Madrid)](https://github.com/getmanfred/offers/wiki/Mid-Level-Frontend-Developer-(%E2%82%AC40-%E2%9E%96-50K)-para-StyleSage-%F0%9F%91%9C-(Madrid))
 * [Frontend Developer (hasta 26K) para Product Hackers 🚀 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(hasta-26K)-para-Product-Hackers-%F0%9F%9A%80-(FULL-REMOTE))
 * [Senior Frontend Developer (€40 − 50K) para zooplus 🐩🦜🐈 (Madrid)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40-%E2%88%92-50K)-para-zooplus-%F0%9F%90%A9%F0%9F%A6%9C%F0%9F%90%88-(Madrid))
-* [Senior Frontend Developer (€40 − 45K) para TAPTAP Digital (Madrid con posibilidad de REMOTO 100%🏝️)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-TAPTAP-Digital-(Madrid-con-posibilidad-de-REMOTO-100%25%F0%9F%8F%9D%EF%B8%8F))
 * [Senior Frontend Developer (€50 ➖ 60k➕ 15% vble) en FounderNest (FULL REMOTE💻 )](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC50-%E2%9E%96--60k%E2%9E%95--15%25-vble)-en-FounderNest-(FULL-REMOTE%F0%9F%92%BB--))
 * [Senior Frontend Developer (entre €50 y 60K ➕ Perks) para MegaRush 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-%E2%82%AC50-y-60K-%E2%9E%95-Perks)-para-MegaRush-%F0%9F%8F%A1-Full-Remote)
 * [Medior Frontend Developer con CSS (€30➖ 35K) para ShareCRF 🩺 (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-con-CSS-(%E2%82%AC30%E2%9E%96-35K)-para-ShareCRF-%F0%9F%A9%BA-(REMOTO-100%25-%F0%9F%8F%A1))
@@ -56,6 +55,7 @@
 
 # Full-Stack
 
+* [Fullstack −traes React y te enseñan Node 😲− Developer (€40 − 45K) para TAPTAP Digital (Madrid con posibilidad de REMOTO 100% 🏝️)](https://github.com/getmanfred/offers/wiki/Fullstack-%E2%88%92traes-React-y-te-ense%C3%B1an-Node-%F0%9F%98%B2%E2%88%92-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-TAPTAP-Digital-(Madrid-con-posibilidad-de-REMOTO-100%25-%F0%9F%8F%9D%EF%B8%8F))
 * [Senior Developer con Buenas Prácticas (No Stack) (€30−40K) para G Games 🎮 (Full−Remote 💻)](https://github.com/getmanfred/offers/wiki/Senior-Developer-con-Buenas-Pr%C3%A1cticas-(No-Stack)-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%8E%AE-(Full%E2%88%92Remote-%F0%9F%92%BB))
 
 # Data
