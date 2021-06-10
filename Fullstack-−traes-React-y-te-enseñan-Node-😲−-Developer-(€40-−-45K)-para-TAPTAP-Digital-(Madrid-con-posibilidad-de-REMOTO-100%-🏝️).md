@@ -1,4 +1,4 @@
-Estamos acostumbrados a ver, cada vez más, ofertas de FULLSTACK, Dioses de la programación capaces de armar un producto software, hacerlo bonito y además bien, pero muy pocas tienen _sentidiño_
+Estamos acostumbrados a ver, cada vez más, ofertas de FULLSTACK, Dioses de la programación capaces de armar un producto software, hacerlo bonito y además bien, pero muy pocas tienen _sentidiño_.
 
 Nuestros amigos de [TAPTAP](https://www.taptapdigital.com/), sin embargo, le han dado un enfoque que nos llama bastante la atención -> "Traete una de las dos partes y nosotros te enseñamos la que te falta". 👏👏  ASÍ SI 👏👏
 
