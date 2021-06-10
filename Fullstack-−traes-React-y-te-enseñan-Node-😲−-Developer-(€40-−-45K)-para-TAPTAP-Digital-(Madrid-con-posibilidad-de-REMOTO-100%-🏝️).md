@@ -140,4 +140,4 @@ Puntos Extra:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=TAPTAP_May21_FrontJS&offer=Frontend%20Developer%20at%20TAPTAP&scoutname=Silvia&scoutmail=silvia%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Frontend Developer en TAPTAP ¡Graciñas! Este proceso está gestionado por Silvia, así que, si tienes cualquier pregunta, no dudes en contactarle en silvia@getmanfred.com :)
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=TAPTAP_May21_FrontJS&offer=Frontend%20Developer%20at%20TAPTAP&scoutname=Silvia&scoutmail=silvia%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Fullstack Developer en TAPTAP ¡Graciñas! Este proceso está gestionado por Silvia, así que, si tienes cualquier pregunta, no dudes en contactarle en silvia@getmanfred.com :)
