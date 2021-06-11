@@ -38,6 +38,7 @@
 * [🌱 Java Backend Developer (€40 − 45K ➕ Perks) para Energía Independiente 🔋 Madrid con remoto parcial](https://github.com/getmanfred/offers/wiki/🌱-Java-Backend-Developer-(€40-%E2%88%92-45K-➕-Perks)-para-Energ%C3%ADa-Independiente-🔋-Madrid-con-remoto-parcial)
 *  [Senior Backend Engineer (€50 − 60K ➕ Stock ➕ Perks) para Streamloots en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95--Stock-%E2%9E%95--Perks)-para-Streamloots-en-REMOTO-100%25)
 *  [Tech Lead − NO STACK − (€65 − 75K) para eKuore ❤️ FULL REMOTE o híbrido](https://github.com/getmanfred/offers/wiki/Tech-Lead-%E2%88%92-NO-STACK-%E2%88%92-(%E2%82%AC65-%E2%88%92-75K)-para-eKuore-%E2%9D%A4%EF%B8%8F---FULL-REMOTE-o-h%C3%ADbrido)
+[Mid Senior JAVA backender (€30 − 40K) para Contineo en Alicante, Valencia o Málaga [O FULL REMOTE 🚌]](https://github.com/getmanfred/offers/wiki/Mid---Senior-JAVA-backender-(%E2%82%AC30-%E2%88%92-40K)-para-Contineo-en-Alicante,-Valencia-o-M%C3%A1laga-%5BO-FULL-REMOTE-%F0%9F%9A%8C%5D)
 
 # Frontend
 
