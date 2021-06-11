@@ -77,9 +77,9 @@ Cuando empieces a rodar y seas totalmente independiente tendrás flexibilidad de
 
 La sede central la tienen en Londres pero el equipo está distribuido entre UK, India, USA y Bélgica. 
 
-La idea de Contineo es encontrar a alguien con base en Alicante, Valencia o Málaga ya que son las ubicaciones que están valorando para abrir su sede española.
+Están abiertos a un modelo de trabajo 100 remoto en el que podrás trabajar desde donde quieras. Aun están pensando en dónde montar la sede española de Contineo - SPOILER: Se ha hablado de Valencia, Alicante o Málaga, con lo que en alguna ocasión puntual tendrías que desplazarte (gastos pagados mediante) para ocasiones especiales
 
-Esto no quiere decir que vayas a trabajar presencialmente desde la oficina el 100% del tiempo, al contrario, solo lo harás en los momentos clave (puestas en producción, onboardings de compañeros, meetings periódicos…) el resto del tiempo podrás hacerlo en remoto.
+De hecho, si la persona que cubra esta posición vive en o cerca de alguna de estas 3 localizaciones, eso terminaría de decantar la balanza :) 
 
 
 ## Qué piden
@@ -87,14 +87,12 @@ Esto no quiere decir que vayas a trabajar presencialmente desde la oficina el 10
 Ya que el equipo es aun pequeño y tú serás quien se encargue de hacerlo crecer, ahora mismo es importante que hayas trabajado con las tecnologías con las que ellos lo hacen:
 
 
-*   Tienes más de 5 años de experiencia trabajando como backend con Java J2EE.
+*   Tienes al menos 4 años de experiencia trabajando como backend con Java J2EE.
 *   Conocimientos avanzados de Java y Java EE internals (gestión de memoria y transacciones).
-*   Tienes un conocimiento profundo de bases de datos relacionales (SQL y NoSQL).
+*   Amplio conocimiento de bases de datos (SQL y NoSQL).
 *   Experiencia con los frameworks de Struts y Spring.
 *   Conocimiento de Java GUI frameworks (Swing, JSP, JSF, GWT, SWT, AWT...).
 *   Estás familiarizado con los conceptos de MVC, JDBC y RESTful.
-*   Experiencia desarrollando librerías reutilizables de Java.
-*   Has trabajado con Git o similar para la gestión de versiones.
 *   Inglés fluido tanto hablado como escrito. El idioma oficial de la empresa es el inglés y lo necesitarás para comunicarte con tus compañeros en el día a día.
 
 **Valorarán si además tienes experiencia en alguno de estos puntos:**
@@ -106,12 +104,12 @@ Ya que el equipo es aun pequeño y tú serás quien se encargue de hacerlo crece
 
 ## Qué ofrecen
 
-*   💸 Salario de entre €30 - 40K
+*   💸 Salario base de entre €30 - 40K negociable.
 *   🏡 Trabajo 100% remoto.
-*   🛫 Gastos de viajes y dietas en cada visita a las oficinas de Londres
-*   Posibilidad de crear y gestionar un equipo y liderar el desarrollo de la oferta de productos.
-*   Oportunidad de aprender rodeado de gente top en una industria nicho en pleno crecimiento y con mucho futuro.
-*   Por último, pero no menos importante, un muy buen ambiente de trabajo en un equipo de apasionados por la tecnología.
+*   🛫 Gastos de viajes y dietas en cada visita a las oficinas de Londres.
+*   👨‍👩‍👦‍👦 Posibilidad de crear y gestionar un equipo y liderar el desarrollo de la oferta de productos.
+*   📚 Oportunidad de aprender rodeado de gente top en una industria nicho en pleno crecimiento y con mucho futuro.
+*   😁 Por último, pero no menos importante, un muy buen ambiente de trabajo en un equipo de apasionados por la tecnología.
 
 ## ¿Cómo aplico?
 
