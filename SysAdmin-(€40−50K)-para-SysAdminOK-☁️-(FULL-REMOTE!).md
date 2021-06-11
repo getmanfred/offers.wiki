@@ -135,7 +135,7 @@ Están buscando una persona proactiva, con talento, apasionada y meticulosa con 
 * Destreza gestionando bases de datos como MySQL y PostgreSQL.
 * Nociones básicas de seguridad: XSS, Inyección SQL, rootkits, webshell, OWASP, DDoS, DoS, Slowloris, WAF…
 
-A nivel personal, están buscando una persona acostumbrada a trabajar en remoto, que tenga dotes comunicativas para trabajar con herramientas online de comunicación, tanto interna, como con clientes.
+**A nivel personal, están buscando una persona acostumbrada a trabajar en remoto, que tenga dotes comunicativas para trabajar con herramientas online de comunicación, tanto interna, como con clientes.**
 
 Si quieres ir a por el 10, tendrás puntos extras si tienes experiencia en alguno de estos apartados:
 
@@ -162,6 +162,6 @@ Y a nivel de plataformas, estas son las principales plataformas web que gestiona
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar este sencillo formulario. Por favor, indica en tu "Dream Job" que aplicas para el puesto de SysAdmin para SysAdminOK ¡Gracias!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=SysAdminOK_Jun21_SysAdmin&offer=SysAdmin%20at%20SysAdminOK&scoutname=Silvia&scoutmail=silvia%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de SysAdmin para SysAdminOK ¡Graciñas!
 
 Este proceso está gestionado por [Silvia](https://www.getmanfred.com/llego-silvia-a-manfred/), así que, si tienes cualquier pregunta, no dudes en contactarle en silvia@getmanfred.com :)
