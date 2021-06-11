@@ -68,7 +68,7 @@ Participarás en las reuniones semanales del equipo. **Se te dará acceso a las 
 
 ## En 3 meses…
 
-**Empezarás a realizar proyectos en primera persona -con ayuda del resto de integrantes del equipo- y te moverás como pez en el agua por todas las herramientas de la empresa. **
+**Empezarás a realizar proyectos en primera persona -con ayuda del resto de integrantes del equipo- y te moverás como pez en el agua por todas las herramientas de la empresa**.
 
 Aún te quedará documentación por revisar y asimilar, pero no te preocupes, porque lo más importante ya lo tendrás más que controlado y **conocerás el funcionamiento general de los procesos y el método de trabajo en SysAdminOK.**
 
@@ -100,56 +100,68 @@ El equipo de SysAdminOK está formado por 6 personas como hemos comentado previa
 
 Estos son algunos de los compis con los que trabajarás:
 
-* [Doro García](https://www.linkedin.com/in/dorogarcia/) → Capitán del barco, el responsable de que la empresa haya llegado hasta aquí, metódico, organizado, amante de la arquitectura de sistemas y la ciberseguridad.
+* [Doro García](https://www.linkedin.com/in/dorogarcia/) → **Capitán del barco**, el responsable de que la empresa haya llegado hasta aquí, metódico, organizado, amante de la arquitectura de sistemas y la ciberseguridad.
 
-Álvaro Castellano → Técnico de sistemas, amante de los nuevos retos y solucionador de problemas, especialmente, cuando tienen que ver con sistemas :)
+* [Álvaro Castellano](https://www.linkedin.com/in/%C3%A1lvaro-castellano-vela-b2963182/) → **Técnico de sistemas**, amante de los nuevos retos y solucionador de problemas, especialmente, cuando tienen que ver con sistemas :)
 
-
-Álvaro Diezma → Responsable de la imagen que genera la compañía y la entrada de nuevos clientes. También se encarga de que los clientes que ya están en el barco estén felices y contentos.
-
-
-Cuándo lo harás
-Su horario de atención al cliente es de 9:00h a 18:00h de lunes a viernes y todo el equipo suele estar disponible en esa franja de tiempo, obviamente contando con tu merecido descanso para comer en el momento que quieras!
-Como técnico en sistemas y parte del equipo de soporte entrarás a formar parte de las rotaciones en las guardias de trabajo, no te preocupes, son remuneradas 😎. 
+* [Álvaro Diezma](https://www.linkedin.com/in/alvaro-diezma-mktg-sales/) → **Responsable de la imagen que genera la compañía y la entrada de nuevos clientes**. También se encarga de que los clientes que ya están en el barco estén felices y contentos.
 
 
-Dónde lo harás
+## Cuándo lo harás
+
+**Su horario de atención al cliente es de 9:00h a 18:00h de lunes a viernes** y todo el equipo suele estar disponible en esa franja de tiempo, obviamente contando con tu merecido descanso para comer en el momento que quieras!
+
+Como técnico en sistemas y parte del equipo de soporte **entrarás a formar parte de las rotaciones en las guardias de trabajo, pero no te preocupes, son remuneradas **😎. 
+
+
+## Dónde lo harás
+
 La sede central la tienen en Madrid pero el equipo está distribuido en toda España: Castellón, Córdoba, San Sebastián…
 
-Este nuevo puesto es 100% remoto, por lo que podrás trabajar desde cualquier punto que tenga una buena conexión, y si no la tienes, ellos te ayudan :)
+**Este nuevo puesto es 100% remoto**, por lo que podrás trabajar desde cualquier punto que tenga una buena conexión, y si no la tienes, ellos te ayudan :)
  
-Qué piden
-Están buscando una persona proactiva, con talento, apasionada y meticulosa con las tareas de SysAdmin que cubra en gran parte los siguientes requisitos.
-Al menos 3 años de experiencia demostrable en proyectos web con un volumen de tráfico destacable.
-Experiencia dando soporte a clientes.
-Sólidos conocimientos y destreza en el manejo y funcionamiento de Linux.
-Experiencia con Ubuntu/Debian, repositorios y paquetería.
-Experiencia en plataformas Cloud como AWS, GCP, Azure…
-Conocimientos altos de Ansible.
-Amplia experiencia con Nginx.
-Experiencia con Varnish.
-Destreza gestionando bases de datos como MySQL y PostgreSQL.
-Nociones básicas de seguridad: XSS, Inyección SQL, rootkits, webshell, OWASP, DDoS, DoS, Slowloris, WAF…
+## Qué piden
+
+Están buscando una persona proactiva, con talento, apasionada y meticulosa con las tareas de SysAdmin que cubra en gran parte los siguientes requisitos:
+
+* **Al menos 3 años de experiencia demostrable en proyectos web con un volumen de tráfico destacable.**
+* Experiencia dando soporte a clientes.
+* **Sólidos conocimientos** y destreza en el manejo y funcionamiento **de Linux**.
+* **Experiencia con Ubuntu/Debian**, repositorios y paquetería.
+* **Experiencia en plataformas Cloud** como AWS, GCP, Azure…
+* Conocimientos altos de **Ansible**.
+* Amplia experiencia con Nginx.
+* Experiencia con Varnish.
+* Destreza gestionando bases de datos como MySQL y PostgreSQL.
+* Nociones básicas de seguridad: XSS, Inyección SQL, rootkits, webshell, OWASP, DDoS, DoS, Slowloris, WAF…
+
 A nivel personal, están buscando una persona acostumbrada a trabajar en remoto, que tenga dotes comunicativas para trabajar con herramientas online de comunicación, tanto interna, como con clientes.
+
 Si quieres ir a por el 10, tendrás puntos extras si tienes experiencia en alguno de estos apartados:
-Inglés fluido, escrito y hablado.
-Experiencia en ciberseguridad.
-Conocimientos para gestión de switches y routers.
-Conocimientos de NetApp.
-Certificación de Arquitecto en Amazon Web Services u otros.
-Experiencia e interés para realizar desarrollos en Python.
+
+* Inglés fluido, escrito y hablado.
+* Experiencia en ciberseguridad.
+* Conocimientos para gestión de switches y routers.
+* Conocimientos de NetApp.
+* Certificación de Arquitecto en Amazon Web Services u otros.
+* Experiencia e interés para realizar desarrollos en Python.
 
 Como curiosidad, estas son las tecnologías que actualmente tocan, por lo que, si nos las controlas mucho, tendrás la oportunidad de aprenderlas y trabajar con ellas: Haproxy, Percona, MariaDB, + Replicación y Cluster, MongoDB + Replicación y sharding, ELK, Tomcat, ElasticSearch + Sharding, Proxmox, Nagios, Munin, OpenVPN, Cloudflare,iptables, Clustering, HA y keepalived. 
+
 Y a nivel de plataformas, estas son las principales plataformas web que gestionan: Magento, Odoo, Drupal, Prestashop, WordPress y desarrollos a medida en PHP, Python, nodejs y Java.
 
-Qué ofrecen
-💸 Salario de entre €40K-50K.
-Guardias remuneradas.
-🏡 Trabajo 100% remoto.
-Unirte a un proyecto con un crecimiento consolidado y sostenido donde tú eres una pieza fundamental. 
-🤓 Formación continua mediante el estudio e implementación de tecnologías punteras.
-📝 Certificaciones (Arquitecto en AWS, bases de datos, seguridad, NetApp, redes…).
-Un buen ambiente de trabajo ✌.
-¿Cómo aplico?
+## Qué ofrecen
+
+* 💸 Salario de entre €40K-50K.
+* Guardias remuneradas.
+* 🏡 Trabajo 100% remoto.
+* Unirte a un proyecto con un crecimiento consolidado y sostenido donde tú eres una pieza fundamental. 
+* 🤓 Formación continua mediante el estudio e implementación de tecnologías punteras.
+* 📝 Certificaciones (Arquitecto en AWS, bases de datos, seguridad, NetApp, redes…).
+* Un buen ambiente de trabajo ✌.
+
+## ¿Cómo aplico?
+
 Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar este sencillo formulario. Por favor, indica en tu "Dream Job" que aplicas para el puesto de SysAdmin para SysAdminOK ¡Gracias!
-Este proceso está gestionado por Silvia, así que, si tienes cualquier pregunta, no dudes en contactarle en silvia@getmanfred.com :)
+
+Este proceso está gestionado por [Silvia](https://www.getmanfred.com/llego-silvia-a-manfred/), así que, si tienes cualquier pregunta, no dudes en contactarle en silvia@getmanfred.com :)
