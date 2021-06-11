@@ -5,6 +5,8 @@ SysAdminOK nace en el año 2012 con un **objetivo claro: “ofrecer soluciones c
 
 Cuenta con grandes clientes en todo tipo de sectores, como retail, banca, salud o alimentación y gracias al _Know-How_ adquirido durante todos estos años y a la gran variedad de proyectos y equipos con los que trabajan, **tienen un conocimiento muy profundo de las necesidades, lo que les permite dar soluciones escalables, económicas y flexibles en tiempo récord.**
 
+![Gif1](https://github.com/getmanfred/offers/blob/master/images/SysAdminOK/GIF%201.gif)
+
 Por dar un poco más de contexto, dentro de la compañía ofrecen soluciones avanzadas de todo tipo, pero todas ellas se encuentran bajo 3 grandes áreas:
 
 **Plataforma Cloud**
@@ -60,6 +62,8 @@ Estas son solo algunas de las funciones que harás o podrías hacer en tu día a
 
 Si además te gusta el desarrollo, tienen muchos proyectos internos en los que puedes involucrarte. El stack es: Django, Flask, MySQL, Celery, RabbitMQ, Redis.
 
+![Gif1.1](https://github.com/getmanfred/offers/blob/master/images/SysAdminOK/GIF%201.1.gif)
+
 ## En 1 mes…
 
 Conocerás a todos tus compañeros y las diferentes áreas de trabajo, habrás asimilado la forma de trabajar de la empresa y aunque no habrás sido capaz de leer y asimilar ni un 25% de la documentación de recién llegado que pondrán a tu disposición, **tendrás un buddy a tu disposición para plantearle todas las dudas que te vayan surgiendo :)**
@@ -81,6 +85,8 @@ El onboarding habrá finalizado y te sentirás cómodo en todo tipo de proyectos
 **Serás capaz de promover nuevos retos, ideas u otras maneras de conseguir los objetivos de la empresa.**
 
 **Propondrás soluciones completas a los problemas de sus clientes** y ya habrás cogido velocidad de crucero 🛳, ya no habrá quien te pare. 
+
+![Gif2](https://github.com/getmanfred/offers/blob/master/images/SysAdminOK/GIF%202.gif)
 
 ## Cómo lo harás
 
