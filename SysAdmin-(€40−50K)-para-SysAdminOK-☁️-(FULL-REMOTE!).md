@@ -117,7 +117,7 @@ Estos son algunos de los compis con los que trabajarás:
 
 **Su horario de atención al cliente es de 9:00h a 18:00h de lunes a viernes** y todo el equipo suele estar disponible en esa franja de tiempo, obviamente contando con tu merecido descanso para comer en el momento que quieras!
 
-Como técnico en sistemas y parte del equipo de soporte **entrarás a formar parte de las rotaciones en las guardias de trabajo, pero no te preocupes, son remuneradas **😎. 
+Como técnico en sistemas y parte del equipo de soporte **entrarás a formar parte de las rotaciones en las guardias de trabajo, pero no te preocupes, son remuneradas** 😎. 
 
 
 ## Dónde lo harás
