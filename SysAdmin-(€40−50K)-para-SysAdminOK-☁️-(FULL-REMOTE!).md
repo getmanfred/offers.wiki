@@ -25,60 +25,82 @@ La ciberseguridad es el último pilar incorporado a esta empresa, **han desarrol
 Así que si eres un apasionado de la tecnología, la monotonía no es lo tuyo y te apasiona aprender nuevas tecnologías, este es tu proyecto, rodeado de personas afines a esta filosofía con las que podrás crecer mucho profesionalmente.
  
 ## ¿Qué harás?
-En SysAdminOK no te vas a encontrar un equipo muy grande, pero si un equipo multidisciplinar, cargado de talento. Tienen TODO totalmente automatizado y este es uno de los principales secretos, no vas a entrar a hacer procesos manuales, sino a ayudarles a seguir mejorando y optimizando sus procesos para poder ofrecer los servicios con la mejor calidad posible a sus clientes.
+
+En SysAdminOK no te vas a encontrar un equipo muy grande, pero si un equipo multidisciplinar, cargado de talento 🤩. 
+
+Tienen TODO totalmente automatizado y este es uno de los principales secretos, no vas a entrar a hacer procesos manuales, sino a ayudarles a seguir mejorando y optimizando sus procesos para poder ofrecer los servicios con la mejor calidad posible a sus clientes.
+
 Siendo tan poquitos (tan solo 6 personas actualmente) están plantando cara a las grandes empresas del sector y ofrecen soluciones, sólo al alcance de unos pocos proveedores. 
-Estas son algunas de las funciones que harás o podrías hacer en tu día a día 😉
-Mantenimiento proactivo
-Automatizar el máximo trabajo posible con Ansible para dedicar tiempo a las tareas más interesantes para el equipo técnico.
-Scripts en bash/python.
-Mejora continua de configuraciones y seguridad de los clientes.
-Mantenimiento proactivo de los servidores para prevenir el máximo de problemas y tener guardias super tranquilas.
-Y por supuesto, operar esas guardias.
-Implementación de nuevos servicios
-Implementar nuevas funcionalidades en su servicio WAF.
-Mejorar sus soluciones de ciberseguridad SoC y SIEM.
-Implementar nuevas soluciones con tecnologías punteras para cubrir necesidades internas o de clientes.
-Mejorar la explotación de su Big Data basado en tecnologías OpenSource.
-Automatización de procesos para infraestructura Cloud.
-Pruebas de concepto sobre ataques y técnicas de hacking.
-Servicio a clientes
-Despliegues y optimización de servidores en nuestra plataforma Cloud u otras  plataformas de Cloud Público como AWS y GCP.
-Migraciones analizadas y planificadas con el mínimo downtime posible.
-Tuning y benchmarks para afrontar campañas de marketing sin incidencias.
-Contacto directo con el cliente (técnicos), principalmente por email y chat, para la resolución de incidencias .
+
+Estas son solo algunas de las funciones que harás o podrías hacer en tu día a día 😉
+
+**Mantenimiento proactivo**
+
+* Automatizar el máximo trabajo posible con Ansible para dedicar tiempo a las tareas más interesantes para el equipo técnico.
+* Scripts en bash/python.
+* Mejora continua de configuraciones y seguridad de los clientes.
+* Mantenimiento proactivo de los servidores para prevenir el máximo de problemas y tener guardias super tranquilas.
+* Y por supuesto, operar esas guardias.
+
+**Implementación de nuevos servicios**
+
+* Implementar nuevas funcionalidades en su servicio WAF.
+* Mejorar sus soluciones de ciberseguridad SoC y SIEM.
+* Implementar nuevas soluciones con tecnologías punteras para cubrir necesidades internas o de clientes.
+* Mejorar la explotación de su Big Data basado en tecnologías OpenSource.
+* Automatización de procesos para infraestructura Cloud.
+* Pruebas de concepto sobre ataques y técnicas de hacking.
+
+**Servicio a clientes**
+
+* Despliegues y optimización de servidores en nuestra plataforma Cloud u otras  plataformas de Cloud Público como AWS y GCP.
+* Migraciones analizadas y planificadas con el mínimo downtime posible.
+* Tuning y benchmarks para afrontar campañas de marketing sin incidencias.
+* Contacto directo con el cliente (técnicos), principalmente por email y chat, para la resolución de incidencias .
+
 Si además te gusta el desarrollo, tienen muchos proyectos internos en los que puedes involucrarte. El stack es: Django, Flask, MySQL, Celery, RabbitMQ, Redis.
 
-En 1 mes…
-Conocerás a todos tus compañeros y las diferentes áreas de trabajo, habrás asimilado la forma de trabajar de la empresa y aunque no habrás sido capaz de leer y asimilar ni un 25% de la documentación de recién llegado que pondrán a tu disposición, tendrás un buddy a tu disposición para plantearle todas las dudas que te vayan surgiendo :)
+## En 1 mes…
 
-Participarás en las reuniones semanales del equipo. Se te dará acceso a las herramientas de trabajo de la empresa y comenzarás a familiarizarte con ellas, y por supuesto, harás tus primeros pinitos en proyectos.
-En 3 meses…
-Empezarás a realizar proyectos en primera persona -con ayuda del resto de integrantes del equipo- y te moverás como pez en el agua por todas las herramientas de la empresa. 
-Aún te quedará documentación por revisar y asimilar, pero no te preocupes, porque lo más importante ya lo tendrás más que controlado y conocerás el funcionamiento general de los procesos y el método de trabajo en SysAdminOK.
+Conocerás a todos tus compañeros y las diferentes áreas de trabajo, habrás asimilado la forma de trabajar de la empresa y aunque no habrás sido capaz de leer y asimilar ni un 25% de la documentación de recién llegado que pondrán a tu disposición, **tendrás un buddy a tu disposición para plantearle todas las dudas que te vayan surgiendo :)**
+
+Participarás en las reuniones semanales del equipo. **Se te dará acceso a las herramientas de trabajo de la empresa y comenzarás a familiarizarte con ellas, y por supuesto, harás tus primeros pinitos en proyectos.**
+
+## En 3 meses…
+
+**Empezarás a realizar proyectos en primera persona -con ayuda del resto de integrantes del equipo- y te moverás como pez en el agua por todas las herramientas de la empresa. **
+
+Aún te quedará documentación por revisar y asimilar, pero no te preocupes, porque lo más importante ya lo tendrás más que controlado y **conocerás el funcionamiento general de los procesos y el método de trabajo en SysAdminOK.**
 
 En definitiva, ya estás en el barco, ahora solo queda remar 🚣‍♀️.
-En 6 meses…
-El onboarding habrá finalizado y te sentirás cómodo en todo tipo de proyectos. 
-Serás capaz de promover nuevos retos, ideas u otras maneras de conseguir los objetivos de la empresa,
-Propondrás soluciones completas a los problemas de sus clientes  y ya habrás cogido velocidad de crucero 🛳, ya no habrá quien te pare. 
-Cómo lo harás
-La comunicación es fundamental en SysadminOK y como muestra, mantienen a todos los trabajadores informados de todos los cambios y actividades en cada una de las áreas funcionales de la empresa, realizando un kick off semanal de manera conjunta. Además se utilizan las herramientas Jira y Confluence como eje central para la organización de tareas y repositorio de conocimiento.
+
+## En 6 meses…
+
+El onboarding habrá finalizado y te sentirás cómodo en todo tipo de proyectos.
+ 
+**Serás capaz de promover nuevos retos, ideas u otras maneras de conseguir los objetivos de la empresa.**
+
+**Propondrás soluciones completas a los problemas de sus clientes** y ya habrás cogido velocidad de crucero 🛳, ya no habrá quien te pare. 
+
+## Cómo lo harás
+
+La comunicación es fundamental en SysadminOK y como muestra, **mantienen a todos los trabajadores informados de todos los cambios y actividades en cada una de las áreas funcionales de la empresa, realizando un kick off semanal de manera conjunta**. Además se utilizan las herramientas Jira y Confluence como eje central para la organización de tareas y repositorio de conocimiento.
 
 Utilizan Slack como canal de comunicación interno, donde no solo se tratan temas laborales, sino que hay conversaciones y salas de lo más variopintas.
 
-No hay niveles de escalada de tickets ni nada por el estilo, la petición se recoge y se atiende hasta que queda resuelta. Las tareas simples que aún no estén automatizadas, se automatizan para minimizar su dedicación.
+**No hay niveles de escalada de tickets ni nada por el estilo, la petición se recoge y se atiende hasta que queda resuelta**. Las tareas simples que aún no estén automatizadas, se automatizan para minimizar su dedicación.
 
-Todo esto acompañado de una filosofía learning by doing, fomentando el crecimiento profesional y económico con el compromiso de desarrollarse junto a la empresa.
+**Todo esto acompañado de una filosofía learning by doing**, fomentando el crecimiento profesional y económico con el compromiso de desarrollarse junto a la empresa.
 
 ¡No te pondrán barreras!
 
-Con quién lo harás
+## Con quién lo harás
 
 El equipo de SysAdminOK está formado por 6 personas como hemos comentado previamente. Todos los perfiles son muy específicos pero intentan que las decisiones formen parte de todo el equipo.
 
 Estos son algunos de los compis con los que trabajarás:
 
-Doro García → Capitán del barco, el responsable de que la empresa haya llegado hasta aquí, metódico, organizado, amante de la arquitectura de sistemas y la ciberseguridad.
+* [Doro García](https://www.linkedin.com/in/dorogarcia/) → Capitán del barco, el responsable de que la empresa haya llegado hasta aquí, metódico, organizado, amante de la arquitectura de sistemas y la ciberseguridad.
 
 Álvaro Castellano → Técnico de sistemas, amante de los nuevos retos y solucionador de problemas, especialmente, cuando tienen que ver con sistemas :)
 
