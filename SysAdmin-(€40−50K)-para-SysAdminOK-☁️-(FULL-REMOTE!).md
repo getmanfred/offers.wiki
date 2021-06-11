@@ -152,12 +152,12 @@ Y a nivel de plataformas, estas son las principales plataformas web que gestiona
 
 ## Qué ofrecen
 
-* 💸 Salario de entre €40K-50K.
+* 💸 **Salario de entre €40K-50K**.
 * Guardias remuneradas.
-* 🏡 Trabajo 100% remoto.
+* 🏡 **Trabajo 100% remoto**.
 * Unirte a un proyecto con un crecimiento consolidado y sostenido donde tú eres una pieza fundamental. 
 * 🤓 Formación continua mediante el estudio e implementación de tecnologías punteras.
-* 📝 Certificaciones (Arquitecto en AWS, bases de datos, seguridad, NetApp, redes…).
+* 📝 **Certificaciones** (Arquitecto en AWS, bases de datos, seguridad, NetApp, redes…).
 * Un buen ambiente de trabajo ✌.
 
 ## ¿Cómo aplico?
