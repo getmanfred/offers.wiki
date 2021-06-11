@@ -3,7 +3,7 @@ Nuestros amigos de [SysAdminOK](https://www.sysadminok.es/) están buscando aume
 
 SysAdminOK nace en el año 2012 con un **objetivo claro: “ofrecer soluciones cloud para proyectos web de gran envergadura, donde la exigencia, la disponibilidad, el rendimiento y la seguridad son factores críticos para el negocio”.**
 
-SysAdminOK cuenta con grandes clientes en todo tipo de sectores, como retail, banca, salud o alimentación y gracias al _Know-How_ adquirido durante todos estos años y a la gran variedad de proyectos y equipos con los que trabajan, **tienen un conocimiento muy profundo de las necesidades, lo que les permite dar soluciones escalables, económicas y flexibles en tiempo récord.**
+Cuenta con grandes clientes en todo tipo de sectores, como retail, banca, salud o alimentación y gracias al _Know-How_ adquirido durante todos estos años y a la gran variedad de proyectos y equipos con los que trabajan, **tienen un conocimiento muy profundo de las necesidades, lo que les permite dar soluciones escalables, económicas y flexibles en tiempo récord.**
 
 Por dar un poco más de contexto, dentro de la compañía ofrecen soluciones avanzadas de todo tipo, pero todas ellas se encuentran bajo 3 grandes áreas:
 
