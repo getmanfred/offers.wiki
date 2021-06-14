@@ -11,10 +11,15 @@ Por dar un poco más de contexto, dentro de la compañía ofrecen soluciones ava
 
 **Plataforma Cloud**
 
-SysAdminOK **cuenta con una plataforma Cloud propia ubicada en Interxion Mad3**, uno de los mejores CPDs de Europa, dicha plataforma está optimizada y dirigida a su tipología de cliente:
-* eCommerce
-* ERPs y/o SGAs.
-* Webs con un alto volumen de tráfico.
+SysAdminOK **cuenta con una plataforma Cloud propia ubicada en Interxion Mad3**, uno de los mejores CPDs de Europa:
+
+* Los Nodos de computación suman miles de CPUs y varios Teras de RAM.
+* Almacenamiento redundado y de alto rendimiento (NetApp All Flash).
+* Red a 200Gbps (100Gbps x 2) con un ancho de banda público de 80Gbps.
+
+La plataforma está optimizada y dirigida a su tipología de cliente: eCommerce, ERPs y/o SGAs, Webs con un alto volumen de tráfico.
+
+Además cuentan con un Plan de Disaster Recovery (DRP) para ellos y todos sus clientes ubicado en Equinix Barcelona. 
 
 **Administración de servidores**
 
