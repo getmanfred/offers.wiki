@@ -3,13 +3,13 @@ Nuestros amigos de [SysAdminOK](https://www.sysadminok.es/) están buscando aume
 
 SysAdminOK nace en el año 2012 con un **objetivo claro: “ofrecer soluciones cloud para proyectos web de gran envergadura, donde la exigencia, la disponibilidad, el rendimiento y la seguridad son factores críticos para el negocio”.**
 
-Cuenta con grandes clientes en todo tipo de sectores, como retail, banca, salud o alimentación y gracias al _Know-How_ adquirido durante todos estos años y a la gran variedad de proyectos y equipos con los que trabajan, **tienen un conocimiento muy profundo de las necesidades, lo que les permite dar soluciones escalables, económicas y flexibles en tiempo récord.**
+Cuenta con grandes clientes en todo tipo de sectores, como retail, banca, salud o alimentación y gracias al _know-how_ adquirido durante todos estos años y a la gran variedad de proyectos y equipos con los que trabajan, **tienen un conocimiento muy profundo de las necesidades, lo que les permite dar soluciones escalables, económicas y flexibles en tiempo récord.**
 
 ![Gif1](https://github.com/getmanfred/offers/blob/master/images/SysAdminOK/GIF%201.gif)
 
 Por dar un poco más de contexto, dentro de la compañía ofrecen soluciones avanzadas de todo tipo, pero todas ellas se encuentran bajo 3 grandes áreas:
 
-**Plataforma Cloud**
+**1. Plataforma Cloud**
 
 SysAdminOK cuenta con una **plataforma Cloud propia ubicada en Interxion Mad3, uno de los mejores CPDs de Europa**:
 
@@ -19,25 +19,26 @@ SysAdminOK cuenta con una **plataforma Cloud propia ubicada en Interxion Mad3, u
 
 La plataforma está optimizada y dirigida a su tipología de cliente: eCommerce, ERPs y/o SGAs, Webs con un alto volumen de tráfico.
 
-Además cuentan con un Plan de Disaster Recovery (DRP) para ellos y todos sus clientes ubicado en Equinix Barcelona. 
+Además, cuentan con un Plan de Disaster Recovery (DRP) para ellos y todos sus clientes ubicado en Equinix Barcelona. 
 
-**Administración de servidores**
+**2. Administración de servidores**
 
 Como su nombre indica, ofrecen un servicio que se adapta a las necesidades específicas de cada plataforma con el objetivo de obtener el máximo rendimiento y garantizar su estabilidad y seguridad. **Son expertos en sistemas open source para entornos web y ecommerce** (Odoo, Magento, Drupal, WordPress, Django, Java, PHP, nodejs, etc.)
 
-**Ciberseguridad**
+**3. Ciberseguridad**
 
 La ciberseguridad es el último pilar incorporado a esta empresa, **han desarrollado sus propias soluciones WAF y SoC**, para analizar y controlar el tráfico web y velar por la seguridad detectando anomalías de funcionamiento o consumos. 
 
 Así que si eres un apasionado de la tecnología, la monotonía no es lo tuyo y te apasiona aprender nuevas tecnologías, este es tu proyecto, rodeado de personas afines a esta filosofía con las que podrás crecer mucho profesionalmente.
+
  
 ## ¿Qué harás?
 
-En SysAdminOK no te vas a encontrar un equipo muy grande, pero si un equipo multidisciplinar y cargado de talento 🤩. 
+En SysAdminOK no te vas a encontrar un equipo muy grande, pero sí uno multidisciplinar y cargado de talento 🤩. 
 
-Tienen TODO totalmente automatizado y este es uno de los principales secretos, no vas a entrar a hacer procesos manuales, sino a ayudarles a seguir mejorando y optimizando sus procesos para poder ofrecer los servicios con la mejor calidad posible a sus clientes.
+Tienen TODO totalmente automatizado y este es uno de los principales secretos: no vas a entrar a hacer procesos manuales, sino a ayudarles a seguir mejorando y optimizando sus procesos para poder ofrecer los servicios con la mejor calidad posible a sus clientes.
 
-Siendo tan poquitos (tan solo 6 personas actualmente) están plantando cara a las grandes empresas del sector y ofrecen soluciones, sólo al alcance de unos pocos proveedores. 
+Siendo tan poquitos (tan solo 6 personas actualmente) están plantando cara a las grandes empresas del sector y ofrecen soluciones sólo al alcance de unos pocos proveedores. 
 
 Estas son solo algunas de las funciones que harás o podrías hacer en tu día a día 😉
 
@@ -47,7 +48,7 @@ Estas son solo algunas de las funciones que harás o podrías hacer en tu día a
 * Scripts en bash/python.
 * Mejora continua de configuraciones y seguridad de los clientes.
 * Mantenimiento proactivo de los servidores para prevenir el máximo de problemas y tener guardias super tranquilas.
-* Y por supuesto, operar esas guardias.
+* Y, por supuesto, operar alguna de esas guardias.
 
 **Implementación de nuevos servicios**
 
@@ -55,7 +56,7 @@ Estas son solo algunas de las funciones que harás o podrías hacer en tu día a
 * Mejorar sus soluciones de ciberseguridad SoC y SIEM.
 * Implementar nuevas soluciones con tecnologías punteras para cubrir necesidades internas o de clientes.
 * Mejorar la explotación de su Big Data basado en tecnologías OpenSource.
-* Automatización de procesos para infraestructura Cloud.
+* Automatizar procesos para infraestructura Cloud.
 * Pruebas de concepto sobre ataques y técnicas de hacking.
 
 **Servicio a clientes**
@@ -89,7 +90,7 @@ El onboarding habrá finalizado y te sentirás cómodo en todo tipo de proyectos
  
 **Serás capaz de promover nuevos retos, ideas u otras maneras de conseguir los objetivos de la empresa.**
 
-**Propondrás soluciones completas a los problemas de sus clientes** y ya habrás cogido velocidad de crucero 🛳, ya no habrá quien te pare. 
+**Propondrás soluciones completas a los problemas de sus clientes** y ya habrás cogido velocidad de crucero 🛳. Ya no habrá quien te pare. 
 
 ![Gif2](https://github.com/getmanfred/offers/blob/master/images/SysAdminOK/GIF%202.gif)
 
@@ -101,7 +102,7 @@ Utilizan Slack como canal de comunicación interno, donde no solo se tratan tema
 
 **No hay niveles de escalada de tickets ni nada por el estilo, la petición se recoge y se atiende hasta que queda resuelta**. Las tareas simples que aún no estén automatizadas, se automatizan para minimizar su dedicación.
 
-**Todo esto acompañado de una filosofía learning by doing**, fomentando el crecimiento profesional y económico con el compromiso de desarrollarse junto a la empresa.
+**Todo esto acompañado de una filosofía _learning by doing_**, fomentando el crecimiento profesional y económico, así como el compromiso de desarrollarse junto a la empresa.
 
 ¡No te pondrán barreras!
 
@@ -120,7 +121,7 @@ Estos son algunos de los compis con los que trabajarás:
 
 ## Cuándo lo harás
 
-**Su horario de atención al cliente es de 9:00h a 18:00h de lunes a viernes** y todo el equipo suele estar disponible en esa franja de tiempo, obviamente contando con tu merecido descanso para comer en el momento que quieras!
+**Su horario de atención al cliente es de 9:00h a 18:00h de lunes a viernes** y todo el equipo suele estar disponible en esa franja de tiempo, ¡obviamente contando con tu merecido descanso para comer en el momento que quieras!
 
 Como técnico en sistemas y parte del equipo de soporte **entrarás a formar parte de las rotaciones en las guardias de trabajo, pero no te preocupes, son remuneradas** 😎. 
 
@@ -129,7 +130,7 @@ Como técnico en sistemas y parte del equipo de soporte **entrarás a formar par
 
 La sede central la tienen en Madrid pero el equipo está distribuido en toda España: Castellón, Córdoba, San Sebastián…
 
-**Este nuevo puesto es 100% remoto**, por lo que podrás trabajar desde cualquier punto que tenga una buena conexión, y si no la tienes, ellos te ayudan :)
+**Este nuevo puesto es 100% remoto**, por lo que podrás trabajar desde cualquier punto que tenga una buena conexión, y si no la tienes, ellos te ayudarán con eso :)
  
 ## Qué piden
 
