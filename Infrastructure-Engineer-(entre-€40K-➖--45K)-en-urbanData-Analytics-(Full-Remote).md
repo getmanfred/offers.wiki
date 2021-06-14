@@ -17,14 +17,14 @@ Como Infrastructure Engineer (a.k.a. SRE, SysAdmin, Devops Engineer) trabajaras 
 
 Tendrás que tener la experiencia suficiente en el área de ingeniería pero también tendrás que evangelizar y ayudar para que todos los equipos de desarrollo sean fieles a la filosofía Devops.
 
-Y siguiendo ese espíritu, quieren a alguien dispuesto a contribuir en el lado del desarrollo, con el fin de romper los silos que pueden existir entre el mundo del desarrollo y operaciones.
+Y siguiendo ese espíritu, quieren a alguien dispuesto a contribuir en el lado del desarrollo, con un perfil fuerte como backender, con el fin de no crear silos entre el mundo del desarrollo y operaciones.
 
 Como parte de tus responsabilidades estarán:
 
 - Crearás los pipelines y automatizaciones necesarias para facilitar y agilizar el despliegue de los productos de la compañía. Igualmente garantizarás una buena política de versionado y rollback por si algo fallara. Dichos pipelines están orientados a servicios como: Data Lakes, Machine learning models, bases de datos como PostgreSQL, MariaDB o ElasticSearch, APIs y aplicaciones web.
-- Diseñarás y desarrollarás el sistema de monitoring & alerting para la infraestructura prácticamente desde cero. Definir las bases, unificar el tratamiento de logs, telemetrías, alertas y la observabilidad de todos los proyectos. 
+- Contribuirás a mejorar el sistema de monitoring & alerting para la infraestructura, basado en Prometheus y Graphana. También unificarás el tratamiento de logs, telemetrías, alertas y la observabilidad de todos los proyectos. 
 - Trabajarás codo con codo con los equipos de datos (science & engineering) para comprender sus necesidades y crear los entornos que necesiten para sus proyectos. Trabajan con tecnologías como Jupiter Notebooks, Machine Learning…
-- Están moviendo su backend de un monolito a una arquitectura más flexible compuesta por (macro) servicios.
+- Están moviendo su backend de un monolito a una arquitectura más flexible compuesta por (macro) servicios. Participarás definiendo buenas prácticas de comunicaciones entre servicios (gRPC?) incluso puedes ayudar como un backender más al desarrollo de ciertos servicios!
 - Colaborarás en la mejora de los entornos de desarrollo, staging y producción.
 - Evangelizarás y velarás por que las buenas prácticas orientadas a DevOps se cumplan. Están explorando el uso de Kanban en lugar de Scrum-like, buscando llegar a un modelo más CD.
 - Todavía no tienen 100% definida su infraestructura de bajo nivel, ni el versionado de la misma, con lo que tendrás que promover el IoC usando tecnologías como Terraform o Ansible (tú participarás en la decisión)
@@ -37,11 +37,11 @@ Para que te puedas hacer una idea, este es parte de su Stack:
 - Google Cloud Platform: Kubernetes, big data services, etc.
 - Disponen de algunos servidores on-premise, los cuales son gestionados old-school (Linux sysadmin).
 Utilizan Jenkins para gestionar todo el flujo despliegue y ciertas automatizaciones, pero tienen planeado migrar a otra tecnología.
-- Python: su lingua franca, usada en toda la compañía, aunque también hay pequeñas partes de código en Scala.
+- Python: su lingua franca, usada en toda la compañía, aunque también hay pequeñas partes de código en Scala. En Python, usan Django como framework para el desarrollo de los servicios.
 - Para el almacenamiento de datos utilizan principalmente PostgreSQL y PostGIS, pero también tienen otros motores como Mysql, ElasticSearch, Redis o Google Storage.
 Y por último, como message brokers utilizan RabbitMQ, Google PubSub... no pueden ingerir todo a la vez ;)
 
-Te involucrarás en la construcción de nuevos e interesantes productos, pero como compañía que ya tiene productos en el mercado, hay que seguir manteniéndolos y dándoles continuidad, puesto que son los que hacen que las nóminas se paguen ;)
+Te involucrarás en la construcción de nuevos e interesantes productos y servicios, pero como compañía que ya tiene productos en el mercado, hay que seguir manteniéndolos y dándoles continuidad, puesto que son los que hacen que las nóminas se paguen ;)
 
 Siempre que comienzan un proyecto nuevo, tratan de no dejarse llevar por las tendencias sino que tratan de comprender los beneficios que cada tecnología puede aportar y elegir con sabiduría la que sea más apropiada para el nuevo producto.
 
@@ -94,18 +94,18 @@ Es una posición 100% remota. A pesar de ello, tiene oficinas en Torre Europa, P
 En su wishlist:
 
 - Experiencia en equipos de infraestructura que trabajen específicamente con Google Cloud Platform.
-- Tener experiencia en administración de servidores on-premises basado en Linux.
+- Experiencia como desarrollador backender en entornos Python/Django. 
 - Haber tenido la oportunidad de trabajar en equipos que se encarguen de la creación de pipelines para la automatización de despliegues.
-- Estar acostumbrado/a al uso de tecnologías como Terraform o Ansible para el aprovisionamientos de entornos.
+- Estar acostumbrado/a al uso de tecnologías como Terraform o Ansible para el aprovisionamiento de entornos.
 - Tener experiencia con entornos en los que la robustez, resiliencia, escalabilidad y observabilidad de la infraestructura sean pieza fundamental. 
 - No necesitan un DBA, pero si alguien que tenga curiosidad por el mundo de las bases de datos.
-Y sobre todo, una persona proactiva, apasionada por la tecnología y con ganas de aprender mucho.
+
 
 # Qué ofrecen
 Una posición clave en uno de los equipos más importantes de la empresa
 - Salario €40-45K.
 - Ambiente de trabajo positivo, inclusivo y respetuoso.
-- Cómoda oficina en el centro de Madrid pero recuerda que es una posición remota 100%.	
+- Cómoda oficina en el centro de Madrid, pero recuerda que es una posición remota 100%.	
 - PluralSight para aprender durante tus horas de trabajo.	
 - Un presupuesto para conferencias, libros y eventos.
 - Lunch gratis diario en la oficina, servido por JbFood.
