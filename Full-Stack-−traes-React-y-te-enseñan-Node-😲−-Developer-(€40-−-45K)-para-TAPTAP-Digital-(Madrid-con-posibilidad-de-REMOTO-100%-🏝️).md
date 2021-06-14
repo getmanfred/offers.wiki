@@ -1,4 +1,4 @@
-Estamos acostumbrados a ver, cada vez más, ofertas de FULLSTACK, Dioses de la programación capaces de armar un producto software, hacerlo bonito y además bien, pero muy pocas tienen _sentidiño_.
+Estamos acostumbrados a ver, cada vez más, ofertas de FULL-STACK, Dioses de la programación capaces de armar un producto software, hacerlo bonito y además bien, pero muy pocas tienen _sentidiño_.
 
 Nuestros amigos de [TAPTAP](https://www.taptapdigital.com/), sin embargo, le han dado un enfoque que nos llama bastante la atención -> "Traete una de las dos partes y nosotros te enseñamos la que te falta". 👏👏  ASÍ SI 👏👏
 
@@ -88,11 +88,11 @@ Algunos de ellos son:
 
 * **[Diego Atienza](https://www.linkedin.com/in/diegoatienza/) (VP)**. Al igual que Luis, lleva muchos años con ellos. Es un gran apasionado por las novedades tecnológicas y siempre está escuchando nuevas ideas para que el producto progrese. Diego también será uno de los abanderados para que tu entrada suave y muy instructiva.
 
-* **[Sofia Nombela](https://www.linkedin.com/in/sofia-nombela/) (Junior Full Stack)**. Es una persona muy responsable y deseosa de aprender con los más antiguos del equipo.
+* **[Sofia Nombela](https://www.linkedin.com/in/sofia-nombela/) (Junior Full-Stack)**. Es una persona muy responsable y deseosa de aprender con los más antiguos del equipo.
 
-* **[Francisco Molina](https://www.linkedin.com/in/franciscojaviermolinatorrejon/) AKA Franky (Junior Full Stack)**. Recién incorporado con ellos. Tiene unas ganas locas de aprender y de aportar al equipo. 
+* **[Francisco Molina](https://www.linkedin.com/in/franciscojaviermolinatorrejon/) AKA Franky (Junior Full-Stack)**. Recién incorporado con ellos. Tiene unas ganas locas de aprender y de aportar al equipo. 
 
-* **[Carlos Lara](https://www.linkedin.com/in/carlos-lara-gostanzo-bbb404ba/) (Senior Front End)**. Es su más reciente incorporación. Activo desde el minuto uno y aportando muchísimas ideas geniales en el equipo. Si hay dudas de React… él es el indicado.
+* **[Carlos Lara](https://www.linkedin.com/in/carlos-lara-gostanzo-bbb404ba/) (Senior Frontend)**. Es su más reciente incorporación. Activo desde el minuto uno y aportando muchísimas ideas geniales en el equipo. Si hay dudas de React… él es el indicado.
 
 * **[Macarena Cabrerizo](https://www.linkedin.com/in/cabrerizo/) (UI/UX)**. Una fuente de conocimiento de UX increíble. Con mucha comunicación con el equipo técnico y de producto ejemplar. Está dispuesta a echar una mano en lo que haga falta.
 
