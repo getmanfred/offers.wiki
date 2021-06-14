@@ -2,9 +2,9 @@
 
 Hace poco publicamos una oferta para buscarles [un/a nuevo/a Senior Frontend Developer](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-Angular-(entre-%E2%82%AC30-y-37K)-para-Corunet-(A-Coru%C3%B1a-%F0%9F%8C%8A)) y hoy de nuevo volvemos con una de nuestras empresas favoritas: [Corunet](https://coru.net). Esta empresa **lleva 21 años** (sí, sí, y desde el año pasado estamos esperando la invitación, ejem, ejem...) como uno de los líderes tecnológicos gallegos, y está _Manfred Certified™_ por su transparencia (encontraréis todos los rangos salariales en web) y por el cariño que procesan a las personas que trabajan ahí 🥰
 
-Están especializados en la creación de entornos para la gestión de grandes volúmenes de datos (tamaño comida de boda gallega), medios de pago, noSQL y ETL en tiempo real. Y están buscando a varios/as **Senior Java Backend Developers** para seguir desarrollando el back de uno de sus principales clientes, pero siempre, desde sus oficinas con vistas la Torre de Hércules, no en la de su cliente :)
+Están especializados en la creación de entornos para la gestión de grandes volúmenes de datos (tamaño comida de boda gallega), medios de pago, noSQL y ETL en tiempo real. Y están buscando a varios/as **Java Backend Developers** para seguir desarrollando el back de uno de sus principales clientes, pero siempre, desde sus oficinas con vistas la Torre de Hércules, no en la de su cliente :)
 
-CoruNet no quiere ser solo una empresa de software, también quiere ser un lugar donde poder desarrollarse y llevar una buena vida. Nos encanta uno de sus lemas: "Hacer software de calidad, desde Galicia para todo el mundo, sin llevar una vida de mierda" o su ecuación de la felicidad: "Felicidad = retos profesionales + ambiente laboral + condiciones".
+Corunet no quiere ser solo una empresa de software, también quiere ser un lugar donde poder desarrollarse y llevar una buena vida. Nos encanta uno de sus lemas: "Hacer software de calidad, desde Galicia para todo el mundo, sin llevar una vida de mierda" o su ecuación de la felicidad: "Felicidad = retos profesionales + ambiente laboral + condiciones".
 
 En verano les echamos una mano con la operación [morriña](https://xn--operacionmorria-crb.com/es/), para ayudar a que el talento gallego pudiera volver a casa, ¡y fue todo un éxito! 
 
@@ -76,14 +76,14 @@ Además, tendrás a tu lado a **David Pardo**, uno de los dos fundadores de Coru
 
 ## Dónde lo harás
 
-CoruNet ha dado un [golpe encima de la mesa](https://twitter.com/Corunet/status/1398264095678382080) y ha anunciado que cambian a un modelo **full remote**.
-Seguirán manteniendo la oficina, y si eres de Coruña o quieres pasarte por allí, siempre tendrás un puesto para ti, pero ya no hay vuelta atrás, el teletrabajo ha llegado para quedarse en CoruNet.
+Corunet ha dado un [golpe encima de la mesa](https://twitter.com/Corunet/status/1398264095678382080) y ha anunciado que cambian a un modelo **full remote**.
+Seguirán manteniendo la oficina, y si eres de Coruña o quieres pasarte por allí, siempre tendrás un puesto para ti, pero ya no hay vuelta atrás, el teletrabajo ha llegado para quedarse en Corunet.
 
 ![Corunet](/getmanfred/offers/blob/master/images/Corunet-oficina1.jpg "Corunet oficina 1")
 
 ## Cuándo lo harás
 
-CoruNet no solo ha cambiado a full-remote, también ha cambiado su manera de trabajar. Ahora no tienen horarios fijos, simplemente unas core-hours de 10-14h para asegurarse coincidir si hubiera que poner alguna reunión. Son informáticos y trabajan por resultados, para qué poner un horario fijo. Simplemente querrán que te coordines con tu equipo 🥇
+Corunet no solo ha cambiado a full-remote, también ha cambiado su manera de trabajar. Ahora no tienen horarios fijos, simplemente unas core-hours de 10-14h para asegurarse coincidir si hubiera que poner alguna reunión. Son informáticos y trabajan por resultados, para qué poner un horario fijo. Simplemente querrán que te coordines con tu equipo 🥇
 
 Aparte, en agosto trabajan un poquito menos, 36h, para poder disfrutar de la playa o la piscina 🏊‍♂️
 
