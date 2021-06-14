@@ -33,7 +33,7 @@ Así que si eres un apasionado de la tecnología, la monotonía no es lo tuyo y 
  
 ## ¿Qué harás?
 
-En SysAdminOK no te vas a encontrar un equipo muy grande, pero si un equipo multidisciplinar, cargado de talento 🤩. 
+En SysAdminOK no te vas a encontrar un equipo muy grande, pero si un equipo multidisciplinar y cargado de talento 🤩. 
 
 Tienen TODO totalmente automatizado y este es uno de los principales secretos, no vas a entrar a hacer procesos manuales, sino a ayudarles a seguir mejorando y optimizando sus procesos para poder ofrecer los servicios con la mejor calidad posible a sus clientes.
 
