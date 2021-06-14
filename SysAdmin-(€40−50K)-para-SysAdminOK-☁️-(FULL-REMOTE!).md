@@ -52,21 +52,21 @@ Estas son solo algunas de las funciones que harás o podrías hacer en tu día a
 
 **Implementación de nuevos servicios**
 
-* Implementar nuevas funcionalidades en su servicio WAF.
+* Implementar nuevas funcionalidades en su servicio WAF y Antibots.
 * Mejorar sus soluciones de ciberseguridad SoC y SIEM.
-* Implementar nuevas soluciones con tecnologías punteras para cubrir necesidades internas o de clientes.
-* Mejorar la explotación de su Big Data basado en tecnologías OpenSource.
-* Automatizar procesos para infraestructura Cloud.
+* Implementar nuevas soluciones con tecnologías punteras para cubrir necesidades internas o de clientes: Terraform, soluciones de backups avanzadas, sistema de orquestación (Ansible), CI/CD...
+* Mejorar la explotación de su Big Data basado en el stack tecnológico: Elasticsearch, Logstash, Filebeat y Kibana.
+* Automatización de procesos para infraestructura Cloud.
 * Pruebas de concepto sobre ataques y técnicas de hacking.
 
 **Servicio a clientes**
 
-* Despliegues y optimización de servidores en nuestra plataforma Cloud u otras  plataformas de Cloud Público como AWS y GCP.
+* Despliegues y optimización de servidores en nuestra plataforma Cloud u otras plataformas de Cloud Público como AWS y GCP.
 * Migraciones analizadas y planificadas con el mínimo downtime posible.
 * Tuning y benchmarks para afrontar campañas de marketing sin incidencias.
 * Contacto directo con el cliente (técnicos), principalmente por email y chat, para la resolución de incidencias .
 
-Si además te gusta el desarrollo, tienen muchos proyectos internos en los que puedes involucrarte. El stack es: Django, Flask, MySQL, Celery, RabbitMQ, Redis.
+Para la gestión de infraestructura, clientes, monitorización, etc han desarrollado varias herramientas basadas en Flask y Django utilizando tecnologías tales como MySQL, Celery (RabbitMQ), Redis, Elasticsearch, etc. Si te interesa el desarrollo, estarán encantados en que te involucres en estos proyectos.
 
 ![Gif1.1](https://github.com/getmanfred/offers/blob/master/images/SysAdminOK/GIF%201.1.gif)
 
@@ -110,7 +110,7 @@ Utilizan Slack como canal de comunicación interno, donde no solo se tratan tema
 
 El equipo de SysAdminOK está formado por 6 personas como hemos comentado previamente. Todos los perfiles son muy específicos pero intentan que las decisiones formen parte de todo el equipo.
 
-Estos son algunos de los compis con los que trabajarás:
+Estos son algunos de los _compis_ con los que trabajarás:
 
 * [Doro García](https://www.linkedin.com/in/dorogarcia/) → **Capitán del barco**, el responsable de que la empresa haya llegado hasta aquí, metódico, organizado, amante de la arquitectura de sistemas y la ciberseguridad.
 
@@ -143,11 +143,11 @@ Están buscando una persona proactiva, con talento, apasionada y meticulosa con 
 * **Experiencia en plataformas Cloud** como AWS, GCP, Azure…
 * Conocimientos altos de **Ansible**.
 * Amplia experiencia con Nginx.
-* Experiencia con Varnish.
 * Destreza gestionando bases de datos como MySQL y PostgreSQL.
+* Experiencia con Varnish.
 * Nociones básicas de seguridad: XSS, Inyección SQL, rootkits, webshell, OWASP, DDoS, DoS, Slowloris, WAF…
 
-**A nivel personal, están buscando una persona acostumbrada a trabajar en remoto, que tenga dotes comunicativas para trabajar con herramientas online de comunicación, tanto interna, como con clientes.**
+**A nivel personal, están buscando una persona colaborativa acostumbrada a trabajar en remoto, que tenga dotes comunicativas para trabajar con herramientas online de comunicación, tanto interna, como con clientes.**
 
 Si quieres ir a por el 10, tendrás puntos extras si tienes experiencia en alguno de estos apartados:
 
