@@ -1,3 +1,5 @@
+> PROCESO FINALIZADO
+
 Siempre soñamos con desplazamientos más rápidos y fáciles. Y entonces, suena la alarma, bostezamos y luchamos con la realidad de correr para tomar el autobús 🚌. ¿A qué hora pasa? ¿Será mejor ir en Metro? ¿CarSharing? Al final llegamos tarde.
 
 En [Meep](https://meep.app/) quieren ayudarte y cambiar para siempre la forma en la que pensamos la movilidad en las ciudades. Buscan que sus usuarios cambien la manera de moverse y que esas luchas se convertirán en cosas viejunas del pasado.
