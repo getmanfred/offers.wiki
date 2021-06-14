@@ -11,7 +11,7 @@ Por dar un poco más de contexto, dentro de la compañía ofrecen soluciones ava
 
 **Plataforma Cloud**
 
-SysAdminOK **cuenta con una plataforma Cloud propia ubicada en Interxion Mad3**, uno de los mejores CPDs de Europa:
+SysAdminOK cuenta con una **plataforma Cloud propia ubicada en Interxion Mad3, uno de los mejores CPDs de Europa**:
 
 * Los Nodos de computación suman miles de CPUs y varios Teras de RAM.
 * Almacenamiento redundado y de alto rendimiento (NetApp All Flash).
