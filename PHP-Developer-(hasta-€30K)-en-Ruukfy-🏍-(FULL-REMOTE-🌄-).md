@@ -49,6 +49,8 @@ No queremos hacernos más los interesantes así que, te presentamos a tus futuro
 - **[Albert Cansado (Founder & Hombre-orquesta)](https://www.linkedin.com/in/albertcansado/)**. Tu referente técnico y de quién podrás aprender todo el funcionamiento de Ruukfy.
 - En los próximos meses te acompañará un **nuevo perfil frontend**.
 
+![Ruukfy Team](https://github.com/getmanfred/offers/blob/master/images/Ruukfy/ruukfy_Team.png)
+
 
 # Cuándo lo harás
 
