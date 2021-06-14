@@ -27,7 +27,6 @@
 * [Java Backend Developer (€30−38K) para Corunet (Full-Remote (🏡)](https://github.com/getmanfred/offers/wiki/Java-Backend-Developer-(%E2%82%AC30%E2%88%9238K)-para-Corunet-(Full%E2%88%92Remote-%F0%9F%8F%A0))
 * [Junior Laravel Developer 💻 (€21 ➖ 24k) para Morgan Media (Oviedo)](https://github.com/getmanfred/offers/wiki/Junior-Laravel-Developer-%F0%9F%92%BB-(%E2%82%AC21-%E2%9E%96-24k)-para-Morgan-Media-(Oviedo-))
 * [PHP Developer (€40−45K) en Coches.com 🏎️💨 (Madrid−REMOTO 🏠)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC40%E2%88%9245K)-en-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid%E2%88%92REMOTO-%F0%9F%8F%A0))
-* [Senior Backend Developer (€45 − 55K) para Meep 🛴 (Full−Remote 🏠)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC45-%E2%88%92-55K)-para-Meep-%F0%9F%9B%B4-(Full%E2%88%92Remote-%F0%9F%8F%A0))
 * [Backend Java Developer (entre €35 ➖ 45K) en Mindcurv (Full Remote 🏠)](https://github.com/getmanfred/offers/wiki/Backend-Java-Developer-(entre-%E2%82%AC35-%E2%9E%96--45K)-en-Mindcurv-(Full-Remote-%F0%9F%8F%A0))
 * [PHP Developer (€27 − 33K) para Acilia (Full − Remote🏠)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27-%E2%88%92-33K)-para-Acilia-(Full-%E2%88%92-Remote%F0%9F%8F%A0))
 * [Software Developer PHP➕ JS (€35 − 45k) para Kronte 🎮 ( Málaga ☀️ o Full−Remote)](https://github.com/getmanfred/offers/wiki/Software-Developer-PHP%E2%9E%95-JS-(%E2%82%AC35-%E2%88%92-45k)-para-Kronte-%F0%9F%8E%AE--(-M%C3%A1laga-%E2%98%80%EF%B8%8F-o-Full%E2%88%92Remote))
@@ -155,6 +154,7 @@
 
 ## Backend
 
+* FINALIZADO [Senior Backend Developer (€45 − 55K) para Meep 🛴 (Full−Remote 🏠)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC45-%E2%88%92-55K)-para-Meep-%F0%9F%9B%B4-(Full%E2%88%92Remote-%F0%9F%8F%A0))
 * FINALIZADO [Java Developer (€45 − 55K) para Taiger 🐯 (Full−Remote)](https://github.com/getmanfred/offers/wiki/Java-Developer-(%E2%82%AC45-%E2%88%92-55K)-para-Taiger-%F0%9F%90%AF-(Full%E2%88%92Remote))
 * FINALIZADO [Senior Backend Engineer (€55 − 70k   Perks) en Personio  🧑‍🤝‍🧑 ( 🏠 Remote)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(%E2%82%AC55-%E2%88%92-70k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(-%F0%9F%8F%A0-Remote))
 * FINALIZADO [Magento Developer (€35 ➖ 45K) en Mi Tienda de Arte 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Magento-Developer-(%E2%82%AC35-%E2%9E%96-45K)-en-Mi-Tienda-de-Arte-%F0%9F%8F%A1-Full-Remote)
