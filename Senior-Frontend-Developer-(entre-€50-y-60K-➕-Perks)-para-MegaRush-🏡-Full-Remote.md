@@ -1,3 +1,7 @@
+> PROCESO FINALIZADO
+
+***
+
 Estamos ayudando a MegaRush, una empresa que produce tecnología para el sector del gambling (casinos online y apuestas deportivas), a reforzar un equipo diverso y potente para llevar su tecnología al siguiente nivel. Ubicados en Marbella, están evolucionando su producto, con un objetivo claro en la performance, para mejorar la experiencia de los jugadores.
 
 *First things first*, **MegaRush es una empresa con una licencia total sobre su actividad, eso le hace seguir unos controles muy rigurosos y una formación continua de su equipo.** Asegurar el Juego Responsable y prevenir la ludopatía forma parte de su forma de trabajo y cada release que hacen pasa unos controles relacionados con la adicción al juego y el blanqueo de capitales (si tienes cualquier duda al respecto, estaremos encantados de resolverla).
