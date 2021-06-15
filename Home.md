@@ -37,7 +37,7 @@
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
 * [🌱 Java Backend Developer (€40 − 45K ➕ Perks) para Energía Independiente 🔋 Madrid con remoto parcial](https://github.com/getmanfred/offers/wiki/🌱-Java-Backend-Developer-(€40-%E2%88%92-45K-➕-Perks)-para-Energ%C3%ADa-Independiente-🔋-Madrid-con-remoto-parcial)
 *  [Senior Backend Engineer (€50 − 60K ➕ Stock ➕ Perks) para Streamloots en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95--Stock-%E2%9E%95--Perks)-para-Streamloots-en-REMOTO-100%25)
-*  [Tech Lead − NO STACK − (€65 − 75K) para eKuore ❤️ FULL REMOTE o híbrido](https://github.com/getmanfred/offers/wiki/Tech-Lead-%E2%88%92-NO-STACK-%E2%88%92-(%E2%82%AC65-%E2%88%92-75K)-para-eKuore-%E2%9D%A4%EF%B8%8F---FULL-REMOTE-o-h%C3%ADbrido)
+
 [Mid Senior JAVA backender (€30 − 40K) para Contineo en Alicante, Valencia o Málaga [O FULL REMOTE 🚌]](https://github.com/getmanfred/offers/wiki/Mid---Senior-JAVA-backender-(%E2%82%AC30-%E2%88%92-40K)-para-Contineo-en-Alicante,-Valencia-o-M%C3%A1laga-%5BO-FULL-REMOTE-%F0%9F%9A%8C%5D)
 
 # Frontend
@@ -475,6 +475,7 @@
 
 * FINALIZADO [Tech Lead (€45 - 52K ➕ beneficios muy atractivos) para Sparta (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(45-%E2%88%92-52K%E2%82%AC-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(FULL-REMOTE))
 * FINALIZADO [Tech Lead (entre €55 y 70K con Stock Options) para Capchase 🏡 Full Remote I 2nd position](https://github.com/getmanfred/offers/wiki/Tech-Lead-(entre-%E2%82%AC55-y-70K-con-Stock-Options)-para-Capchase-%F0%9F%8F%A1-Full-Remote-%7C-2nd-position)
+*  FINALIZADO [Tech Lead − NO STACK − (€65 − 75K) para eKuore ❤️ FULL REMOTE o híbrido](https://github.com/getmanfred/offers/wiki/Tech-Lead-%E2%88%92-NO-STACK-%E2%88%92-(%E2%82%AC65-%E2%88%92-75K)-para-eKuore-%E2%9D%A4%EF%B8%8F---FULL-REMOTE-o-h%C3%ADbrido)
 * FINALIZADO [Tech Lead (€50 − 60k) en Hanzo Studio (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC50-%E2%88%92-60k)-en-Hanzo-Studio-(%F0%9F%8F%A1-Full-Remote))
 * FINALIZADO [Tech Lead (hasta €55k) para Rolnik Capital Owners 📈 (Madrid Centro)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(hasta-%E2%82%AC55k)-para-Rolnik-Capital-Owners-%F0%9F%93%88-(Madrid-Centro))
 * FINALIZADO [Tech Lead (€42 − 48k) para C95 📐 (Madrid)](https://github.com/getmanfred/offers/wiki/Tech-Lead-(%E2%82%AC42-%E2%88%92-48k)-para-C95-%F0%9F%93%90-(Madrid))
