@@ -1,4 +1,4 @@
-> PROCESO PAUSADO. Debido al interés generado, eKuore está evaluando varias candidaturas antes de seguir viendo nuevas. ¡Gracias!
+> PROCESO finalizado. Ekuore ya tiene a su nuevo Tech Lead. ¡Gracias!
 ***
 En muchas ocasiones cuando preguntamos a alguien su motivación al cambio la respuesta es la misma: **PROYECTO**. Buscamos algo que nos ilusione, que nos mueva un poco por dentro y sobre todo, que mejore la vida de las personas.
 
