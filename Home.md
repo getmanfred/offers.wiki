@@ -122,8 +122,9 @@
 * [Tech Lead − NO STACK − (€65 − 75K) para eKuore ❤️ FULL REMOTE o híbrido](https://github.com/getmanfred/offers/wiki/Tech-Lead-%E2%88%92-NO-STACK-%E2%88%92-(%E2%82%AC65-%E2%88%92-75K)-para-eKuore-%E2%9D%A4%EF%B8%8F---FULL-REMOTE-o-h%C3%ADbrido)
 
 # Operations
-* [Recruiter➖Scout (€25 − 30K ➕ Bonus) para Manfred (🏡 Full Remote)
-](https://github.com/getmanfred/offers/wiki/Recruiter%E2%9E%96Scout-(%E2%82%AC25-%E2%88%92-30K-%E2%9E%95-Bonus)-para-Manfred-(%F0%9F%8F%A1-Full-Remote))
+
+* [Technical Recruiter ➖ Scout (hasta €40K ➕ Bonus) para Manfred (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Technical-Recruiter-%E2%9E%96-Scout-(hasta-%E2%82%AC40K-%E2%9E%95-Bonus)-para-Manfred-(%F0%9F%8F%A1-Full-Remote))
+
 
 # FINALIZADOS
 
@@ -489,3 +490,5 @@
 
 * FINALIZADO [Customer Success Manager (€32 − 36k) en Biocryptology 🖐️🔓 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Customer-Success-Manager-(%E2%82%AC32-%E2%88%92-36k)-en-Biocryptology-%F0%9F%96%90%EF%B8%8F%F0%9F%94%93-(FULL-REMOTE))
 * FINALIZADO [Explorador@ (entre €18 y 35K ➕ Bonus) para Manfred (Madrid ➖ Remote friendly)](https://github.com/getmanfred/offers/wiki/Explorador@-(entre-%E2%82%AC18-y-35K-%E2%9E%95-Bonus)-para-Manfred-(Madrid-%E2%9E%96-Remote-friendly))
+* FINALIZADO [Recruiter➖Scout (€25 − 30K ➕ Bonus) para Manfred (🏡 Full Remote)
+](https://github.com/getmanfred/offers/wiki/Recruiter%E2%9E%96Scout-(%E2%82%AC25-%E2%88%92-30K-%E2%9E%95-Bonus)-para-Manfred-(%F0%9F%8F%A1-Full-Remote))
