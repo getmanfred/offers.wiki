@@ -50,15 +50,11 @@ Serás capaz de aconsejar a las empresas para que optimicen sus ofertas de emple
 
 **Con libertad y autonomía, en un entorno donde los errores están permitidos**. La única restricción que tendrás es que todo lo que hagas debe aportar valor tanto a empresas como -sobre todo- a los manfreditas y cumplir[ nuestro compromiso ético](https://www.getmanfred.com/blog/compromiso-etico-manfred/).
 
-Somos un equipo de inconformistas. Aterrizarás en un sitio donde siempre nos estamos haciendo las mismas preguntas: _¿Cómo podemos mejorar? ¿Cómo podemos hacerlo mejor?_ . Por ello, nuestros procesos y nuestra cultura se siguen definiendo cada día. 
+Somos un equipo de inconformistas. Aterrizarás en un sitio donde siempre nos estamos haciendo las mismas preguntas: _¿Cómo podemos mejorar? ¿Cómo podemos hacerlo mejor?_ Por ello, nuestros procesos y nuestra cultura se siguen definiendo cada día. 
 
-Trabajamos en un marco agile, bajo los principios de la [Holocracia](https://www.holaspirit.com/blog/holacracy). Hacemos dailies donde nos contamos si tenemos algún problema que nos impida cumplir nuestros objetivos, así como diferentes reuniones (retros...) donde nos reunimos para planificar los hitos que queremos cumplir, revisar métricas... 
+Trabajamos en un marco agile, bajo los principios de la [Holocracia](https://www.holaspirit.com/blog/holacracy). Hacemos dailies donde nos contamos si tenemos algún problema que nos impida cumplir con nuestros objetivos, así como diferentes reuniones (retros...) donde nos sentamos a planificar los hitos que queremos cumplir, revisar métricas... 
 
 Usamos _hasta hoy_ 😉 **Slack** para comunicarnos continuamente, **Trello** para organizarnos, **Confluence** para recoger todo el conocimiento de la empresa, **Airtable** para administrar nuestra base de datos de candidatos y **Pipedrive** para gestionar los procesos de selección.
-
-Una cosa te podemos asegurar, y es que en Manfred, pasar, nos lo pasamos bien!
-
-[![Video Manfred](https://github.com/getmanfred/offers/blob/master/images/Group%205.jpg)](https://www.youtube.com/watch?v=akrOf-B7zBs&feature=youtu.be)
 
 
 ## Con quién lo harás
@@ -75,7 +71,7 @@ Aquí tienes a parte del equipo:
 
 * [Marta Lora](https://www.getmanfred.com/hola-soy-marta-lora/) **(Scout)**: ha subido una marcha la velocidad del equipo. Es nuestra Chief Happiness Officer, ya que combina entusiasmo y efectividad. Nos ha animado a documentar, medir y optimizar todos nuestros procesos. Le gusta viajar, los molletes de Antequera y C. Tangana.
 
-* [Cristina Miquel](https://www.getmanfred.com/presentacion-manfred-cristina-miquel/) **(Scout)**: con sus 23 primaveras ha llegado para revolucionar motores, empezando a hacer nuestras primeras acciones de marketing y de comunicación, y de tantas otras cosas que necesitaríamos varios tomos. Es chica polivalente: nadie se imaginaría que es una apasionada del hip hop y que en baloncesto se enfrentaba a _mostrencos_
+* [Cristina Miquel](https://www.getmanfred.com/presentacion-manfred-cristina-miquel/) **(Marketing)**: con sus 23 primaveras ha llegado para revolucionar motores, empezando a hacer nuestras primeras acciones de marketing y de comunicación, y de tantas otras cosas que necesitaríamos varios tomos. Es chica polivalente: nadie se imaginaría que es una apasionada del hip hop y que en baloncesto se enfrentaba a _mostrencos_ .
 
 * [Juanan Del Río](https://www.getmanfred.com/bienvenida-manfred-juanan/)**(Scout)**: Trotamundos Andaluz, cocinillas - ¡se presentó a Masterchef! -, informático y amante del deporte. Su referente es Monchi -por eso ha acabado en Manfred-, al que tiene tatuado en el pecho junto a las 6 copas de la UEFA. Es quien pone orden en nuestro CRM y estrategia a nuestros procesos de selección. Siempre tiene una visión interesante que aportar.
 
@@ -87,10 +83,9 @@ Aquí tienes a parte del equipo:
 
 * [David Bonilla](https://twitter.com/david_bonilla) **(Fundador)**: si un explorador ayuda a abrir rutas, la principal labor de David es identificar el destino donde nos deben llevar esas rutas e intentar que no nos desviemos demasiado. A veces lo consigue. Dice la leyenda que una vez acabó una maratón sin lesionarse.
 
-* Además de [Javi](https://www.getmanfred.com/bienvenida-manfred-javier-alonso/) **(Desarrollo)**, [Laura](https://www.getmanfred.com/laura-galleguina-a-bordo/) **(Scout)** , [Juan](https://www.getmanfred.com/nuestro-nuevo-frontend-juan/) **(Desarrollo)**, [Silvia](https://www.getmanfred.com/llego-silvia-a-manfred/) **(Scout)**, [Ramón](https://www.getmanfred.com/llega-ramon-a-manfred/) **(Scout)**, [Coral](https://www.getmanfred.com/hola-mundo-soy-coral/) **(Marketing)** ... 
+Además de [Javi](https://www.getmanfred.com/bienvenida-manfred-javier-alonso/) **(Desarrollo)**, [Laura](https://www.getmanfred.com/laura-galleguina-a-bordo/) **(Scout)** , [Juan](https://www.getmanfred.com/nuestro-nuevo-frontend-juan/) **(Desarrollo)**, [Silvia](https://www.getmanfred.com/llego-silvia-a-manfred/) **(Scout)**, [Ramón](https://www.getmanfred.com/llega-ramon-a-manfred/) **(Scout)**, [Coral](https://www.getmanfred.com/hola-mundo-soy-coral/) **(Marketing)** ... Si quieres conocer a todo el equipo, puedes hacerlo [aquí](https://www.getmanfred.com/category/team/)
 
-
-Hemos intentado enseñarte una foto presentable de todo el equipo, pero esto es lo mejor que hemos conseguido!. 
+Hemos intentado enseñarte una foto presentable de todo el equipo, pero esto es lo mejor que hemos conseguido!
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Manfred/20210305_153935.jpg)
 
@@ -103,20 +98,20 @@ Hemos intentado enseñarte una foto presentable de todo el equipo, pero esto es 
 
 Manfred es una empresa diseñada desde el Día 1 para ser **remota al 100%**, por lo que mientras te asegures de tener buena conexión a internet, podrás trabajar desde [una aldea gallega](https://twitter.com/david_bonilla/status/1303207732464549889), o desde Honolulú 🏖️.
 
-Te invitaremos al Hub de Sngular en Madrid, para hacer tu onboarding así como para alguna que otra reunión que hacemos de manera ocasional. 
+Te invitaremos al Hub de Sngular en Madrid para hacer tu onboarding, así como para alguna que otra reunión/formación que hacemos de manera puntual. 
 
 
 ## Qué pedimos
 
 En nuestra lista de los Reyes Magos nos hemos pedido a un/a nuevo/a compañero/a que: 
 
-*   Tenga background técnico (como desarrollador, sysadmin...) 
+*   **Tenga background técnico (como desarrollador, sysadmin...)**. Es decir, nos da igual que hayas estado desarrollando en Java o .Net. El requisito que pedimos es que vengas del sector. 
 *   Que le guste **trabajar con personas y para personas**. 
-*   Haya hecho tus pinitos como recruiter dentro del mundo _techie_ y startup 
-*   Que sepa trabajar en una **empresa orientada a objetivos** no a horarios. Recuerda que, un gran poder implica una gran responsabilidad.
-*   Buenas capacidades de comunicación, tanto oral como escrita.
-*   Que te apasione la tecnología y entiendas como ésta puede cambiar la vida de las personas.
-*   Que sepas trabajar en equipo: pedir ayuda y saber prestarla cuando sea necesario.
+*   Haya hecho sus pinitos como recruiter dentro del mundo _techie_ y startup 
+*   Que sepa trabajar en una **empresa orientada a objetivos**, no a horarios. Recuerda que un gran poder implica una gran responsabilidad.
+*   Tengas buenas capacidades de comunicación, tanto oral como escrita.
+*   Que le apasione la tecnología y entiendas como ésta puede cambiar la vida de las personas.
+*   Que sepa trabajar en equipo: pedir ayuda y saber prestarla cuando sea necesario.
 
 
 Nos dejarías boquiabiertos si además nos demostraras que:
@@ -127,7 +122,7 @@ Nos dejarías boquiabiertos si además nos demostraras que:
 
 ## Qué ofrecemos
 
-Un **salario de hasta 40.000€ brutos anuales + plan de incentivos** trimestrales vinculados a objetivos de equipo. ¡Aquí no queremos lobos solitarios!, todos podemos ayudarnos en cada proceso.
+Un **salario de hasta 40.000€ brutos anuales + plan de incentivos** trimestrales vinculados a objetivos de equipo. ¡Aquí no queremos lobos solitarios! Todos podemos ayudarnos en cada proceso.
 
 Además de tu nómina, contarás con:
 
@@ -141,7 +136,7 @@ Además de tu nómina, contarás con:
 
 💻 Equipo necesario para que puedas trabajar cómodamente (portátil, monitor de 27' y Passion Planner) & 🧸 Posibilidad de elegir tu entorno de trabajo: Linux, MacOS o Güindous.
 
-💂 Clases de Inglés subvencionadas por la empresa.
+💂 Clases de inglés subvencionadas por la empresa.
 
 🍲 Posibilidad de recibir parte de tu retribución en especie (cheques restaurant, guardería, seguro médico).
 
