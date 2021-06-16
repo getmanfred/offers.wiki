@@ -71,7 +71,7 @@ Su equipo _Delta force_ de Principals, está formado por [Felix Horro](https://w
 Además, tendrás a tu lado a **David Pardo**, uno de los dos fundadores de Corunet. Es el encargado de la dirección de producción en la empresa. Cuenta con experiencia en la gestión de proyectos desde hace veinte años. Él, junto con el equipo, te asignará el destino en el proyecto más adecuado a tus capacidades.
 
 
-![Corunet](/getmanfred/offers/blob/master/images/Corunet-team.jpg "Team Corunet")
+<img src="/getmanfred/offers/blob/master/images/corunet_pistolas.jpg" width="50%" height="50%">
 
 
 ## Dónde lo harás
@@ -79,7 +79,10 @@ Además, tendrás a tu lado a **David Pardo**, uno de los dos fundadores de Coru
 Corunet ha dado un [golpe encima de la mesa](https://twitter.com/Corunet/status/1398264095678382080) y ha anunciado que cambian a un modelo **full remote**.
 Seguirán manteniendo la oficina, y si eres de Coruña o quieres pasarte por allí, siempre tendrás un puesto para ti, pero ya no hay vuelta atrás, el teletrabajo ha llegado para quedarse en Corunet.
 
-![Corunet](/getmanfred/offers/blob/master/images/1623232070130.jpg "Corunet oficina 1")
+
+<img src="/getmanfred/offers/blob/master/images/1623232070130.jpg">
+
+
 
 ## Cuándo lo harás
 
