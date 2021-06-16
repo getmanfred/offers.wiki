@@ -131,6 +131,8 @@ Un puesto de esta magnitud tendrá una remuneración acorde:
     *   Por supuesto contarás con un Macbook o Lenovo de alta gama a tu elección.
 *   23 días de vacaciones por año.
 *   2 días de desarrollo personal.
+* Ticket restaurante, guardería, etc.
+* Podrás contratar seguro médico con ellos
 
 ## ¿Cómo aplico?
 
