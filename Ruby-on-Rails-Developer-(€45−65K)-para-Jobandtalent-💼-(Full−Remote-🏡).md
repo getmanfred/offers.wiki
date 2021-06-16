@@ -1,4 +1,4 @@
-Nuestros amigos de [Jobandtalent](https://www.jobandtalent.com/es) lo están petando y nos han pedido que les echemos una mano para buscar TALENTAZO e incorporar a sus filas **Ruby on Rails Developers**.
+Nuestros amigos de [Jobandtalent](https://www.jobandtalent.com/es) lo están petando y nos han pedido que les echemos una mano para buscar TALENTAZO -valga la redundancia- e incorporar a sus filas **Ruby on Rails Developers**.
 
 Por si no los conoces, son la primera ETT Digital del mercado y no, no son una startup, **SON LA STARTUP 🚀 y están entre las 10 empresas con mayor crecimiento en Europa**. No lo decimos nosotros, lo dicen nada más y menos que el [Financial Times](https://www.ft.com/content/8662ba2e-b691-4922-94ab-16a671c2a68a), [Business Insider](https://www.businessinsider.es/jobandtalent-11-empresas-europeas-mayor-crecimiento-822243) y [El Mundo](https://www.elmundo.es/economia/actualidad-economica/2021/05/12/60990ca8fdddff41868b4584.html).
 
@@ -13,7 +13,7 @@ Llevan el reto en su ADN y acaban de levantar una ronda de financiación de 180 
 
 ## Qué harás
 
-Junto con el resto del equipo, serás responsable de seguir desarrollando y mejorando el producto. No ponen límites a la tecnología y a día de hoy trabajan con **Ruby, Elixir y Go**, en bases de datos (**SQL y NoSQL**), en patrones de arquitectura (**Microservicios, APIs, colas…**) y la infra la tienen montada en **AWS con Docker.**
+Junto con el resto del equipo, serás responsable de seguir desarrollando y mejorando el producto. No ponen límites a la tecnología y a día de hoy trabajan con **Ruby, Elixir y Go**, en bases de datos con **SQL y NoSQL**, en patrones de arquitectura con **Microservicios, APIs, colas…** Y la infra la tienen montada en **AWS con Docker.**
 
 Te comentamos algunas de las funciones que harás en tu día a día ;)
 
@@ -30,7 +30,7 @@ Su aplicación tiene un fin social y millones de personas dependen de la calidad
 
 ¡Te recibirán con los brazos abiertos!
 
-Para ello, comenzarás un proceso de onboarding junto a tu _buddy_ con el que te convertirás en un periodo corto de tiempo en la _rock star_ que estás pensando.
+Para ello, comenzarás un proceso de onboarding junto a tu _buddy_ con el que te convertirás en un periodo corto de tiempo en el pokemon legendario que estás pensando.
 
 Conocerás a todo el equipo y sabrás qué hace cada persona, sabrás dónde encontrar toda la documentación que necesites y te enseñarán todos los procesos para que puedas volar pronto con cada una de tus tareas.
 
@@ -40,11 +40,11 @@ Participarás en la cultura del equipo haciendo tus primeras contribuciones y co
 
 A estas alturas empezarás a entender cada vez más partes de la arquitectura y ya estarás metiendo las manos en desarrollos cada vez más ambiciosos y menos acotados (si no llevabas a la práctica TDD, te parecerá imposible haber vivido sin ella). Te habrás hecho ya a los servidores de producción y al estilo de trabajo.
 
-Seguirás investigando para acabar de entender por completo el core del producto y estrás ya contribuyendo a llevarlo al _next level_.
+Seguirás investigando para acabar de entender por completo el core del producto y estrás ya contribuyendo a llevarlo a la estratosfera.
 
 ### En 6 meses...
 
-Ya estarás familiarizado con toda la arquitectura y estarás proponiendo soluciones completas a los problemas planteados. Estarás haciendo grandes proyectos mano a mano con el resto del equipo… ¡Ahora si, _you´re a rock star_ !
+Ya estarás familiarizado con toda la arquitectura y estarás proponiendo soluciones completas a los problemas planteados. Estarás haciendo grandes proyectos mano a mano con el resto del equipo… ¡Ahora si, _de scai is de limit_ !
 
 ![Rock&Roll](https://github.com/getmanfred/offers/blob/master/images/Jobandtalent/Rock%26roll.gif)
 
@@ -55,7 +55,7 @@ En Jobandtalent, se fomenta el intercambio de ideas entre todo el equipo de mane
 
 Estarás integrado en un equipo con personas que tienen una sólida experiencia y mucha hambre de seguir aprendiendo. Trabajan bajo el lema _“sharing is caring”_ por lo que aprender y compartir lo aprendido es la base sobre la que se fundamenta el día a día. ¡Siempre tendrás nuevos retos técnicos porque no paran de crecer!
 
-Para ellos es fundamental una buena comunicación (no hay dudas “tontas” ni preguntas poco importantes) y por eso cada 2 semanas se hacen 1- 1 para dar un feedback donde la transparencia y claridad son claves.
+Para ellos es fundamental una buena comunicación (no hay dudas “tontas” ni preguntas poco importantes) y por eso cada 2 semanas se hacen 1-1 para dar un feedback donde la transparencia y claridad son claves.
 
 Además, podrás evolucionar y crecer allí donde tu quieras hacerlo estableciendo un plan de carrera 🚀.
 
@@ -67,7 +67,7 @@ Estos son algunos de los compis con los que trabajarás en tu día a día:
 
 
 * [Sergio Espeja](https://www.linkedin.com/in/sergioespeja/) (CTO). Es la persona que pone el rumbo técnico a Jobandtalent.
-* [Adriana Gómez](https://www.linkedin.com/in/adriana-gomez-engineering-manager/) (Engineering manager) Polivalente e implicada, Adriana está siempre a punto para resolver cualquier atasco o sacar adelante propuestas
+* [Adriana Gómez](https://www.linkedin.com/in/adriana-gomez-engineering-manager/) (Engineering manager) Polivalente e implicada, Adriana está siempre a punto para resolver cualquier atasco o sacar adelante propuestas.
 * [Anita Klis](https://www.linkedin.com/in/anitaklis/) (Team lead del equipo de Attendance) Apasionada de la tecnología y con la vista siempre puesta en crear valor para el usuario.
 * [Germán del Zotto](https://www.linkedin.com/in/germandz/) (Ingeniero senior de Backend). La navaja suiza del equipo y sabio arcano en materia de desarrollo.
 * [Ivo Pereira](https://www.linkedin.com/in/ivo-pereira-83845166/) (Ingeniero Senior de Backend). Resolviendo problemas se siente en su salsa, siempre atento para adelantarse a todo aquello que pueda venir.
@@ -111,8 +111,8 @@ MINI PUNTO PARA TI SI
 
 ## Qué ofrecen
 
-* 💸 **Salario de entre 45k-65€ en función de los tiros pegaos que tengas con RoR y sistemas distribuidos.**
-* 🏡 **Trabajo 100% _full-remote_.** 
+* 💸 **Salario de entre 45-65K€ en función de los tiros pegaos que tengas con RoR y sistemas distribuidos.**
+* 🏡 **Trabajo 100% remoto.** 
 * 🕑 **Flexibilidad horaria para que puedas conciliar.**
 * 🤓 Tendrás **1.000€ para formaciones, asistencia a eventos, conferencias…** Todo lo que necesites para tu crecimiento personal&profesional.
 * 🩺 **Retribución flexible:** seguro médico privado, cheques restaurante, transporte, guardería y formación.
