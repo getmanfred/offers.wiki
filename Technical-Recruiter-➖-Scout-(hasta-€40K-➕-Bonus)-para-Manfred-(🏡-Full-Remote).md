@@ -105,7 +105,7 @@ Te invitaremos al Hub de Sngular en Madrid para hacer tu onboarding, así como p
 
 En nuestra lista de los Reyes Magos nos hemos pedido a un/a nuevo/a compañero/a que: 
 
-*   **Tenga background técnico (como desarrollador, sysadmin...)**. Es decir, nos da igual que hayas estado desarrollando en Java o .Net. El requisito que pedimos es que vengas del sector. 
+*   **Tenga background técnico (como desarrollador, sysadmin, consultor...)**. Es decir, nos da igual que hayas estado desarrollando en Java o .Net. El requisito que pedimos es que vengas del sector. 
 *   Que le guste **trabajar con personas y para personas**. 
 *   Haya hecho sus pinitos como recruiter dentro del mundo _techie_ y startup 
 *   Que sepa trabajar en una **empresa orientada a objetivos**, no a horarios. Recuerda que un gran poder implica una gran responsabilidad.
