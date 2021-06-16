@@ -99,4 +99,4 @@ Para ir a por el 10:
 
 
 # ¿Cómo aplico?
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, **sólo tienes que [*rellenar este sencillo formulario.*](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=JavaDeveloper_May21_Mindcurv&offer=Java%20Developer%20at%20Mindcurv&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com)**. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Java Developer en Mindcurv. Si lo prefieres, escríbeme a raul.cotrina@getmanfred.com y comentamos la posición, el proceso y cómo podemos ayudarte desde Manfred. _¡Graciñas!_
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, **sólo tienes que [rellenar este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=JavaDeveloper_May21_Mindcurv&offer=Java%20Developer%20at%20Mindcurv&scoutname=Raul&scoutmail=raul.cotrina%40getmanfred.com)**. Por favor, indica en tu "Dream Job" que aplicas para el puesto de Java Developer en Mindcurv. Si lo prefieres, escríbeme a raul.cotrina@getmanfred.com y comentamos la posición, el proceso y cómo podemos ayudarte desde Manfred. _¡Graciñas!_
