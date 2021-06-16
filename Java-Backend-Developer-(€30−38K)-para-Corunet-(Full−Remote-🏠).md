@@ -79,7 +79,7 @@ Además, tendrás a tu lado a **David Pardo**, uno de los dos fundadores de Coru
 Corunet ha dado un [golpe encima de la mesa](https://twitter.com/Corunet/status/1398264095678382080) y ha anunciado que cambian a un modelo **full remote**.
 Seguirán manteniendo la oficina, y si eres de Coruña o quieres pasarte por allí, siempre tendrás un puesto para ti, pero ya no hay vuelta atrás, el teletrabajo ha llegado para quedarse en Corunet.
 
-![Corunet](/getmanfred/offers/blob/master/images/Corunet-oficina1.jpg "Corunet oficina 1")
+![Corunet](/getmanfred/offers/blob/master/images/1623232070130.jpg "Corunet oficina 1")
 
 ## Cuándo lo harás
 
