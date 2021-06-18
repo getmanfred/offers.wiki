@@ -131,6 +131,6 @@ Además, como siempre, hay cosas que suman pero que no restan si no las has trab
 ## ¿Cómo aplico?
 
 
-Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Tucuvi_Maz21_Node&offer=Backend%20Developer%20at%20Tucuvi&scoutname=Marta&scoutmail=marta%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Backend Developer en SEAT:CODE ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=SEAT%3ACODE_JUN21_JAVAback&offer=Senior%20Backender%20at%20SEAT%3ACODE&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Senior Backend Developer en SEAT:CODE ¡Graciñas!
 
 Este proceso está gestionado por Jose, así que, si tienes cualquier pregunta, no dudes en contactarle en jose@getmanfred.com :)
