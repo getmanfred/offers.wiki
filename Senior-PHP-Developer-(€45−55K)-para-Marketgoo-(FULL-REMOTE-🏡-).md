@@ -132,7 +132,7 @@ Cuatro veces al año, una por trimestre se unen para hacer equipo y mejorar junt
 
 ## Qué piden
 
-**En marketgoo valoran más las actitudes que las aptitudes.** para ellos es una _red flag_. Si eso se cumple, el desarrollador backend que están buscando debe tener mucha experiencia en PHP y, al menos, nociones básicas e interés en C ++. En particular, están buscando alguien con: 
+**En marketgoo valoran más las actitudes que las aptitudes.** para ellos es una _red flag_. Si eso se cumple, el desarrollador backend que están buscando debe tener mucha experiencia en PHP y, al menos, nociones básicas e interés en C++. En particular, están buscando alguien con: 
 
 * Experiencia escalando **sistemas complejos con altas cargas de trabajo**.
 * Amplia Experiencia con **PHP y MySQL**
