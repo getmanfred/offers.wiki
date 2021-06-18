@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de [Marketgoo](https://www.marketgoo.com/) un perfil **Senior de Frontend**, una persona que añada peso técnico específico a un equipazo que bajo el radar está rompiendo objetivos.  
+Estamos gestionando en exclusiva para nuestros amigos de [marketgoo](https://www.marketgoo.com/) un perfil **Senior de Frontend**, una persona que añada peso técnico específico a un equipazo que bajo el radar está rompiendo objetivos.  
 
 En marketgoo tenían todos los ingredientes necesarios para ver el Covidgedón como una oportunidad, y lo están logrando. Empresa remota, cerca de la tecnología y con un equipo cohesionado y muy productivo. marketgoo no es solo una herramienta SEO basada en el lema _“do it yourself”_, sino un cohete con una cultura especial. 
 
@@ -88,28 +88,28 @@ Puedes buscar más información sobre marketgoo, sus valores y principios en el 
 
 Te presentamos a las personas con las que trabajarás en tu día a día:
 
-* [Jaime Muñoz](https://www.linkedin.com/in/jaimemmp/)  Head of Engineering.
-* [José Miguel Pérez](https://www.linkedin.com/in/josemiguelperez/) Co-Founder & Tech Visionary
-* [Antonio Peleteiro](https://www.linkedin.com/in/apeleteiro/)Backend Engineer
-* [Daniel Ordax-Avecilla ](https://www.linkedin.com/in/daniel-ordax-avecilla-mel%C3%B3n-72952848/)Backend Engineer
-* [Pedro Parra](https://www.linkedin.com/in/pedro-jesus-parra-cantero-b1600456/) Frontend Engineer
-* [Diego Pascual ](https://www.linkedin.com/in/diego-pascual-l%C3%B3pez-42301b51/)Frontend Engineer 
-* [David Roch](https://www.linkedin.com/in/davidrochgarcia/) Head of Product
-* [Óscar Otero](https://www.linkedin.com/in/misteroom/) Product Designer
-* [Grisel Matos](https://www.linkedin.com/in/griselmatosmora/)Frontend Engineer
-* [María Blanco](https://www.linkedin.com/in/mariablancoalvarez/)Frontend Engineer
-* [Miguel Romero](https://www.linkedin.com/in/miguelromeromoracho/?originalSubdomain=es)Frontend Engineer
-* [Antonio Rull](https://www.linkedin.com/in/antoniorull/)Product Designer
-* [Belén Temprado](https://www.linkedin.com/in/belentemprado/)Product Designer
+* [Jaime Muñoz](https://www.linkedin.com/in/jaimemmp/): Head of Engineering.
+* [José Miguel Pérez](https://www.linkedin.com/in/josemiguelperez/): Co-Founder & Tech Visionary
+* [Antonio Peleteiro](https://www.linkedin.com/in/apeleteiro/): Backend Engineer
+* [Daniel Ordax-Avecilla ](https://www.linkedin.com/in/daniel-ordax-avecilla-mel%C3%B3n-72952848/): Backend Engineer
+* [Pedro Parra](https://www.linkedin.com/in/pedro-jesus-parra-cantero-b1600456/): Frontend Engineer
+* [Diego Pascual ](https://www.linkedin.com/in/diego-pascual-l%C3%B3pez-42301b51/): Frontend Engineer 
+* [David Roch](https://www.linkedin.com/in/davidrochgarcia/): Head of Product
+* [Óscar Otero](https://www.linkedin.com/in/misteroom/): Product Designer
+* [Grisel Matos](https://www.linkedin.com/in/griselmatosmora/): Frontend Engineer
+* [María Blanco](https://www.linkedin.com/in/mariablancoalvarez/): Frontend Engineer
+* [Miguel Romero](https://www.linkedin.com/in/miguelromeromoracho/?originalSubdomain=es): Frontend Engineer
+* [Antonio Rull](https://www.linkedin.com/in/antoniorull/): Product Manager
+* [Belén Temprado](https://www.linkedin.com/in/belentemprado/): Product Designer
 
 Pero aunque tu día a día sea con ellos, también conocerás a otros miembros del equipo:
-* [Wences Garcia](https://www.linkedin.com/in/wences/) Co-Founder & Head of Culture
-* [Yaye Cáceres](https://www.linkedin.com/in/yayecaceres/) Head of Revenue Ops.
-* [Sebastian Krüger](https://www.linkedin.com/in/sebastiankruger/) Head of Partnerships
-* [Larissa Murillo ](https://www.linkedin.com/in/lmurillom/)Head of Marketing
-* [Ilmars Venskis](https://www.linkedin.com/in/ilmars-venskis-bb8977108/) Business Development
-* [Vaughn Liley](https://www.linkedin.com/in/vaughnliley/) Head of Sales
-* [Earl Cruz](https://www.linkedin.com/in/earl-cruz-5a6774102/) Partner Success Manager
+* [Wences Garcia](https://www.linkedin.com/in/wences/): Co-Founder & Head of Culture
+* [Yaye Cáceres](https://www.linkedin.com/in/yayecaceres/): Head of Revenue Ops.
+* [Sebastian Krüger](https://www.linkedin.com/in/sebastiankruger/): Head of Partnerships
+* [Larissa Murillo ](https://www.linkedin.com/in/lmurillom/): Head of Marketing
+* [Ilmars Venskis](https://www.linkedin.com/in/ilmars-venskis-bb8977108/): Business Development
+* [Vaughn Liley](https://www.linkedin.com/in/vaughnliley/): Head of Sales
+* [Earl Cruz](https://www.linkedin.com/in/earl-cruz-5a6774102/): Partner Success Manager
 
 ## Cuándo lo harás
 
