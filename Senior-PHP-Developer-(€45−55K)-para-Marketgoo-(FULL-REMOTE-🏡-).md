@@ -1,4 +1,4 @@
-Estamos gestionando en exclusiva para nuestros amigos de [marketgoo](https://www.marketgoo.com/) un perfil **Senior de Frontend**, una persona que añada peso técnico específico a un equipazo que bajo el radar está rompiendo objetivos.  
+Estamos gestionando en exclusiva para nuestros amigos de [marketgoo](https://www.marketgoo.com/) un perfil **Senior de PHP Developer**, una persona que añada peso técnico específico a un equipazo que bajo el radar está rompiendo objetivos.  
 
 En marketgoo tenían todos los ingredientes necesarios para ver el Covidgedón como una oportunidad, y lo están logrando. Empresa remota, cerca de la tecnología y con un equipo cohesionado y muy productivo. marketgoo no es solo una herramienta SEO basada en el lema _“do it yourself”_, sino un cohete con una cultura especial. 
 
