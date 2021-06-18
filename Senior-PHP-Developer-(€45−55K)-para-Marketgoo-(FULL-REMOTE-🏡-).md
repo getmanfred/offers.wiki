@@ -17,27 +17,27 @@ Si te interesa el puesto, ya sabes que desde el equipo Manfred te acompañaremos
 
 ## Qué harás
 
-Lo más relevante es que trabajarás en una empresa SaaS exitosa con una cultura diferente que brinda un servicio a más de 300.000 clientes de pago y que no para de crecer.
+Lo más relevante es que trabajarás en una **empresa SaaS exitosa con una cultura diferente que brinda un servicio a más de 300.000 clientes** de pago y que no para de crecer.
 
 Como SaaS, su plataforma debe ser sólida, confiable y siempre activa, por lo que están buscando a alguien con amplia experiencia en escalar sistemas complejos para una alta disponibilidad, que pueda ayudarles a detectar problemas futuros o cuellos de botella en el sistema para mejorar con anticipación. 
 
 No disponen de posiciones específicas de DevOps, sysadmin o SRE en el equipo, pero les gusta que todos los miembros del equipo de backend puedan administrar el sistema si es necesario, por lo que cualquier experiencia en este ámbito, será muy apreciada y, si no, estarán encantados de acompañarte en el aprendizaje de este área.
 
-Tu misión será apoyar al equipo de desarrollo para que puedan seguir evolucionando el producto mientras, os ocupáis de las necesidades tecnológicas. Por supuesto, tu opinión se tendrá en cuenta desde el primer momento, participarás en la toma de decisiones y serás responsable de las que tú decidas. Es crucial en este equipo tener actitud y responsabilidad. 
+**Tu misión será apoyar al equipo de desarrollo para que puedan seguir evolucionando el producto** mientras, os ocupáis de las necesidades tecnológicas. Por supuesto, tu opinión se tendrá en cuenta desde el primer momento, participarás en la toma de decisiones y serás responsable de las que tú decidas. Es crucial en este equipo tener actitud y responsabilidad. 
 
 Algunas tecnologías que utilizan son C ++, PHP, MySQL, Redis, Nginx o Docker. No esperan que ya conozcas y domines todas sus tecnologías, saben que las aprenderás con el tiempo. Participarás en el proceso de toma de decisiones y serás responsable de tus decisiones. Es crucial en este equipo tener una actitud de “_ownership_” y “_delivery_”.
 
 Entre las responsabilidades de tu día a día se encuentran las siguientes:
-* Colaborar en un ambicioso proyecto de evolución del producto en la parte de PHP para actualizar muchos componentes y replantear muchas partes de la API. Tienen un core común para varios productos finales así que esto será crucial para seguir creciendo en los próximos años.
-* Crear y mejorar funcionalidades para la API y para los productos finales.
-* Participar en las conversaciones técnicas y plantear mejoras en la plataforma.
-* Analizar ideas de producto desde una perspectiva técnica para ver si lo que se quiere hacer es viable o no, e incluso, ofrecer alternativas mejores. Esto es importante, ya que siempre tienen en mente al _partner_ y al usuario a la hora de plantear cualquier cambio técnico.
+* Colaborar en un ambicioso proyecto de evolución del producto en la parte de PHP para **actualizar muchos componentes y replantear muchas partes de la API**. Tienen un core común para varios productos finales así que esto será crucial para seguir creciendo en los próximos años.
+* **Crear y mejorar funcionalidades para la API y para los productos finales**.
+* Participar en las **conversaciones técnicas y plantear mejoras en la plataforma**.
+* **Analizar ideas de producto** desde una perspectiva técnica para ver si lo que se quiere hacer es viable o no, e incluso, ofrecer alternativas mejores. Esto es importante, ya que siempre tienen en mente al _partner_ y al usuario a la hora de plantear cualquier cambio técnico.
  
 
 
 ### En 1 mes...
 
-Habrás podido aprender cómo se construyen los sistemas y la metodología de trabajo, además ya habrás conocido a todo el equipo. Durante este tiempo, descubrirás cómo trabajan y cómo es la cultura que tienen implementada. Serás consciente de qué conocimientos te faltan y qué necesitas mejorar. 
+Habrás podido aprender **cómo se construyen los sistemas y la metodología de trabajo**, además ya habrás conocido a todo el equipo. Durante este tiempo, descubrirás cómo trabajan y cómo es la cultura que tienen implementada. Serás consciente de qué conocimientos te faltan y qué necesitas mejorar. 
 
 Desde el primer momento, Jaime Muñoz y su equipo te ayudarán a diseñar un plan para desarrollarte profesionalmente. Aunque sea online, os habréis juntado en torno a unos zumos de cebada para conoceros mejor. 
 
@@ -51,14 +51,14 @@ Para entonces, ya te sentirás uno/a más del equipo y vivirás la cultura de ma
 
 ### En 6 meses...
 
-Entenderás de principio a fin los sistemas y la arquitectura lo suficiente como para proponer mejoras y cambios de arquitectura. Con la ayuda de todos tus compañeros, habrás avanzado en tu plan de desarrollo profesional. 
+Entenderás de principio a fin los sistemas y la arquitectura lo suficiente como para **proponer mejoras y cambios de arquitectura**. Con la ayuda de todos tus compañeros, habrás avanzado en tu plan de desarrollo profesional. 
 
 Probablemente, habrás tenido la oportunidad de participar en alguna actividad de _teambuilding_, y por ello habrás creado algún que otro meme de tus compañeros. 
 
 
 ### En 1 año
 
-Deberás ser autónomo/a para tomar decisiones de relevancia y proponer iniciativas propias en las reuniones de equipo. También tendrás peso suficiente en la compañía como para haber ayudado a algún/a nuevo/a compañero/a a adaptarse.
+Deberás ser autónomo/a para **tomar decisiones de relevancia y proponer iniciativas propias en las reuniones de equipo**. También tendrás peso suficiente en la compañía como para haber ayudado a algún/a nuevo/a compañero/a a adaptarse.
 
 
 ![Marketgoo Heroes GIF](https://github.com/getmanfred/offers/blob/master/images/Marketgoo_Gif_Superheroes_Frontend.gif)
@@ -93,7 +93,7 @@ Te presentamos a las personas con las que trabajarás en tu día a día:
 * [Antonio Peleteiro](https://www.linkedin.com/in/apeleteiro/): Backend Engineer
 * [Daniel Ordax-Avecilla ](https://www.linkedin.com/in/daniel-ordax-avecilla-mel%C3%B3n-72952848/): Backend Engineer
 * [Pedro Parra](https://www.linkedin.com/in/pedro-jesus-parra-cantero-b1600456/): Frontend Engineer
-* [Diego Pascual ](https://www.linkedin.com/in/diego-pascual-l%C3%B3pez-42301b51/): Frontend Engineer 
+* [Diego Pascual](https://www.linkedin.com/in/diego-pascual-l%C3%B3pez-42301b51/): Frontend Engineer 
 * [David Roch](https://www.linkedin.com/in/davidrochgarcia/): Head of Product
 * [Óscar Otero](https://www.linkedin.com/in/misteroom/): Product Designer
 * [Grisel Matos](https://www.linkedin.com/in/griselmatosmora/): Frontend Engineer
