@@ -120,7 +120,7 @@ Son un equipo de casi **100 personas** que se dedican al desarrollo de **softwar
 
 
 *    **Flexibilidad horaria** Para compaginar el trabajo con el resto de tu vida 
-*   Para este puesto un **Salario bruto de entre €30-37K** dependiendo de tu experiencia y habilidades.
+*   Para este puesto un **Salario bruto de entre €30-38K** dependiendo de tu experiencia y habilidades.
 *   **Trabajo 100% remoto**
 *   **Puesto estable.** Tienen un índice de rotación muy bajo y les gusta incorporar a personas que piensan en el medio/largo plazo.
 *   **Plan de carrera con revisiones semestrales :)**
