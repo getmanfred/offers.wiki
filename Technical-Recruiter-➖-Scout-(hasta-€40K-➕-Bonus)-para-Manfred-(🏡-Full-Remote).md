@@ -122,7 +122,7 @@ Nos dejarías boquiabiertos si además nos demostraras que:
 
 ## Qué ofrecemos
 
-Un **salario de hasta 40.000€ brutos anuales + plan de incentivos** trimestrales vinculados a objetivos de equipo que podrían sumar otros 10.000€. ¡Aquí no queremos lobos solitarios! Todos podemos ayudarnos en cada proceso.
+Un **salario de hasta 40.000€ brutos anuales + plan de incentivos** trimestrales vinculados a objetivos de equipo —aquí no queremos lobos solitarios— que facilmente podrían sumar otros 5-10.000€.
 
 Además de tu nómina, contarás con:
 
