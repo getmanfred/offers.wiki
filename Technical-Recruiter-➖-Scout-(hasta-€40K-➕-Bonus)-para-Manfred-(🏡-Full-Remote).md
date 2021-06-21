@@ -4,6 +4,8 @@ Sinceramente, nos va bien. MUY BIEN. Podríamos dedicarnos a sestear, contestar 
 
 Para empezar, **queremos cambiar por completo el sector del recruiting técnico**. Hasta ahora, hemos estado creciendo con el freno de mano echado, pero después de 3 años y cientos de procesos de selección cerrados con éxito,  **nos hemos ganado A PULSO creer en nosotros mismos**. Queremos DOBLAR nuestra plantilla en un año y tenemos todo el apoyo y el respaldo de [Sngular](https://www.sngular.com/) —el grupo al que pertenecemos— para embarcarnos en esta aventura.
 
+> "Si quieres ir rápido camina solo, si quieres llegar lejos ve acompañado" ~ Proverbio Africano
+
 Necesitaremos desarrolladores, gente de operaciones, marketing y atención al cliente, pero **queremos empezar ampliando nuestro equipo de scouting con un/a Technical Recruiter**, una persona con background técnico que nos ayude a mejorar la vida de los manfreditas —nuestra Comunidad de candidatos— encontrando oportunidades de empleo que se alineen con sus inquietudes y valores. La vida es demasiado corta como para malgastarla en un trabajo de mierda.
 
 Te unirás a un equipo que se levanta cada mañana con la ilusión de hacer las cosas un poquito mejor que el día anterior.                                                                            
