@@ -1,4 +1,4 @@
-Sinceramente, nos va bien, MUY BIEN. Podríamos dedicarnos a sestear, contestar al 50% de las empresas que no podemos atenderlas y disfrutar del momento, pero no estamos aquí para eso. Nuestra visión siempre fue algo tan sencillo y, al mismo tiempo, tan importante como **ayudar a la gente a encontrar un trabajo que les haga feliz**.
+Sinceramente, nos va bien. MUY BIEN. Podríamos dedicarnos a sestear, contestar al 50% de las empresas que no podemos atenderlas y disfrutar del momento, pero no estamos aquí para eso. Nuestra visión siempre fue algo tan sencillo y, al mismo tiempo, tan importante como **ayudar a la gente a encontrar un trabajo que les haga feliz**.
 
 ![Manfred Golden Circle](https://github.com/getmanfred/offers/blob/master/images/Manfred/manfred_golden_circle.png)
 
