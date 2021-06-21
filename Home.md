@@ -21,6 +21,7 @@
 
 # Backend
 
+* [Ruby on Rails Developer (€45−65K) para Jobandtalent 💼 (Full−Remote 🏡)](https://github.com/getmanfred/offers/wiki/Ruby-on-Rails-Developer-(%E2%82%AC45%E2%88%9265K)-para-Jobandtalent-%F0%9F%92%BC-(Full%E2%88%92Remote-%F0%9F%8F%A1))
 * [Senior PHP Developer (€45−55K) para Marketgoo (FULL REMOTE 🏡 )](https://github.com/getmanfred/offers/wiki/Senior-PHP-Developer-(%E2%82%AC45%E2%88%9255K)-para-Marketgoo-(FULL-REMOTE-%F0%9F%8F%A1-))
 * [Senior Software Engineer, Core Backend (€55−65K) en Ninety Nine (Full−Remote🏠)](https://github.com/getmanfred/offers/wiki/Senior-Software-Engineer,-Core-Backend-(%E2%82%AC55%E2%88%9265K)-en-Ninety-Nine-(Full%E2%88%92Remote%F0%9F%8F%A0))
 * [PHP Developer (hasta €30K) en Ruukfy 🏍 (FULL REMOTE 🌄 )](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-%E2%82%AC30K)-en-Ruukfy-%F0%9F%8F%8D-(FULL-REMOTE-%F0%9F%8C%84-))
