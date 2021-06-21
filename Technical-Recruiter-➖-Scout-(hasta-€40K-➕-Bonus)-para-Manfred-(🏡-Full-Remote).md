@@ -1,12 +1,8 @@
-Sinceramente, nos va bien. MUY BIEN. Podríamos dedicarnos a sestear, contestar al 50% de las empresas que no podemos atenderlas y disfrutar del momento, pero no estamos aquí para eso. Nuestra visión siempre fue algo tan sencillo y, al mismo tiempo, tan importante como **ayudar a la gente a encontrar un trabajo que les haga feliz**.
+Sinceramente, nos va bien. MUY BIEN. Podríamos dedicarnos a sestear, contestar al 50% de las empresas que no podemos atenderlas y disfrutar del momento, pero no estamos aquí para eso. Nuestra visión siempre fue algo tan sencillo y, al mismo tiempo, tan importante como **ayudar a la gente a encontrar un trabajo que les haga feliz**. Pero, aunque nos dejemos la piel, sabemos que no podremos conseguirlo con un equipo de 17 personas.
 
 ![Manfred Golden Circle](https://github.com/getmanfred/offers/blob/master/images/Manfred/manfred_golden_circle.png)
 
-Para empezar, **queremos cambiar por completo el sector del recruiting técnico** y, aunque nos dejemos la piel, sabemos que no podremos conseguirlo con un equipo de 17 personas.
-
-> "Si quieres ir rápido camina solo, si quieres llegar lejos ve acompañado" ~ Proverbio Africano
-
-Hasta ahora, hemos estado creciendo con el freno de mano echado, pero después de 3 años y cientos de procesos de selección cerrados con éxito,  **nos hemos ganado A PULSO creer en nosotros mismos**. Queremos DOBLAR nuestra plantilla en un año y tenemos todo el apoyo y el respaldo de [Sngular](https://www.sngular.com/) —el grupo al que pertenecemos— para embarcarnos en esta aventura.
+Para empezar, **queremos cambiar por completo el sector del recruiting técnico**. Hasta ahora, hemos estado creciendo con el freno de mano echado, pero después de 3 años y cientos de procesos de selección cerrados con éxito,  **nos hemos ganado A PULSO creer en nosotros mismos**. Queremos DOBLAR nuestra plantilla en un año y tenemos todo el apoyo y el respaldo de [Sngular](https://www.sngular.com/) —el grupo al que pertenecemos— para embarcarnos en esta aventura.
 
 Necesitaremos desarrolladores, gente de operaciones, marketing y atención al cliente, pero **queremos empezar ampliando nuestro equipo de scouting con un/a Technical Recruiter**, una persona con background técnico que nos ayude a mejorar la vida de los manfreditas —nuestra Comunidad de candidatos— encontrando oportunidades de empleo que se alineen con sus inquietudes y valores. La vida es demasiado corta como para malgastarla en un trabajo de mierda.
 
