@@ -165,7 +165,7 @@ En marketgoo tienen su cultura muy bien definida y pensada. No hacen casi nada a
 
 Están ahora mismo en el indicador 3 de 5 y sigue mejorando. Dicho esto, este es el paquete salarial que te pueden ofrecer <span style="text-decoration:underline;">ahora</span>:
 
-*   **Banda salarial de entre €40-50K**.
+*   **Banda salarial de entre €45-55K**.
 *   **22 días de vacaciones** al año.
 *   **Reparto de beneficios:** al que tendrás acceso tras dos años dentro de la empresa.
 *   Presupuesto para deportes: **gimnasio**, u otras actividades.
