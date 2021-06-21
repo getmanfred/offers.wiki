@@ -1,45 +1,50 @@
-Sinceramente, nos va bien, MUY BIEN. Podríamos dedicarnos a sestear, contestar al 50% de las empresas que no podemos atenderlas y disfrutar del momento, pero no estamos aquí para eso. Nuestra visión siempre fue algo tan sencillo y, al mismo tiempo, tan importante como **ayudar a la gente a encontrar un trabajo que les haga feliz**. Para empezar, queremos cambiar por completo el sector del recruiting técnico y, aunque nos dejemos la piel, sabemos que no podremos conseguirlo con un equipo de 17 personas.
+Sinceramente, nos va bien, MUY BIEN. Podríamos dedicarnos a sestear, contestar al 50% de las empresas que no podemos atenderlas y disfrutar del momento, pero no estamos aquí para eso. Nuestra visión siempre fue algo tan sencillo y, al mismo tiempo, tan importante como **ayudar a la gente a encontrar un trabajo que les haga feliz**.
+
+![Manfred Golden Circle](https://github.com/getmanfred/offers/blob/master/images/Manfred/manfred_golden_circle.png)
+
+Para empezar, **queremos cambiar por completo el sector del recruiting técnico** y, aunque nos dejemos la piel, sabemos que no podremos conseguirlo con un equipo de 17 personas.
 
 > "Si quieres ir rápido camina solo, si quieres llegar lejos ve acompañado" ~ Proverbio Africano
 
-Hasta ahora hemos estado creciendo con cabeza, sin prisas pero sin pausa, y a pesar de que el equipo está dando el 120%, no somos capaces de atender a todo el mundo con el mimo y el cariño con el que queremos seguir haciendo las cosas aquí, por ello, y mientras nuestro equipo de ingeniería sigue trabajando en [Asgard](https://twitter.com/getmanfred/status/1280404951727067136) **vamos a buscar al siguiente intrépido/a que quiera unirse con nosotros como Technical Scout.** 
+Hasta ahora, hemos estado creciendo con el freno de mano echado, pero después de 3 años y cientos de procesos de selección cerrados con éxito,  **nos hemos ganado A PULSO creer en nosotros mismos**. Queremos DOBLAR nuestra plantilla en un año y tenemos todo el apoyo y el respaldo de [Sngular](https://www.sngular.com/) —el grupo al que pertenecemos— para embarcarnos en esta aventura.
 
-**Una persona con background técnico que quiera luchar con nosotros para cambiar la forma en la que se está haciendo el recruiting, y que nos ayude a seguir conectando talento y empresas** 💟. 
+Necesitaremos desarrolladores, gente de operaciones, marketing y atención al cliente, pero **queremos empezar ampliando nuestro equipo de scouting con un/a Technical Recruiter**, una persona con background técnico que nos ayude a mejorar la vida de los manfreditas —nuestra Comunidad de candidatos— encontrando oportunidades de empleo que se alineen con sus inquietudes y valores. La vida es demasiado corta como para malgastarla en un trabajo de mierda.
+
+Te unirás a un equipo que se levanta cada mañana con la ilusión de hacer las cosas un poquito mejor que el día anterior.                                                                            
 
 ![Manfred team](https://github.com/getmanfred/offers/blob/master/images/Manfred/WhatsApp%20Image%202021-04-07%20at%2016.32.56.jpeg)
 
-
 ## ¿Qué harás?
 
-Teniendo en cuenta que nos pasamos más de la mitad de nuestra vida adulta trabajando, en Manfred creemos que **todo el mundo merece un trabajo que le guste** y nuestra misión es ayudarles a conseguirlo intentando hacer las cosas bien, con eficiencia y diseñando nuestro propio camino mientras lo recorremos.
+En Manfred creemos que todo el mundo merece un trabajo que le guste. Para conseguirlo, tendrás que **comprender las motivaciones y objetivos de los técnicos que nos confían la gestión de su carrera profesional** -qué son, qué han hecho, pero sobre todo, qué quieren ser y hacer- y **encontrar empresas cuyos valores, misión y visión estén alineados con los primeros**. Si lo consigues, cambiarás PARA SIEMPRE la vida de unos y otros.
 
-Por ello, **tu misión principal será** **comprender las motivaciones y objetivos de las personas que nos han confiado la gestión de su carrera profesional** -qué son, qué han hecho, pero sobre todo, qué quieren ser y hacer- y **encontrar empresas cuyos valores, misión y visión sean complementarias con los primeros**. Si lo consigues, cambiarás para siempre la vida de unos y otros. 
+No es imprescindible **tener conocimientos técnicos para alcanzar la excelencia**, pero la verdad, ayuda. Por eso buscamos recruiters técnicos. En Manfred no trabajamos con siglas, sino con necesidades. Entre otras cosas, porque conocemos perfectamente la diferencia entre Angular y AngularJS; o sabemos que buscar a alguien con 10 años de experiencia en Node es una IDIOTEZ excepto que pretendas fichar a Ryan Dahl, claro.
 
 Aquí tienes algunas de las funciones que realizarás en tu día a día:
 
 *   Identificar talento técnico "por tierra, mar y aire" -tanto online, como offline- y, si crees que podemos aportarle valor, ayudarle a llegar a Manfred. Para nosotros LinkedIn no es el primer sitio en donde buscar, sino el último.
 *   Clasificar, complementar y enriquecer los diferentes perfiles personales y profesionales de los manfreditas para que cuando llegue una oferta de empleo sea evidente si encaja con ellos o no.
 *   Hablar con las empresas para entender qué es lo que están buscando y -sobre todo- qué es lo que necesitan. Muchas veces, no es lo mismo.
-*   Cerrar procesos de selección, poniendo el bienestar de las personas por encima de todo. Incluso por encima de la cuenta de resultados Manfred.
+*   Cerrar procesos de selección, poniendo el bienestar de las personas por encima de todo. Incluso por encima de nuestra cuenta de resultados.
 *   Acudir a meetups y conferencias técnicas, para aprender y para conocer a la Comunidad con la que trabajarás día a día.
-*   Escribir posts o informes sobre recruiting técnico que puedan aportar valor a esa Comunidad.
-
+*   Escribir contenido sobre recruiting técnico que puedan aportar valor a esa Comunidad.
 
 ### En 1 mes...
 
 **Aprenderás**. 
 
-Escribirás tu post de presentación, habrás completado tu onboarding, y habrás empezado a hacer _pair-recruiting_ con algún compañero del equipo,  redactando ofertas de trabajo y formando parte de algún proceso de selección.
+Escribirás tu post de presentación, habrás completado tu onboarding, y empezarás a hacer _pair-recruiting_ con algún compañero del equipo,  redactando ofertas de trabajo y formando parte de algún proceso de selección.
 
-Conocerás (casi) todos los procesos de Manfred (tenemos muchas fricadas que contarte :P) y las herramientas que usamos para gestionarlos. 
+Conocerás (casi) todos los procesos de Manfred (tenemos muchas freakadas que contarte :P) y las herramientas que usamos para gestionarlos.
 
 
 ### En 3 meses...
 
 **Mejorarás**.
 
-Te habrás hecho con nuestro procesos, nuestro vocabulario, y nuestra forma de trabajar. Habrás convertido en manfredita a decenas de técnicos y completado varios procesos de selección. Serás uno/a más en Manfred y ya habrás salido a la Comunidad a presentarte.
+Te habrás hecho con nuestro procesos, nuestro particular vocabulario interno, y nuestra forma de trabajar. Habrás convertido en manfredita a decenas de técnicos y completado varios procesos de selección. Serás uno/a más en Manfred y ya habrás salido a la Comunidad a presentarte.
 
+Es posible que hasta hayas contribuido al desarrollo de nuestra propia tecnología, haciendo algo de betatesting o incluso proponiendo algún pull request para mejorar la base de código.
 
 ### En 6 meses...
 
@@ -47,37 +52,35 @@ Te habrás hecho con nuestro procesos, nuestro vocabulario, y nuestra forma de t
 
 Serás capaz de aconsejar a las empresas para que optimicen sus ofertas de empleo y -aún más difícil- entender qué es lo que quieren y necesitan los manfreditas, más allá de una mejora salarial. **Dedicarás parte de tu tiempo a actividades que no estarán relacionadas necesariamente con el recruiting:** desarrollo, product management, marketing… porque la mejor manera de ayudar a los manfreditas es entender a lo que se enfrentan cada día.
 
-
 ## Cómo lo harás
 
-**Con libertad y autonomía, en un entorno donde los errores están permitidos**. La única restricción que tendrás es que todo lo que hagas debe aportar valor tanto a empresas como -sobre todo- a los manfreditas y cumplir[ nuestro compromiso ético](https://www.getmanfred.com/blog/compromiso-etico-manfred/).
+**Con libertad y autonomía, en un entorno donde los errores están permitidos**. La única restricción que tendrás es que todo lo que hagas debe aportar valor tanto a empresas como -sobre todo- a los manfreditas y cumplir [nuestro compromiso ético](https://www.getmanfred.com/blog/compromiso-etico-manfred/).
 
-Somos un equipo de inconformistas. Aterrizarás en un sitio donde siempre nos estamos haciendo las mismas preguntas: _¿Cómo podemos mejorar? ¿Cómo podemos hacerlo mejor?_ Por ello, nuestros procesos y nuestra cultura se siguen definiendo cada día. 
+Somos un equipo de inconformistas. Aterrizarás en un sitio donde siempre nos estamos haciendo las mismas preguntas: _¿Cómo podemos mejorar? ¿Cómo podemos hacerlo mejor?_ Por ello, nuestros procesos y nuestra cultura se siguen redefiniendo cada día. 
 
-Trabajamos en un marco agile, bajo los principios de la [Holocracia](https://www.holaspirit.com/blog/holacracy). Hacemos dailies donde nos contamos si tenemos algún problema que nos impida cumplir con nuestros objetivos, así como diferentes reuniones (retros...) donde nos sentamos a planificar los hitos que queremos cumplir, revisar métricas... 
+Trabajamos en un marco _agile_, bajo los principios de la [Holocracia](https://www.holaspirit.com/blog/holacracy) y completamente orientada a resultados. Hacemos dailys donde identificamos si ghy algún problema que nos impida cumplir con nuestros objetivos, así como diferentes reuniones (retros, _Xuntanzas_ presenciales...) para hacer seguimiento de los mismos.
 
-Usamos _hasta hoy_ 😉 **Slack** para comunicarnos continuamente, **Trello** para organizarnos, **Confluence** para recoger todo el conocimiento de la empresa, **Airtable** para administrar nuestra base de datos de candidatos y **Pipedrive** para gestionar los procesos de selección.
-
+Usamos **Slack** para comunicarnos continuamente, **Jira** y **Trello** para organizarnos, **Confluence** para recoger todo el conocimiento de la empresa, **Airtable** para administrar nuestra base de datos de candidatos y **Pipedrive** para gestionar los procesos de selección.
 
 ## Con quién lo harás
 
 Aquí tienes a parte del equipo:
 
-*   [Candela Milán](https://www.linkedin.com/in/candelamilan/) **(Jefaza)**: es la que paga las nóminas y las facturas. Está a cargo de las Operaciones y de cuidar tanto a la comunidad de manfreditas como al resto del equipo.
+*   [Candela Milán](https://www.linkedin.com/in/candelamilan/) **(COO)**: es la que paga las nóminas y las facturas. Está a cargo de las Operaciones y de cuidar tanto a la comunidad de manfreditas como al resto del equipo.
 
-*   [Yago Cousiño ](https://www.linkedin.com/in/yago-cousi%C3%B1o-13533261/) **(Scout & Product Manager)**: llegó aquí cuando todo esto era campo y sobrevivió. Es el ejemplo de lo que debe ser cualquier manfredita: siempre dispuesto a ayudar y a echar una mano. Si le hablas de NBA, te contarás entre sus amigos. Permanentemente lesionado, algún día retomará su carrera profesional en el mundo del basket.
+*   [Yago Cousiño ](https://www.linkedin.com/in/yago-cousi%C3%B1o-13533261/) **(Scout & Product Manager)**: llegó aquí cuando todo esto era campo y sobrevivió. Es el ejemplo de lo que debe ser cualquier manfredita: siempre dispuesto a ayudar y a echar una mano. Permanentemente lesionado, algún día retomará su carrera profesional en el mundo del basket.
 
-*   [Marina Ramos](https://www.linkedin.com/in/marinaramosp/) **(Scout & Frontender)**: Siempre con una sonrisa en la boca y con la fuerza interior suficiente para mover montañas. Si te toca hablar con algún manfredita o cliente que haya tratado antes con ella, estás perdido/a, no vas a poder mantener el listón.
+*   [Marina Ramos](https://www.linkedin.com/in/marinaramosp/) **(Scout & Frontender)**: Siempre con una sonrisa entre oreja y oreja; y con la fuerza interior suficiente para mover montañas. Si te toca hablar con algún manfredita o cliente que haya tratado antes con ella, estás perdido/a, no vas a poder mantener el listón.
 
-*   [Jose Martín](https://www.linkedin.com/in/josemartinb26534116/) **(Scout)**: el dandy del equipo. Unos 10 meses al año te contará las aventuras inverosímiles en entornos naturales que son sus fines de semana, sospechamos que algunas son películas de Netflix. Es el maestro de LinkedIn del equipo y como buen manfredita, ha hecho sus pinitos en programación. [Este fue su 2019.](https://www.youtube.com/watch?v=zTrLEbz03_M&feature=emb_logo)
+*   [Jose Martín](https://www.linkedin.com/in/josemartinb26534116/) **(Scout)**: el comando de élote del equipo. Los lunes te contará las aventuras inverosímiles en entornos naturales que son sus fines de semana. Es el único que sabe buscar cosas en LinkedIn en el equipo y, como buen manfredita, ha hecho sus pinitos en programación. [Este fue su 2019.](https://www.youtube.com/watch?v=zTrLEbz03_M&feature=emb_logo)
 
-* [Marta Lora](https://www.getmanfred.com/hola-soy-marta-lora/) **(Scout)**: ha subido una marcha la velocidad del equipo. Es nuestra Chief Happiness Officer, ya que combina entusiasmo y efectividad. Nos ha animado a documentar, medir y optimizar todos nuestros procesos. Le gusta viajar, los molletes de Antequera y C. Tangana.
+* [Marta Lora](https://www.getmanfred.com/hola-soy-marta-lora/) **(Scout)**: es nuestra Chief Happiness Officer y su principal misión es asegurarse del bienestar del equipo. Le gusta viajar, los molletes de Antequera y C. Tangana.
 
-* [Cristina Miquel](https://www.getmanfred.com/presentacion-manfred-cristina-miquel/) **(Marketing)**: con sus 23 primaveras ha llegado para revolucionar motores, empezando a hacer nuestras primeras acciones de marketing y de comunicación, y de tantas otras cosas que necesitaríamos varios tomos. Es chica polivalente: nadie se imaginaría que es una apasionada del hip hop y que en baloncesto se enfrentaba a _mostrencos_ .
+* [Cristina Miquel](https://www.getmanfred.com/presentacion-manfred-cristina-miquel/) **(Marketing)**: que su juventud no te confunda. Hace de todo y todo bien. Nadie se imaginaría que es una apasionada del hip hop y que en baloncesto se enfrentaba a _mostrencos_ .
 
-* [Juanan Del Río](https://www.getmanfred.com/bienvenida-manfred-juanan/)**(Scout)**: Trotamundos Andaluz, cocinillas - ¡se presentó a Masterchef! -, informático y amante del deporte. Su referente es Monchi -por eso ha acabado en Manfred-, al que tiene tatuado en el pecho junto a las 6 copas de la UEFA. Es quien pone orden en nuestro CRM y estrategia a nuestros procesos de selección. Siempre tiene una visión interesante que aportar.
+* [Juanan Del Río](https://www.getmanfred.com/bienvenida-manfred-juanan/)**(Scout)**: informático, cocinillas —¡se presentó a Masterchef!— y amante del deporte. Su referente es Monchi -por eso ha acabado en Manfred- al que tiene tatuado en el pecho junto a las 6 copas de la UEFA del Sevilla. Es quien pone orden en nuestro CRM y da estrategia a nuestros procesos de selección.
 
-* [Raúl Cotrina](https://www.getmanfred.com/llego-raul-cotrina/) **(Scout)**: ¡Il capo! Alcalaíno que comenzó -hace milenios- como desarollador de Java, coqueteó con el mundo del Business Intelligence, hasta que se dejó seducir por la parte comercial y por Manfred 😉 donde nos deleita frecuentemente con el *"EFECTO COTRI"* -ya te pondremos al día :P-. Es un colchonero irredento y tiene *famiglia napoletana*, así que, si se la juegas te la juegas.
+* [Raúl Cotrina](https://www.getmanfred.com/llego-raul-cotrina/) **(Scout)**: _Il capo dei capi_. Alcalaíno que comenzó -hace milenios- como desarollador de Java, coqueteó con el mundo del Business Intelligence, hasta que se dejó seducir por la parte comercial y por Manfred 😉 donde nos deleita frecuentemente con el *"EFECTO COTRI"* -ya te pondremos al día :P-. Es un colchonero irredento y tiene *famiglia napoletana*, así que, si se la juegas te la juegas.
 
 *  [Raúl Recacha](https://www.getmanfred.com/nuevo-tech-lead-raul/) **(Tech Lead)**: Ha cubierto el cupo de Raúles y de sevillanos admisible en una empresa tan gallega como la nuestra. Es una pieza clave no sólo para lanzar *Asgard*, sino también para el equipo de Manfred. Además, a veces gana partidos de tenis y está siempre dispuesto a hablar de rock de los 70 :P.
 
