@@ -21,6 +21,7 @@
 
 # Backend
 
+* [Software Lead Engineer (€50K ➕ Perks) para iPronics (Full−Remote, Valencia o Híbrido 🏠 )](https://github.com/getmanfred/offers/wiki/Software-Lead-Engineer-(%E2%82%AC50K-%E2%9E%95-Perks)-para-iPronics-(Full%E2%88%92Remote,-Valencia-o-H%C3%ADbrido-%F0%9F%8F%A0-))
 * [Ruby on Rails Developer (€45−65K) para Jobandtalent 💼 (Full−Remote 🏡)](https://github.com/getmanfred/offers/wiki/Ruby-on-Rails-Developer-(%E2%82%AC45%E2%88%9265K)-para-Jobandtalent-%F0%9F%92%BC-(Full%E2%88%92Remote-%F0%9F%8F%A1))
 * [Senior PHP Developer (€45−55K) para Marketgoo (FULL REMOTE 🏡 )](https://github.com/getmanfred/offers/wiki/Senior-PHP-Developer-(%E2%82%AC45%E2%88%9255K)-para-Marketgoo-(FULL-REMOTE-%F0%9F%8F%A1-))
 * [Senior Software Engineer, Core Backend (€55−65K) en Ninety Nine (Full−Remote🏠)](https://github.com/getmanfred/offers/wiki/Senior-Software-Engineer,-Core-Backend-(%E2%82%AC55%E2%88%9265K)-en-Ninety-Nine-(Full%E2%88%92Remote%F0%9F%8F%A0))
