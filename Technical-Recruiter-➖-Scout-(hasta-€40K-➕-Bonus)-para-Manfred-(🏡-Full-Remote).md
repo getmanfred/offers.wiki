@@ -102,9 +102,9 @@ Te invitaremos al Hub de Sngular en Madrid para hacer tu onboarding, así como p
 
 ## Qué pedimos
 
-En nuestra lista de los Reyes Magos nos hemos pedido a un/a nuevo/a compañero/a que: 
+En nuestra «lista de los Reyes Magos» hemos pedido a un/a nuevo/a compañero/a que: 
 
-*   **Tenga background técnico (como desarrollador, sysadmin, consultor...)**. Es decir, nos da igual que hayas estado desarrollando en Java o administrando servidores Linux. Lo que esperamos es que no se te ponga el pelo verde si oyes hablar de DevOps ni creas que Kubernetes es un jugador griego de futbol.
+*   **Tenga background técnico (como desarrollador, sysadmin, consultor...)**. Es decir, nos da igual que haya estado desarrollando en Java o administrando servidores Linux. Lo que esperamos es que no se le ponga el pelo verde si oye hablar de DevOps ni crea que Kubernetes es un futbolista griego.
 *   Que le guste **trabajar con personas y para personas**. 
 *   Haya hecho sus pinitos como recruiter dentro del mundo _techie_ y startapil. 
 *   Que sepa trabajar en una **empresa orientada a objetivos**, no a horarios.
