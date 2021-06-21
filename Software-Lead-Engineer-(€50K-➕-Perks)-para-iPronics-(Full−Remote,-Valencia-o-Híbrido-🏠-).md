@@ -1,24 +1,22 @@
 ¡Hola Manfreditas! 👋 os traemos una de esas oportunidades que tanto nos gustan. Una empresa que trabaja en algo novedoso, que creemos que puede impactar y donde podréis brillar haciendo crecer la compañía.
 
-[iPronics](https://ipronics.com/) **está haciendo que la potencia computacional de la fotónica sea comercialmente asequible**. Vale, vale, pero ¿y esto qué es🤔? Os lo contamos.
+[iPronics](https://ipronics.com/) se funda como una spin-off de la Universitat Politècnica de València en el año 2019, y **está haciendo que la potencia computacional de la fotónica sea comercialmente asequible**. Vale, vale, pero ¿y esto qué _carallo_ es 🤔?
 
-Se funda como una spin-off de la Universitat Politècnica de València en el año 2019. **iPRONICS ha sido pionera en el campo de la fotónica programable y ha desarrollado el primer procesador fotónico de uso general** capaz de programar señales de luz de alta velocidad en chip con una flexibilidad sin precedentes 😵 y gracias a ello ha sido premiada por la mismísima revista [Nature](https://ipronics.com/ipronics-selected-by-nature-research-among-the-spinoffs-to-watch-worldwide-in-2020/).
+**Son pioneros en el campo de la fotónica programable y ha desarrollado el primer procesador fotónico de uso general** capaz de programar señales de luz de alta velocidad en chip con una flexibilidad sin precedentes 😵 y gracias a ello ha sido premiada por la mismísima revista [Nature](https://ipronics.com/ipronics-selected-by-nature-research-among-the-spinoffs-to-watch-worldwide-in-2020/).
 
 ![Gif1](https://github.com/getmanfred/offers/blob/master/images/iPronics/Gif%201.gif)
 
-La solución de iPronics permite aplicar el mismo hardware a aplicaciones comerciales ilimitadas que requieran gran potencia computacional, incluidas las comunicaciones 5G, los centros de datos, la inteligencia artificial, la informática y la IoT.
+La solución de iPronics permite aplicar el mismo hardware a aplicaciones comerciales ilimitadas que requieran gran potencia computacional, **una tecnología que promete revolucionar la comunicación 5G, los centros de datos, los sistemas de inteligencia artificial, la conducción autónoma o la computación cuántica.**
 
-**La fotónica integrada es una tecnología que promete revolucionar la comunicación 5G, los centros de datos, los sistemas de inteligencia artificial, la conducción autónoma o la computación cuántica.**
-
-Lo bonito del reto es que iPronics pretende “democratizar” la fotónica. Al ser un chip programable, los costes de implementación son muy inferiores a los que tendríamos si tuviéramos que diseñar y fabricar un chip. Esto abre el campo de la investigación y del I+D a muchas pequeñas empresas que de otra manera no podrían entrar en este campo debido a los altos costes.
+Lo bonito del reto es que iPronics pretende “democratizar” la fotónica. Al ser un chip programable, los costes de implementación son muy inferiores a los que tendríamos si tuviéramos que diseñarlo y fabricarlo. Esto abre el campo de la investigación y del I+D a muchas pequeñas empresas que de otra manera no podrían entrar en este campo debido a los altos costes.
 
 Si te apasiona la innovación, afrontar los retos de deep tech y contribuir al procesamiento de la información del mañana… ¡Únete a su equipo y ayúdales a inventar el futuro de la fotónica! ✨
 
 ## Qué harás
 
-iPronics ha desarrollado [Smartlight](https://ipronics.com/ipronics-has-been-granted-by-ivace/), que es la capa de software, la plataforma low-code, que han desarrollado para que sin necesidad de conocimientos de programación a bajo nivel se pueda interactuar y hacer funcionar estos chips.
+iPronics ha desarrollado [Smartlight](https://ipronics.com/ipronics-has-been-granted-by-ivace/), que es la capa de software, la plataforma low-code, que permite interactuar y hacer funcionar estos chips sin necesidad de conocimientos de programación a bajo nivel.
  
-Ahí es donde te necesitan 🙋🙋‍♂️; **Serás el responsable del área de software de la compañía y te encargarás de liderar el desarrollo y mejora de Smartlight**. Diseñarás, desarrollarás, probarás y mejorarás el software, ya que iPronics quiere que seas el alma de Smartlight y que que crees tu propio equipo para poder llevarlo a cabo.
+Ahí es donde te necesitan 🙋🙋‍♂️. **Serás el/la responsable del área de software de la compañía y te encargarás de liderar el desarrollo y mejora de Smartlight**. Diseñarás, desarrollarás, probarás y mejorarás el software, ya que iPronics quiere que seas el alma de Smartlight y que crees tu propio equipo para poder llevarlo a cabo.
 
 **Liderarás el desarrollo y el mantenimiento de productos de software innovadores**, según sea necesario. También serás responsable de gestionar el proceso de mejora continua dentro del ciclo de vida del producto de software con creatividad y buenas habilidades de diseño de usuario.
 
@@ -30,13 +28,13 @@ Conocerás quiénes serán todos tus compañeros, su plan de desarrollo de produ
 
 **Lo primero que recibirás será un curso de formación 📚 sobre fundamentos de la fotónica programable** (para que empieces a familiarizarte) y mucha documentación al respecto.
 
-Así que no te preocupes por no tener conocimientos de fotónica, es algo muy novedoso y poca gente tiene esos conocimientos.
+Así que no te preocupes por no tener conocimientos de fotónica, es algo muy novedoso y poca gente tiene ha rodado en este ámbito.
 
 ## En 3 meses...
 
 **Cada vez entenderás más sobre el chip fotónico y comenzarás a liderar el diseño de la arquitectura del software que lo controla y lo hace programable.**
 
-En este punto ya habrás ayudado a entender las necesidades que tiene tu área tanto en el lado técnico como en el equipo necesario.
+En este punto ya habrás ayudado a identificar y transmitir las necesidades que tiene tu área tanto en el lado técnico como en el equipo necesario.
 
 ## En 6 meses...
 
@@ -54,7 +52,7 @@ Trabajarás con tu equipo, que de momento será pequeño, pero que quieren que l
 
 ## Con quién lo harás
 
-**El equipo de iPronics está compuesto actualmente por 11 personas**, entre promotores y trabajadores full time. 
+**El equipo de iPronics está compuesto actualmente por 11 personas**, entre promotores y trabajadores full-time. 
 
 Estos son sólo algunos de los _compis_ con los que estarás en tu día a día: 
 
@@ -74,13 +72,13 @@ Estos son sólo algunos de los _compis_ con los que estarás en tu día a día:
 
 **El horario que suelen seguir es de 9:00 a 17:00, de lunes a viernes, pero tienen mucha flexibilidad** por lo que si quieres empezar a las 10:00 no habrá problema. 
 
-Además, la conciliación para ellos es algo primordial por lo que no te preocupes si tienes peques🤗. 
+Además, la conciliación para ellos es algo primordial por lo que no te preocupes si tienes peques 🤗. 
 
 Lo importante es lo que aportes y no el tiempo que pasas sentado en la silla 🪑.
 
 ## Dónde lo harás
 
-**La sede central la tienen en Valencia**, dentro de la Universidad Politécnica de Valencia, ¡OJO! a 500 metros de la playa 🌊 , y con parte del equipo distribuido en otros lugares de España y del mundo.
+**La sede central la tienen en Valencia**, dentro de la Universidad Politécnica de Valencia, ¡OJO! A 500 metros de la playa 🌊 y con parte del equipo distribuido en otros lugares de España y del mundo.
 
 ![Gif3](https://github.com/getmanfred/offers/blob/master/images/iPronics/Gif%203.gif)
 
@@ -91,17 +89,17 @@ Lo importante es lo que aportes y no el tiempo que pasas sentado en la silla �
 Los requisitos para este puesto son:
 
 * **Tener unos 5 años de experiencia trabajando como desarrollador de software.**
-* Profundos conocimientos de **Phyton**.
+* Profundos conocimientos de **Python**.
 * Buenas habilidades de comunicación tanto con los miembros del equipo interno como con los negocios externos.
 * Acostumbrado a trabajar con **buenas prácticas**. 
 * Amplia experiencia en el diseño y desarrollo de software de nivel empresarial.
-* Conocimiento de toda web stack, incluidos los protocolos y las técnicas de optimización del servidor web.
+* Conocimiento de toda web stack, incluidos los protocolos y las técnicas de optimización del servidor.
 
 Tendrás el diez si además tienes experiencia en alguno de estos puntos:
 
 * Comprensión básica del machine learning e inteligencia artificial.
 * Estás familiarizado/a con metodologías de desarrollo ágiles (SCRUM, Kanban…).
-* Conocimiento de tecnologías back-end del lado del servidor, como Docker.
+* Conocimiento de tecnologías Backend del lado del servidor, como Docker.
 
 ## Qué ofrecen
 
@@ -109,7 +107,7 @@ Tendrás el diez si además tienes experiencia en alguno de estos puntos:
 * 🌴 23 días laborables de vacaciones.
 * 🏡 Trabajo con posibilidad de 100% remoto.
 * 🕐 Un horario flexible y compatible con la vida.
-* Por último, pero no menos importante, un muy buen ambiente de trabajo en un equipo de apasionados por la tecnología🤟. 
+* Por último, pero no menos importante, un muy buen ambiente de trabajo en un equipo de apasionados por la tecnología 🤟. 
 
 
 ¿Cómo aplico?
