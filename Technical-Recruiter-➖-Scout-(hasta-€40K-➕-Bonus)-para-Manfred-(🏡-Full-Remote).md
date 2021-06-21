@@ -88,12 +88,9 @@ Aquí tienes a parte del equipo:
 
 * [David Bonilla](https://twitter.com/david_bonilla) **(Fundador)**: Optimista irredento. De verdad cree que vamos a cambiar el mundo del recruiting y es tan cabezota que, con tal de no tener que llevarle la contraria, vamos a conseguirlo.
 
-Si quieres conocer a todo el equipo, puedes hacerlo [aquí](https://www.getmanfred.com/category/team/)
-
-Hemos intentado enseñarte una foto presentable de todo el equipo, pero esto es lo mejor que hemos conseguido!
+Si quieres conocer al resto del equipo, puedes hacerlo [aquí](https://www.getmanfred.com/category/team/). Hemos intentado encontrar una foto presentable de todos, pero como trabajamos 100% en remoto, esto es lo mejor que hemos conseguido :)
 
 ![](https://github.com/getmanfred/offers/blob/master/images/Manfred/20210305_153935.jpg)
-
 
 ## Cuándo lo harás
 
@@ -101,33 +98,31 @@ Hemos intentado enseñarte una foto presentable de todo el equipo, pero esto es 
 
 ## Dónde lo harás
 
-Manfred es una empresa diseñada desde el Día 1 para ser **remota al 100%**, por lo que mientras te asegures de tener buena conexión a internet, podrás trabajar desde [una aldea gallega](https://twitter.com/david_bonilla/status/1303207732464549889), o desde Honolulú 🏖️.
+Manfred es una empresa diseñada desde el Día 1 para ser **remota al 100%**, por lo que mientras tengas buena conexión a internet, podrás trabajar desde [una aldea gallega](https://twitter.com/david_bonilla/status/1303207732464549889), o desde Honolulú 🏖️.
 
-Te invitaremos al Hub de Sngular en Madrid para hacer tu onboarding, así como para alguna que otra reunión/formación que hacemos de manera puntual. 
-
+Te invitaremos al Hub de Sngular en Madrid para hacer tu onboarding, así como para [alguna que otra reunión/formación](https://twitter.com/recacha/status/1405931573392809988) que hacemos de manera puntual. 
 
 ## Qué pedimos
 
 En nuestra lista de los Reyes Magos nos hemos pedido a un/a nuevo/a compañero/a que: 
 
-*   **Tenga background técnico (como desarrollador, sysadmin, consultor...)**. Es decir, nos da igual que hayas estado desarrollando en Java o .Net. El requisito que pedimos es que vengas del sector. 
+*   **Tenga background técnico (como desarrollador, sysadmin, consultor...)**. Es decir, nos da igual que hayas estado desarrollando en Java o administrando servidores Linux. Lo que esperamos es que no se te ponga el pelo verde si oyes hablar de DevOps ni creas que Kubernetes es un jugador griego de futbol.
 *   Que le guste **trabajar con personas y para personas**. 
-*   Haya hecho sus pinitos como recruiter dentro del mundo _techie_ y startup 
-*   Que sepa trabajar en una **empresa orientada a objetivos**, no a horarios. Recuerda que un gran poder implica una gran responsabilidad.
-*   Tengas buenas capacidades de comunicación, tanto oral como escrita.
-*   Que le apasione la tecnología y entiendas como ésta puede cambiar la vida de las personas.
+*   Haya hecho sus pinitos como recruiter dentro del mundo _techie_ y startapil. 
+*   Que sepa trabajar en una **empresa orientada a objetivos**, no a horarios.
+*   Tenga buenas capacidades de comunicación, tanto oral como escrita.
+*   Que le apasione la tecnología y entienda cómo ésta puede cambiar la vida de las personas.
 *   Que sepa trabajar en equipo: pedir ayuda y saber prestarla cuando sea necesario.
 
 
 Nos dejarías boquiabiertos si además nos demostraras que:
 
 *   Conoces al menos 4-5 canales de captación de talento más allá de LinkedIn
-*   Sabes gallego o andalú 💃
-
+*   Puedes defenderte en inglés
 
 ## Qué ofrecemos
 
-Un **salario de hasta 40.000€ brutos anuales + plan de incentivos** trimestrales vinculados a objetivos de equipo. ¡Aquí no queremos lobos solitarios! Todos podemos ayudarnos en cada proceso.
+Un **salario de hasta 40.000€ brutos anuales + plan de incentivos** trimestrales vinculados a objetivos de equipo que podrían sumar otros 10.000€. ¡Aquí no queremos lobos solitarios! Todos podemos ayudarnos en cada proceso.
 
 Además de tu nómina, contarás con:
 
@@ -135,11 +130,13 @@ Además de tu nómina, contarás con:
 
 📡 Trabajo remoto 100%, pero siempre con la posibilidad de acudir a la oficina de Madrid cuando quieras.
 
+💰 50€/mes para compensar el trabajo remoto.
+
 🕓 Horario flexible (sólo se pide que estés disponible de 10:00 a 16:00h).
 
 🗺️ Plan de carrera.
 
-💻 Equipo necesario para que puedas trabajar cómodamente (portátil, monitor de 27' y Passion Planner) & 🧸 Posibilidad de elegir tu entorno de trabajo: Linux, MacOS o Güindous.
+💻 Equipo necesario para que puedas trabajar cómodamente (portátil, monitor de 27', teléfono móvil y Passion Planner) & 🧸 Posibilidad de elegir tu entorno de trabajo: Linux, MacOS o Güindous.
 
 💂 Clases de inglés subvencionadas por la empresa.
 
