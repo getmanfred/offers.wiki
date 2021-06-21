@@ -102,7 +102,7 @@
 
 # DevOps, SRE, SysAd
 
-* [Mid Level SRE - AWS (entre €40K ➖ 50) en Mindcurv (Full-Remote)](https://github.com/getmanfred/offers/wiki/Mid-Level-SRE---AWS-(entre-%E2%82%AC40K-%E2%9E%96--50)-en-Mindcurv-(Full%E2%9E%96Remote))
+* [Mid Level SRE − AWS (entre €40K ➖ 50) en Mindcurv (Full-Remote)](https://github.com/getmanfred/offers/wiki/Mid-Level-SRE-%E2%88%92-AWS-(entre-%E2%82%AC40K-%E2%9E%96--50)-en-Mindcurv-(Full%E2%9E%96Remote))
 * [SysAdmin (€40−50K) para SysAdminOK ☁️ (FULL REMOTE!)](https://github.com/getmanfred/offers/wiki/SysAdmin-(%E2%82%AC40%E2%88%9250K)-para-SysAdminOK-%E2%98%81%EF%B8%8F-(FULL-REMOTE!))
 * [Infrastructure Engineer (entre €40K ➖ 45K) en urbanData Analytics (Full Remote)](https://github.com/getmanfred/offers/wiki/Infrastructure-Engineer-(entre-%E2%82%AC40K-%E2%9E%96--45K)-en-urbanData-Analytics-(Full-Remote))
 * [SRE | DevOps (€55−60K ➕ $30K en stock) en Zscaler (Full Remote 🏚️ )](https://github.com/getmanfred/offers/wiki/SRE-%7C-DevOps-(%E2%82%AC55%E2%88%9260K-%E2%9E%95-$30K-en-stock)-en-Zscaler-(Full-Remote-%F0%9F%8F%9A%EF%B8%8F-))
