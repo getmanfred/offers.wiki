@@ -64,8 +64,8 @@ La empresa cuenta con sedes por medio mundo, y empleados trabajando de manera re
 
 # Qué piden
 Ahora llega la carta a los Reyes Magos, pero no te preocupes, que no se puede saber de todo en esta vida 😀. En este caso es corta:
-- **Experiencia en Azure**
-- Contenedores, principalmente **Docker sobre Azure**
+- **Experiencia en AWS**
+- Contenedores, principalmente **Docker sobre AWS**
 - Administración de sistemas **Linux/Unix en infraestructuras Cloud públicas e infraestructuras OnPremise**.
 - Conocimientos de automatización y gestión de infraestructuras.
 - *Conocimientos de CI - CD*.
