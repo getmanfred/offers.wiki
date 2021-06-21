@@ -1,3 +1,7 @@
+>> PROCESO FINALIZADO CON ÉXITO. G Games ya tiene a su nuevo Technical Artist en el equipo.
+
+
+
 **[G Games](https://g.games/), es una de las empresas más innovadoras del mercado iGaming 🎮**, rompiendo moldes y capturando  la imaginación con juegos de habilidad, estrategia y juegos instantáneos.
 
 La empresa nació en Londres en 2013 y desde entonces no dejan de crecer 🚀. En esta ocasión les estamos echando una mano para ampliar el equipo con un/a **Technical Artist**.
