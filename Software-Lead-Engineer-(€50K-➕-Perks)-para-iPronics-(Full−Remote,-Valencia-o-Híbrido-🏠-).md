@@ -28,7 +28,7 @@ Conocerás quiénes serán todos tus compañeros, su plan de desarrollo de produ
 
 **Lo primero que recibirás será un curso de formación 📚 sobre fundamentos de la fotónica programable** (para que empieces a familiarizarte) y mucha documentación al respecto.
 
-Así que no te preocupes por no tener conocimientos de fotónica, es algo muy novedoso y poca gente tiene ha rodado en este ámbito.
+Así que no te preocupes por no tener conocimientos de fotónica, es algo muy novedoso y poca gente ha rodado en este ámbito.
 
 ## En 3 meses...
 
@@ -58,7 +58,7 @@ Estos son sólo algunos de los _compis_ con los que estarás en tu día a día:
 
 * [Jose Capmany](https://www.linkedin.com/in/josecapmany/) (COO): Catedrático de Sistemas y Redes de Comunicaciones Ópticas en la UPV desde 1996. En 2012 recibió el premio Jaume I de Nuevas Tecnologías, en 2020 el Premio Nacional de Investigación “Leonardo Torres Quevedo” en el área de Ingenierías y en 2021 el IEEE Photonics Society (IPS) 2021 Engineering Achievement Award.
 
-* [Daniel Gonzalez](https://www.linkedin.com/in/daniel-perez-lopez/?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAA7MhiYBlQudljjyPyNRShhfKqsEGHiTgk8) (CTO): Es investigador postdoc en la UPV y uno de los principales genios que han dado origen a la tecnología que está detrás de la fotónica programable.
+* [Daniel Pérez](https://www.linkedin.com/in/daniel-perez-lopez/?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAA7MhiYBlQudljjyPyNRShhfKqsEGHiTgk8) (CTO): Es investigador postdoc en la UPV y uno de los principales genios que han dado origen a la tecnología que está detrás de la fotónica programable.
  
 * [Ivana Gasulla](https://www.linkedin.com/in/ivanagasulla/) (CIO): Es investigadora Distinguida en la UPV con más de 15 años de experiencia en el campo de la fotónica.
 
@@ -70,7 +70,7 @@ Estos son sólo algunos de los _compis_ con los que estarás en tu día a día:
 
 ## Cuándo lo harás
 
-**El horario que suelen seguir es de 9:00 a 17:00, de lunes a viernes, pero tienen mucha flexibilidad** por lo que si quieres empezar a las 10:00 no habrá problema. 
+**El horario que suelen seguir es de 9:00 a 18:00, de lunes a viernes, pero tienen mucha flexibilidad** por lo que si quieres empezar a las 10:00 no habrá problema. 
 
 Además, la conciliación para ellos es algo primordial por lo que no te preocupes si tienes peques 🤗. 
 
@@ -88,7 +88,7 @@ Lo importante es lo que aportes y no el tiempo que pasas sentado en la silla �
 
 Los requisitos para este puesto son:
 
-* **Tener unos 5 años de experiencia trabajando como desarrollador de software.**
+* **Tener mínimo 5 años de experiencia trabajando como desarrollador de software.**
 * Profundos conocimientos de **Python**.
 * Buenas habilidades de comunicación tanto con los miembros del equipo interno como con los negocios externos.
 * Acostumbrado a trabajar con **buenas prácticas**. 
