@@ -62,7 +62,7 @@ Usamos **Slack** para comunicarnos continuamente, **Jira** y **Trello** para org
 
 ## Con quién lo harás
 
-Aquí tienes a parte del equipo:
+Hoy por hoy, con 17 seres humanos diversos y complejos, pero con una misión común. Estos son algunos de los más veteranos:
 
 *   [Candela Milán](https://www.linkedin.com/in/candelamilan/) **(COO)**: es la que paga las nóminas y las facturas. Está a cargo de las Operaciones y de cuidar tanto a la comunidad de manfreditas como al resto del equipo.
 
