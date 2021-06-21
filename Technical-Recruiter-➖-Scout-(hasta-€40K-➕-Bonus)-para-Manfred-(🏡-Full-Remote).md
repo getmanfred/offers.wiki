@@ -1,4 +1,6 @@
-En el roadmap que nos hemos marcado en Manfred para este 2021, uno de los puntos que tenemos como prioridad es seguir haciendo crecer el equipo de scouts, y eso mismo es lo que venimos a contaros hoy. 
+Sinceramente, nos va bien, MUY BIEN. Podríamos dedicarnos a sestear, contestar al 50% de las empresas que no podemos atenderlas y disfrutar del momento, pero no estamos aquí para eso. Nuestra visión siempre fue algo tan sencillo y, al mismo tiempo, tan importante como **ayudar a la gente a encontrar un trabajo que les haga feliz**. Para empezar, queremos cambiar por completo el sector del recruiting técnico y, aunque nos dejemos la piel, sabemos que no podremos conseguirlo con un equipo de 17 personas.
+
+> "Si quieres ir rápido camina solo, si quieres llegar lejos ve acompañado" ~ Proverbio Africano
 
 Hasta ahora hemos estado creciendo con cabeza, sin prisas pero sin pausa, y a pesar de que el equipo está dando el 120%, no somos capaces de atender a todo el mundo con el mimo y el cariño con el que queremos seguir haciendo las cosas aquí, por ello, y mientras nuestro equipo de ingeniería sigue trabajando en [Asgard](https://twitter.com/getmanfred/status/1280404951727067136) **vamos a buscar al siguiente intrépido/a que quiera unirse con nosotros como Technical Scout.** 
 
