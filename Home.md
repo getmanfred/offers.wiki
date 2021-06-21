@@ -77,7 +77,6 @@
 
 # Design
 
-* [Technical Artist − Video games (No Stack) (€30−40K) para G Games 🕹️ 🎮 (Full−Remote 💻)](https://github.com/getmanfred/offers/wiki/Technical-Artist-%E2%88%92-Video-games-(No-Stack)-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%95%B9%EF%B8%8F-%F0%9F%8E%AE-(Full%E2%88%92Remote-%F0%9F%92%BB))
 
 # Marketing
 
@@ -389,8 +388,9 @@
 * FINALIZADO [SEM Performance Lead (desde 40 a 60.000€ ➕ Equity) para Alqua (Madrid)](https://github.com/getmanfred/offers/wiki/SEM-Performance-Lead-(desde-40-a-60.000%E2%82%AC-%E2%9E%95--Equity)-para-Alqua-(Madrid))
 * FINALIZADO [Social Media Manager (entre 30 y 40.000€) para Alqua (Madrid)](https://github.com/getmanfred/offers/wiki/Social-Media-Manager-(entre-30-y-40.000%E2%82%AC)-para-Alqua-(Madrid))
 
-# UX/UI
+# Design
 
+* FINALIZADO [Technical Artist − Video games (No Stack) (€30−40K) para G Games 🕹️ 🎮 (Full−Remote 💻)](https://github.com/getmanfred/offers/wiki/Technical-Artist-%E2%88%92-Video-games-(No-Stack)-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%95%B9%EF%B8%8F-%F0%9F%8E%AE-(Full%E2%88%92Remote-%F0%9F%92%BB))
 * FINALIZADO [Senior UX UI Designer (entre €40K y 50.000€) en Playtomic 🎾 (zona Bernabéu, Madrid)](https://github.com/getmanfred/offers/wiki/Senior-UX-UI-Designer-(entre-%E2%82%AC40K-y-50.000%E2%82%AC)-en-Playtomic-%F0%9F%8E%BE-(zona-Bernab%C3%A9u,-Madrid))
 * FINALIZADO [UX Engineer (40 a 50K) para Addentra](https://github.com/getmanfred/offers/wiki/UX-Engineer-(%E2%82%AC40-a-50K)-para-Addentra-(Guadalajara))
 
