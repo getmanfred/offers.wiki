@@ -80,15 +80,15 @@ Aquí tienes a parte del equipo:
 
 * [Juanan Del Río](https://www.getmanfred.com/bienvenida-manfred-juanan/)**(Scout)**: informático, cocinillas —¡se presentó a Masterchef!— y amante del deporte. Su referente es Monchi -por eso ha acabado en Manfred- al que tiene tatuado en el pecho junto a las 6 copas de la UEFA del Sevilla. Es quien pone orden en nuestro CRM y da estrategia a nuestros procesos de selección.
 
-* [Raúl Cotrina](https://www.getmanfred.com/llego-raul-cotrina/) **(Scout)**: _Il capo dei capi_. Alcalaíno que comenzó -hace milenios- como desarollador de Java, coqueteó con el mundo del Business Intelligence, hasta que se dejó seducir por la parte comercial y por Manfred 😉 donde nos deleita frecuentemente con el *"EFECTO COTRI"* -ya te pondremos al día :P-. Es un colchonero irredento y tiene *famiglia napoletana*, así que, si se la juegas te la juegas.
+* [Raúl Cotrina](https://www.getmanfred.com/llego-raul-cotrina/) **(Scout)**: _Il capo dei capi_. Alcalaíno con más de 10 años de experiencia como desarollador. Es un colchonero irredento y tiene _famiglia napoletana_, así que, si se la juegas te la juegas :)
 
-*  [Raúl Recacha](https://www.getmanfred.com/nuevo-tech-lead-raul/) **(Tech Lead)**: Ha cubierto el cupo de Raúles y de sevillanos admisible en una empresa tan gallega como la nuestra. Es una pieza clave no sólo para lanzar *Asgard*, sino también para el equipo de Manfred. Además, a veces gana partidos de tenis y está siempre dispuesto a hablar de rock de los 70 :P.
+*  [Raúl Recacha](https://www.getmanfred.com/nuevo-tech-lead-raul/) **(Tech Lead)**: Ha cubierto el cupo de Raúles de la empresa. Es una pieza clave no sólo para lanzar *Asgard*, sino también imprimir calidad en el recruiting. Es Presidente del Club de Fans de Jose Luis Perales.
 
-* [Leo Poza](https://www.getmanfred.com/leo-se-une-a-manfred/)**(Scout)**: después de haber pasado 15 años como desarrollador, decidió cambiarse al mundo del recruiting. Ha sido nuestra última incorporación, ¡pero ya lo sentimos como si llevara con nosotros años! A Leo, le encanta la cocina, la fotografía y la morcilla de Burgos. 
+* [Leo Poza](https://www.getmanfred.com/leo-se-une-a-manfred/)**(Scout)**: fue cliente nuestro antes que compañero. Después de haber pasado 15 años como desarrollador, decidió probar el mundo del recruiting para estar en contacto permanente con personas.
 
-* [David Bonilla](https://twitter.com/david_bonilla) **(Fundador)**: si un explorador ayuda a abrir rutas, la principal labor de David es identificar el destino donde nos deben llevar esas rutas e intentar que no nos desviemos demasiado. A veces lo consigue. Dice la leyenda que una vez acabó una maratón sin lesionarse.
+* [David Bonilla](https://twitter.com/david_bonilla) **(Fundador)**: Optimista irredento. De verdad cree que vamos a cambiar el mundo del recruiting y es tan cabezota que, con tal de no tener que llevarle la contraria, vamos a conseguirlo.
 
-Además de [Javi](https://www.getmanfred.com/bienvenida-manfred-javier-alonso/) **(Desarrollo)**, [Laura](https://www.getmanfred.com/laura-galleguina-a-bordo/) **(Scout)** , [Juan](https://www.getmanfred.com/nuestro-nuevo-frontend-juan/) **(Desarrollo)**, [Silvia](https://www.getmanfred.com/llego-silvia-a-manfred/) **(Scout)**, [Ramón](https://www.getmanfred.com/llega-ramon-a-manfred/) **(Scout)**, [Coral](https://www.getmanfred.com/hola-mundo-soy-coral/) **(Marketing)** ... Si quieres conocer a todo el equipo, puedes hacerlo [aquí](https://www.getmanfred.com/category/team/)
+Si quieres conocer a todo el equipo, puedes hacerlo [aquí](https://www.getmanfred.com/category/team/)
 
 Hemos intentado enseñarte una foto presentable de todo el equipo, pero esto es lo mejor que hemos conseguido!
 
