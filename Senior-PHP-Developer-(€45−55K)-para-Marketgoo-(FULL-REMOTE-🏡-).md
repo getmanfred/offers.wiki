@@ -84,7 +84,7 @@ Puedes buscar más información sobre marketgoo, sus valores y principios en el 
 
 ## Con quién lo harás
 
-**La empresa está formada por 19 personas y unos cuantos freelance que trabajan 100% en remoto**, todos lucen tan bien el pantalón corto como aparece en la foto, no hemos usado PhotoShop. El equipo de ingeniería está formado por nueve desarrolladores, DIEZ contigo!! y quieren seguir haciéndolo crecer hasta llegar a ser doce u trece personas en unos meses. 
+**La empresa está formada por 19 personas y unos cuantos freelance que trabajan 100% en remoto**, todos lucen tan bien el pantalón corto como aparece en la foto, no hemos usado PhotoShop. El equipo de ingeniería está formado por nueve desarrolladores, DIEZ contigo!! y quieren seguir haciéndolo crecer hasta llegar a ser doce o trece personas en unos meses. 
 
 Te presentamos a las personas con las que trabajarás en tu día a día:
 
