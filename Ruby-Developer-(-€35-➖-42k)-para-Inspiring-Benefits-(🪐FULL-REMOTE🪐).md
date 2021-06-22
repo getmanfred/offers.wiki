@@ -1,3 +1,5 @@
+> PROCESO FINALIZADO. Inspiring ya tiene a su manfredita :)
+
 Estamos ayudando a nuestros amigos de [**Inspiring Benefits**](https://www.inspiringbenefits.com/)  a hacer crecer su equipo para seguir escalando su producto y conseguir su objetivo: ser el estándar a nivel internacional del sector. Buscan a un **Ruby Developer** para seguir mejorando una pequeña gran idea cada vez más pulida.
 
 Fundada hace 11 años, Inspiring Benefits comenzó siendo una pequeña plataforma española de ofertas y beneficios para colectivos. Siendo Inditex uno de sus primeros clientes, a día de hoy **son ya más de 500 colectivos** que forman parte del bienestar 360 que ofrecen. 
