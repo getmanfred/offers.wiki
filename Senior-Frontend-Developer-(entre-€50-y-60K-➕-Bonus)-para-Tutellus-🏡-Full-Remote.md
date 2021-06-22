@@ -102,7 +102,7 @@ Tener la iniciativa y capacidad para salir de tu rol y que no te dé miedo tocar
 ## Qué ofrecen
 
 *   Salario **€50 - 60K** bruto anual 
-*   Bonus en tokens LTUT de hasta **€20K anual** (el token LTUT es el asset a implementar en la plataforma, con un valor creciente, liquidez asegurada y que podrás maneja como quieras tras recibirlos)
+*   Bonus en tokens LTUT de hasta **€20K anual** (el token LTUT es el asset a implementar en la plataforma, con un valor creciente, liquidez asegurada y que podrás manejar como quieras tras recibirlos)
 *   Trabajo **100% remoto.**
 *   **Flexibilidad horaria total** para que trabajes cuando seas más productivo.
 *   **Participarás en las principales decisiones de la empresa a nivel de producto**. Tu opinión cuenta. Puede parecer algo obvio pero no lo es. en Manfred creemos que tener voz y voto en un proyecto de nueva creación y de esta envergadura no solo hará tus días mucho más emocionantes, sino que te hará crecer profesionalmente más que un geranio en verano.
