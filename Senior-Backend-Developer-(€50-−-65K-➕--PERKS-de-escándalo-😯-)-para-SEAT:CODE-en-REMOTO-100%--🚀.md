@@ -1,5 +1,3 @@
-
-
 Conoces [SEAT](https://www.seat.es/?idcmp=sea:10_BRAND_Exact:GOOGLE:SEAT:seat:NA:NA&dns=true&ds_rl=1161015&ds_rl=1172071&ds_rl=1176144&gclid=CjwKCAjwqvyFBhB7EiwAER786SPYZ8i6nB49w9n8HoF-k_K8j5xi6eRvJAADi9W05oOYvTIZAwJFYRoCE9AQAvD_BwE&gclsrc=aw.ds) pero, ¿conocías el laboratorio de tecnología de [SEAT:CODE](https://code.seat/)?
 
 Que una compañía con la historia y el recorrido de este referente a nivel mundial decida no aferrarse a lo que ha hecho y poner toda la carne en el asador con las tendencias de movilidad del futuro, ya merece nuestra atención. Si además han decidido hacerlo con la tecnología como vehículo -Ba Dum Tss 😉- ¡¡tienen todo el apoyo de Manfred para conseguirlo!!
@@ -79,6 +77,9 @@ David Gracia (Compi de Backend). Entre APIs, bases de datos y DDD hace que SEAT:
 
 [Marc Cubiró](https://www.linkedin.com/in/marc-cubiro/) (iOS developer). No se pierde una keynote de Apple y conoce todos los entresijos de XCode.
 
+[Victor Moreno](https://www.linkedin.com/in/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB-victor-moreno-066319113/) El frontend que desayuna, come y cena en React.
+
+[Domingo Espinosa](https://www.linkedin.com/in/domingoespinosa/) El primer canario en SEAT:CODE. Igual te escribe un unit test, que te hace un triatlón.
 
 ## Cuándo lo harás
 
