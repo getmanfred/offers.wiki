@@ -150,7 +150,7 @@
 * FINALIZADO [Lead Mobile Engineer (€55 − 65K) para Cobee en Madrid con Remoto 100%](https://github.com/getmanfred/offers/wiki/Lead-Mobile-Engineer-(%E2%82%AC55-%E2%88%92-65K)-para-Cobee-en-Madrid-o-REMOTO-100%25)
 
 ## Backend
-
+* FINALIZADO [Ruby Developer ( €35 ➖ 42k) para Inspiring Benefits (🪐FULL REMOTE🪐)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(-%E2%82%AC35-%E2%9E%96-42k)-para-Inspiring-Benefits-(%F0%9F%AA%90FULL-REMOTE%F0%9F%AA%90))
 * FINALIZADO [Senior Backend Developer (€45 − 55K) para Meep 🛴 (Full−Remote 🏠)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC45-%E2%88%92-55K)-para-Meep-%F0%9F%9B%B4-(Full%E2%88%92Remote-%F0%9F%8F%A0))
 * FINALIZADO [Java Developer (€45 − 55K) para Taiger 🐯 (Full−Remote)](https://github.com/getmanfred/offers/wiki/Java-Developer-(%E2%82%AC45-%E2%88%92-55K)-para-Taiger-%F0%9F%90%AF-(Full%E2%88%92Remote))
 * FINALIZADO [Senior Backend Engineer (€55 − 70k   Perks) en Personio  🧑‍🤝‍🧑 ( 🏠 Remote)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(%E2%82%AC55-%E2%88%92-70k---Perks)-en-Personio--%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91-(-%F0%9F%8F%A0-Remote))
