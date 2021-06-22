@@ -1,4 +1,4 @@
-Estamos colaborando con [Widitrade](https://widitrade.com/) para encontrar un UNICORNIO 🦄, un **CTO que lidere la consolidación tecnológica del proyecto y lo lleve al siguiente nivel.**
+Estamos colaborando con [Widitrade](https://widitrade.com/) para encontrar un UNICORNIO 🦄, un/a **CTO que lidere la consolidación tecnológica del proyecto y lo lleve al siguiente nivel.**
 
 Pese a su juventud, fundada en 2018, ha crecido como la espuma cada año. Ahora, una vez confirmado que hay mandanga 💰 en el modelo de negocio, tienen en marcha un nuevo proyecto que sustituirá al MVP que tan buenos resultados ha generado.
 
@@ -10,15 +10,15 @@ Si eres una de esas personas que haces que las cosas pasen, ¡haznos un ping! Te
 
 ## Qué harás
 
-**Serás el máximo responsable técnico de la compañía, trabajando día a día con los fundadores y actuando de bisagra entre la parte de negocio y la parte técnica.** Es un puesto estratégico y de gestión pero también necesitan a alguien capaz de bajar al barro y echar un cable al equipo, si fuera necesario.
+**Serás el/a máximo/a responsable técnico/a de la compañía, trabajando día a día con los fundadores y actuando de bisagra entre la parte de negocio y la parte técnica.** Es un puesto estratégico y de gestión, pero también necesitan a alguien capaz de bajar al barro y echar un cable al resto si fuera necesario.
 
-**Tendrás que consolidar el equipo y liderar la contratación de las nuevas incorporaciones, empezando por tu mano derecha, un VP de Ingeniería y un Product Manager** que se encargará de sintetizar las ideas, definir las historias de usuario y mejorar el performance del equipo.
+**Tendrás que consolidar el equipo y liderar la contratación de las nuevas incorporaciones, empezando por tu mano derecha, un VP de Ingeniería y un Product Manager** que se encargará de sintetizar las ideas, definir las historias de usuario y mejorar la performance del equipo.
 
 Se espera que seas capaz de responsabilizarte del sistema actual, gestionando las tareas de mantenimiento y coordinarte con el equipo de sistemas para mantener las ventas 24/7 y que el edificio siga en pie. 
 
-**El gran reto será guiar, supervisar y lanzar la nueva plataforma que permitirá que todos los departamentos de la empresa puedan vivir mejor.** La plataforma legazy requiere de mucho trabajo manual y deja poco espacio para pensar y ser creativos.
+**El gran reto será guiar, supervisar y lanzar la nueva plataforma que permitirá que todos los departamentos de la empresa puedan vivir mejor.** La plataforma legacy requiere de mucho trabajo manual y deja poco espacio para pensar y ser creativos.
 
-Están pasando de un stack Symfony + Mongo un poco churrimangui a un **stack Laravel + Nuxt (Vue) + PostgreSQL + ...** pero estructurado desde el principio. **Con mucha influencia de DDD, Hexagonal y Event Sourcing en versión para Dummies simplificada. Se busca una base de código sólida, que se adapte a las necesidades del negocio y sea capaz de crecer a la velocidad que crece la empresa.**
+Están pasando de un stack Symfony + Mongo un poco _churrimangui_ a un **stack Laravel + Nuxt (Vue) + PostgreSQL + ...** Pero estructurado desde el principio. **Con mucha influencia de DDD, Hexagonal y Event Sourcing en versión para Dummies simplificada. Se busca una base de código sólida, que se adapte a las necesidades del negocio y sea capaz de crecer a la velocidad que crece la empresa.**
 
 ### En 1 mes...
 
@@ -40,7 +40,7 @@ Te sentirás como pez en el agua. **Conocerás la arquitectura a fondo, al equip
 
 ## Cómo lo harás
 
-Abrazan la independencia y autogestión pero no están jugando al solitario 🤜🤛. El compañerismo y trabajo en equipo es un _must_. Todo esto hilado gracias a la autonomía y la confianza.
+Abrazan la independencia y autogestión, pero no están jugando al solitario 🤜🤛. El compañerismo y trabajo en equipo es un _must_. Todo esto hilado gracias a la autonomía y la confianza.
 			
 El sector en el que se mueven avanza muy rápido, por lo que tus _soft skills_ para manejar la evolución del mismo y adaptarte de la mejor manera posible serán críticos. Sobre todo para mantener a tu equipo productivo y motivado.
 
@@ -54,7 +54,7 @@ Además, la supervisión y gestión de servidores está externalizada. Contamos 
 
 * [Nuno Balbona (Lead Developer)](https://www.linkedin.com/in/nuno-balbona/): Talento en estado puro, fundó y vendió su empresa CuriousCat con poco más de 20 años. En teoría lidera el front, pero se le da excepcionalmente bien ambos lados 
 
-* [Adrian Nuhacet (Full Stack Developer)](https://www.linkedin.com/in/adrian-nuhacet-martin-rodriguez-2aaaa91b6/): Mega apasionado de la teoría. Super productivo y eficiente. El compañero perfecto que siempre está ahí. Piedra angular del concepto arquitectónico de la nueva plataforma
+* [Adrian Nuhacet (Full Stack Developer)](https://www.linkedin.com/in/adrian-nuhacet-martin-rodriguez-2aaaa91b6/): Mega apasionado de la teoría. Súper productivo y eficiente. El compañero perfecto que siempre está ahí. Piedra angular del concepto arquitectónico de la nueva plataforma
 
 * [Marcos Vicente Espasandín (Senior Frontend Developer & Web Designer)](https://www.linkedin.com/in/marcosvced/): Un unicornio, capaz de diseñar y ejecutar su propio trabajo creativo. Gran estilo y capacidad de ejecución técnica. Lo mejor, nunca va a concebir algo que genere complicaciones de implementación xD.
 
@@ -78,7 +78,7 @@ Independientemente del modelo de trabajo que elijas, la idea es que visites las 
 
 Buscan alguien con habilidades de management y una base tecnológica sólida que permita dirigir el equipo de forma eficiente.
 
-Estos son los _must_ pero si te falta alguno de ellos no dejes de contactarnos 🙃
+Estos son los _must_, pero si te falta alguno de ellos no dejes de contactarnos 🙃
 
 * Buenas capacidades de comunicación, tanto oral como escrita.
 * Más de 5 años liderando equipos técnicos de más de 3 personas.
@@ -93,7 +93,7 @@ Estos son los _must_ pero si te falta alguno de ellos no dejes de contactarnos �
 * Experiencia trabajando con metodologías ágiles.
 * Conocimientos de Front (Kudos si es VUE).
 * Conocimientos de PHP (Kudos si es Laravel o Symfony).
-* Amante del Testing.
+* Ser amante del Testing.
 
 Si además tienes experiencia en algunos de estos puntos, ¡te ponemos un monumento!:
 
@@ -107,11 +107,11 @@ Si además tienes experiencia en algunos de estos puntos, ¡te ponemos un monume
 
 ## Qué ofrecen
 
-* 💸 Salario de entre €60k-80K.
+* 💸 Salario de entre €60-80K.
 * 🏡 Trabajo 100% remoto. Con visitas a la oficina a gastos pagados para sincronizarnos y practicar un poco las relaciones sociales.
 * 🏢 No todo el mundo se siente cómodo trabajando en remoto por lo que si lo prefieres puedes trabajar en la [oficina](https://www.google.com/maps/place/Calle+Dubl%C3%ADn,+1,+28232+Las+Rozas+de+Madrid,+Madrid/@40.4992346,-3.8948479,17z/data=!3m1!4b1!4m5!3m4!1s0xd418344c3f96591:0x94d2313aa5e3f956!8m2!3d40.4992346!4d-3.8926592) de forma completa o parcial.
-* ☀️ No medimos horas pero la jornada semanal es de 40 horas. En Julio y Agosto son 35h, por lo que puedes hacer jornada intensiva.
-* 🕐 Horario flexible excepto para el stand up meeting que es a las 10:30 cada día.
+* ☀️ No miden horas, pero la jornada semanal es de 40 horas. En julio y agosto son 35h, por lo que puedes hacer jornada intensiva.
+* 🕐 Horario flexible excepto para el stand-up meeting que es a las 10:30 cada día.
 * ⛱️ 22 días de vacaciones.
 * 💻 Macbook Pro 16" y 2 pantallas 27". Se pueden valorar otros equipos, pero este es el equipo que de momento utilizan todos los técnicos.
 
