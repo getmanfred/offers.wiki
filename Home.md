@@ -108,7 +108,6 @@
 * [Mid Level SRE − AWS (entre €40K ➖ 50) en Mindcurv (Full-Remote)](https://github.com/getmanfred/offers/wiki/Mid-Level-SRE-%E2%88%92-AWS-(entre-%E2%82%AC40K-%E2%9E%96--50)-en-Mindcurv-(Full%E2%9E%96Remote))
 * [SysAdmin (€40−50K) para SysAdminOK ☁️ (FULL REMOTE!)](https://github.com/getmanfred/offers/wiki/SysAdmin-(%E2%82%AC40%E2%88%9250K)-para-SysAdminOK-%E2%98%81%EF%B8%8F-(FULL-REMOTE!))
 * [Infrastructure Engineer (entre €40K ➖ 45K) en urbanData Analytics (Full Remote)](https://github.com/getmanfred/offers/wiki/Infrastructure-Engineer-(entre-%E2%82%AC40K-%E2%9E%96--45K)-en-urbanData-Analytics-(Full-Remote))
-* [SRE | DevOps (€55−60K ➕ $30K en stock) en Zscaler (Full Remote 🏚️ )](https://github.com/getmanfred/offers/wiki/SRE-%7C-DevOps-(%E2%82%AC55%E2%88%9260K-%E2%9E%95-$30K-en-stock)-en-Zscaler-(Full-Remote-%F0%9F%8F%9A%EF%B8%8F-))
 * [Senior DevOps Engineer (entre $85 y $110,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL, Boston MA o Dallas TX)](https://github.com/getmanfred/offers/wiki/Senior-DevOps-Engineer-(entre-$85-y-$110,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL,--Boston-MA-o-Dallas-TX))
 
 # Security 
@@ -434,6 +433,7 @@
 
 ## DevOps, SRE, SysAd
 
+* FINALIZADO [SRE | DevOps (€55−60K ➕ $30K en stock) en Zscaler (Full Remote 🏚️ )](https://github.com/getmanfred/offers/wiki/SRE-%7C-DevOps-(%E2%82%AC55%E2%88%9260K-%E2%9E%95-$30K-en-stock)-en-Zscaler-(Full-Remote-%F0%9F%8F%9A%EF%B8%8F-))
 * FINALIZADO [Cloud Platform Engineer (hasta €50k) para Nextail (Full−Remote 🏡)](https://github.com/getmanfred/offers/wiki/Cloud-Platform-Engineer-(hasta-%E2%82%AC50k)-para-Nextail-(Full%E2%88%92Remote-%F0%9F%8F%A1))
 * FINALIZADO [Senior Linux SysAdmin (entre €40 y 50K) para Tulotero (FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-Linux-SysAdmin-(entre-%E2%82%AC40-y-50K)-para-Tulotero-(FULL-REMOTE-%F0%9F%8F%A1))
 * FINALIZADO [Devops (€50 − 60k) para Parclick (Full Remote 🏡)](https://github.com/getmanfred/offers/wiki/Devops-(%E2%82%AC50-%E2%88%92-60k)-para-Parclick-(Full-Remote--%F0%9F%8F%A1))
