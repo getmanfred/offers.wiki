@@ -13,6 +13,9 @@
 ***
 >
 
+# Manfred
+
+* [Technical Recruiter ➖ Scout (hasta €40K ➕ Bonus) para Manfred (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Technical-Recruiter-%E2%9E%96-Scout-(hasta-%E2%82%AC40K-%E2%9E%95-Bonus)-para-Manfred-(%F0%9F%8F%A1-Full-Remote))
 
 # Mobile
 
@@ -112,7 +115,6 @@
 
 # Scrum Master
 
-
 # Team Lead / Engineer Manager
 
 * [Engineer Manager (€55 − 75K ➕ 10−20% variable) para CoverWallet 🚀 (Madrid | Valencia | Sevilla − Remoto Parcial)](https://github.com/getmanfred/offers/wiki/Engineer-Manager-(%E2%82%AC55-%E2%88%92-75K-%E2%9E%95-10%E2%88%9220%25-variable)-para-CoverWallet-%F0%9F%9A%80-(Madrid-%7C-Valencia-%7C-Sevilla-%E2%88%92-Remoto-Parcial))
@@ -123,9 +125,6 @@
 * [Tech Lead − NO STACK − (€65 − 75K) para eKuore ❤️ FULL REMOTE o híbrido](https://github.com/getmanfred/offers/wiki/Tech-Lead-%E2%88%92-NO-STACK-%E2%88%92-(%E2%82%AC65-%E2%88%92-75K)-para-eKuore-%E2%9D%A4%EF%B8%8F---FULL-REMOTE-o-h%C3%ADbrido)
 
 # Operations
-
-* [Technical Recruiter ➖ Scout (hasta €40K ➕ Bonus) para Manfred (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Technical-Recruiter-%E2%9E%96-Scout-(hasta-%E2%82%AC40K-%E2%9E%95-Bonus)-para-Manfred-(%F0%9F%8F%A1-Full-Remote))
-
 
 # FINALIZADOS
 
