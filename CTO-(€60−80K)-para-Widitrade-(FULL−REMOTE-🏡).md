@@ -1,6 +1,6 @@
-Estamos colaborando con [Widitrade](https://widitrade.com/) para encontrar un UNICORNIO 🦄: un **CTO que lidere la consolidación tecnológica del proyecto y lo lleve al siguiente nivel.**
+Estamos colaborando con [Widitrade](https://widitrade.com/) para encontrar un UNICORNIO 🦄, un **CTO que lidere la consolidación tecnológica del proyecto y lo lleve al siguiente nivel.**
 
-Pese a su juventud, fundada en 2018, ha crecido varios órdenes de magnitud cada año. Y ahora, una vez confirmado que hay mandanga en el modelo de negocio, tienen en marcha un nuevo proyecto que sustituirá al MVP que tan buenos resultados ha generado.
+Pese a su juventud, fundada en 2018, ha crecido como la espuma cada año. Ahora, una vez confirmado que hay mandanga 💰 en el modelo de negocio, tienen en marcha un nuevo proyecto que sustituirá al MVP que tan buenos resultados ha generado.
 
 **Widitrade lo tiene claro, la clave del éxito es la unión de tráfico y tecnología. A día de hoy son más una tienda online, con una red de afiliados muy potente, que una plataforma tecnológica. Si bien están apostando fuerte por la tecnología como hilo conductor.**
 
@@ -10,9 +10,10 @@ Si eres una de esas personas que haces que las cosas pasen, ¡haznos un ping! Te
 
 ## Qué harás
 
-**Serás el máximo responsable técnico de la compañía, trabajando día a día con los fundadores y actuando de bisagra entre la parte de negocio y la parte técnica.** Es un puesto estratégico y de gestión. Pero también alguien capaz de bajar al barro, y echar un cable al equipo, si fuera necesario.
+**Serás el máximo responsable técnico de la compañía, trabajando día a día con los fundadores y actuando de bisagra entre la parte de negocio y la parte técnica.** Es un puesto estratégico y de gestión pero también necesitan a alguien capaz de bajar al barro y echar un cable al equipo, si fuera necesario.
 
-**Tendrás que consolidar el equipo y liderar la contratación de las nuevas incorporaciones, empezando por tu mano derecha un VP de Ingeniería y un Product Manager** que se encargará de sintetizar las ideas, definir las historias de usuario junto a tí y mejorar así el performance del equipo.
+**Tendrás que consolidar el equipo y liderar la contratación de las nuevas incorporaciones, empezando por tu mano derecha, un VP de Ingeniería y un Product Manager** que se encargará de sintetizar las ideas, definir las historias de usuario y mejorar el performance del equipo.
+
 Se espera que seas capaz de responsabilizarte del sistema actual, gestionando las tareas de mantenimiento y coordinarte con el equipo de sistemas para mantener las ventas 24/7 y que el edificio siga en pie. 
 
 **El gran reto será guiar, supervisar y lanzar la nueva plataforma que permitirá que todos los departamentos de la empresa puedan vivir mejor.** La plataforma legazy requiere de mucho trabajo manual y deja poco espacio para pensar y ser creativos.
@@ -35,7 +36,7 @@ Cada vez entenderás más partes de la arquitectura y podrás llevar a cabo desa
 
 ### En 6 meses...
 
-Te sentirás como pez en el agua. **Conocerás la arquitectura a fondo, al equipo y su idiosincrasia. Estarás funcionando a pleno rendimiento y la nueva plataforma estará empezando a dar sus frutos.** Momento en el que la optimización de la arquitectura y equipo estarán funcionando como y reloj y preparado para mostrar su potencial. 
+Te sentirás como pez en el agua. **Conocerás la arquitectura a fondo, al equipo y su idiosincrasia. Estarás funcionando a pleno rendimiento y la nueva plataforma estará empezando a dar sus frutos.** Momento en el que la optimización de la arquitectura y el equipo estarán funcionando como un reloj y preparados para mostrar su potencial. 
 
 ## Cómo lo harás
 
@@ -55,7 +56,9 @@ Además, la supervisión y gestión de servidores está externalizada. Contamos 
 
 * [Adrian Nuhacet (Full Stack Developer)](https://www.linkedin.com/in/adrian-nuhacet-martin-rodriguez-2aaaa91b6/): Mega apasionado de la teoría. Super productivo y eficiente. El compañero perfecto que siempre está ahí. Piedra angular del concepto arquitectónico de la nueva plataforma
 
-* [Marcos Vicente Espasandín (Senior Frontend Developer & Web Designer)](https://www.linkedin.com/in/marcosvced/): Un unicornio, capaz de diseñar y ejecutar su propio trabajo creativo. Gran estilo y capacidad de ejecución técnica. Lo mejor, nunca va a concebir algo que genere complicaciones de implementación xD
+* [Marcos Vicente Espasandín (Senior Frontend Developer & Web Designer)](https://www.linkedin.com/in/marcosvced/): Un unicornio, capaz de diseñar y ejecutar su propio trabajo creativo. Gran estilo y capacidad de ejecución técnica. Lo mejor, nunca va a concebir algo que genere complicaciones de implementación xD.
+
+![Teamwork](https://github.com/getmanfred/offers/blob/master/images/Widitrade/Teamwork.gif)
 
 ## Cuándo lo harás
 
@@ -67,7 +70,7 @@ En los meses de verano hacen jornada intensiva. De pasar calor, pasarlo disfruta
 
 ## Dónde lo harás
 
-**Podrás hacerlo en un modelo FULL-REMOTE o, si te pilla bien, ir a la oficina en su base de operaciones en [Las Rozas, Madrid](https://www.google.com/maps/place/Calle+Dubl%C3%ADn,+1,+28232+Las+Rozas+de+Madrid,+Madrid/@40.4992346,-3.8948479,17z/data=!3m1!4b1!4m5!3m4!1s0xd418344c3f96591:0x94d2313aa5e3f956!8m2!3d40.4992346!4d-3.8926592).**
+**Podrás hacerlo en un modelo FULL-REMOTE o, si te pilla bien, ir a la oficina, su base de operaciones que está en [Las Rozas, Madrid](https://www.google.com/maps/place/Calle+Dubl%C3%ADn,+1,+28232+Las+Rozas+de+Madrid,+Madrid/@40.4992346,-3.8948479,17z/data=!3m1!4b1!4m5!3m4!1s0xd418344c3f96591:0x94d2313aa5e3f956!8m2!3d40.4992346!4d-3.8926592).**
 
 Independientemente del modelo de trabajo que elijas, la idea es que visites las oficinas una vez cada varias semanas durante 2 o 3 días, a gastos pagados, para poder sincronizaros y hacer un poco de piña.
 
