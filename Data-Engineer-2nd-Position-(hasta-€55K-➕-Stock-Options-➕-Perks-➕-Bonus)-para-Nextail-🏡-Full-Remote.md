@@ -1,4 +1,6 @@
+> Varios miembros del equipo ya son manfreditas pero esta posición seguirá abierta ya que siguen teniendo una vacante, estaremos encantados de ayudarte con tu aplicación :)
 > Tenemos también abierto un rol un poco más orientado a [Arquitectura](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote).
+
 
 Meter tecnología a problemas complejos y de grandes dimensiones es siempre un enorme reto técnico. Nextail lleva un lustro construyendo un producto que sume datos y predicción al retail y toda su logística. Un sector que mueve miles de millones al año. 
 
