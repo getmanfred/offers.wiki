@@ -98,7 +98,7 @@ En Nextail tienen una oficina en Madrid, al lado de Nuevos Ministerios, a la que
 Como siempre, hemos decidido montar una lista con todo lo importante del puesto y los mejores indicadores para que puedas llevar el puesto con total suficiencia y crecer dentro del equipo. **Este es un puesto que será muy importante en la organización y por lo tanto en Nextail darán tanta importancia al encaje personal como el técnico.** Si crees que no cumples algunos de los requisitos pero encajas bien en la oferta, no dudes en escribirnos un correo. 
 
 
-### A nivel personal:
+#### A nivel personal:
 
 Sobre todo buscan un/a buen/a **compañero/a**, que sepa trabajar en **equipo**, enfocado/a a generar impacto en el resto de la empresa y que cuide el buen ambiente. Que tengas ganas de formar parte de una organización de producto, entenderlo y aportar tus propias ideas, no solo hacer lo que pida el cliente. 
 
