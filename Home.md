@@ -31,7 +31,6 @@
 * [PHP Developer (hasta €30K) en Ruukfy 🏍 (FULL REMOTE 🌄 )](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-%E2%82%AC30K)-en-Ruukfy-%F0%9F%8F%8D-(FULL-REMOTE-%F0%9F%8C%84-))
 * [Solution Architech (entre €70K ➖ 80K) en Mindcurv (Full Remote 🏠)](https://github.com/getmanfred/offers/wiki/Solution-Architech-(entre-%E2%82%AC70K-%E2%9E%96--80K)-en-Mindcurv-(Full-Remote-%F0%9F%8F%A0))
 * [Java Backend Developer (€30−38K) para Corunet (Full-Remote (🏡)](https://github.com/getmanfred/offers/wiki/Java-Backend-Developer-(%E2%82%AC30%E2%88%9238K)-para-Corunet-(Full%E2%88%92Remote-%F0%9F%8F%A0))
-* [Junior Laravel Developer 💻 (€21 ➖ 24k) para Morgan Media (Oviedo)](https://github.com/getmanfred/offers/wiki/Junior-Laravel-Developer-%F0%9F%92%BB-(%E2%82%AC21-%E2%9E%96-24k)-para-Morgan-Media-(Oviedo-))
 * [PHP Developer (€40−45K) en Coches.com 🏎️💨 (Madrid−REMOTO 🏠)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC40%E2%88%9245K)-en-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid%E2%88%92REMOTO-%F0%9F%8F%A0))
 * [Backend Java Developer (entre €35 ➖ 45K) en Mindcurv (Full Remote 🏠)](https://github.com/getmanfred/offers/wiki/Backend-Java-Developer-(entre-%E2%82%AC35-%E2%9E%96--45K)-en-Mindcurv-(Full-Remote-%F0%9F%8F%A0))
 * [PHP Developer (€27 − 33K) para Acilia (Full − Remote🏠)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27-%E2%88%92-33K)-para-Acilia-(Full-%E2%88%92-Remote%F0%9F%8F%A0))
@@ -152,6 +151,7 @@
 * FINALIZADO [Lead Mobile Engineer (€55 − 65K) para Cobee en Madrid con Remoto 100%](https://github.com/getmanfred/offers/wiki/Lead-Mobile-Engineer-(%E2%82%AC55-%E2%88%92-65K)-para-Cobee-en-Madrid-o-REMOTO-100%25)
 
 ## Backend
+* FINALIZADO [Junior Laravel Developer 💻 (€21 ➖ 24k) para Morgan Media (Oviedo)](https://github.com/getmanfred/offers/wiki/Junior-Laravel-Developer-%F0%9F%92%BB-(%E2%82%AC21-%E2%9E%96-24k)-para-Morgan-Media-(Oviedo-))
 * FINALIZADO [Ruby Developer ( €35 ➖ 42k) para Inspiring Benefits (🪐FULL REMOTE🪐)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(-%E2%82%AC35-%E2%9E%96-42k)-para-Inspiring-Benefits-(%F0%9F%AA%90FULL-REMOTE%F0%9F%AA%90))
 * FINALIZADO [Senior Backend Developer (€45 − 55K) para Meep 🛴 (Full−Remote 🏠)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Developer-(%E2%82%AC45-%E2%88%92-55K)-para-Meep-%F0%9F%9B%B4-(Full%E2%88%92Remote-%F0%9F%8F%A0))
 * FINALIZADO [Java Developer (€45 − 55K) para Taiger 🐯 (Full−Remote)](https://github.com/getmanfred/offers/wiki/Java-Developer-(%E2%82%AC45-%E2%88%92-55K)-para-Taiger-%F0%9F%90%AF-(Full%E2%88%92Remote))
