@@ -105,7 +105,7 @@
 ](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-$50K-stock)-en-Zscaler-(100%25-Remoto-%F0%9F%8F%A1))
 
 # DevOps, SRE, SysAd
-
+* [Lead SRE (🍌🍌🍌🍌🍌 ➕ 17% de variable ➕ Stock Options➕ Perks) en Celonis (Madrid)](https://www.notion.so/Celonis-416c5f89829943d5ae15332213d50ef1)
 * [Mid Level SRE − AWS (entre €40K ➖ 50) en Mindcurv (Full-Remote)](https://github.com/getmanfred/offers/wiki/Mid-Level-SRE-%E2%88%92-AWS-(entre-%E2%82%AC40K-%E2%9E%96--50)-en-Mindcurv-(Full%E2%9E%96Remote))
 * [SysAdmin (€40−50K) para SysAdminOK ☁️ (FULL REMOTE!)](https://github.com/getmanfred/offers/wiki/SysAdmin-(%E2%82%AC40%E2%88%9250K)-para-SysAdminOK-%E2%98%81%EF%B8%8F-(FULL-REMOTE!))
 * [Infrastructure Engineer (entre €40K ➖ 45K) en urbanData Analytics (Full Remote)](https://github.com/getmanfred/offers/wiki/Infrastructure-Engineer-(entre-%E2%82%AC40K-%E2%9E%96--45K)-en-urbanData-Analytics-(Full-Remote))
