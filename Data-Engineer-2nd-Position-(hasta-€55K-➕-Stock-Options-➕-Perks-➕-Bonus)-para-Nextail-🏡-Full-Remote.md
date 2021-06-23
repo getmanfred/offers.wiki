@@ -109,7 +109,7 @@ Por otro lado, mentorizar a tus compañeros entrará dentro de tus tareas habitu
 Ante la duda, te animarán siempre a preguntar :)
 
 
-### A nivel técnico:
+#### A nivel técnico:
 
 *   **Experiencia de varios años construyendo plataformas de datos escalables**
 *   Experiencia probada con procesos ETL complejos
