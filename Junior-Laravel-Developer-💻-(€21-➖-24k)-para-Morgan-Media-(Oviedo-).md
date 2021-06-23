@@ -1,3 +1,5 @@
+> PROCESO FINALIZADO. Morgan Media ya tiene a su manfredita :)
+
 Si tu intención es entrar en una empresa con un ambiente _OSOM_ sin tener que abandonar _la tierrina_, empezamos bien.
 
 ¿Cuánta gente conoces que  desee posicionar su web? ¿Cuántas de esas personas necesitan optimizar la presencia de su negocio? Seguro que no entran en los dedos de una mano 🖖🏻. Pues esa es la especialidad de [**Morgan Media**](https://morganmedia.es/), a los que les estamos echando un cable en este momento para encontrar un/a **Junior Laravel Developer**, una persona que encaje en un equipo compacto y productivo y que quiera aprender a largo plazo. 
