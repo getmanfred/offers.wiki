@@ -1,3 +1,16 @@
+>🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+>
+>En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+>
+>Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+>
+>Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+>
+>Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/67/ipronics-software-lead-engineer-jun21)**.
+
+
+***
+
 ¡Hola Manfreditas! 👋 os traemos una de esas oportunidades que tanto nos gustan. Una empresa que trabaja en algo novedoso, que creemos que puede impactar y donde podréis brillar haciendo crecer la compañía.
 
 [iPronics](https://ipronics.com/) se funda como una spin-off de la Universitat Politècnica de València en el año 2019, y **está haciendo que la potencia computacional de la fotónica sea comercialmente asequible**. Vale, vale, pero ¿y esto qué _carallo_ es 🤔?
