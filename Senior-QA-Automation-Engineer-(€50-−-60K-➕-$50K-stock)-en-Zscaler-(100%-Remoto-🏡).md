@@ -1,3 +1,14 @@
+🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+
+En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+
+Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+
+Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+
+Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/45/zscaler-senior-qa-automation-engineer-jun21)**.
+
+## Introducción
 En este 2021 volvemos de nuevo a Valencia, y como no, lo hacemos de forma exclusiva con nuestros amigos de **[*Zscaler*](https://www.zscaler.com/),** esta vez para ayudarlos en la búsqueda de un/a nuevo/a **Senior QA Automation Engineer** que quiera unirse a su equipo.  Para los que no lo recuerden, ya hemos llevado [algunas posiciones](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-%E2%88%92-(%E2%82%AC70K-%E2%88%92-90K-%E2%9E%95-$80K-stock)-en-Zscaler-en-Valencia-%F0%9F%8C%8A) con ellos, y [tenemos manfreditas](https://www.linkedin.com/in/josemiguelmtnzcarrasco/) que nos han contado cómo es trabajar en Zscaler desde dentro: 
 
 _“Tras más de diez años trabajando en Londres, volver a Valencia para unirme a Zscaler ha sido de lo mejor de este año tan peculiar._
