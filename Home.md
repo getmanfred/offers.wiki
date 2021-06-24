@@ -28,7 +28,7 @@
 * [Ruby on Rails Developer (€45−65K) para Jobandtalent 💼 (Full−Remote 🏡)](https://www.getmanfred.com/ofertas-empleo/14/jobandtalent-ruby-on-rails-developer-jun21)
 * [Senior PHP Developer (€45−55K) para Marketgoo (FULL REMOTE 🏡 )](https://github.com/getmanfred/offers/wiki/Senior-PHP-Developer-(%E2%82%AC45%E2%88%9255K)-para-Marketgoo-(FULL-REMOTE-%F0%9F%8F%A1-))
 * [PHP Developer (hasta €30K) en Ruukfy 🏍 (FULL REMOTE 🌄 )](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-%E2%82%AC30K)-en-Ruukfy-%F0%9F%8F%8D-(FULL-REMOTE-%F0%9F%8C%84-))
-* [Solution Architech (entre €70K ➖ 80K) en Mindcurv (Full Remote 🏠)](https://github.com/getmanfred/offers/wiki/Solution-Architech-(entre-%E2%82%AC70K-%E2%9E%96--80K)-en-Mindcurv-(Full-Remote-%F0%9F%8F%A0))
+* [Solution Architect (entre €70K ➖ 80K) en Mindcurv (Full Remote 🏠)](https://github.com/getmanfred/offers/wiki/Solution-Architect-(entre-%E2%82%AC70K-%E2%9E%96--80K)-en-Mindcurv-(Full-Remote-%F0%9F%8F%A0))
 * [Java Backend Developer (€30−38K) para Corunet (Full-Remote (🏡)](https://github.com/getmanfred/offers/wiki/Java-Backend-Developer-(%E2%82%AC30%E2%88%9238K)-para-Corunet-(Full%E2%88%92Remote-%F0%9F%8F%A0))
 * [PHP Developer (€40−45K) en Coches.com 🏎️💨 (Madrid−REMOTO 🏠)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC40%E2%88%9245K)-en-Coches.com-%F0%9F%8F%8E%EF%B8%8F%F0%9F%92%A8-(Madrid%E2%88%92REMOTO-%F0%9F%8F%A0))
 * [Backend Java Developer (entre €35 ➖ 45K) en Mindcurv (Full Remote 🏠)](https://github.com/getmanfred/offers/wiki/Backend-Java-Developer-(entre-%E2%82%AC35-%E2%9E%96--45K)-en-Mindcurv-(Full-Remote-%F0%9F%8F%A0))
