@@ -1,3 +1,15 @@
+🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+
+En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+
+Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+
+Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+
+Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/68/widitrade-cto-jun21)**.
+
+***
+
 Estamos colaborando con [Widitrade](https://widitrade.com/) para encontrar un UNICORNIO 🦄, un/a **CTO que lidere la consolidación tecnológica del proyecto y lo lleve al siguiente nivel.**
 
 Pese a su juventud, fundada en 2018, ha crecido como la espuma cada año. Ahora, una vez confirmado que hay mandanga 💰 en el modelo de negocio, tienen en marcha un nuevo proyecto que sustituirá al MVP que tan buenos resultados ha generado.
