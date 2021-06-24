@@ -1,4 +1,14 @@
+🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
 
+En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+
+Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+
+Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+
+Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/37/tinybird-data-engineer-jun21)**.
+
+***
 
 ¿Aún no te suena [Tinybird](https://www.tinybird.co/)? Pues es una de esas startups que presentan un proyectazo como de los pocos que se te van a cruzar durante tu carrera profesional. Y aquí estamos nosotros para contaros que buscan un/a **Data Engineer** que se una a su equipo.
 
