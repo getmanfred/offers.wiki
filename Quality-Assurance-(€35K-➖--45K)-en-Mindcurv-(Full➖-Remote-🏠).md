@@ -1,3 +1,4 @@
+> PROCESO FINALIZADO CON ÉXITO
 
 Estamos gestionando en exclusiva para nuestros amigos de **Mindcurv** un proceso de selección para encontrar una pieza clave dentro de su equipo: un/a **QA** para seguir haciendo crecer la compañía y ayudar a hacer magia en sus proyectos.
 
