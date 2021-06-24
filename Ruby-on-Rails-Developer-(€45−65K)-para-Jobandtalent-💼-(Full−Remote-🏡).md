@@ -1,3 +1,15 @@
+🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+
+En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+
+Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+
+Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+
+Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/14/jobandtalent-ruby-on-rails-developer-jun21)**.
+
+***
+
 Nuestros amigos de [Jobandtalent](https://www.jobandtalent.com/es) lo están petando y nos han pedido que les echemos una mano para buscar TALENTAZO -valga la redundancia- e incorporar a sus filas **Ruby on Rails Developers**.
 
 Por si no los conoces, son la primera ETT Digital del mercado y no, no son una startup, **SON LA STARTUP 🚀 y están entre las 10 empresas con mayor crecimiento en Europa**. No lo decimos nosotros, lo dicen nada más y menos que el [Financial Times](https://www.ft.com/content/8662ba2e-b691-4922-94ab-16a671c2a68a), [Business Insider](https://www.businessinsider.es/jobandtalent-11-empresas-europeas-mayor-crecimiento-822243) y [El Mundo](https://www.elmundo.es/economia/actualidad-economica/2021/05/12/60990ca8fdddff41868b4584.html).
