@@ -73,7 +73,7 @@
 * [Senior Product Manager con foco en Entrega (entre €55 y 65K ➕ Stock Options ➕ Perks ➕ Bonus) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-con-foco-en-Entrega-(entre-%E2%82%AC55-y-65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * [Product Manager 2nd position (entre €43 y 50K ➕ Stock Options ➕ Perks ➕ Bonus) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Product-Manager-2nd-position-(entre-%E2%82%AC43-y-50K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 * [Product Manager 2nd position (between €43 and 50K ➕ Stock Options ➕ Perks ➕ Bonus) for Nextail 🏡 Full Remote | English Edition](https://github.com/getmanfred/offers/wiki/Product-Manager-2nd-position-(between-%E2%82%AC43-and-50K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-for-Nextail-%F0%9F%8F%A1-Full-Remote-%7C-English-Edition)
-
+*  [Senior Product Manager (€50 − 60K) para eKuore en Valencia con Remoto](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(%E2%82%AC50-%E2%88%92-60K)-para-eKuore-en-Valencia-con-Remoto)
 
 
 # Design
