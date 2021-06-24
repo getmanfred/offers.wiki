@@ -1,6 +1,6 @@
 Todos los que tenemos en nuestro día a día animalitos conocemos a Zooplus, el **e-commerce de referencia en productos para mascotas**. Pero son mucho más... adoran a los animales y eso les lleva a hacer campañas de colaboración y donaciones a protectoras de todo el país.
 
-Si eres de los nuestros, te encantará formar parte de su equipazo de Madrid porque buscan **DOS Senior Frontend Developer** que les ayuden a seguir creciendo :)
+Si eres amante de los animales, te encantará formar parte de su equipazo de Madrid porque buscan **DOS Senior Frontend Developer** que les ayuden a seguir creciendo :)
 
 Zooplus empezó a rodar en 1999 en Munich y ha crecido hasta convertirse en el **minorista líder en Europa de todo tipo de artículos para mascotas** con más de 8 millones de clientes activos ¡WOW!
 
