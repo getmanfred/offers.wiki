@@ -98,7 +98,6 @@
 
 # QA
 
-* [Quality Assurance (€35K ➖ 45K) en Mindcurv (Full➖ Remote 🏠)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-(%E2%82%AC35K-%E2%9E%96--45K)-en-Mindcurv-(Full%E2%9E%96-Remote-%F0%9F%8F%A0))
 * [QA Frontend (€40 − 52K ➕ PERKS) para Liferay (MADRID | FULL REMOTE 🏡)](https://github.com/getmanfred/offers/wiki/Senior-QA-(%E2%82%AC40-%E2%88%92-52K-%E2%9E%95-PERKS)-para-Liferay-(MADRID-%7C-FULL-REMOTE-%F0%9F%8F%A0))
 * [Senior QA Automation Engineer (€50 − 60K ➕ $50K stock) en Zscaler (100% Remoto 🏡)
 ](https://github.com/getmanfred/offers/wiki/Senior-QA-Automation-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95-$50K-stock)-en-Zscaler-(100%25-Remoto-%F0%9F%8F%A1))
@@ -424,6 +423,7 @@
 
 ## QA
 
+* FINALIZADO [Quality Assurance (€35K ➖ 45K) en Mindcurv (Full➖ Remote 🏠)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-(%E2%82%AC35K-%E2%9E%96--45K)-en-Mindcurv-(Full%E2%9E%96-Remote-%F0%9F%8F%A0))
 * FINALIZADO [Lead QA Engineer(€55 − 65K) para Hdiv Security 🐱‍👤 ( REMOTO 100%)](https://github.com/getmanfred/offers/wiki/Lead-QA-Engineer-(%E2%82%AC55-%E2%88%92-65K)-para-Hdiv-Security-%F0%9F%90%B1%E2%80%8D%F0%9F%91%A4-(-REMOTO-100%25))
 * FINALIZADO [QA (€30 y 35K ➕ beneficios muy atractivos) para Sparta (Valencia, FULL REMOTE)](https://github.com/getmanfred/offers/wiki/QA-(%E2%82%AC30-y-35K-%E2%9E%95-beneficios-muy-atractivos)-para-Sparta-(Valencia,-FULL-REMOTE))
 * FINALIZADO [Quality Assurance Engineer (€32 − 36k) en Biocryptology 🖐️ (FULL REMOTE 🌍)](https://github.com/getmanfred/offers/wiki/Quality-Assurance-Engineer-(%E2%82%AC32-%E2%88%92-36k)-en-Biocryptology-%F0%9F%96%90%EF%B8%8F-(FULL-REMOTE-%F0%9F%8C%8D))
