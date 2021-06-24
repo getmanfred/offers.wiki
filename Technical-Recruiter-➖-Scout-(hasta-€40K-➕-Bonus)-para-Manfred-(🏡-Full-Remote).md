@@ -1,3 +1,15 @@
+>🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+>
+>En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+>
+>Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+>
+>Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+>
+>Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/64/manfred-technical-recruiter-scout-jun21)**.
+
+***
+
 Sinceramente, nos va bien. MUY BIEN. Podríamos dedicarnos a sestear, contestar al 50% de las empresas que no podemos atenderlas y disfrutar del momento, pero no estamos aquí para eso. Nuestra visión siempre fue algo tan sencillo y, al mismo tiempo, tan importante como **ayudar a la gente a encontrar un trabajo que les haga feliz**. Pero, aunque nos dejemos la piel, sabemos que no podremos conseguirlo con un equipo de solo 17 personas. Necesitamos ayuda.
 
 ![Manfred Golden Circle](https://github.com/getmanfred/offers/blob/master/images/Manfred/manfred_golden_circle.png)
