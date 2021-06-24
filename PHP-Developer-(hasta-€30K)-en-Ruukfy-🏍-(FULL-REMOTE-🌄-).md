@@ -1,3 +1,15 @@
+>🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+>
+>En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+>
+>Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+>
+>Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+>
+>Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/17/ruukfy-php-developer-jun21)**.
+
+***
+
 Estamos acompañando en este caso a **Ruukfy** a encontrar el eslabón perfecto para su equipo, **un/a PHP Developer con ganas  de arrasar y mejorar su software**. 
 
 Por si no los conoces, la gente de **[Ruukfy](https://ruukfy.io/)** tienen una plataforma cloud (SaaS) B2B que **proporciona todas las herramientas necesarias para digitalizar y automatizar el departamento de posventa/recambios de empresas del sector de las dos ruedas** 🏍. ¿En qué se traduce eso? Son el canal de comunicación entre los fabricantes/importadores y sus clientes: a través del equipo, los clientes realizan los pedidos de piezas, gestionan las garantías o consultan toda la información que tienen disponible -entre otras funciones-. No se conforman con poco, **aspiran a crear el mejor _Portal Dealer_ visto hasta la fecha**. 
@@ -106,10 +118,4 @@ Si ya eres manfredita, simplemente escríbeme a **laura@getmanfred.com**. Si aú
 Por favor, indica en tu _"Dream Job"_ que aplicas para el puesto de **PHP Developer para Ruukfy**. 
 
 _¡Graciñas!_ 🙏🏻
- 
-
-
-
-
-
  
