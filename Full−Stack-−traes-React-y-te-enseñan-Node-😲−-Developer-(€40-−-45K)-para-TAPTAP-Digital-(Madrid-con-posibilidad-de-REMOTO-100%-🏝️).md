@@ -8,7 +8,7 @@ Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta 
 
 Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/31/preview/bfdac935-873b-46b0-a587-2aa71f008ab8)**.
 
-"***"
+***
 
 Estamos acostumbrados a ver, cada vez más, ofertas de FULL-STACK, Dioses de la programación capaces de armar un producto software, hacerlo bonito y además bien, pero muy pocas tienen _sentidiño_.
 
