@@ -1,3 +1,15 @@
+>🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+>
+>En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+>
+>Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+>
+>Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+>
+>Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](LINK_A_LA_OFERTA_NUEVA)**.
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [Product Hackers](https://producthackers.com/es/) un proceso de selección para encontrar a la persona que se quiera unir a su misión espacial. Buscamos al siguiente aventurero: **un/a Frontend developer** capaz de programar al [nivel de su increíble equipo](https://dev.to/producthackers).  En Product Hackers son, como ellos mismos dicen, Exploradores y científicos para hacer crecer los proyectos digitales con su magia y conseguir que obtengan resultados positivos de una forma rápida pero a la vez estructurada.
 
 Si os interesa el puesto, nosotros os acompañaremos durante todo el proceso. No sólo os informaremos sobre las diferentes entrevistas y pruebas técnicas sino que os ayudaremos a afrontarlas con todas las garantías posibles y BRILLAR en ellas.
