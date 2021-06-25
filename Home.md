@@ -116,7 +116,7 @@
 * [VP of Engineering (hasta €150K ➕ Equity) para UpFront 🚘  (MAD − BCN 🌇 )](https://github.com/getmanfred/offers/wiki/VP-of-Engineering-(hasta-%E2%82%AC150K-%E2%9E%95-Equity)-para-UpFront-%F0%9F%9A%98--(MAD-%E2%88%92-BCN-%F0%9F%8C%87-))
 * [Engineering Manager (€55 − 65K) en Packlink (Madrid  🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(Madrid--%F0%9F%8F%A1-Full-Remote))
 * [Engineering Manager (hasta €65K ➕ Stock Options ➕ Perks) para Nextail 🏡  Full Remote](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1--Full-Remote-%7C-Segunda-posici%C3%B3n)
-* [Head of Engineering (€70 − 80k  ➕ 15% vble  ➕ Perks) en FounderNest 📈 (Madrid o REMOTO)](https://github.com/getmanfred/offers/wiki/Head-of-Engineering-(%E2%82%AC70-%E2%88%92-80k--%E2%9E%95-15%25-vble--%E2%9E%95-Perks)-en-FounderNest-%F0%9F%93%88-(Madrid-o-REMOTO))
+* [Head of Engineering (€70 − 80k  ➕ 15% vble  ➕ Perks) en FounderNest 📈 (Madrid o REMOTO)](https://www.getmanfred.com/ofertas-empleo/53/foundernest-head-of-engineering-jun21)
 * [Tech Lead − NO STACK − (€65 − 75K) para eKuore ❤️ FULL REMOTE o híbrido](https://github.com/getmanfred/offers/wiki/Tech-Lead-%E2%88%92-NO-STACK-%E2%88%92-(%E2%82%AC65-%E2%88%92-75K)-para-eKuore-%E2%9D%A4%EF%B8%8F---FULL-REMOTE-o-h%C3%ADbrido)
 
 # Operations
