@@ -89,7 +89,7 @@
 # C Level
 
 * [CTO (€60−80K) para Widitrade (FULL−REMOTE 🏡)](https://www.getmanfred.com/ofertas-empleo/68/widitrade-cto-jun21)
-* [CTO (€65−75k ➕ variable) para Verbio (100% Remoto 🏡)](https://github.com/getmanfred/offers/wiki/CTO-(%E2%82%AC65%E2%88%9275k-%E2%9E%95-variable)-para-Verbio-(100%25-Remoto-%F0%9F%8F%A1))
+* [CTO (€65−75k ➕ variable) para Verbio (100% Remoto 🏡)](https://www.getmanfred.com/ofertas-empleo/43/verbio-cto-jun21)
 
 # Advocate
 # Support
