@@ -71,8 +71,6 @@
 # Product
 
 * [Senior Product Manager con foco en Entrega (entre €55 y 65K ➕ Stock Options ➕ Perks ➕ Bonus) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-con-foco-en-Entrega-(entre-%E2%82%AC55-y-65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
-* [Product Manager 2nd position (entre €43 y 50K ➕ Stock Options ➕ Perks ➕ Bonus) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Product-Manager-2nd-position-(entre-%E2%82%AC43-y-50K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
-* [Product Manager 2nd position (between €43 and 50K ➕ Stock Options ➕ Perks ➕ Bonus) for Nextail 🏡 Full Remote | English Edition](https://github.com/getmanfred/offers/wiki/Product-Manager-2nd-position-(between-%E2%82%AC43-and-50K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-for-Nextail-%F0%9F%8F%A1-Full-Remote-%7C-English-Edition)
 *  [Senior Product Manager (€50 − 60K) para eKuore en Valencia con Remoto](https://github.com/getmanfred/offers/wiki/Senior-Product-Manager-(%E2%82%AC50-%E2%88%92-60K)-para-eKuore-en-Valencia-con-Remoto)
 
 
@@ -329,6 +327,7 @@
 * FINALIZADO [Senior Frontend Engineer (€50 − 60K ➕ Stock ➕ Perks) para Streamloots en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95--Stock-%E2%9E%95--Perks)-para-Streamloots-en-REMOTO-100%25)
 *  FINALIZADO [Senior Frontend Developer (€50 − 55K) para Vidiv FULL REMOTE 🌎](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(%E2%82%AC50-%E2%88%92-55K)-para-Vidiv-FULL-REMOTE-%F0%9F%8C%8E)
 *  FINALIZADO [Principal Frontend Engineer − 100% HANDS ON − (€80 − 88K ➕ RSUs ➕ Stock Options ➕ Beneficios) para Eventbrite en Madrid o 100% Remoto 🚀](https://github.com/getmanfred/offers/wiki/Principal-Frontend-Engineer--%E2%88%92-100%25-HANDS-ON-%E2%88%92-(%E2%82%AC80-%E2%88%92-88K-%E2%9E%95--RSUs-%E2%9E%95--Stock-Options-%E2%9E%95--Beneficios)-para-Eventbrite-en-Madrid-o-100%25-Remoto-%F0%9F%9A%80)
+
 ## Full-Stack
 
 * FINALIZADO [Fullstack Engineer (€30 − 40K) Full Remote (punctual onsite meetings) en Inteliens](https://github.com/getmanfred/offers/wiki/Fullstack-Engineer-(%E2%82%AC30--%E2%88%92--40K)-Full-Remote-(punctual-onsite-meetings)-en-Inteliens)
@@ -367,6 +366,8 @@
 * FINALIZADO [Data Tech Lead (entre €60 y 70K) para Smart Protection 🌎 (Madrid o FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Data-Tech-Lead-(entre-€60-y-70K)-para-Smart-Protection-🌎-(Madrid-o-FULL-REMOTE))
 
 ## Product
+* FINALIZADO [Product Manager 2nd position (entre €43 y 50K ➕ Stock Options ➕ Perks ➕ Bonus) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Product-Manager-2nd-position-(entre-%E2%82%AC43-y-50K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
+* FINALIZADO [Product Manager 2nd position (between €43 and 50K ➕ Stock Options ➕ Perks ➕ Bonus) for Nextail 🏡 Full Remote | English Edition](https://github.com/getmanfred/offers/wiki/Product-Manager-2nd-position-(between-%E2%82%AC43-and-50K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-for-Nextail-%F0%9F%8F%A1-Full-Remote-%7C-English-Edition)
 * FINALIZADO [Product Manager (€45 − 50k ➕ 10% variable) para Dozen (Remote friendly 🏠 )](https://github.com/getmanfred/offers/wiki/Product-Manager-(%E2%82%AC45-%E2%88%92-50k-%E2%9E%95--10%25-variable)-para-Dozen-(Remote-friendly-%F0%9F%8F%A0-))
 * FINALIZADO [Product Manager (hasta 90K − Contractor) para Vocdoni (FULL REMOTE 🏠)](https://github.com/getmanfred/offers/wiki/Product-Manager-(hasta-90K-%E2%88%92-Contractor)-para-Vocdoni-(FULL-REMOTE-%F0%9F%8F%A0))
 * FINALIZADO [Mid Product Manager (€30-35K) en Playtomic (🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Mid-Product-Manager-(%E2%82%AC30-%E2%88%92-35K)-en-Playtomic-(%F0%9F%8F%A1-Full-Remote))
