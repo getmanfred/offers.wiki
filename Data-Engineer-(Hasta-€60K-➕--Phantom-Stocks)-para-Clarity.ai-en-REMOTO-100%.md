@@ -1,3 +1,15 @@
+🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+
+En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+
+Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+
+Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+
+Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/60/clarityai-data-engineer-jun21)**.
+
+***
+
 Estamos gestionando con _egalité_, _fraternité_ y _exclusivité_ un proceso de selección para encontrar un/a Data Engineer para nuestros amigos de [Clarity.ai](https://clarity.ai/).
 
 Clarity.ai es una empresa constituida en USA, pero con el 90% de su equipo en España, cuyo objetivo es hacer que los mercados financieros tengan en cuenta el impacto social de sus actividades. Ellos creen que **el capitalismo no es malo, pero está roto**, y quieren corregir sus deficiencias a través de la tecnología.
