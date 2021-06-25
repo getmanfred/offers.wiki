@@ -1,3 +1,15 @@
+🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+
+En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+
+Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+
+Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+
+Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/15/marketgoo-senior-php-developer-jun21)**.
+
+***
+
 Estamos gestionando en exclusiva para nuestros amigos de [marketgoo](https://www.marketgoo.com/) un perfil **Senior de PHP Developer**, una persona que añada peso técnico específico a un equipazo que bajo el radar está rompiendo objetivos.  
 
 En marketgoo tenían todos los ingredientes necesarios para ver el Covidgedón como una oportunidad, y lo están logrando. Empresa remota, cerca de la tecnología y con un equipo cohesionado y muy productivo. marketgoo no es solo una herramienta SEO basada en el lema _“do it yourself”_, sino un cohete con una cultura especial. 
