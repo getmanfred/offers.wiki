@@ -37,7 +37,7 @@
 * [Backend Node Developer (€40 − 65K) para Aircall 📞 (Madrid−Remoto 60% after COVID)](https://www.getmanfred.com/ofertas-empleo/24/aircall-backend-node-developer-jun21)
 * [API Developers (entre $100 y $120,000 ➕ beneficios muy atractivos) en Sngular (Boston, MA, US)](https://github.com/getmanfred/offers/wiki/API-Developers-(entre-$100-y-$120,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-(Boston,-MA,-US))
 * [Senior Backend Architect (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh, PA)](https://github.com/getmanfred/offers/wiki/Senior-Backend-Architect-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh,-PA))
-*  [Senior Backend Engineer (€50 − 60K ➕ Stock ➕ Perks) para Streamloots en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-(%E2%82%AC50-%E2%88%92-60K-%E2%9E%95--Stock-%E2%9E%95--Perks)-para-Streamloots-en-REMOTO-100%25)
+*  [Senior Backend Engineer (€50 − 60K ➕ Stock ➕ Perks) para Streamloots en REMOTO 100%](https://www.getmanfred.com/ofertas-empleo/58/streamloots-senior-backend-engineer-jun21)
 *  [Mid Senior JAVA backender (€30 − 40K) para Contineo en Alicante, Valencia o Málaga [O FULL REMOTE 🚌]](https://github.com/getmanfred/offers/wiki/Mid---Senior-JAVA-backender-(%E2%82%AC30-%E2%88%92-40K)-para-Contineo-en-Alicante,-Valencia-o-M%C3%A1laga-%5BO-FULL-REMOTE-%F0%9F%9A%8C%5D)
 
 # Frontend
