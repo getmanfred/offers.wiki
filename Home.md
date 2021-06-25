@@ -26,7 +26,7 @@
 
 * [Software Lead Engineer (€50K ➕ Perks) para iPronics (Full−Remote, Valencia o Híbrido 🏠 )](https://github.com/getmanfred/offers/wiki/Software-Lead-Engineer-(%E2%82%AC50K-%E2%9E%95-Perks)-para-iPronics-(Full%E2%88%92Remote,-Valencia-o-H%C3%ADbrido-%F0%9F%8F%A0-))
 * [Ruby on Rails Developer (€45−65K) para Jobandtalent 💼 (Full−Remote 🏡)](https://www.getmanfred.com/ofertas-empleo/14/jobandtalent-ruby-on-rails-developer-jun21)
-* [Senior PHP Developer (€45−55K) para Marketgoo (FULL REMOTE 🏡 )](https://github.com/getmanfred/offers/wiki/Senior-PHP-Developer-(%E2%82%AC45%E2%88%9255K)-para-Marketgoo-(FULL-REMOTE-%F0%9F%8F%A1-))
+* [Senior PHP Developer (€45−55K) para Marketgoo (FULL REMOTE 🏡 )](https://www.getmanfred.com/ofertas-empleo/15/marketgoo-senior-php-developer-jun21)
 * [PHP Developer (hasta €30K) en Ruukfy 🏍 (FULL REMOTE 🌄 )](https://github.com/getmanfred/offers/wiki/PHP-Developer-(hasta-%E2%82%AC30K)-en-Ruukfy-%F0%9F%8F%8D-(FULL-REMOTE-%F0%9F%8C%84-))
 * [Solution Architect (entre €70K ➖ 80K) en Mindcurv (Full Remote 🏠)](https://github.com/getmanfred/offers/wiki/Solution-Architect-(entre-%E2%82%AC70K-%E2%9E%96--80K)-en-Mindcurv-(Full-Remote-%F0%9F%8F%A0))
 * [Java Backend Developer (€30−38K) para Corunet (Full-Remote (🏡)](https://github.com/getmanfred/offers/wiki/Java-Backend-Developer-(%E2%82%AC30%E2%88%9238K)-para-Corunet-(Full%E2%88%92Remote-%F0%9F%8F%A0))
