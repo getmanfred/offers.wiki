@@ -1,6 +1,20 @@
 >> PROCESO PAUSADO
 ***
 
+🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+
+En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+
+Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+
+Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+
+Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](
+https://www.getmanfred.com/ofertas-empleo/48/preview/bfdac935-873b-46b0-a587-2aa71f008ab8)**.
+
+***
+
+
 **¿Sabes qué empresa lleva años liderando el mundo de [_Secure Web Gateways_](https://www.itdigitalsecurity.es/entrevistas/2020/07/zscaler-nacio-hace-once-anos-para-estar-en-este-cambio-de-mercado-miguel-angel-martos)? Sí, son nuestros amigos de [**Zscaler**](https://www.zscaler.com/),** que aterrizaron en España hace menos de un año, y desde entonces, siguen reforzando su equipo en Iberia. 
 
 Ya hemos llevado [algunas posiciones](https://github.com/getmanfred/offers/wiki/Senior-Backend-Engineer-%E2%88%92-(%E2%82%AC70K-%E2%88%92-90K-%E2%9E%95-$80K-stock)-en-Zscaler-en-Valencia-%F0%9F%8C%8A) con ellos, y aunque hoy nos centraremos en contaros la búsqueda del nuevo **SRE/DevOps** , queremos contaros, lo que nos han dicho los manfreditas que ya trabajan desde dentro: 
