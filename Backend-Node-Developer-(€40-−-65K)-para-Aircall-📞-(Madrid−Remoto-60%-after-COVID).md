@@ -1,3 +1,15 @@
+🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+
+En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+
+Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+
+Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+
+Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/24/aircall-backend-node-developer-jun21)**.
+
+***
+
 Estamos colaborando en exclusiva con nuestros amigos de [Aircall](https://aircall.io/es/) para ayudarles a encontrar un/a Backend Developer, con sólidos conocimientos de Node y serverless. Su misión actualmente es seguir revolucionando la industria de la telefonía empresarial y necesitan contar con el mejor talento.
 
 Aircall es un sistema telefónico moderno pensado para optimizar la gestión del centro de llamadas de sus clientes. Su aplicación se integra con múltiples sistemas de terceros (CRM, ERP,...) con el objetivo de facilitar el trabajo a los equipos de ventas y soporte. 
