@@ -1,3 +1,8 @@
+> VACANCY CLOSED :)
+
+***
+
+
 Nextail has been working for some 7 years on solving complex problems regarding logistics and retail by using technology. It’s not the first hiring process we have been tackling together and having evolved from 4 to 100 employees and beyond, it won’t be the last one. 
 
 They are looking now for a Product Manager that has some solid experience to take charge of their internal platform. This will be a position with real projection and a challenge big enough to learn and grown from day one. 
