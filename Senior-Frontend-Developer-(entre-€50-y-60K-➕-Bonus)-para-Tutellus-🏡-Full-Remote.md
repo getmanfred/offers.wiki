@@ -1,3 +1,15 @@
+>🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+
+>En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+
+>Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+
+>Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+
+>Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/69/tutellus-senior-frontend-developer-jun21)**.
+
+***
+
 Nuestros amigos de Tutellus están llevando a cabo un cambio en sus aplicaciones para seguir revolucionando el mundo de la educación a través de la tecnología. 
 
 **Tutellus es la plataforma EdTech más grande del mundo hispano y la más posicionada en la industria cripto a nivel mundial**: en marcha desde 2013 han conseguido fidelizar a cerca de 2 millones de alumnos de todo el mundo, y más de 70.000 personas han pasado por formación cripto. Sus bootcamps específicos en Blockchain, Tokenización y DeFi son los más destacados en el ecosistema y de ellos se han generado decenas de startups, proyectos corporativos y una potente red de alumni en más de 20 países.
