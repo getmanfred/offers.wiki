@@ -1,3 +1,15 @@
+>🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+>
+>En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un >trabajo donde pueda desarrollar todo su potencial**.
+>
+>Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+>
+>Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, >y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+>
+>Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/26/stylesage-mid-level-frontend-developer-jun21)**.
+
+***
+
 Estamos colaborando en exclusiva con nuestros amigos de StyleSage para ayudarles a encontrar un/a Frontend Developer con sólidos conocimientos de JavaScript.
 
 StyleSage es una startup (bueno, ya no 😅), fundada en 2014 y cuyo despegue empezó en 2015, con los primeros clientes y se ha convertido en la referencia para clientes como H&M, Zalando, ASOS, Gap... 
