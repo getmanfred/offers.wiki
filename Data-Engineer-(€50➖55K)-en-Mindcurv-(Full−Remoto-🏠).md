@@ -1,5 +1,3 @@
-## Introducción
-
 Estamos gestionando en exclusiva para nuestros amigos de **[Mindcurv](https://mindcurv.com/)** un proceso de selección para encontrar una pieza clave dentro de su equipo: un/a **Data Engineer** que aporte su hacha y su espada para seguir haciendo crecer la compañía y ayudar a hacer magia en sus proyectos.
 
 ¿No conoces Mindcurv? Pues su historia es muy chula: Mindcurv nace en España y Alemania, dos empresas independientes que se encuentran y entre las que, tras trabajar en muchos proyectos similares y colaborar en muchos otros, surge un flechazo y deciden unirse y poder llegar a más y mejores clientes.
