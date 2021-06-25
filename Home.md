@@ -48,7 +48,7 @@
 * [Frontend Developer (hasta 26K) para Product Hackers 🚀 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(hasta-26K)-para-Product-Hackers-%F0%9F%9A%80-(FULL-REMOTE))
 * [Senior Frontend Developer (€40 − 50K) para zooplus 🐩🦜🐈 (Madrid)](https://www.getmanfred.com/ofertas-empleo/28/zooplus-senior-frontend-developer-jun21)
 * [Senior Frontend Developer (€50 ➖ 60k➕ 15% vble) en FounderNest (FULL REMOTE💻 )](https://www.getmanfred.com/ofertas-empleo/29/foundernest-senior-frontend-developer-jun21)
-* [Medior Frontend Developer con CSS (€30➖ 35K) para ShareCRF 🩺 (REMOTO 100% 🏡)](https://github.com/getmanfred/offers/wiki/Medior-Frontend-Developer-con-CSS-(%E2%82%AC30%E2%9E%96-35K)-para-ShareCRF-%F0%9F%A9%BA-(REMOTO-100%25-%F0%9F%8F%A1))
+* [Medior Frontend Developer con CSS (€30➖ 35K) para ShareCRF 🩺 (REMOTO 100% 🏡)](https://www.getmanfred.com/ofertas-empleo/30/sharecrf-medior-frontend-developer-con-css-jun21))
 * [Senior Frontend Architects (entre $90 y $95,000 ➕ beneficios muy atractivos) en Sngular USA (Pittsburgh PA, Birmingham AL o Boston MA)](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Architects-(entre-$90-y-$95,000-%E2%9E%95-beneficios-muy-atractivos)-en-Sngular-USA-(Pittsburgh-PA,-Birmingham-AL-o-Boston-MA))
 
 
