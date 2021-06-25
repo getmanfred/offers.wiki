@@ -19,7 +19,7 @@
 
 # Mobile
 
-* [Senior iOS Developer (€50 − 60K) para Ninety Nine (FULL REMOTE 🏝)](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-(%E2%82%AC50-%E2%88%92-60K)-para-Ninety-Nine-(FULL-REMOTE-%F0%9F%8F%9D))
+* [Senior iOS Developer (€50 − 60K) para Ninety Nine (FULL REMOTE 🏝)](https://www.getmanfred.com/ofertas-empleo/12/ninety-nine-senior-ios-developer-jun21)
 * [Junior iOS Developer 🤳 (€25 − 30K) para Inqbarna en Barcelona o Remoto 100% 🌏](https://github.com/getmanfred/offers/wiki/Junior-iOS-Developer-🤳-(€25-%E2%88%92-30K)-para-Inqbarna-en-Barcelona-o-Remoto-100%25-🌏)
 
 # Backend
