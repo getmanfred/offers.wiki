@@ -1,3 +1,14 @@
+🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+
+En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+
+Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+
+Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+
+Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/58/streamloots-senior-backend-engineer-jun21)**.
+
+***
 Estamos gestionando en exclusiva para nuestros amigos de [Streamloots](https://www.streamloots.com/) el fichaje de un **Senior de Backend**, una persona que añada peso técnico específico a un equipo que ha entrado en la industria del streaming para cambiar las reglas.  
 
 Buscan a alguien fuerte en el back, con tiros pegados en Javascript y que lleve un tiempecito trabajando con Node.js, con predilección por el código **eficiente, escalable y mantenible**. Trabajando en squads que integran producto y desarrollo haciendo que ambas partes trabajen de forma muy estrecha donde prima la calidad y las buenas prácticas como, sobre todo, el testing.
