@@ -1,3 +1,15 @@
+🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
+
+En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
+
+Porque para tener un impacto real en la comunidad, no podemos ser solo una agencia de talento.
+
+Nos quedan muchísimas cosas por hacer, pero **ya tenemos una página de oferta a la que hemos migrado todos nuestros procesos**. En ella podrás aplicar, y muy pronto, tendrás más funcionalidades para aportarte valor cuando busques un cambio, pero especialmente cuando no lo hagas. 
+
+Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto, **[aquí tienes esta misma oferta en Manfred](https://www.getmanfred.com/ofertas-empleo/53/foundernest-head-of-engineering-jun21)**.
+
+***
+
 Imagina todas las startups que hay en el mundo. Cientos de miles. Imagina también todos los inversores, decenas de miles. Ahora imagina que alguien te dijera que quiere ayudar a que cada una de esas startups pueda encontrar el puñado de inversores con los que encaja a la perfección. ¿Sería increíble conseguirlo, verdad? Pues eso es lo que [FounderNest](https://www.foundernest.com/) está consiguiendo, utilizando Inteligencia Artificial.
 
 **FounderNest es una startup de Silicon Valley (SV), con una pata en España** (todo el Producto y la Ingeniería está centralizado en Madrid), invertida por grandes inversores de SV y con un producto que utilizan los principales fondos de inversión a nivel mundial (Sequoia, Andreesen Horowitz, Accel, Nea…).
