@@ -130,8 +130,6 @@ Y, ¿quién no disfruta con los findes largos? Aquí es un _must_ así que **los
 
 Están creciendo a velocidad de cohete 🚀 y tienen ya TRES sedes en España: Madrid, Valencia y Sevilla. Tu eliges si prefieres el cocido madrileño, la paellita o el pescaito frito, ¡te abrirán las puertas de la sede que mejor te venga!
 
-En CoverWallet les encanta compartir, debatir y trabajar en equipo codo con codo y su idea _after Covid_ es implementar un modelo híbrido remoto / presencial.
-
 ## Qué piden
 
 Llegamos a la parte de los poderes que van a pedir a su Jedi y que entran dentro de las capacidad que todo manager ha ido adquiriendo en su trayectoria.
