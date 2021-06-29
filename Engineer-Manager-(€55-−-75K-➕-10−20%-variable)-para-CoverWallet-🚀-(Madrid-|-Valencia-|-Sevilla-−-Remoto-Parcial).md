@@ -14,7 +14,7 @@ Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto,
 
 Por si no les conoces, **CoverWallet es una plataforma online de gestión de seguros enfocada a PYMES que tiene como objetivo simplificar la forma en que las empresas gestionan sus pólizas de seguros a nivel mundial.** Actualmente operan en **USA, Australia, Europa, y este mismo año desembarcarán en el mercado LATAM (Argentina, Brazil y Colombia)** (“_Casi ná…”_)
 
-Ofrecen un servicio simple, rápido y eficaz: En un periodo de 24-48 horas aseguran que tendrás un seguro personalizado para tu empresa, sin que sea un proceso tedioso (algo común en la adquisición de un seguro de empresa) y, sobre todo, ¡de manera digital! Parece que 24-48h no es gran cosa, pero las empresas sin CoverWallet pueden tardar hasta dos semanas en hacer lo mismo.
+Ofrecen un servicio simple, rápido y eficaz: En un periodo de apenas pocos minutos aseguran que tendrás un seguro personalizado para tu empresa, sin que sea un proceso tedioso (algo común en la adquisición de un seguro de empresa) y, sobre todo, ¡de manera digital! Parece que 24-48h no es gran cosa, pero las empresas sin CoverWallet pueden tardar hasta dos semanas en hacer lo mismo.
 
 En esa capacidad de ofrecer un servicio en tan poco tiempo y de dar muchas posibilidades a los clientes es donde nace el reto tecnológico que CoverWallet te quiere proponer. Se integran con muchas terceras partes para ofrecer el producto adecuado al usuario final.
 
@@ -152,6 +152,7 @@ Ante todo buscan una persona con actitud y proactividad para llevar a su equipo 
 * 🏥 Seguro médico.
 * 🤲 Retribución flexible (cheques restaurante, transporte y guardería).
 * 📖 1.500€ de bonus para formación.
+* ✈️ Viaje anual a NYC.
 * 🌎 Ambiente internacional y multicultural (+ de 23 nacionalidades!)
 
 ## ¿Cómo aplico?
