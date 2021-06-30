@@ -1,6 +1,3 @@
-> El proceso de Tulotero ha finalizado con éxito :)
-***
-
 Estamos gestionando en exclusiva para nuestros amigos de [Tulotero](https://tulotero.es/) un proceso de selección para encontrar a un/a **Mid - Senior Backender** preparado/a para aprender y aportar conocimientos. Que tenga una muy **buena base de JAVA** con la que seguir sumando a un equipo pequeño, compenetrado y 100% remoto. Suena bien, ¿verdad?
 
 TuLotero es la compañía española que ha conseguido meter una innovación brutal en la forma en que las personas interactúan con la lotería (Euromillones, Primitiva, etc.) aportando diferentes modalidades o funcionalidades como peñas, grupos de amigos, grandes comunidades que colaboran, etc. 
@@ -83,6 +80,8 @@ Como hemos comentado previamente, en Tulotero, por el momento, y dada la alta di
 
 En las primeras guardias habrá incidencias que no puedas resolver y tengas que derivar al departamento correspondiente.
 
+🤚 No te preocupes, **empezarás a hacer guardias pasados los 2/3 primeros meses desde tu incorporación y SIEMPRE, al inicio, serán en tu horario habitual y acompañado de un compañero veterano.**
+
 **Por supuesto las guardias se pagan aparte, 400€ por cada una de ellas**
 
 Las incidencias que pueden suceder son de los siguientes tipos:
@@ -147,4 +146,4 @@ Como esto es algo amplio, hemos querido aterrizar bien a la persona ideal:
 
 ## **¿Cómo aplico?**
 
-Si ya eres manfredita, escribe a jose@getmanfred.com para que te ayude a avanzar. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Tulotero_Feb21_JAVAbackend&offer=Backender%20at%20Tulotero&scoutname=Jose&scoutmail=jose%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Backend** de Tulotero ¡Graciñas!
+Si ya eres manfredita, escribe a silvia@getmanfred.com para que te ayude a avanzar. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Tulotero_Jun21_Backend&offer=Backend%20at%20Tulotero&scoutname=Silvia&scoutmail=silvia%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de **Backend** de Tulotero ¡Graciñas!
