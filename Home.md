@@ -24,6 +24,7 @@
 
 # Backend
 
+* [Mid−Senior JAVA backender (€35 − 45K) para Tulotero en REMOTO 100%](https://github.com/getmanfred/offers/wiki/Mid%E2%88%92Senior-JAVA-backender-(%E2%82%AC35-%E2%88%92-45K)-para-Tulotero-en-REMOTO-100%25)
 * [Software Lead Engineer (€50K ➕ Perks) para iPronics (Full−Remote, Valencia o Híbrido 🏠 )](https://github.com/getmanfred/offers/wiki/Software-Lead-Engineer-(%E2%82%AC50K-%E2%9E%95-Perks)-para-iPronics-(Full%E2%88%92Remote,-Valencia-o-H%C3%ADbrido-%F0%9F%8F%A0-))
 * [Ruby on Rails Developer (€45−65K) para Jobandtalent 💼 (Full−Remote 🏡)](https://www.getmanfred.com/ofertas-empleo/14/jobandtalent-ruby-on-rails-developer-jun21)
 * [Senior PHP Developer (€45−55K) para Marketgoo (FULL REMOTE 🏡 )](https://www.getmanfred.com/ofertas-empleo/15/marketgoo-senior-php-developer-jun21)
