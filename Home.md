@@ -1,18 +1,14 @@
-## NOS HEMOS MUDADO 
-> Bienvenido/a a la **página de ofertas de Manfred**. Hemos venido a arreglar el recruiting técnico, y por eso hacemos las cosas a nuestra manera:
->* **Somos MUY transparentes** 👽 Publicamos toda la información sobre la empresa que te contratará, el rango salarial, las condiciones y te contamos todo sobre el proceso de selección, para que vayas preparado/a y no te encuentres sorpresas.
->* **Sabemos lo que es la trinchera de la programación** 💻 La mayoría del equipo de Manfred está compuesto por personas curtidas en mil batallas como programadores, por lo que hablamos tu idioma.
->* **Los candidatos en el centro de todo** 👩‍🚀 No buscamos simplemente hacer tic a una interminable lista de siglas y tecnologías requeridas, sino aportar valor y cuidar a nuestra comunidad. Por eso, siempre estamos abiertos a hablar con vosotros de cualquier inquietud profesional que tengáis. 
->
-> Esta es **nuestra página de ofertas**, un WIP hasta que desarrollemos *Asgard*, nuestra propia plataforma. Aquí encontrarás un *cerraco* de procesos que tenemos abiertos organizados por categorías, así como aquellos que ya se han cerrado al final de la página, por si te apetece curiosear.
->
->Si ya eres manfredita y te interesa una oferta, contáctanos directamente, no hace falta que pases de nuevo por el Typeform. Nosotros contactaremos contigo igualmente si vemos que tu encaje con la oferta va más allá del stack.
->
->Si aún no eres manfredita apúntate [aquí](https://getmanfred.typeform.com/to/GDvgX5?source=githubintro).
->
->Si no encuentras lo que buscas o tienes alguna duda ¡PREGÚNTANOS! La mayoría de los procesos los cubrimos sin llegar a publicar la oferta, y desde [team@getmanfred.com](mailto:team@getmanfred.com) te echaremos una mano encantados con lo que necesites 😊.
+## 🚨🚨 NOS HEMOS MUDADO 🚨🚨
+
+Manfred está siendo un viaje apasionante, y no hace más que crecer.
+
+Y por fin, hemos lanzado nuestra propia página de ofertas de empleo, en la que, a partir de ahora, podrás encontrar todas nuestras posiciones, tanto pasadas como presentes y futuras. Es un pequeño paso hacia construir la plataforma que a nosotros mismos nos gustaría utilizar.
+
+Nos vemos, [en Manfred](https://www.getmanfred.com/ofertas-empleo) 🖖.
+
+
 ***
->
+
 
 # Manfred
 
@@ -497,3 +493,4 @@
 * FINALIZADO [Explorador@ (entre €18 y 35K ➕ Bonus) para Manfred (Madrid ➖ Remote friendly)](https://github.com/getmanfred/offers/wiki/Explorador@-(entre-%E2%82%AC18-y-35K-%E2%9E%95-Bonus)-para-Manfred-(Madrid-%E2%9E%96-Remote-friendly))
 * FINALIZADO [Recruiter➖Scout (€25 − 30K ➕ Bonus) para Manfred (🏡 Full Remote)
 ](https://github.com/getmanfred/offers/wiki/Recruiter%E2%9E%96Scout-(%E2%82%AC25-%E2%88%92-30K-%E2%9E%95-Bonus)-para-Manfred-(%F0%9F%8F%A1-Full-Remote))
+🖖
