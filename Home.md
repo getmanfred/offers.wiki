@@ -1,3 +1,4 @@
+## NOS HEMOS MUDADO 
 > Bienvenido/a a la **página de ofertas de Manfred**. Hemos venido a arreglar el recruiting técnico, y por eso hacemos las cosas a nuestra manera:
 >* **Somos MUY transparentes** 👽 Publicamos toda la información sobre la empresa que te contratará, el rango salarial, las condiciones y te contamos todo sobre el proceso de selección, para que vayas preparado/a y no te encuentres sorpresas.
 >* **Sabemos lo que es la trinchera de la programación** 💻 La mayoría del equipo de Manfred está compuesto por personas curtidas en mil batallas como programadores, por lo que hablamos tu idioma.
