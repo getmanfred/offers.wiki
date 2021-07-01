@@ -6,6 +6,10 @@ Y por fin, hemos lanzado nuestra propia página de ofertas de empleo, en la que,
 
 Nos vemos, [en Manfred](https://www.getmanfred.com/ofertas-empleo) 🖖.
 
+[![button](https://github.com/getmanfred/offers/blob/master/images/Group%2011.png)](https://www.getmanfred.com/ofertas-empleo)
+
+![página de ofertas de empleo](https://github.com/getmanfred/offers/blob/master/images/ezgif.com-gif-maker%20(2).gif)
+
 
 ***
 
