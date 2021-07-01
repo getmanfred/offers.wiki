@@ -8,7 +8,7 @@ Nos vemos, [en Manfred](https://www.getmanfred.com/ofertas-empleo) 🖖.
 <br>
 [![button](https://github.com/getmanfred/offers/blob/master/images/Group%2011.png)](https://www.getmanfred.com/ofertas-empleo)
 <br>
-<img src="https://github.com/getmanfred/offers/blob/master/images/ezgif.com-gif-maker%20(2).gif" alt"página de ofertas de empleo"> <img>
+
 
 
 ***
