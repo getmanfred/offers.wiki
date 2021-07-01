@@ -1,14 +1,19 @@
 ## 🚨🚨 NOS HEMOS MUDADO 🚨🚨
 
-Manfred está siendo un viaje apasionante, y no hace más que crecer.
+### Manfred está siendo un viaje apasionante, y no hace más que crecer.
 
-Y por fin, hemos lanzado nuestra propia página de ofertas de empleo, en la que, a partir de ahora, podrás encontrar todas nuestras posiciones, tanto pasadas como presentes y futuras. Es un pequeño paso hacia construir la plataforma que a nosotros mismos nos gustaría utilizar.
+### Y por fin, hemos lanzado nuestra propia página de ofertas de empleo, en la que, a partir de ahora, podrás encontrar todas nuestras posiciones, tanto pasadas como presentes y futuras. Es un pequeño paso hacia construir la plataforma que a nosotros mismos nos gustaría utilizar.
 
-Nos vemos, [en Manfred](https://www.getmanfred.com/ofertas-empleo) 🖖.
+### Nos vemos, [en Manfred](https://www.getmanfred.com/ofertas-empleo) 🖖.
 <br>
-[![button](https://github.com/getmanfred/offers/blob/master/images/Group%2011.png)](https://www.getmanfred.com/ofertas-empleo)
-<br>
-
+<p align="left"> <a href="https://www.getmanfred.com/ofertas-empleo">
+<img src="https://github.com/getmanfred/offers/blob/master/images/Group%2011.png">
+</a>
+</p>
+<br><br>
+<p align="left">
+<img src="https://github.com/getmanfred/offers/blob/master/images/ezgif.com-gif-maker%20(2).gif" width=100%/>
+</p>
 
 
 ***
