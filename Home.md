@@ -6,7 +6,7 @@
 
 ### Nos vemos, [en Manfred](https://www.getmanfred.com/ofertas-empleo) 🖖.
 <br>
-<p align="left"> <a href="https://www.getmanfred.com/ofertas-empleo">
+<p align="left"> <a href="https://www.getmanfred.com/ofertas-empleo" target="_blank">
 <img src="https://github.com/getmanfred/offers/blob/master/images/Group%2011.png">
 </a>
 </p>
