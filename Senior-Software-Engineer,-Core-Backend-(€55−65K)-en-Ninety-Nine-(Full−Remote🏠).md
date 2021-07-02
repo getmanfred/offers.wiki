@@ -1,3 +1,6 @@
+>> FINALIZADO
+
+
 Nuestros amigos de [Ninety Nine](https://www.ninetynine.com/) no paran de crecer y están llevando a cabo su expansión internacional y un _overhaul_ del producto.
 
 Para ello, además de ayudarles a encontrar [Senior iOS Developer](https://github.com/getmanfred/offers/wiki/Senior-iOS-Developer-(%E2%82%AC50-%E2%88%92-60K)-para-Ninety-Nine-(FULL-REMOTE-%F0%9F%8F%9D)), **les estamos ayudando a encontrar a alguien para unirse a su equipo de Core Backend y revolucionar motores como Senior Software Engineer,** reportando directamente a [Enrique (Head of Engineering)](https://www.linkedin.com/in/enrique-fernandez-polo/).
