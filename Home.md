@@ -153,6 +153,7 @@
 * FINALIZADO [Lead Mobile Engineer (€55 − 65K) para Cobee en Madrid con Remoto 100%](https://github.com/getmanfred/offers/wiki/Lead-Mobile-Engineer-(%E2%82%AC55-%E2%88%92-65K)-para-Cobee-en-Madrid-o-REMOTO-100%25)
 
 ## Backend
+* FINALIZADO [Senior Software Engineer, Core Backend (€55−65K) en Ninety Nine (Full−Remote🏠)](https://github.com/getmanfred/offers/wiki/Senior-Software-Engineer,-Core-Backend-(%E2%82%AC55%E2%88%9265K)-en-Ninety-Nine-(Full%E2%88%92Remote%F0%9F%8F%A0))
 * FINALIZADO [PHP Developer (€27 − 33K) para Acilia (Full − Remote🏠)](https://github.com/getmanfred/offers/wiki/PHP-Developer-(%E2%82%AC27-%E2%88%92-33K)-para-Acilia-(Full-%E2%88%92-Remote%F0%9F%8F%A0))
 * FINALIZADO [Junior Laravel Developer 💻 (€21 ➖ 24k) para Morgan Media (Oviedo)](https://github.com/getmanfred/offers/wiki/Junior-Laravel-Developer-%F0%9F%92%BB-(%E2%82%AC21-%E2%9E%96-24k)-para-Morgan-Media-(Oviedo-))
 * FINALIZADO [Ruby Developer ( €35 ➖ 42k) para Inspiring Benefits (🪐FULL REMOTE🪐)](https://github.com/getmanfred/offers/wiki/Ruby-Developer-(-%E2%82%AC35-%E2%9E%96-42k)-para-Inspiring-Benefits-(%F0%9F%AA%90FULL-REMOTE%F0%9F%AA%90))
