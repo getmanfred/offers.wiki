@@ -26,7 +26,7 @@ Este año -2021- tienen el gran reto de seguir escalando con apertura en nuevos 
 
 Como backender formarás parte del departamento de desarrollo (no podía ser de otro modo 😅), en el cual se responsabilizan de que la aplicación funcione como un reloj suizo ⌚. 
 
-Serás el sexto jinete de un equipo de backend donde actualmente hay 5 personas. 
+Serás el octavo jinete de un equipo de backend donde actualmente hay 7 personas. 
 
 Habrá dos vertientes principales en tu día a día; mejoras de rendimiento y de escalabilidad de la plataforma y desarrollo de nuevos productos desde el inicio. Lo que siempre ocurrirá es que en una tarea participarán como mínimo 2 personas: un responsable y un revisor.
 
@@ -109,7 +109,7 @@ Aparte del nivel 1, **siempre habrá otra persona técnica de nivel 2**. Se trat
 
 ## Con quién lo harás
 
-El equipo de Tulotero está compuesto actualmente por unas 13 personas, distribuidos en equipos de Backend, Web, Mobile (Android e iOS) y Sistemas. 
+El equipo de Tulotero está compuesto actualmente por unas 16 personas, distribuidos en equipos de Backend, Web, Mobile (Android e iOS) y Sistemas. 
 
 Principalmente vas a trabajar siempre mano a mano con tus compañeros de departamento y con el Manager, aunque la interacción con otros departamentos (como negocio) es bastante común para preguntar dudas y coordinar ciertas tareas que puedan implicar a varias áreas.
 
