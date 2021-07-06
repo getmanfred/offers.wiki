@@ -93,11 +93,16 @@ Buscan **proactividad a tope, actitud, predisposición a ver, aprender y por sup
 Requisitos:
 * **Serás una persona muy rodada en Analítica digital**, con capacidad de análisis de datos y toma de decisiones en función de ellos. Sabemos que eres un poco data-geek porque hablan de ti tu capacidad para entender qué quiere hacer o necesita un cliente o usuario. Aquí siempre puedes apoyarte en el equipo de UX.
 * Tienes mucha **experiencia en marketing tanto en Webs como Apps.** O lo que es lo mismo, que vengas de una empresa con un foco de captación de negocio para web o app. 
+* Tu experiencia está hecha en **cemento forjado con la captación de clientes B2C**. Te conoces todos los palos del Marketing y has tocado cada una de las fases del funnel. **Has gestionado inversiones en captación de varios cientos de miles de €€€.€€€.€€€**
+* Tienes experiencia liderando equipos y proyectos de negocios digitales con varios millones de facturación.
+* Tienes experiencia no solo en performance si no que también te defiendes en **branding y comunicación.** Sabes defender cual es el value proposition y evaluar si una campaña de comunicación está alineada con tu marca.
 * **Experiencia en SEO** tanto en sus nociones básicas como **que no te asustes con el SEO técnico**
 * **Que lleves la creatividad por bandera.** Vale lo hemos repetido ya antes, pero es una cualidad que aprecian mucho, porque saben que el tener ideas originales y creativas les permite llegar donde no lo habían pensado. Tener experiencia en proyectos internacionales. 🚨 ¡¡Alerta SPOILER!!, se van a expandir fuera de España…
 * Dominas, conoces y te nutres de todo tipo de herramientas. Con nivel TOP en **tráfico de adquisición** tanto en web como App como: Google Ads, Facebook Ads, retargeting... - **nivel máster del universo para hacer test** (crazyegg, G. Optimize, Hotjar...) 
 * **El inbound y el outbound marketing no tienen secretos para ti.** Experiencia en la Gestión y ejecución de estrategias con herramientas de Marketing Automation. 
 * Nivel alto de Sistemas no code y automatización de conexiones o flujos.
+* Eres capaz y te motiva **trabajar de forma autónoma,** reportando a dirección.
+
 
 
 Cómo eres:
