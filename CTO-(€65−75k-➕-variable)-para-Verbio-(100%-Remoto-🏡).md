@@ -10,6 +10,10 @@ Estamos deseando enseñarte todo lo que estamos preparando, pero mientras tanto,
 
 ***
 
+POSICIÓN FINALIZADA
+
+***
+
 
 **¿Te gustaría trabajar como CTO en una de las empresas más punteras del mundo en conversational AI?** En Verbio están buscando un C-Level para ayudar al equipo de tecnología a dar el siguiente salto.
 
