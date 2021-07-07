@@ -93,7 +93,7 @@
 # C Level
 
 * [CTO (€60−80K) para Widitrade (FULL−REMOTE 🏡)](https://www.getmanfred.com/ofertas-empleo/68/widitrade-cto-jun21)
-* [CTO (€65−75k ➕ variable) para Verbio (100% Remoto 🏡)](https://www.getmanfred.com/ofertas-empleo/43/verbio-cto-jun21)
+
 
 # Advocate
 # Support
@@ -419,6 +419,7 @@
 * FINALIZADO [VP de Tecnología para Galp España y Portugal (Entre €70 y 85K) Igeneris](https://github.com/getmanfred/offers/wiki/VP-de-Tecnolog%C3%ADa-para-Galp-España-y-Portugal-(Entre-€70-y-85K)-Igeneris)
 * FINALIZADO [CTO (hands on) de Python para Reclamador.es entre €55 y 60K en Madrid con Remoto](https://github.com/getmanfred/offers/wiki/CTO-(hands-on)-de-Python-para-Reclamador.es-entre-€55-y-60K-en-Madrid-con-Remoto)
 * FINALIZADO [CTO para Extramile Cloud en Madrid (€55 a 65K ➕ Perks)](https://github.com/getmanfred/offers/wiki/CTO-para-Extramile-Cloud-en-Madrid-(€55-a-65K-➕-Perks))
+* FINALIZADO [CTO (€65−75k ➕ variable) para Verbio (100% Remoto 🏡)](https://www.getmanfred.com/ofertas-empleo/43/verbio-cto-jun21)
 
 ## Advocate
 
