@@ -110,7 +110,7 @@ Parte del equipo también la visita para poder socializar, de vez en cuando :P. 
 
 Como era de esperar, en G Games lo tienen claro, y los requisitos que nos han marcado son estos: 
 
-* **Experiencia con testing a diferentes niveles y buena comprensión de la utilidad de cada uno de ellos. En un mundo ideal, serías practicante de TDD.**
+* **Experiencia de al menos 2 años con testing a diferentes niveles y buena comprensión de la utilidad de cada uno de ellos. En un mundo ideal, serías practicante de TDD.**
 
 * **Conocer principios como SOLID, KISS, DRY, YAGNI… Te gusta el Clean Code**, tengas el libro en tu mesilla o no. & **consideras que el Refactoring es parte fundamental de tu trabajo.** 
 
@@ -127,7 +127,7 @@ A nivel personal:
 
 ## Qué ofrecen
 
-* 💸 Salario de entre **€30 y 40k**.
+* 💸 Salario hasta €45K**.
 * 🕑 **Flexibilidad horaria** con un máximo de **37.5 horas semanales.**
 * 👨‍💻 **Trabajo 100% remoto** 👨‍💻 pero con posibilidad de ir a la ofi de Bilbao. 
 * Otros perks: Acceso a formación, Seguro de vida, Cobertura dental...
