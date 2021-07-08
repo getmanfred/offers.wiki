@@ -89,6 +89,8 @@ Además pasarás a formar parte de Product Hackers Go! porque aportar a la comun
 
 Trabajan con horario flexible entrando entre las 8:00 - 9:00, y posibilidad de 100% Remoto.
 
+Y ojo, que viene lo mejor, cuentan con jornada intensiva en verano, para que puedas aprovecharlo al máximo😎!
+
 
 
 ## Dónde lo harás
@@ -122,6 +124,7 @@ Mantienen un ratio de 2 senior por cada junior, de forma que puedan crear planes
 * Días de descanso como en tu cumpleaños.
 * 100% remoto y flexibilidad horaria. 
 * Acceso a la formación de Product Hackers Go!. ¡No podía ser de otra manera!. 🤓
+* 500€ al año destinado a formaciones.
 * Y muchos otros beneficios que descubrirás cuando estés en el equipo.
 
 
