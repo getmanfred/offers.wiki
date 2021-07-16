@@ -138,4 +138,4 @@ Cómo eres:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque ☎️ o escribe directamente a [Marta](mailto:marta@getmanfred.com). Si aún no lo eres, sólo tienes que [rellenar este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Coches.com_Jun21_VPMarketing&offer=VP%20Marketing%20at%20Coches.com&scoutname=Marta&scoutmail=marta%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de VP de Marketing en Coches.com ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque ☎️ o escribe directamente a [Coral](mailto:coral@getmanfred.com). Si aún no lo eres, sólo tienes que [rellenar este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Coches.com_Jun21_VPMarketing&offer=VP%20Marketing%20at%20Coches.com&scoutname=Marta&scoutmail=marta%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de VP de Marketing en Coches.com ¡Graciñas!
