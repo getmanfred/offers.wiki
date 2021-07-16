@@ -138,4 +138,4 @@ A nivel personal:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente péganos un toque o escríbeme directamente a marta@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=GGames_Abr21_FullstackTDD&offer=Medior%20Developer%20at%20G%20Games&scoutname=Marta&scoutmail=marta%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de G Games ¡Graciñas!
+Si ya eres manfredita, simplemente péganos un toque o escríbeme directamente a silvia@getmanfred.com. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=GGames_Jul21_Medior%20Developer&offer=Medior%20Developer%20at%20G%20Games&scoutname=Silvia&scoutmail=silvia%40getmanfred.comr%20Developer&offer=Medior%20Developer%20at%20G%20Games&scoutname=Silvia&scoutmailvial=silvia%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de G Games ¡Graciñas!
