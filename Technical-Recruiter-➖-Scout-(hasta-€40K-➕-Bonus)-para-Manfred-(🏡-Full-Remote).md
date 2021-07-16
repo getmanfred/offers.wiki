@@ -155,4 +155,6 @@ Además de tu nómina, contarás con:
 
 ## ¿Cómo aplico?
 
-Si ya eres manfredita, simplemente pégale un toque a [Marta](mailto:marta@getmanfred.com). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/BWIPLf). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Technical Recruiter-Scout en Manfred ¡Graciñas!
+Si ya eres manfredita, simplemente pégale un toque a [Laura](mailto:laura@getmanfred.com). Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Manfred_Jun21_TechnicalScout&offer=Technical%20Recruiter&scoutname=Laura&scoutmail=laura%40getmanfred.com). Por favor, indica en tu "Dream Job" que aplicas para el puesto de Technical Recruiter-Scout en Manfred 
+
+¡Graciñas!
