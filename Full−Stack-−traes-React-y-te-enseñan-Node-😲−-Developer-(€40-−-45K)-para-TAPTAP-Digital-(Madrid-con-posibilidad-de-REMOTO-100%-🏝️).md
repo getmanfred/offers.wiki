@@ -1,4 +1,4 @@
-> PROCESO CERRADO CON ÉXITO :) TAPTAP ya tiene a su nuevo Fullstack
+> PROCESO CERRADO CON ÉXITO :) TAPTAP ya tiene a su nuevo Full-Stack
 
 🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
 
