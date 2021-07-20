@@ -59,7 +59,6 @@
 
 # Full-Stack
 
-* [Fullstack −traes React y te enseñan Node 😲− Developer (€40 − 45K) para TAPTAP Digital](https://github.com/getmanfred/offers/wiki/Full%E2%88%92Stack-%E2%88%92traes-React-y-te-ense%C3%B1an-Node-%F0%9F%98%B2%E2%88%92-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-TAPTAP-Digital-(Madrid-con-posibilidad-de-REMOTO-100%25-%F0%9F%8F%9D%EF%B8%8F))
 * [Senior Developer con Buenas Prácticas (No Stack) (€30−40K) para G Games 🎮 (Full−Remote 💻)](https://github.com/getmanfred/offers/wiki/Senior-Developer-con-Buenas-Pr%C3%A1cticas-(No-Stack)-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%8E%AE-(Full%E2%88%92Remote-%F0%9F%92%BB))
 
 # Data
@@ -338,6 +337,7 @@
 
 ## Full-Stack
 
+* FINALIZADO [Fullstack −traes React y te enseñan Node 😲− Developer (€40 − 45K) para TAPTAP Digital](https://github.com/getmanfred/offers/wiki/Full%E2%88%92Stack-%E2%88%92traes-React-y-te-ense%C3%B1an-Node-%F0%9F%98%B2%E2%88%92-Developer-(%E2%82%AC40-%E2%88%92-45K)-para-TAPTAP-Digital-(Madrid-con-posibilidad-de-REMOTO-100%25-%F0%9F%8F%9D%EF%B8%8F))
 * FINALIZADO [Fullstack Engineer (€30 − 40K) Full Remote (punctual onsite meetings) en Inteliens](https://github.com/getmanfred/offers/wiki/Fullstack-Engineer-(%E2%82%AC30--%E2%88%92--40K)-Full-Remote-(punctual-onsite-meetings)-en-Inteliens)
 * FINALIZADO [FullStack Developer (Hasta 50K) para Payvision 💳 (Madrid−Remoto 40%)](https://github.com/getmanfred/offers/wiki/FullStack-Developer-(Hasta-50K)-para-Payvision-%F0%9F%92%B3-(Madrid%E2%88%92Remoto-40%25))
 * FINALIZADO [Fullstack TDD Developer (€30−40K) para G Games 🎮 (Bilbao | Remoto💻)](https://github.com/getmanfred/offers/wiki/Fullstack-TDD-Developer-(%E2%82%AC30%E2%88%9240K)-para-G-Games-%F0%9F%8E%AE-(Bilbao-%7C-Remoto%F0%9F%92%BB))
