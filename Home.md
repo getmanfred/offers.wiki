@@ -50,7 +50,7 @@
 
 * [Senior Frontend Developer (entre €50 y 60K ➕ Bonus) para Tutellus 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Frontend-Developer-(entre-%E2%82%AC50-y-60K-%E2%9E%95-Bonus)-para-Tutellus-%F0%9F%8F%A1-Full-Remote)
 * [Mid Level Frontend Developer (€40 ➖ 50K) para StyleSage 👜 (Madrid)](https://github.com/getmanfred/offers/wiki/Mid-Level-Frontend-Developer-(%E2%82%AC40-%E2%9E%96-50K)-para-StyleSage-%F0%9F%91%9C-(Madrid))
-* [Frontend Developer (hasta 26K) para Product Hackers 🚀 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(hasta-26K)-para-Product-Hackers-%F0%9F%9A%80-(FULL-REMOTE))
+* [Frontend Developer Junior (hasta 26K) para Product Hackers 🚀 (FULL REMOTE)](https://github.com/getmanfred/offers/wiki/Frontend-Developer-(hasta-26K)-para-Product-Hackers-%F0%9F%9A%80-(FULL-REMOTE))
 * [Senior Frontend Developer (€40 − 50K) para zooplus 🐩🦜🐈 (Madrid)](https://www.getmanfred.com/ofertas-empleo/28/zooplus-senior-frontend-developer-jun21)
 * [Senior Frontend Developer (€50 ➖ 60k➕ 15% vble) en FounderNest (FULL REMOTE💻 )](https://www.getmanfred.com/ofertas-empleo/29/foundernest-senior-frontend-developer-jun21)
 * [Medior Frontend Developer con CSS (€30➖ 35K) para ShareCRF 🩺 (REMOTO 100% 🏡)](https://www.getmanfred.com/ofertas-empleo/30/sharecrf-medior-frontend-developer-con-css-jun21))
