@@ -1,3 +1,5 @@
+> PROCESO CERRADO CON ÉXITO :) SysAdminOK ya tiene a su nuevo SysAdmin
+
 🚨🚨 ¡¡ NOS MUDAMOS !! 🚨🚨
 
 En Manfred, estamos construyendo un producto que nos acerque a **nuestra misión de ayudar a toda persona alrededor de la tecnología a encontrar un trabajo donde pueda desarrollar todo su potencial**.
