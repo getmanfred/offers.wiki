@@ -127,7 +127,7 @@ A nivel personal:
 
 ## Qué ofrecen
 
-* 💸 Salario hasta €45K**.
+* 💸 Salario hasta €45K.
 * 🕑 **Flexibilidad horaria** con un máximo de **37.5 horas semanales.**
 * 👨‍💻 **Trabajo 100% remoto** 👨‍💻 pero con posibilidad de ir a la ofi de Bilbao. 
 * Otros perks: Acceso a formación, Seguro de vida, Cobertura dental...
