@@ -92,7 +92,7 @@ Están buscando un/a apasionado/a de la tecnología, un team-player de confianza
 * Conocimiento experto de MySQL y conocimientos de Elasticsearch/Kibana.
 * Conocimiento de scraping de webs e integración de APIs de terceros (redes sociales, pasarelas de pago, servicios de email, etc…).
 * Amplia experiencia construyendo y peleándote con todo tipo de APIs.
-* Fuertes competencias en estructuras de bases de datos, algoritmos y diseño de software.
+* Fuertes competencias en estructuras de bases de datos, buena base matemática y diseño de software.
 * Capacidad para coordinar un equipo de desarrollo.
 
 Valorarán si además tienes experiencia en alguno de estos puntos:
