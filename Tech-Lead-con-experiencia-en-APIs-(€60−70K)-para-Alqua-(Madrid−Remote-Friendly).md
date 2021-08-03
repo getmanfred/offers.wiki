@@ -1,22 +1,23 @@
-En Alqua están buscando a la piedra angular sobre la que hacer crecer su equipo de desarrollo, una persona que les apoye en la traducción del roadmap de producto a 1s y 0s. Buscan un/a Tech Lead que lidere todo el desarrollo de su plataforma SaaS y la toma de decisiones y les ayude a seguir creciendo. ¿Te atrae el reto? pues sigue leyendo 👇 
+En [Alqua](https://alqua.io/es/) están buscando a la piedra angular sobre la que hacer crecer su equipo de desarrollo, una persona que les apoye en la traducción del roadmap de producto a 1s y 0s. Buscan un/a Tech Lead que lidere todo el desarrollo de su plataforma SaaS y la toma de decisiones y les ayude a seguir creciendo. ¿Te atrae el reto? pues sigue leyendo 😉👇 
 
 ## Qué harás
-Alqua es una empresa de tecnología cuyo principal producto ofrece soluciones para potenciar el branding de una empresa, incrementando su presencia en las redes sociales, aumentar el tráfico del sitio web, optimizar el ROI y el rendimiento de las campañas digitales para sus clientes.
+Alqua es una empresa de innovación tecnológica cuyo principal producto ofrece soluciones para ayudar a las compañías a potenciar su branding, incrementando su presencia en las redes sociales, aumentar el tráfico del sitio web, optimizar el ROI y el rendimiento de las campañas digitales. Vamos, ayudar a las empresas DIRECTAMENTE a expandir su negocio y sus ventas.
 
 ![GIF1](https://github.com/getmanfred/offers/blob/master/images/Alqua/Alqua/GIF1.gif)
 
-Desde Alqua han desarrollado un conjunto de herramientas (Alqua Discovery y Alqua Digital Index) que trabajan con datos para optimizar la estrategia de contenido digital de cualquier empresa y, al mismo tiempo, minimizar la inversión y los recursos empleados.
+Han desarrollado un conjunto de herramientas (entre las que se encuentran sus hijas, Alqua Discovery y Alqua Digital Index) que trabajan con datos para optimizar la estrategia de contenido de cualquier empresa y, al mismo tiempo, minimizar la inversión y los recursos empleados. Si estuviera socialmente aceptado, se tatuarían la palabra “EFICIENCIA” en la frente
 
-Socios de McKinsey, Amazon, Google y banca de inversión, se han reunido con expertos en tecnología y marketing digital para solucionar las necesidades digitales de las empresas a través de la consultoría y el desarrollo tecnológico.
+Socios de McKinsey, Amazon, Google y banca de inversión, se han reunido con expertos en tecnología y marketing digital para aunar fuerzas y solucionar las necesidades digitales de las empresas a través de la consultoría y el desarrollo tecnológico.
 
-Como Tech Lead del equipo tu misión principal será la toma de decisiones en el ámbito técnico, liderar la evolución de  la plataforma que actualmente está en funcionamiento, aportando todo tu conocimiento en back y front para construir los nuevos desarrollos que vayan cubriendo las necesidades de los clientes de Alqua. 
+Como Tech Lead del equipo, tu misión principal será la toma de decisiones en el ámbito técnico, así como liderar la evolución de la plataforma que actualmente está en funcionamiento y aportar todo tu conocimiento en back y front para construir los nuevos desarrollos que vayan cubriendo las necesidades de los clientes de Alqua. 
 
-Tendrás independencia en cuanto a las tecnologías utilizadas y la posibilidad de incluir todas las innovaciones y mejoras que consideres oportunas💡. 
+Tendrás independencia en cuanto a las tecnologías utilizadas y la posibilidad de incluir todas las innovaciones y mejoras que consideres oportunas 💡. Cuando dicen que van a confiar en ti, lo dicen DE VERDAD ^__^.
+
 La infraestructura actual está montada en DigitalOcean, utilizando diferentes lenguajes de programación (PHP, JS -Typescript-, Python y Go) y bases de datos SQL y NoSQL.
 
 Cuentan con una plataforma con código Legacy, la cual tienen migrada al 50%, el objetivo a corto plazo es dejar lista y funcional una plataforma SaaS con todos los requisitos para triunfar en el mercado🤩.
 
-Como buen Tech Lead, gran parte de tu tiempo -70 u 80%- estarás desarrollando mano a mano 🤜🤛con el resto del equipo, principalmente en backend donde serás el amo y señor. 
+Como buen/a Tech Lead, gran parte de tu tiempo -70 u 80%- estarás desarrollando mano a mano 🤜🤛con el resto del equipo, principalmente en backend donde serás el/la amo/a y señor/a. 
 
 Esta serán algunas de tus tareas principales:
 
@@ -25,10 +26,10 @@ Esta serán algunas de tus tareas principales:
 * Construcción de los artefactos/contenedores de la infraestructura
 * Administración de los servidores, cluster de Kubernetes y migraciones
 * Definirás el modelo de datos que se usará en la plataforma.
-* Realizarás las operaciones necesarias del día a día que hacen que el servicio se mantenga up.
+* Realizarás las operaciones necesarias del día a día que hacen que el servicio se mantenga ARRIBITA.
 * Administración de los servicios de terceros que se utilizan como soporte a sus productos (hosting, CDN, dominios, DBaaS y otros)
 * Mejora continua de la seguridad, desempeño y aspectos operativos de la plataforma
-* Analisis y aterrizaje de los requisitos funcionales y no funcionales de Alqua Cloud
+* Análisis y aterrizaje de los requisitos funcionales y no funcionales de Alqua Cloud
 * Trabajarás buscando siempre el buen rendimiento y optimización que garantice el mayor número de peticiones concurrentes a los servicios.
 
 ## En 1 mes…
@@ -38,7 +39,7 @@ Será el mes de la toma de contacto, empezarás a bucear por toda la informació
 A final de este primer mes, habrás entendido el objetivo del proyecto, comenzarás a tocar el código fuente, y por último, pero no menos importante, conocerás a quienes serán todos tus compañeros y sabrás de que parte se encarga cada uno. 
 
 ## En 3 meses…
-Estarás totalmente capacitado para incluir mejoras en la infraestructura, establecer hitos realizables y controlar el roadmap y backlog de desarrollo.
+Estarás totalmente capacitado/a para incluir mejoras en la infraestructura, establecer hitos realizables y controlar el roadmap y backlog de desarrollo.
 
 Definirás nuevos proyectos y cambios de mayor envergadura en los existentes. Además de proponer mejoras en el modelo de datos. Llegados a este punto, conocerás perfectamente los requisitos del producto y podrás proponer mejoras de funcionamiento y rendimiento.
 
@@ -65,9 +66,9 @@ Gracias a Users Testing diarios y reuniones con los diferentes stakeholders de a
 
 El equipo de Alqua está compuesto por grandes profesionales con los que compartirás, seguro, buenos momentos 😃 
 
-Serás el cuarto integrante de un equipo de producto súper entregado a la causa y con previsión de seguir creciendo en lo que queda de año.
+Serás el/la cuarto/a integrante de un equipo de producto súper entregado a la causa y con previsión de seguir creciendo en lo que queda de año.
 
-Estos son algunos de los compis con los que trabajarás en tu día a día: 
+Estos son algunos de los _compis_ con los que trabajarás en tu día a día: 
 
 * **[Ramón Olano](https://www.linkedin.com/in/ramonolano/) (CEO y Fundador de Alqua)**. Un loco por la tecnología y el trabajo bien hecho. En constante análisis de la competencia de Alqua Cloud para conocer a la perfección el mercado en el que trabajamos.
 * **[Ana Ruiz García](https://www.linkedin.com/in/ruizgarciaana/) (Product Manager)**. Aunque sea prácticamente imposible, parece que nuestra PM haya viajado al futuro, haya visto el producto y haya vuelto para contárnoslo a todo el equipo. Si tienes alguna duda sobre el roadmap, ella es la persona.
@@ -84,9 +85,9 @@ La sede central la tienen en Madrid y les gusta que, ahora que podemos, de vez e
 
 ## Qué piden
 
-Están buscando un apasionado de la tecnología, un team-player de confianza, que sea resolutivo, optimista y organizado. También es muy importante que tenga una **visión 100% de producto, que entienda la relevancia del negocio en el mismo y que esté dispuesto a asumir responsabilidades**. A nivel técnico, les gustaría que cumplieses con los siguientes requisitos: 
+Están buscando un/a apasionado/a de la tecnología, un team-player de confianza, con capacidad de resolución, organización y optimismo. También es muy importante que tenga una **visión 100% de producto, que entienda la relevancia del negocio en el mismo y que esté dispuesto/a a asumir responsabilidades**. A nivel técnico, les gustaría que cumplieses con los siguientes requisitos: 
 
-* Más de 8 años de experiencia como desarrollador backend o “full-stack” y liderazgo de equipos, de los cuales alguno hayas trabajado con PHP usando Symfony 4 o superior.
+* Más de 8 años de experiencia como desarrollador backend o “full-stack” developer, y liderando equipos, en alguno de los cuales alguno hayas trabajado con PHP usando Symfony 4 o superior.
 * Conocimiento de otros lenguajes como Go y/o Python.
 * Conocimiento experto de MySQL y conocimientos de Elasticsearch/Kibana.
 * Conocimiento de scraping de webs e integración de APIs de terceros (redes sociales, pasarelas de pago, servicios de email, etc…).
@@ -104,5 +105,13 @@ Valorarán si además tienes experiencia en alguno de estos puntos:
 
 * 💸 Salario de entre €60-70K.
 * 🕐 Horario flexible y remote friendly.
-* 🤓 Formaciones (internas dentro del equipo donde un compañero forma a los demás sobre alguna temática), asistencia a conferencias y advisors externos. 
+* 🤓 Formaciones (internas dentro del equipo donde un compañero forma a los demás sobre alguna temática).
+* Asistencia a conferencias y advisors externos. 
 * Tendrás la oportunidad de participar en la toma de decisiones importantes en el producto y en Alqua.
+
+## ¿Cómo aplico?
+
+Si ya eres manfredita, simplemente péganos un toque. Si aún no lo eres, sólo tienes que rellenar [este sencillo formulario](https://getmanfred.typeform.com/to/GDvgX5?source=manfred&apply=Alqua_Ago21_Tech%20Lead&offer=Tech%20Lead%20at%20Alqua&scoutname=Silvia&scoutmail=silvia%40getmanfred.com). 
+Por favor, indica en tu "Dream Job" que aplicas para el puesto de Tech Lead en Alqua ¡Graciñas!
+Este proceso está gestionado por Silvia, así que, si tienes cualquier pregunta, no dudes en contactarle en silvia@getmanfred.com :)
+
