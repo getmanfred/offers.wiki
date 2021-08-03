@@ -115,6 +115,7 @@
 
 # Team Lead / Engineer Manager
 
+* [Tech Lead con experiencia en APIs (€60➖70K) para Alqua (Madrid➖Remote Friendly)](https://github.com/getmanfred/offers/wiki/Tech-Lead-con-experiencia-en-APIs-(%E2%82%AC60%E2%9E%9670K)-para-Alqua-(Madrid%E2%9E%96Remote-Friendly)
 * [Engineer Manager (€55 − 75K ➕ 10−20% variable) para CoverWallet 🚀 (Madrid | Valencia | Sevilla − Remoto Parcial)](https://www.getmanfred.com/ofertas-empleo/49/coverwallet-engineer-manager-jun21)
 * [VP of Engineering (hasta €150K ➕ Equity) para UpFront 🚘  (MAD − BCN 🌇 )](https://github.com/getmanfred/offers/wiki/VP-of-Engineering-(hasta-%E2%82%AC150K-%E2%9E%95-Equity)-para-UpFront-%F0%9F%9A%98--(MAD-%E2%88%92-BCN-%F0%9F%8C%87-))
 * [Engineering Manager (€55 − 65K) en Packlink (Madrid  🏡 Full Remote)](https://github.com/getmanfred/offers/wiki/Engineering-Manager-(%E2%82%AC55-%E2%88%92-65K)-en-Packlink-(Madrid--%F0%9F%8F%A1-Full-Remote))
