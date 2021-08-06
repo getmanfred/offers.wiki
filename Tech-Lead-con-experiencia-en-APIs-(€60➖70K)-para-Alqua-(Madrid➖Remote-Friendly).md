@@ -119,7 +119,7 @@ Valorarán si además tienes experiencia en alguno de estos puntos:
 
 * 💸 **Salario de entre €60-70K.**
 * 🕐 **Horario flexible y remote friendly.**
-* 🤓 **Formaciones **(internas dentro del equipo donde un compañero forma a los demás sobre alguna temática).
+* 🤓 **Formaciones**(internas dentro del equipo donde un compañero forma a los demás sobre alguna temática).
 * Asistencia a conferencias y advisors externos. 
 * Tendrás la oportunidad de participar en la toma de decisiones importantes en el producto y en Alqua.
 
