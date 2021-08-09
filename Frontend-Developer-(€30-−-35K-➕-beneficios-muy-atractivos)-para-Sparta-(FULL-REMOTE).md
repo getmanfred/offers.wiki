@@ -1,4 +1,4 @@
-> PROCESO PAUSADO
+> PROCESO FINALIZADO CON ÉXITO. Sparta ya tiene su Developer :)
 ***
 
 Después de incorporar dos personas al equipo de Front, **¡retomamos la busqueda para seguir creciendo!**
