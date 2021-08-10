@@ -127,11 +127,11 @@ La teoría es que tienen un horario y jornada laboral de 9:00 a 18:00 y viernes 
 
 ## Dónde lo harás
 
-**Desde casa, desde la oficina… ¡¡¡desde donde quieras!!!** Antes de que existiera el COVIDgedón, ya era uno de esos equipos locos que practicaban el teletrabajo.
+**En Madrid, pero desde casa o desde la oficina…** ¡¡¡como tú quieras!!!
 
-Aún así siguen manteniendo sus oficinas, que están en todo el centro de Madrid. Literal. Al lado del Apple Store de Sol ([Calle Alcalá 4](https://www.google.es/maps/place/Calle+de+Alcal%C3%A1,+4,+28014+Madrid/@40.4170383,-3.7039591,17z/data=!3m1!4b1!4m5!3m4!1s0xd422880bf2962bd:0xb181cd09820def93!8m2!3d40.4170383!4d-3.7017704?hl=es)). 
+Antes de que existiera el COVIDgedón, ya era uno de esos equipos locos que practicaban el teletrabajo. Ahora, van a la oficina 1/2 días por semana, ya que las siguen manteniendo en todo el centro de Madrid. Literal. Al lado del Apple Store de Sol (Calle Alcalá 4).
 
-Además, para tu onboarding (y para otros eventos) te invitarán a que te pases 1 ó 2 días por allí, así conoces al resto del equipo y puedes tomarte un buen bocata de calamares. 
+Como must, te pedirán que vayas dos viernes al mes (para las retros) y para alguna reunión importante.
 
 
 ## Qué piden
