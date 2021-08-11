@@ -21,7 +21,7 @@ Alqua es una empresa de innovación tecnológica cuyo principal producto **ofrec
 
 Socios de McKinsey, Amazon, Google y banca de inversión, se han reunido con expertos en tecnología y marketing digital para aunar fuerzas y solucionar las necesidades digitales de las empresas a través de la consultoría y el desarrollo tecnológico.
 
-Como Tech Lead del equipo, **tu misión principal será la toma de decisiones en el ámbito técnico, así como liderar la evolución de la plataforma que actualmente está en funcionamiento y aportar todo tu conocimiento en back y front para construir los nuevos desarrollos que vayan cubriendo las necesidades de los clientes de Alqua. **
+Como Tech Lead del equipo, **tu misión principal será la toma de decisiones en el ámbito técnico, así como liderar la evolución de la plataforma que actualmente está en funcionamiento y aportar todo tu conocimiento en back y front para construir los nuevos desarrollos que vayan cubriendo las necesidades de los clientes de Alqua.**
 
 **Tendrás independencia en cuanto a las tecnologías utilizadas** y la posibilidad de incluir todas las innovaciones y mejoras que consideres oportunas 💡. Cuando dicen que van a confiar en ti, lo dicen DE VERDAD ^__^.
 
