@@ -71,6 +71,7 @@
 * [Senior Data Engineer (hasta €65K ➕ Stock Options ➕ Perks) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Senior-Data-Engineer-(hasta-%E2%82%AC65K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 *  [Data Engineer (Hasta €60K ➕ Phantom Stocks) para Clarity.ai en REMOTO 100%](https://www.getmanfred.com/ofertas-empleo/60/clarityai-data-engineer-jun21)
 * [Data Engineer 2nd Position (hasta €55K ➕ Stock Options ➕ Perks ➕ Bonus) para Nextail 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Data-Engineer-2nd-Position-(hasta-%E2%82%AC55K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
+* [Data Engineer (50€/hora) para Sophiq Properties 🏡 Full Remote](https://github.com/getmanfred/offers/wiki/Data-Engineer-2nd-Position-(hasta-%E2%82%AC55K-%E2%9E%95-Stock-Options-%E2%9E%95-Perks-%E2%9E%95-Bonus)-para-Nextail-%F0%9F%8F%A1-Full-Remote)
 
 # Product
 
