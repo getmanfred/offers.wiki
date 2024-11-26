@@ -15,7 +15,7 @@ Trabajarás desde el squad de Data Platform en la construcción de una infraestr
 
 Por si este reto fuese poco, uno de los grandes clientes de esta plataforma de datos será su equipo de Data Science, quienes tienen unas necesidades muy específicas de acceso masivo a los datos, entrenamiento de modelos, benchmark y puesta en producción. Toda su infraestructura de Data Science está evolucionando actualmente y desde el equipo de Data Platform habrá mucho que decir al respecto.  
 
-
+**Ponemos esto para una oferta de FREELANCE**
 ### En 1 mes...
 
 Conocerás a la mayoría de compañeros de la organización de producto, lo que hace cada departamento de la empresa, los retos técnicos y de negocio y empezarás a incorporar tu visión a la estrategia a largo plazo 
